@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>The Small Defects That Make Games Feel Cheap | Fourth Frame</title>
+  <meta name="description" content="How small interface failures undermine otherwise functioning games.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/small-defects-that-make-games-feel-cheap/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Small Defects That Make Games Feel Cheap">
+  <meta property="og:description" content="How small interface failures undermine otherwise functioning games.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/small-defects-that-make-games-feel-cheap/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Small Defects That Make Games Feel Cheap", "description": "How small interface failures undermine otherwise functioning games.", "inLanguage": "en", "articleSection": "Design note", "keywords": ["Across the games", "Quality assurance", "UI and UX", "Game development"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/small-defects-that-make-games-feel-cheap/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Small Defects That Make Games Feel Cheap">
+  <meta name="twitter:description" content="How small interface failures undermine otherwise functioning games.">
+  <meta property="article:tag" content="Across the games">
+  <meta property="article:tag" content="Quality assurance">
+  <meta property="article:tag" content="UI and UX">
+  <meta property="article:tag" content="Game development">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Design Notes / Across the games</span><h1>The Small Defects That Make Games Feel Cheap</h1><p class="article-deck">How small interface failures undermine otherwise functioning games.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>ACROSS THE GAMES / DESIGN NOTES</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Design note / 1 min</aside><article class="article-body">
+<p>A game can run reliably and retain a valid save while still feeling unfinished. A popup that hides its last line, a card that appears playable when it is not and a redundant confirmation all impose small costs on a player. Those costs accumulate across a session.</p>
+<h2>Small failures, familiar consequences</h2>
+<p>Harrowick&#x27;s QA work improved popup reachability and roadside choice feedback. EPOC addressed clipped overlays. Stancebreaker made card-detail sheets scrollable and surfaced rejected actions. Socialite removed the redundant end-day confirmation when no actions remained and explained failed choices.</p>
+<h2>Consistency is a feature</h2>
+<p>A disabled action should have a visible reason, especially in a game with limited stamina or daily decisions. A popup should fit the display or permit scrolling. Returning from a screen should preserve useful context. These changes reduce the effort spent operating the interface instead of playing.</p>
+<p>A regression suite can confirm that the popup opens and an invalid action is rejected. The remaining question is whether the person knows what to do afterwards. Testing awkward sequences of actions, small displays and long text is a useful counterpart to testing ideal routes.</p>
+<h2>Development records</h2>
+<p><a href="https://github.com/peterdsouza247/last-lantern/pull/74">last-lantern PR #74</a> · <a href="https://github.com/peterdsouza247/epoc/pull/62">epoc PR #62</a> · <a href="https://github.com/peterdsouza247/stancebreaker/pull/64">stancebreaker PR #64</a> · <a href="https://github.com/peterdsouza247/socialite/pull/29">socialite PR #29</a></p>
+
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=Across%20the%20games">Across the games</a> <a href="../../search/?tag=Quality%20assurance">Quality assurance</a> <a href="../../search/?tag=UI%20and%20UX">UI and UX</a> <a href="../../search/?tag=Game%20development">Game development</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/technically-sound-but-not-fun/">Technically Sound, But Not Fun</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#journal">← More design notes</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

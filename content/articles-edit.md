@@ -5,7 +5,7 @@ Refresh from the site (replaces this file): `python3 scripts/export_articles.py 
 Preview: `python3 scripts/import_articles.py --dry-run`
 Apply: `python3 scripts/import_articles.py`
 
-<!-- fourth-frame:bundle {"version": 1, "slugs": ["telltales-batman-reinvention", "halo-starting-over", "mass-effect-revisited", "warcraft-iii-heroes", "replay-warcraft-iii-campaigns", "vampires-in-gaming", "wolverine-storylines", "best-j2me-games", "j2me-mobile-gaming-history", "underrated-nes-games", "consoles-deserved-better", "cancelled-games-masterpieces", "when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "mmos-that-transported-us", "master-one-way-or-mix", "when-the-fight-stopped-moving", "from-browser-duel-to-full-game", "why-pantheons-ai-story-feels-so-personal", "why-heroes-is-still-worth-watching", "who-is-a-football-club-for", "platforming-gems-worth-revisiting", "best-nes-famicom-shooters", "retro-game-collections-worth-playing", "best-vr-games-ever", "grand-theft-auto-evolution-gta-vi", "house-of-x-powers-of-x-review", "best-jonathan-hickman-comics", "best-grant-morrison-comics", "best-alan-moore-comics", "best-ed-brubaker-comics", "best-brian-k-vaughan-comics", "comic-book-writers-worth-following", "christy-marx-jem-conan-games", "why-indian-game-studios-struggle", "yoddha-the-warrior-indias-early-pc-game", "battledust-forgotten-indian-fighting-game", "why-dragon-age-original-trilogy-mattered", "best-bioware-games-ranked", "mass-effect-universe-what-could-have-been", "games-to-play-instead-of-mass-effect-5", "best-browser-easter-eggs-hidden-games", "genji-dawn-of-the-samurai-retrospective", "short-satisfying-games-between-gta-vi-sessions", "best-platformer-games-to-play-2026", "jojo-bizarre-adventure-watch-guide-spoiler-recaps", "samurai-x-rurouni-kenshin-1996-retrospective", "saber-rider-star-sheriffs-retrospective", "conan-the-adventurer-cartoon-retrospective", "double-dragon-1993-cartoon-retrospective", "gundam-anime-watch-order-beginners-guide", "naruto-anime-watch-guide-filler-recaps", "dragon-age-veilguard-review", "jedi-survivor-review", "mass-effect-legendary-edition-review", "elden-ring-personal-review", "batman-arkham-asylum-review", "tomb-raider-2013-review", "halo-reach-review", "mortal-kombat-11-review", "god-of-war-2018-review", "best-games-2026-ranked", "every-game-of-the-year-winner-reconsidered", "greatest-game-developers-and-teams", "the-people-who-made-our-favourite-games-work", "dragonlance-reading-guide", "hearthstone-stories-expansions-adventures-guide", "world-of-warcraft-stories-expansions-raids-guide", "the-games-we-never-got-to-play", "mdk-retrospective", "actraiser-retrospective", "where-dc-movies-go-after-gunn-safran", "dc-standalone-stories-great-movies", "mass-effect-n7-day-galaxy-worth-caring-about", "last-lantern-making-the-dark-worth-exploring", "last-lantern-fewer-buttons-better-decisions", "last-lantern-bosses-boons-and-another-run", "harrowick-learning-to-read-the-road", "stancebreaker-making-cards-feel-like-a-fight", "stancebreaker-making-room-for-the-fight", "harrowick-two-roads-and-a-lantern"]} -->
+<!-- fourth-frame:bundle {"version": 1, "slugs": ["telltales-batman-reinvention", "halo-starting-over", "mass-effect-revisited", "warcraft-iii-heroes", "replay-warcraft-iii-campaigns", "vampires-in-gaming", "wolverine-storylines", "best-j2me-games", "j2me-mobile-gaming-history", "underrated-nes-games", "consoles-deserved-better", "cancelled-games-masterpieces", "when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "mmos-that-transported-us", "why-pantheons-ai-story-feels-so-personal", "why-heroes-is-still-worth-watching", "who-is-a-football-club-for", "platforming-gems-worth-revisiting", "best-nes-famicom-shooters", "retro-game-collections-worth-playing", "best-vr-games-ever", "grand-theft-auto-evolution-gta-vi", "house-of-x-powers-of-x-review", "best-jonathan-hickman-comics", "best-grant-morrison-comics", "best-alan-moore-comics", "best-ed-brubaker-comics", "best-brian-k-vaughan-comics", "comic-book-writers-worth-following", "christy-marx-jem-conan-games", "why-indian-game-studios-struggle", "yoddha-the-warrior-indias-early-pc-game", "battledust-forgotten-indian-fighting-game", "why-dragon-age-original-trilogy-mattered", "best-bioware-games-ranked", "mass-effect-universe-what-could-have-been", "games-to-play-instead-of-mass-effect-5", "best-browser-easter-eggs-hidden-games", "genji-dawn-of-the-samurai-retrospective", "short-satisfying-games-between-gta-vi-sessions", "best-platformer-games-to-play-2026", "jojo-bizarre-adventure-watch-guide-spoiler-recaps", "samurai-x-rurouni-kenshin-1996-retrospective", "saber-rider-star-sheriffs-retrospective", "conan-the-adventurer-cartoon-retrospective", "double-dragon-1993-cartoon-retrospective", "gundam-anime-watch-order-beginners-guide", "naruto-anime-watch-guide-filler-recaps", "dragon-age-veilguard-review", "jedi-survivor-review", "mass-effect-legendary-edition-review", "elden-ring-personal-review", "batman-arkham-asylum-review", "tomb-raider-2013-review", "halo-reach-review", "mortal-kombat-11-review", "god-of-war-2018-review", "best-games-2026-ranked", "every-game-of-the-year-winner-reconsidered", "greatest-game-developers-and-teams", "the-people-who-made-our-favourite-games-work", "dragonlance-reading-guide", "hearthstone-stories-expansions-adventures-guide", "world-of-warcraft-stories-expansions-raids-guide", "the-games-we-never-got-to-play", "mdk-retrospective", "actraiser-retrospective", "where-dc-movies-go-after-gunn-safran", "dc-standalone-stories-great-movies", "mass-effect-n7-day-galaxy-worth-caring-about", "harrowick-when-more-gameplay-makes-a-game-worse", "harrowick-three-heroes-one-thumb", "harrowick-making-darkness-a-game-mechanic", "harrowick-when-enemy-telegraphs-become-visual-noise", "epoc-adding-a-third-dimension-to-a-2d-shooter", "epoc-a-space-shooter-where-the-characters-grow-old", "epoc-designing-a-spacecraft-players-care-about", "epoc-why-spacecraft-should-have-physical-presence", "stancebreaker-making-turn-based-combat-feel-real-time", "stancebreaker-combat-as-a-conversation", "stancebreaker-indian-martial-arts-in-games", "socialite-a-game-inside-a-social-network", "socialite-the-importance-of-meaningless-content", "socialite-designing-a-detective-game-without-a-detective-button", "technically-sound-but-not-fun", "small-defects-that-make-games-feel-cheap", "voltron-live-action-trailer-what-the-film-needs-to-get-right", "voltron-from-golion-to-legendary-defender", "voltron-the-video-game-we-still-want"]} -->
 
 <!-- fourth-frame:article {"slug": "telltales-batman-reinvention", "sha256": "100f9ea78c5d6fa7ca7a1d580d3d07af36b03e9c3b2c49c0a90bcae5f0610bea", "edit_sha256": "be9a193e68c0b9ae2ca1d82566d78325b805aaa8d3b2215603628d84f634d787"} -->
 ---
@@ -689,83 +689,8 @@ These worlds weren't free of frustration, and several are hardly forgotten. Thei
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "master-one-way-or-mix", "sha256": "1932eec13c37e7e271ba2dd9d2efa19fbc51cf9a06555ca533dfb0b1ad9dbcc6", "edit_sha256": "cd4df04fe105b39a58f8a710298bb49f7e75b1610c595dd47fb0836d7bb90115"} -->
----
-title: "Master one way, or take what works from everywhere?"
-description: "A development note on the central deck-building choice in Masters of the Way: a focused martial art or a flexible mixed deck."
-summary: "The question behind the deck builder is also the question behind the whole game."
-deck: ""
----
 
-The first question in *Masters of the Way* isn't who you fight. It's how you want to fight. Do you devote a deck to one martial art, or borrow the best tools from several?
 
-In the current [browser game](https://peterdsouza247.github.io/masters-of-the-way/), a deck that commits at least three quarters of its cards to one art earns a mastery passive and access to two master cards. A mixed deck gives that up, but draws a larger hand and can cover more ranges. The aim is a real choice, not a right answer hidden behind the numbers.
-
-## The range argument
-
-There are three places a fight can happen: Far, Close and Ground. Boxing wants the pocket. Taekwondo has reasons to stay out of it. Judo can turn a standing exchange into top position; Brazilian jiu-jitsu wants the floor. Those are game identities drawn from the arts, rather than a claim that an actual fight can be reduced to three zones.
-
-The deck builder is where those identities collide. A focused deck gets stronger at doing its own thing. A mixed one has more ways to respond when the fight moves somewhere uncomfortable. Because cards are range-gated, the choice becomes visible every time a hand looks powerful but cannot yet be played.
-
-## What still needs testing
-
-The design target is for pure and mixed decks to remain competitive across matchups. A simulator helps reveal lopsided combinations, but players may find problems that a matchup matrix cannot: confusing grappling, a dead hand at the wrong range, or a mastery that feels better on paper than it does in a duel.
-
-That is what I want the browser playtest to answer. A good mixed deck should feel resourceful; a single-art deck should feel like mastery, with meaningful weaknesses. If one choice simply wins more often, the argument at the heart of the game disappears.
-
-<!-- fourth-frame:end -->
-
-<!-- fourth-frame:article {"slug": "when-the-fight-stopped-moving", "sha256": "21a4798701afd67e237c825b3c313a0b552aa44110fc4718e5b63decfca3160e", "edit_sha256": "17df1da78068705ec4c42fda044475d0a56ce2f4bff52fb1be132ea3c0cb17b7"} -->
----
-title: "When the fight stopped moving"
-description: "How a range stalemate exposed a flaw in Masters of the Way, and what the current fix still needs from live playtests."
-summary: "A fight that neither side could advance taught me more than a clean knockout."
-deck: ""
----
-
-One of the first useful reports about [Masters of the Way](https://peterdsouza247.github.io/masters-of-the-way/) described a duel that just kept going. Kevin and Shanna found a fight where both sides were stuck at Far range with hands full of cards they couldn't use. The turn counter advanced; the fight did not.
-
-It was more than an AI mistake. Range is meant to be a tactical constraint, but the game needs a way to resolve a position where neither fighter can act. Otherwise a deck-building decision becomes an endless loop.
-
-## The current response
-
-The build now offers **Reset stance** when a player has no playable card: spend one stamina, discard the hand and draw again. The AI can do the same. If several turns still pass without action, the referee brings the fighters to Close range. A second stalemate there goes to a decision, and a hard turn cap is the final backstop.
-
-The forfeit option also gives a player a deliberate way out of a match. It asks for confirmation and records the result rather than silently abandoning the duel.
-
-## What code cannot confirm
-
-Those paths exist in the game, but the reported Reyes-at-Far case still needs a live replay. I want a playtester to see the fix in a normal match and tell me whether it feels like a fair referee intervention or an invisible correction to a deck problem.
-
-The lesson for the itch playtest is straightforward: a match ending is necessary, but *how* it ends matters. I would rather hear about an awkward decision than have a stuck fight quietly disappear from the record.
-
-<!-- fourth-frame:end -->
-
-<!-- fourth-frame:article {"slug": "from-browser-duel-to-full-game", "sha256": "6025d0a018a601f35bf4304cb3f4c69322cc9929828e9d28150a048ac25b917a", "edit_sha256": "6a954c88988c9c145e3f7e88c8b056a74ddff7a303ce9d7e67758a2593831f58"} -->
----
-title: "From a browser duel to a full game"
-description: "The tentative path from the playable Masters of the Way browser build to a possible desktop and Android release."
-summary: "A public playtest comes first. The bigger version has to earn its scope."
-deck: ""
----
-
-*Masters of the Way* already has six arts, seven AI opponents, a Gauntlet, a tutorial, a deck builder and local two-player duels. That is enough to invite people into the [browser build](https://peterdsouza247.github.io/masters-of-the-way/). It is also enough to learn which parts deserve more work.
-
-## First, let people play
-
-The next step is an itch.io browser playtest. I want to know where a new player loses the thread: when range changes, when a grapple reaches the floor, when they build their first deck, or when a match ends in a way they did not expect.
-
-## What a desktop edition would add
-
-A paid desktop release would have to offer more than the free browser duels. The leading idea is a career or tournament structure: opponents who become rivals, decisions between fights, and progression that changes what a deck can become. A desktop package, polished interface and a focused demo would be part of that work.
-
-## And the phone?
-
-The browser game already accepts touch input. A Play Store edition would still need its own device testing and a mobile experience that feels at home in a short session on the phone.
-
-The [public roadmap](https://github.com/peterdsouza247/masters-of-the-way/blob/main/ROADMAP.md) records these stages. It is a living document and will change as I receive valuable feedback from players.
-
-<!-- fourth-frame:end -->
 
 <!-- fourth-frame:article {"slug": "why-pantheons-ai-story-feels-so-personal", "sha256": "23cdefaf05189a0eb69a13bcdbc0c39a9920119fbd65cb11555637cba9fe3e19", "edit_sha256": "7aaa572c31420eb7bccb4e1a511626a9d5c3231cc1e5a5c7a41cdd0d8e2f9723"} -->
 ---
@@ -8885,422 +8810,497 @@ For N7 Day, though, I keep coming back to the ship. The trilogy understands that
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "last-lantern-making-the-dark-worth-exploring", "sha256": "da9d61efd5b26280585ce0cfeaaca44fa7ea7f0ebca6c4c7f1f5252a665c2f7e", "edit_sha256": "00ca5b2c57c48abb2ee37aa488424b88fc412369ab328daeb6af26f1c2609ac6"} -->
+<!-- fourth-frame:article {"slug": "harrowick-when-more-gameplay-makes-a-game-worse", "sha256": "911c4b7651e2ca5393652ef9d17f6cf2274be91e86759ba4bb0cf3a3e6768bf6", "edit_sha256": "e74d109177f9e85789e4fe231aad2373aa2982e1ecb307cfa6cbd06448db87aa"} -->
 ---
-title: "Last Lantern: Making the Dark Worth Exploring"
-description: "Why Last Lantern's exploration needed better equipment rewards, subtle roadside clues and a clearer reason to leave the safety of the wagon."
-summary: "I went looking for interesting equipment and kept finding fuel. The road needed a better argument."
-deck: ""
+title: "When More Gameplay Makes a Game Worse"
+description: "Why a strategy mode was built and then removed."
+summary: "Why a strategy mode was built and then removed."
+deck: "Why a strategy mode was built and then removed."
 ---
 
-I went exploring in *Last Lantern* because I wanted to find better equipment. Too often, what I found was fuel.
+The original Harrowick asked a player to protect a lantern wagon while scouting dangerous roads. That was a narrow premise, but every detour mattered because the company was still out there. A strategy mode seemed like a natural extension: give each hero a more explicit tactical role and let the player command the reclamation of a fort.
 
-Fuel matters. The Rogue has to carry it back to the lantern wagon, where the Tank and Mage are holding the company together. Leave the light for too long and dread becomes dangerous. That creates a useful reason to venture out and a useful reason to return.
+## The experiment
 
-But it is a fairly limited reward for curiosity. The best result is that you can continue doing what you were already doing. I also wanted the possibility of finding something that would change the next fight.
+The mode went far enough to contain ten reclamation battles and a mobile command interface. The cost was a second set of rules, controls and expectations. A player who had learned to move the Rogue suddenly had to learn how to command a battlefield. That is a significant interruption to the escort fantasy, even if the new mode works in isolation.
 
-## Give the detour something worth finding
+## The decision
 
-The loot work took inspiration from the pleasure of finding equipment in *Diablo III*: different categories, variable properties and the chance that an item will change how you value the rest of a build. I was interested in those decisions, rather than filling the screen with a similar number of drops.
+The exploration-only release excluded the strategy mode from production. It was possible to retain tactical depth through the company's automatic companion abilities without asking the player to learn a second game.
 
-The 0.11 design gives every road seven equipment stops covering the six slots, including an early Legendary and deeper detours. Oil stores sit nearer the convoy route.[^1] That distribution gives the two kinds of exploration different purposes. A necessary supply trip should not consume every opportunity to pursue a more ambitious reward.
+A feature should strengthen the activity that brings the player back. The effort already spent building it is a poor reason to keep it. Teaching, balancing and maintaining it will cost more long after its implementation is complete.
 
-Legendary powers also need to do something the player can recognise. A protective effect around the company or an opening that benefits the Rogue gives a find an identity beyond its rank. The useful question at camp becomes whether that effect suits the way this expedition is developing.
+## Development records
 
-These are placement and reward rules, not proof that every trip now feels rewarding. An item can be numerically good and still feel unexciting if its effect is difficult to see.
-
-## A trail should invite a decision
-
-I also had trouble seeing the clues that were supposed to lead towards loot. That is an awkward problem for a game about making a judgement before stepping away from safety. The temptation has to be visible enough to judge.
-
-The revised clues use things that belong beside the road: broken racks, scattered cloth, tracks and oil jugs. They follow walkable ground, remain beneath unexplored fog and disappear when their associated find has been collected.[^1] I want the player to notice evidence, investigate it and decide whether there is time to continue.
-
-Large starting markers would make that decision too obvious. Removing them preserves some discovery, but the smaller breadcrumbs still have to survive the phone screen, the lighting and everything else competing for attention. Subtle can very easily become invisible.
-
-There is a useful distinction between hiding a reward and hiding the information needed to look for it. The first can make exploration enjoyable. The second can make someone wander until the fuel runs out.
-
-## The return journey is part of the reward
-
-Finding a chest should leave a question behind: push farther, collect oil on the way back, or return now while the company is still in good shape?
-
-That is the part of the loop I want to preserve. The moving wagon means the route home is changing while the Rogue explores. The lantern is both a resource to maintain and the place the player is trying to reach again. Stronger equipment gives a detour an upside; dread and the company's condition give it a cost.
-
-The balance still needs ordinary play. Automated checks can establish that a cache is reachable and that the road contains the intended equipment slots. They cannot tell me whether a player spotted the cloth, understood what it suggested or felt pleased by the item at the end.
-
-For the next pass, the questions are practical: did the trail help, was the detour worth the damage, and did the find make the next camp decision more interesting? If the answers remain unclear, adding another chest will not tell me much.
-
-[^1]: Development baseline: [0.11 exploration and loot notes](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/RELEASE_0.11.0.md) and [0.12 changes](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/RELEASE_0.12.0.md). These links preserve the builds discussed, rather than promising the latest package or a finished balance pass. The game remains in development.
+[last-lantern PR #7](https://github.com/peterdsouza247/last-lantern/pull/7) · [last-lantern PR #9](https://github.com/peterdsouza247/last-lantern/pull/9)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "last-lantern-fewer-buttons-better-decisions", "sha256": "a02db9d16fa088e1e4908665d138f4210a47c1f3d36c25bcbb3e2cffdb56105e", "edit_sha256": "f006ac78bb4e1ec8db223c6cc0dc663cc8cb3c834c2a194ace5c997aa4e0d33b"} -->
+<!-- fourth-frame:article {"slug": "harrowick-three-heroes-one-thumb", "sha256": "5fdc6b31c4d71f26583f4b51d0858ce4c314d4b3488b5db552d82b3b110a4ebd", "edit_sha256": "7132494d44a57537a6143b75c6c80474a00616c9eb60e886ce6827c3523f5053"} -->
 ---
-title: "Last Lantern: Fewer Buttons, Better Decisions?"
-description: "Moving Last Lantern towards automatic combat, removing the forge and making equipment and skill choices easier to find at camp."
-summary: "The abilities could happen automatically. The decisions still needed somewhere useful to live."
-deck: ""
+title: "Three Heroes, One Thumb"
+description: "Tactical party composition without three sets of controls."
+summary: "Tactical party composition without three sets of controls."
+deck: "Tactical party composition without three sets of controls."
 ---
 
-I was not sure which items I could equip. The equippable ones were listed below the information I was already reading. In the skill screen, I also missed the second branch because it appeared after all the choices in the first.
+Harrowick puts a Rogue, Tank and Mage on the road, but the player moves only the Rogue. A thumb that is steering a character should not also be responsible for three separate action bars. The other two heroes have jobs of their own.
 
-Both are fairly small interface mistakes with substantial consequences. A choice may exist in the game, but if the player does not realise it is there, it contributes very little.
+## Where the decisions belong
 
-This became part of a wider question about *Last Lantern*: which decisions need my attention while the Rogue is moving, and which belong at camp?
+The Tank can draw attention away from a vulnerable ally; the Mage can change what happens to a group of enemies. The Rogue can exploit the opening. The party selection work made clear which hero the player controls, and later changes gave individual companions distinct automatic tactics and opportunities to combine their abilities.
 
-## Let the company handle its abilities
+## The trade-off
 
-The current direction is for attacks and special powers to happen automatically. On the road, the player concentrates on movement, returning towards the lantern and choosing a route. Equipment and skill decisions belong between roads.[^1]
+The choice of companions belongs before the expedition; movement and positioning belong on the road. That division reduces the immediate control burden without making the selection meaningless. Automation still needs to be intelligible, however. A player should be able to see which companion created an opening and act on it. A party that fights on its own can otherwise feel like three unrelated animations surrounding the player.
 
-I like the way an auto battler can let a prepared group express the decisions made before the fight. For *Last Lantern*, that still leaves the Rogue's position under direct control. Leaving a marked area, reaching a vulnerable target and deciding when to return to the company remain actions the player has to judge.
+The aim is to give the player the satisfaction of fighting alongside others, rather than the job of operating all three of them.
 
-That makes encounter design more demanding. If every enemy can be beaten by standing nearby while the abilities fire, automatic combat has removed much of the game. The enemies need to create situations in which moving somewhere else is useful.
+## Development records
 
-It also makes feedback more important. An automatic power has to be visible enough that the player can connect its effect to a character or item. Otherwise the camp choice may be meaningful in the simulation and almost invisible during play.
-
-## Why remove the forge?
-
-Earlier builds let unwanted equipment become scraps for a camp forge. It gave weaker finds a use and offered a more directed way to obtain gear. Those are sensible functions, but they also added another process to every camp.
-
-I decided to remove forging and salvage. The 0.12 camp no longer asks the player to manage those materials or work through a separate crafting choice.[^2]
-
-The cost is worth acknowledging. There is less direct control over generating a replacement for a weak slot. Better loot distribution now has to carry more of that responsibility. Removing a system does not remove the problem it was intended to solve.
-
-What I want to gain is a clearer pause between roads: look at the finds, decide what to equip, choose skills and consider the guardian's boon. Those decisions already have enough to say about the next stage of the expedition.
-
-## Put the options before their explanations
-
-The equipment screen now puts available gear and the Equip action before the detailed comparison. The skill screen presents both branches before their upgrade nodes.[^2]
-
-That ordering follows the problem I actually encountered. First I need to know what is available. Then I can compare it. A long explanation of one branch is useful after I know there is another branch beside it.
-
-The same principle applies to a Legendary item. Its special effect needs a clear explanation, but the basic decision should be easy to find: who can use it, what it replaces and where to equip it. Colour and animated rarity effects can help recognition; they cannot do the work of arranging the information.
-
-## What I want the next playtest to establish
-
-Fewer buttons will not automatically produce better decisions. I want the field to demand attention to position and the camp to reward attention to the company. Either half can fail.
-
-A useful playtest would show where someone hesitates: whether they can identify an upgrade, whether both skill paths are visible, and whether they understand why a choice changed the next fight. It should also reveal whether camp has become a pleasant break or still feels like work before the game resumes.
-
-The existing checks can verify that equipping changes the intended values and that leaving camp preserves a choice. The more important interface test is whether someone can make that choice without needing me to explain where it is.
-
-[^1]: [The 0.11 road-and-camp changes](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/RELEASE_0.11.0.md).
-
-[^2]: [The 0.12 forge removal and camp layout changes](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/RELEASE_0.12.0.md). These are development notes on the 0.11–0.12 design changes, not a claim that phone usability has received final acceptance.
+[last-lantern PR #28](https://github.com/peterdsouza247/last-lantern/pull/28) · [last-lantern PR #40](https://github.com/peterdsouza247/last-lantern/pull/40) · [last-lantern PR #64](https://github.com/peterdsouza247/last-lantern/pull/64)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "last-lantern-bosses-boons-and-another-run", "sha256": "75790d3280aebbcf17c2bb9e246f3159130fd4f6f23f14da6097b0129b9299ed", "edit_sha256": "9a8882f288582ce019e5967278589e49c17e88eda25eaf5abcf0b619dbb5b2c4"} -->
+<!-- fourth-frame:article {"slug": "harrowick-making-darkness-a-game-mechanic", "sha256": "e5faac044b20d246cdce0e1cfd05aa13c64d3b57cd47a93da71c682dda64bd62", "edit_sha256": "f4eaaf418d4e801d487a6faa00c7dc5fdd75919369f5a5d160ae04171992f6d3"} -->
 ---
-title: "Last Lantern: Bosses That Change the Next Run"
-description: "Distinct guardians, shuffled roads, difficult boon choices and local achievements: the next questions for Last Lantern's replayability."
-summary: "A boss needs its own answer. Its reward should leave a decision behind."
-deck: ""
+title: "Making Darkness a Game Mechanic"
+description: "How a lantern turns distance and visibility into decisions."
+summary: "How a lantern turns distance and visibility into decisions."
+deck: "How a lantern turns distance and visibility into decisions."
 ---
 
-One of the ideas I wanted to take from *Teamfight Tactics* was the way a unit can change a fight through its behaviour. Calling reinforcements, protecting another target or creating a dangerous area can alter what everyone else needs to do.
+A dark fantasy game can look dark without making darkness important to play. Harrowick carries a source of relative safety on a moving wagon. The player can leave it behind to investigate something off the road, so the distance to the light becomes part of the decision.
 
-For *Last Lantern*, that suggested a useful test for the guardians: if I removed their names and changed their sprites, would the player still recognise which encounter they were in?
+## Light changes the fight
 
-Larger health bars would not answer that. The bosses needed different demands on the Rogue's movement, and rewards that helped make the next road feel different too.
+Companion combinations and light-dependent combat gave the bright and dark areas mechanical meaning. Later changes deepened the darkness and kept escorts close to the hearth. The intention is to make the wagon's position relevant when a fight begins, rather than letting the light become a decorative halo around an object the player hardly notices.
 
-## Give each guardian a problem to solve
+## The trade-off
 
-The 0.12 design separates encounters that require breaking protective wards from those that reward moving behind the guardian during a recovery window. Reinforcements arrive during attacks, with limits on how many can remain alive and how many can be summoned in a phase.[^1]
+If the light reveals everything, there is little tension in leaving it. If the darkness conceals essential information, an attack can feel unfair. Enemies and important terrain must remain readable when they matter, even if the surrounding road is uncertain.
 
-Candle-Eye asks the Rogue to deal with watch-eyes while leaving marked ground. The Root Matron has root hearts to sever. The Bell-Ram asks the player to move inside a ring and use the silence that follows. The Rimehorn's charge creates a different movement problem and an opportunity once it is exhausted.
+A useful playtest question is why a player returned to the wagon. Was the detour becoming dangerous? Did the company need help? Was another discovery worth the risk? The light is doing its job when those questions shape movement.
 
-Those are the intended distinctions. They will only feel distinct if the warning, danger and opening are readable in an ordinary fight. The player should be able to learn why moving helped without consulting a page of internal rules.
+## Development records
 
-Summons also need a purpose beyond making the screen busier. A ranged enemy changes the safety of an approach. A nuisance near the lantern can make an opening at the boss more expensive to pursue. The cap matters because a fight should remain recoverable after a mistake; an unlimited crowd would eventually bury the guardian's own behaviour.
-
-## Shuffle the journey, keep the destination
-
-The first nine regions now shuffle together for a new expedition. Nox remains the tenth encounter. Region identity determines the mechanics and the boon pair; position in the run determines the health and reward scaling.[^1]
-
-That should make an early guardian more consequential. Meeting Candle-Eye first gives a different opening set of demands from meeting the Thorn Marshal. The equipment and skills available at that point also change what the player can comfortably attempt.
-
-It is not the same as generating a completely new world. These remain authored regions and encounters in a different order. Their value has to come from how they interact with the company's changing resources, rather than the shuffle alone.
-
-## The reward should require a judgement
-
-Each of the first nine defeated guardians offers two themed boons. The player takes one for that expedition, accepting its penalty alongside its benefit. Nox ends the journey, so there is no final gameplay boon with nowhere left to use it.[^1]
-
-The Watching Orchard pair makes the intention fairly clear: a larger protective light at the cost of some Tank damage, or faster searching at the cost of Rogue health. One changes the company's safety; the other makes trips into danger quicker while reducing the margin for error.
-
-These choices should depend on the run. Faster searching may be attractive when detours are paying off. More light may be useful when returning to the company has become difficult. If one option wins regardless of the party and equipment, its alternative is occupying space rather than providing a decision.
-
-## Remember the run without requiring more grind
-
-The Chronicle now includes a named local profile, twelve achievements and links to the runs that earned them. The medals provide no combat stat bonuses.[^2]
-
-I wanted a reason to remember an expedition beyond its score. I also wanted every new attempt to remain a reasonable place to learn. Tying basic combat strength to permanent achievement rewards would make failure harder to interpret: did the player need a better decision, or simply more completed runs?
-
-Profiles and achievements are local, rather than a verified online competitive system. Their role is to record a history worth looking back through. Different parties, equipment and guardian orders still have to provide the reason to play again.
-
-## Then the game froze after Candle-Eye
-
-After defeating Candle-Eye as the first boss, I hit a freeze. That is the less glamorous part of adding a new progression loop: the reward and transition have to work before anyone can judge whether the next choice is enjoyable.
-
-The report makes the next verification quite concrete. Finish that encounter on a phone, reach camp, resolve the boon and leave for the next road. Continue from a save around the same transition and check the sequence again. Until that sequence has been verified on the device, I cannot call the progression loop finished.
-
-Automated encounter checks are useful, but a successful simulated journey is not evidence that every player can complete the same sequence through the interface. Once the transition is dependable, the more interesting question becomes available again: did this boss make the player reconsider how to handle the next road?
-
-[^1]: [The 0.12 guardian and boon guide](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/GUARDIAN_ROADS.md), documenting the intended mechanics, reinforcement caps and trade-offs. Their presence in the build is separate from a claim of finished human balance.
-
-[^2]: [The 0.12 release notes](https://github.com/peterdsouza247/last-lantern/blob/38e941000f1e591e4bbeddbc8c5d471ae1449179/docs/RELEASE_0.12.0.md). This entry records the design change and the subsequent play report; it is not a hotfix announcement.
+[last-lantern PR #64](https://github.com/peterdsouza247/last-lantern/pull/64) · [last-lantern PR #78](https://github.com/peterdsouza247/last-lantern/pull/78)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "harrowick-learning-to-read-the-road", "sha256": "b3c94a180648be8ac41db3f0ba1ef8f9831e221ffa5fff18326423d62ca4659a", "edit_sha256": "8abe6279de01432430012a61b309f4d39887f7726d4bb4ff50ae8120538a1472"} -->
+<!-- fourth-frame:article {"slug": "harrowick-when-enemy-telegraphs-become-visual-noise", "sha256": "d61f2d54bbaf351d9d3fdae1f55ef79f8faad6695935b8e3f09c7d05bbf6d25f", "edit_sha256": "daa671d518bc538ff73226cf10d19121acb425dd4dfc1dbfdfbb7ab384383097"} -->
 ---
-title: "Harrowick: learning to read the road"
-description: "Harrowick's next playtest focuses on party roles, readable enemy cues and clear choices, with a longer-term idea for 3D lantern escorts."
-summary: "The company has more to do. The next test is whether a new player can understand it."
-deck: ""
+title: "When Enemy Telegraphs Become Visual Noise"
+description: "Making danger readable without overwhelming the screen."
+summary: "Making danger readable without overwhelming the screen."
+deck: "Making danger readable without overwhelming the screen."
 ---
 
-*Last Lantern* is now *Harrowick: The Wick-Eater*. The company still escorts a light through a place that would rather see it extinguished. You still have to decide how far to leave the wagon behind. The name gives that journey a world to belong to, while the recent work has been about making the journey easier to understand.
+An enemy telegraph tells the player an attack is about to happen. On a phone, several warnings can overlap with the hero, the wagon and the ground the player is trying to reach. Each one might be technically clear on its own; together they can make it harder to see the actual fight.
 
-I had reached the point where some fairly important decisions were too easy to miss. Buttons could disappear below the text they belonged to. After a boss fight, the next choice did not always catch the eye. Even choosing a company needed a clearer explanation of who the player would actually control.
+## Quieter warnings
 
-Those are the problems I want the next playtest to expose. There is already plenty for a new player to learn without making them investigate the menus first.
+Harrowick's early work made attacks more readable. Subsequent feedback called for less prominent visual markers. The response reduced the overlays, strengthened enemy audio and retained an option for detailed warnings. The creature's preparation and movement can communicate the attack alongside its sound, rather than requiring a large marker to do all the work.
 
-## You play the Rogue
+## Readability is contextual
 
-The company has three roles, with three heroes available in each. You move the Rogue; the Tank and Mage act automatically beside the lantern. That distinction now leads the party screen, with a persistent lineup showing who you have chosen and which role you are looking at.
+Reducing a warning does not justify concealing danger. A player who needs stronger visual assistance, or plays without sound, still needs a dependable cue. The appropriate test is a crowded encounter rather than a screenshot of a single enemy. Can the player recognise the preparation, respond and understand the result?
 
-I want each member to suggest a different way of approaching the road. Mara's backstabs reward getting behind an enemy. Orrin's traps create opportunities as he moves. Vesper's lower threat gives her another relationship with the crowd. The supporting characters should change those opportunities too, rather than simply adding different colours to the same attacks.
+Atmosphere and accessibility should be treated as design requirements that have to work together.
 
-The nine heroes produce 27 possible companies. A count like that is only useful if the combinations matter during play. The party screen therefore needs to explain a company's strengths before the player departs, and the encounters need to give those strengths somewhere to work.
+## Development records
 
-I do not expect a newcomer to memorise the roster. I would like them to pick someone whose approach sounds interesting, understand what the other two will do, and recognise a useful interaction when it happens.
-
-## Enemies have to make movement worthwhile
-
-Automatic attacks put a lot of responsibility on positioning. If standing beside an enemy solves every encounter, there is very little reason to scout, circle or retreat.
-
-Different attack patterns are part of the answer. A protected front should encourage a flank. A dangerous charge should give the player a reason to move before it lands. An enemy threatening the wagon should make returning to the company feel like a decision with consequences.
-
-The difficult part is communicating those situations. I asked for clearer visual cues, then found the prominent cues too much. I also wanted audio to help distinguish events. Both requests point towards the same goal: enough information to react, without covering the road in instructions.
-
-I want the guardians to feel eerie too. Animal sounds, muttering and the occasional repeated phrase suit them better than treating every encounter as another conversation. Those sounds need to contribute to the atmosphere while leaving room for the cues that tell the player something dangerous is about to happen.
-
-## The choice needs to stay on screen
-
-At camp, the player can stop moving and consider equipment, skills and boons. After a guardian, there is also a decision about the fort. These are good places for a description to earn some space, provided it does not push the actual decision out of reach.
-
-The recent layouts keep important actions visible while the explanation scrolls. The party screen follows the same principle. A player should be able to read more without losing the way forward.
-
-The complete campaign, progression and saves now need independent phone testing. Automated checks can catch broken rules or a lost checkpoint. They cannot tell me whether someone enjoyed their second expedition, understood a sound in a crowded fight, or found the controls comfortable after half an hour.
-
-The tester build includes the full campaign so those questions can be investigated. Feedback is optional, with a draft kept on the device and a message the tester chooses to share. I am more interested in a specific moment of confusion than a reassuring thumbs-up from someone who already knows what I was trying to make.
-
-## The larger version I would like to explore
-
-I have also been thinking about a 3D version of *Harrowick*. The idea is a lantern escort with deliberate melee combat, distinct companions and pressure from enemy hordes. *Lords of the Fallen* and *Dota* are useful reference points for the direction I have in mind: dark action fantasy on one side, a company of differentiated roles on the other.
-
-That combination would need testing. A crowd can make the lantern feel vulnerable, but too many bodies could obscure the attack the player is supposed to read. The wagon also has to be worth protecting without becoming a companion that spends the entire journey asking to be rescued.
-
-A sensible first prototype would be one short road, one company and one guardian. It would need to make leaving the light, fighting outside it and returning to the wagon interesting before I worried about rebuilding the whole campaign.
-
-This is a future ambition dependent on funding and a convincing prototype. It is not a promised update, and there is no 3D release date. I would like the current game to be affordable and worth buying on its own. For now, the useful question is whether someone who has never heard me explain *Harrowick* can choose a company, read the road and want to take another one.
+[last-lantern PR #20](https://github.com/peterdsouza247/last-lantern/pull/20) · [last-lantern PR #60](https://github.com/peterdsouza247/last-lantern/pull/60) · [last-lantern PR #76](https://github.com/peterdsouza247/last-lantern/pull/76)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "stancebreaker-making-cards-feel-like-a-fight", "sha256": "3949f0359f226310d6de5df2e92c3e3f60ef65a21b5adf862ea26600f87ac6b9", "edit_sha256": "2af788ef08ca6060ef6b677917e26a0556725b64f543b2d6ef6a35329565c4d0"} -->
+<!-- fourth-frame:article {"slug": "epoc-adding-a-third-dimension-to-a-2d-shooter", "sha256": "564bad902c5158a7ac1e02bd552a4924eff272e59b5e9fc237f85c3975eee8b5", "edit_sha256": "f547de330010ad00b7c3d8ed0ba9e6e8be1f5fcd6f5b67454e6f99f5076073a1"} -->
 ---
-title: "Stancebreaker: making a hand of cards feel like a fight"
-description: "Stancebreaker's Android card hand, martial-arts presentation and next playtest, plus an exploratory vision for cinematic 3D fighting."
-summary: "Readable cards and convincing exchanges have to work together on a phone."
-deck: ""
+title: "Adding a Third Dimension to a 2D Shooter"
+description: "Three flight planes make depth a tactical decision."
+summary: "Three flight planes make depth a tactical decision."
+deck: "Three flight planes make depth a tactical decision."
 ---
 
-*Masters of the Way* has become *Stancebreaker* for its Android edition. The central idea is still a martial-arts fight played through cards: judging distance, managing stamina and finding a sequence that puts the opponent where your next technique can work.
+A vertical shooter already has two useful directions of movement. Adding another spatial dimension could require an extra controller or an awkward camera. EPOC uses three discrete flight planes instead. The player can change depth while retaining the portrait battlefield.
 
-The phone version has a seven-opponent Tournament and a Deck Workshop for starter, custom and generated decks. There are seven fighters and 64 cards. That gives the player plenty to experiment with. The immediate problem is getting the cards and the fight to explain themselves on a small screen.
+## A different way to manoeuvre
 
-A martial-arts game can have a good rule for a throw and still leave the player wondering what just happened. It can also explain that rule perfectly in a card they cannot comfortably read. Both halves need attention.
+Changing planes offers an alternative to moving across the screen. Enemies can pursue the player between planes, and later fleet encounters introduced plane-dependent attacks. Changing altitude is not necessarily a safe escape; it can alter the targets and threats that matter to the current fight.
 
-## A hand you can actually browse
+## Making depth visible
 
-I wanted the hand fanned by default. It is a pleasing way to present cards, but it brings a fairly obvious problem: some of the information is covered by other cards.
+Ships in different planes can look as though they occupy the same space. Banking, stronger transitions, world tints and compact altitude information help distinguish a plane change from an ordinary movement. The later alpha work refined these cues.
 
-The hand needs to scroll, and the card in focus needs to show its details clearly. It also needs to be obvious that more cards are available. Arrows, a scrollbar and a position counter help with that. They are small additions, but a player should not have to discover the rest of their hand by accident.
+The system is useful only if a player understands what changing planes will accomplish. The extra dimension should create meaningful movement choices, not another gesture the player is obliged to repeat. The presentation has to answer which plane matters and where the ship is going.
 
-The selection pattern is now two taps. The first lifts a card into a potential selection; tapping the same card again plays it. Browsing the hand clears that selection. I like the idea that picking a card has a little physical hesitation to it, while keeping a separate confirmation dialogue out of every ordinary decision.
+## Development records
 
-Cards that cannot be played are greyed out. Their rules remain available, and trying one produces a quiet explanation of the restriction. Range, stamina and position are already enough to think about. The interface should help explain the consequence of those rules.
-
-The prototype's scrolling was janky. The latest work gives the cards stable dimensions and separates browsing from selection more carefully. Whether it feels comfortable under a thumb is still a phone-playtest question.
-
-## Give the exchange time to register
-
-I also asked for slower animation. A move can finish correctly and still pass too quickly for the player to connect it to the card they chose.
-
-The pixel fighters, arenas and technique illustrations now have a shared visual direction. The card images represent technique families, while fighter portraits and style emblems help identify the character and art. Text still has to do its job; a more attractive card is not much use if its rule disappears into the decoration.
-
-What I want to see in an exchange is the important change. A strike closes the distance or meets a guard. A clinch creates an opportunity for a throw. A ground position gives one fighter control and leaves the other looking for an escape. The animation and the displayed state need to agree about who achieved what.
-
-That becomes especially important during the opponent's turn. A short combination should look connected enough that the player can follow it, while remaining clear about each action that resolved.
-
-## The next test needs unfamiliar players
-
-The new menus put learning, choosing a fight and building a deck into more distinct places. A new profile starts with gentler defaults, while the other difficulty and tournament rules remain available.
-
-I want to know whether someone can finish the lessons and enter a fight without help. After that, I want to know which parts of the duel make sense. Can they explain why a technique was unavailable? Do they recognise a useful counter? When a throw puts them on the ground, do they understand the options they still have?
-
-The Deck Workshop needs the same scrutiny. A legal deck is a starting point for experimentation. It does not guarantee that every matchup will be equally comfortable, especially when a fighter's plan depends on keeping the action standing.
-
-The tester build keeps the full Tournament and deck tools available, with optional feedback that the player chooses to share. Automated checks already cover rules, saves and a range of interface flows. They do not establish whether a new player can read a crowded hand or whether a seven-fight run stays enjoyable on an actual phone.
-
-## A cinematic 3D engine, eventually
-
-The longer-term idea I would like to explore is a cinematic 3D fighting engine for *Stancebreaker*. I want connected strikes, blocks, counters, throws and submissions to convey the character of each martial art more convincingly.
-
-There is a significant design choice to make before treating that as a production plan. A 3D presentation of the card game could retain its tactical decisions and choreograph the results. A game with direct fighting controls would need a different approach to input, timing and balance. I have not settled that choice, and better models would not settle it for me.
-
-The first useful slice would be two fighters in one arena, with enough techniques to complete a bout. A throw should keep its contact points. A camera cut should make an exchange clearer. The result should remain understandable when the fighters grapple, separate or reach the floor.
-
-That work would depend on funding, an appropriate animation pipeline and a prototype that earns the larger scope. It is a future vision, rather than a promised update or a feature being sold with the current game. I would like to release *Stancebreaker* at an accessible price; first, the cards in the player's hand need to make them want another fight.
+[epoc PR #49](https://github.com/peterdsouza247/epoc/pull/49) · [epoc PR #54](https://github.com/peterdsouza247/epoc/pull/54) · [epoc PR #65](https://github.com/peterdsouza247/epoc/pull/65)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "stancebreaker-making-room-for-the-fight", "sha256": "23641cd7e02acf705180e2dea26f54ac0f38bc57970e6911ff9286b0b032ea5e", "edit_sha256": "51d803fd765621c8a98bbd9860b81b6aef1f92e08d12a16d91734cb7a22d5197"} -->
+<!-- fourth-frame:article {"slug": "epoc-a-space-shooter-where-the-characters-grow-old", "sha256": "3f0be71d1ac40accac779286fd4faf37113752d81cda1c95e6945692d01bc8b7", "edit_sha256": "cd409a145f5e9d436100f8de9c5cd47c082f7838cad29aaab4f662bf730de73a"} -->
 ---
-title: "Stancebreaker: making room for the fight"
-description: "A new fighting-game character select, VS screens and character endings help Stancebreaker's card battles fit a phone screen."
-summary: "The card needs to be readable without pushing the fighters out of view."
-deck: ""
+title: "A Space Shooter Where the Characters Grow Old"
+description: "The passage of time changes the people behind the missions."
+summary: "The passage of time changes the people behind the missions."
+deck: "The passage of time changes the people behind the missions."
 ---
 
-I wanted to see the whole card. I also wanted to see the characters perform the move. On a phone, those two fairly reasonable requests had started competing with each other.
+Most arcade shooters progress by giving the player a harder stage and a better ship. EPOC adds the lives of the crew aboard the Ark. Admiral Maya Rook, Dr Hailey Tanner and engineer Jacob Murakami have responsibilities that can change between crossings.
 
-Scrolling down to read a technique could put the fighters out of view. That is a particular problem for *Stancebreaker*, because the animation is supposed to explain what the card achieved. If a throw changes who is on top, the player should be able to connect the written rule to the exchange on screen.
+## A crew rather than a briefing screen
 
-The latest work has been about giving the cards, fighters and decisions enough room to work together. It has also been a chance to borrow more of the ceremony of a fighting game: choosing a portrait, seeing a character take their stance, facing the next opponent and getting an ending worth reaching.
+The Living Ark introduced crew chronology, followed by succession and changes in responsibility during the campaign. A conversation after a later mission should not feel like a repeat of the first briefing. Time has passed, relationships may have developed and the people who offered advice at the beginning may be in different circumstances.
 
-## Keep the arena in view
+## Leaving room for different futures
 
-The combat screen now works within the available viewport. The arena, hand and important actions have defined places, with the focused card's information kept alongside the fight. Browsing a hand still needs movement; moving the entire page just to reach the next decision should be avoidable.
+Branching crew outcomes and illustrated scenes allow the campaign to acknowledge those changes without interrupting every combat encounter. The particulars of the endings are best left to the game.
 
-This follows the two-tap selection work in the [previous journal](../../stories/stancebreaker-making-cards-feel-like-a-fight/). The first tap lifts a card into consideration. The second plays it. The player needs room to make that first decision without losing the context of the current stance, range or position.
+A better ship establishes how far the player has progressed mechanically. A changing crew establishes what the journey has meant to the people making it. The challenge is to make the characters matter before the story asks the player to care about their fate.
 
-The title screen had a related problem. The menu covered the sparring artwork. In portrait, the characters now have space above the options; in landscape, they sit to the right, with the options using the space to the left. That arrangement gives the picture a purpose beyond being something attractive underneath a button.
+## Development records
 
-Small screens still need careful judgement about text size and touch targets. Automated layout checks are useful for finding clipped actions. Comfort under a thumb will need phone testing.
-
-## Choose a fighter from a portrait
-
-I wanted character selection to feel closer to a fighting game. A roster of portraits is a better starting point than a long page that makes each fighter compete for vertical space.
-
-Selecting a portrait brings up the larger pixel-art character in a ready pose, with a little movement to keep the screen alive. Deck information and biography sit beside the preview, with tabs keeping both available. The player can compare choices without scrolling past the previous character's entire introduction.
-
-The deck and biography answer different questions. The deck explains what this fighter tends to do. The biography gives a reason to care who is doing it. I would like a player to choose a style because it sounds interesting, then find that the character gives them a reason to stick with it.
-
-The selected portrait and preview also need to agree. A pleasant animation cannot compensate for uncertainty about which fighter will enter the match.
-
-## Give each bout an entrance
-
-A detailed VS screen now puts both fighters in ready poses before the match. It gives the next opponent a face and a stance before the cards arrive. The match presentation then makes room for ready, victory and defeat states.
-
-These moments need a different pace from an ordinary card exchange. There should be time to recognise the opponent and enjoy the artwork, with a way forward that does not leave the player wondering whether the game is waiting for them. Fast and reduced-motion settings need to remain useful too.
-
-The tournament opponent order is shuffled when a run begins and saved with that run. Resuming should bring back the same opponent sequence. A new run can change the order, but loading a save should never quietly replace the player’s next fight.
-
-At the end of a successful tournament, the chosen fighter gets a congratulatory screen with a larger victory pose and an ending drawn from their biography. There are individual resolutions for the roster. I wanted the final win to feel like the end of that character's journey, rather than another bout result with a longer score.
-
-## Let the rules provide the callouts
-
-Combo cues, counter reveals and fighting-game callouts are now part of the presentation. Their usefulness depends on being specific about what happened.
-
-A combo cue should point towards an existing interaction in the cards. It should not promise a bonus the rules do not award. A counter reveal should arrive when the counter triggers, without giving away an opponent's hidden hand beforehand. A finishing callout should reflect the actual result, whether the bout ended through damage, a submission or a decision.
-
-That distinction matters in a card game. Reading the opponent is part of the fight; receiving information the player was never meant to have would change the rules. The cues follow the shared combat events, so the dramatic explanation has to agree with the resolved action.
-
-I am keeping signature finishers and special rival encounters in the future-work document. Both could give the roster more personality, but they need more design than adding another large word to the screen. A finisher needs a clear trigger and a sensible effect on pacing. A rivalry needs something to say about the characters across repeated encounters. Neither is being presented as a completed feature here.
-
-## An icon and a build someone can identify
-
-![Stancebreaker pixel-art icon showing Reyes with red gloves and a fan of combat cards](../../assets/images/stancebreaker-icon-2026.png "Original Stancebreaker artwork generated for Peter D’Souza's game; launcher export.")
-
-The new icon puts Reyes's face and red gloves in front of a small fan of combat cards. That is the combination I want the game to communicate when it is reduced to a square on a phone: a fighter, with cards involved in the fight.
-
-The same artwork is going into the full and demo editions, with different app names and separate identities. The limited demo keeps Boxing, Judo and Brazilian Jiu-Jitsu, a 34-card pool and a three-bout tournament. Its feedback tools remain available. I want someone trying it to reach a proper stopping point and have a straightforward way to tell me what confused them.
-
-There are also four explicit build routes now: full APK, full iOS package, demo APK and demo iOS package. The iOS path includes a native save implementation for *Stancebreaker*, so reaching an iPhone is more than a matter of putting the existing page inside a different shell.
-
-The build downloads identify their edition and source commit. Simulator apps and unsigned device archives can be compiled without Apple signing credentials; a signed IPA needs the appropriate certificate and provisioning profile. An unsigned archive is not an iPhone installer. The new workflows prepare those exports without automatically sending anything to an app store.
-
-These changes are being reviewed in the [full-game PR](https://github.com/peterdsouza247/stancebreaker/pull/19) and [limited-demo PR](https://github.com/peterdsouza247/stancebreaker/pull/20). Automated rules, layout and native build checks are useful evidence. They still leave an important test for an actual phone: can a new player read a technique, watch its effect and choose the next card without fighting the interface?
+[epoc PR #7](https://github.com/peterdsouza247/epoc/pull/7) · [epoc PR #9](https://github.com/peterdsouza247/epoc/pull/9) · [epoc PR #10](https://github.com/peterdsouza247/epoc/pull/10)
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "harrowick-two-roads-and-a-lantern", "sha256": "d1528805a54e28e26f9fa4f7224c1a54ca716e3f5329b6e3772b350d5487814c", "edit_sha256": "ade1e8af7f063681533ef45af465c010d1c6da64edac7ac8efafd66bd238f01d"} -->
+<!-- fourth-frame:article {"slug": "epoc-designing-a-spacecraft-players-care-about", "sha256": "b75a1cc583731f445143a47d23366a4e207334ab955e4058ad5bf193324578d1", "edit_sha256": "565e2b824ac6f227a2a326157cd5f1d685edda425cb1454f8780858c6f3e3680"} -->
 ---
-title: "Harrowick: two roads, a lantern, and a proper test build"
-description: "Harrowick's limited demo keeps two roads and all nine heroes, with new lantern artwork and separate Android and iOS build pipelines."
-summary: "A shorter expedition should still explain why leaving the lantern behind is a difficult decision."
-deck: ""
+title: "The Art of Designing a Spacecraft Players Care About"
+description: "A ship should express its pilot's preferred way to fight."
+summary: "A ship should express its pilot's preferred way to fight."
+deck: "A ship should express its pilot's preferred way to fight."
 ---
 
-*Harrowick* has enough campaign and company systems now that handing someone the full game is a fairly large request. I also want a shorter version that lets them understand the lantern escort, try a company and reach an ending to that particular expedition.
+A spacecraft is both the player's avatar and a collection of equipment choices. In a vertical shooter it must also remain recognisable when it is surrounded by enemies and projectiles. EPOC's ship-building work has to serve both requirements.
 
-The limited demo uses two roads. All nine heroes remain available, so the restriction falls on the length of the journey rather than the choice of company. The full campaign remains separate.
+## Equipment with a purpose
 
-That gives the demo a useful job. It should show why the player might leave the wagon to explore, why coming back matters, and how the Rogue, Tank and Mage change the opportunities along the way. If those things are confusing in two roads, adding eight more will give the player a longer opportunity to be confused.
+Shipwright and Salvage & Synergy introduced fitting and equipment combinations. Later chassis and temporal equipment work developed different approaches to flight. A useful upgrade changes what the player wants to do during a crossing; another small increase to a number is less interesting if it never changes their decisions.
 
-## Keep the company choices
+## The ship as a machine
 
-The player moves the Rogue while the Tank and Mage act automatically. That is the central distinction the [recent interface work](../../stories/harrowick-learning-to-read-the-road/) has been trying to communicate.
+The mechanical art pass treated the ships as constructed objects. Engines, hull sections and distinct silhouettes help sell the idea of a vessel that can be fitted and repaired. The detail must remain useful at actual gameplay scale, rather than only in a close-up.
 
-Keeping the nine-hero roster in the demo means a tester can approach the same limited journey with different companies. Mara's backstabs, Orrin's traps and Vesper's lower threat offer different reasons to move. The supporting roles should make those approaches more interesting as well.
+The hangar connects the engineering and the art. A player should understand what they have built, recognise it in flight and have a reason to try a different configuration. Loot becomes an administrative burden if the only useful decision is always to equip the item with the largest number.
 
-I want feedback about those differences. Did the player notice when a companion created an opening? Did they understand why an enemy could be hurt from one direction and protected from another? Was there a reason to return to the lantern before the situation became hopeless?
+## Development records
 
-A short demo cannot prove that every company will remain satisfying through a full campaign. It can help establish whether the differences are visible early enough to matter.
-
-## A stopping point with a purpose
-
-The limited build has its own completion boundary. It should finish as a demo rather than appear to break when the player tries to continue into unavailable content. That boundary also needs to survive saving and resuming.
-
-Feedback is optional and stays under the tester's control. The existing tools keep a draft on the device and let the tester choose when to share it. I would rather hear that a particular camp choice was difficult to find than receive a score with no idea what produced it.
-
-There is still a use for the full-campaign tester build. It can reveal problems much later in an expedition. The two-road demo answers a narrower question: does the opening make enough sense that someone wants another road?
-
-Neither version should quietly replace the other's saves. The limited demo has its own application identity, so it can sit beside the full game. That separation now carries through to iOS packaging too.
-
-## Put the lantern in someone's hand
-
-![Harrowick pixel-art icon showing a hooded escort carrying a glowing brass lantern](../../assets/images/harrowick-icon-2026.png "Original Harrowick artwork generated for Peter D’Souza's game; launcher export.")
-
-The earlier icon used the lantern as an emblem. The new version keeps the ornate brass lantern and brings a hooded escort into the frame, with the flame lighting her face against the blue of the road behind her.
-
-I liked the new *Stancebreaker* icon and wanted a similar level of pixel-art detail for *Harrowick*. The two games need different moods. Red gloves and combat cards can explain something about *Stancebreaker* immediately. Here, the person carrying the light matters as much as the object itself.
-
-This is key art for the game, rather than the announcement of another playable hero. The lantern remains the recognisable part of the image, and the background is kept darker so it can survive being reduced to a small launcher icon.
-
-Both the full and limited demo builds receive the new artwork. The source image is exported into Android's legacy and adaptive launcher sizes, an opaque iOS icon, and web icons. The adaptive versions leave room for the platform's mask. Those exports still need checking on real launchers; a square preview cannot show every crop a phone might apply.
-
-## Four build choices, with clear names
-
-Each game now has four mobile build entrypoints: an APK for the full game, an iOS package for the full game, a demo APK and a demo iOS package.
-
-The point is to make the choice explicit before the build starts. A tester asking for the demo should receive the content-limited version. The package should identify which source revision produced it, and the workflow should reject a full/demo mismatch rather than give the wrong file a convincing name.
-
-*Harrowick* already had an iOS project in the repository. This work connects it to a repeatable packaging path, synchronises its display name and identity with the chosen edition, and adds verification of the bundled offline game. The existing native identifiers and save compatibility are retained for the full game.
-
-An iOS build can produce a simulator app and an unsigned device archive without a signing account being configured in the workflow. Installing on an iPhone needs the appropriate signed build. The optional IPA export takes a certificate and a matching profile for that edition; it does not submit the game to Apple.
-
-The distinction needs to be visible in the download. Calling an unsigned archive an installable iPhone build would save a few words and cost a tester considerably more time.
-
-Builds also include checksums and source information. Downloads are being kept as unpublished draft releases because the account's Actions artifact storage is full. That is a practical delivery choice, not an announcement that either game has been released.
-
-## The next test is still on a phone
-
-The [full-game PR](https://github.com/peterdsouza247/last-lantern/pull/32) and [limited-demo PR](https://github.com/peterdsouza247/last-lantern/pull/33) contain the icon and packaging work. Automated checks cover the source, demo limits and offline files inside the package. Native compilation establishes that the Android and iOS projects can build. Signed distribution and physical-device acceptance remain separate work.
-
-What I want from the next phone test is fairly specific. Can someone choose a company without needing an explanation from me? Can they read a dangerous attack while moving? Can they find the choice after a guardian? When they stop and return later, does the expedition resume where they expect?
-
-The larger 3D lantern-escort idea remains future work. The current game has a more immediate responsibility: give someone two roads that make them curious about the rest of Harrowick.
+[epoc PR #3](https://github.com/peterdsouza247/epoc/pull/3) · [epoc PR #4](https://github.com/peterdsouza247/epoc/pull/4) · [epoc PR #20](https://github.com/peterdsouza247/epoc/pull/20) · [epoc PR #21](https://github.com/peterdsouza247/epoc/pull/21)
 
 <!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "epoc-why-spacecraft-should-have-physical-presence", "sha256": "a2de089dd4205b8d520f7aca18195917adf55baeaaf84b4ed3bc9d34c085aac2", "edit_sha256": "e5367c7fca11f3b1e9b97a187e15eb7d70f67e3fd9f1d5c814e07f1b8ef2528d"} -->
+---
+title: "Why Every Spacecraft Should Have Physical Presence"
+description: "Banking, collision and exhaust turn a sprite into a machine."
+summary: "Banking, collision and exhaust turn a sprite into a machine."
+deck: "Banking, collision and exhaust turn a sprite into a machine."
+---
+
+A ship in a shooter can function as a cursor that fires weapons. EPOC aims for spacecraft that appear to occupy the battlefield, particularly when the ship banks, changes altitude or encounters another hull.
+
+## When ships collide
+
+The three-plane combat changes introduced mutual ship collisions. A collision can therefore involve damage to both craft. That fits the move towards busier fleet encounters, where moving through the enemy formation becomes part of the challenge alongside navigating its fire.
+
+## Feedback without delay
+
+Fitted ship banking, collision feedback and cinematic plane transitions give movement a visible physical consequence. The later work on exhaust and scenery reinforces the sense of motion. A ship can appear substantial without being sluggish: the presentation should follow the simulation rather than make the player wait for an animation to finish.
+
+Spectacle must remain useful. If an explosion hides the next threat or a dramatic banking effect misrepresents the ship's position, it works against the player. The best visual cues explain what just happened while leaving the next decision clear.
+
+## Development records
+
+[epoc PR #49](https://github.com/peterdsouza247/epoc/pull/49) · [epoc PR #50](https://github.com/peterdsouza247/epoc/pull/50) · [epoc PR #64](https://github.com/peterdsouza247/epoc/pull/64)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "stancebreaker-making-turn-based-combat-feel-real-time", "sha256": "5e1e19fc22a59363d920916e02080ae4c5dd5054a0d5db90dca9202a319e1256", "edit_sha256": "bf8a0ddc36bce2c4cc5401e4cc65ff6668b6dad4357a67d92534d68178fe0449"} -->
+---
+title: "Making a Turn-Based Fighting Game Feel Real-Time"
+description: "Rebuilding a card fighter around reactive exchanges."
+summary: "Rebuilding a card fighter around reactive exchanges."
+deck: "Rebuilding a card fighter around reactive exchanges."
+---
+
+The appeal of a fighting game is the exchange: one fighter commits to a technique and the other recognises an opportunity to respond. A card game can represent a punch as damage and a block as defence while leaving those actions feeling strangely disconnected.
+
+## A new combat grammar
+
+The Reactive Combat redesign introduced universal techniques, an exchange engine, reversals and Perfect Links. A technique could now create a suitable response or follow-up. The Boxing versus Karate playable slice allowed those relationships to be explored within a limited matchup before expanding the system across the roster.
+
+## Replacing the original
+
+Reactive Combat eventually replaced Classic as the default. A scripted Guided Dojo teaches its individual interactions without requiring a new player to discover the rules during a tournament.
+
+The game remains turn-based. The ambition is to express the rhythm of fighting without asking for twitch inputs. Range, stance, stamina and the previous technique should influence a decision, and the resulting animation should express what took place. The player is choosing how to fight, not merely which card to discard next.
+
+## Development records
+
+[stancebreaker PR #22](https://github.com/peterdsouza247/stancebreaker/pull/22) · [stancebreaker PR #24](https://github.com/peterdsouza247/stancebreaker/pull/24) · [stancebreaker PR #25](https://github.com/peterdsouza247/stancebreaker/pull/25) · [stancebreaker PR #33](https://github.com/peterdsouza247/stancebreaker/pull/33)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "stancebreaker-combat-as-a-conversation", "sha256": "4bb29204690d0fd76296f6a238f5f0d7a0cce0fefeb28d3e832d0c05ed24ea99", "edit_sha256": "7b77c703b4462e6b3c7d4dbb43f43861b51e1086b32968b37cff0098647ab2ba"} -->
+---
+title: "Combat as a Conversation"
+description: "Feints, reversals and follow-ups give exchanges meaning."
+summary: "Feints, reversals and follow-ups give exchanges meaning."
+deck: "Feints, reversals and follow-ups give exchanges meaning."
+---
+
+A fighter can reveal something by moving without landing a blow. A feint invites a premature response; a defensive movement can turn the opponent's attack into an opening. These relationships are interesting to translate into a card game because the value of a technique depends on what precedes it.
+
+## The question and answer
+
+Stancebreaker's defensive reversals and Perfect Links were followed by optional Flow and Feints. The design asks the player to consider the opponent's likely intention as well as the immediate damage. Later work on readable opponent habits gives the player public information about how a rival tends to fight.
+
+## Keeping the exchange moving
+
+Every move cannot require a lengthy decision tree. Some commitments deserve more thought than others, and the costs and legality of responses need to remain consistent. If a card is unavailable, the player should know why.
+
+The interesting challenge is to make a fight feel like an exchange between two people, without requiring the player to operate a complicated rules reference in the middle of it.
+
+## Development records
+
+[stancebreaker PR #25](https://github.com/peterdsouza247/stancebreaker/pull/25) · [stancebreaker PR #30](https://github.com/peterdsouza247/stancebreaker/pull/30) · [stancebreaker PR #54](https://github.com/peterdsouza247/stancebreaker/pull/54)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "stancebreaker-indian-martial-arts-in-games", "sha256": "f6b5980bcbf13f58d1bd899ef41398aa9f79f439252e19ff10d97d9290d86f3b", "edit_sha256": "f73f3c56d54e5c9f8be40d86b36e84cb874b35297166ab38224f778758fa0cdb"} -->
+---
+title: "Beyond Karate and Kung Fu: Indian Martial Arts in Games"
+description: "Giving Kalaripayattu and Mukna distinct tactical and visual identities."
+summary: "Giving Kalaripayattu and Mukna distinct tactical and visual identities."
+deck: "Giving Kalaripayattu and Mukna distinct tactical and visual identities."
+---
+
+The original Stancebreaker roster drew on familiar martial arts and combat sports. Adding Devika Menon and Thangjam Noren offered a chance to explore two Indian traditions that are less frequently seen in fighting games: Kalaripayattu and Mukna.
+
+## From inspiration to mechanics
+
+Kalaripayattu is associated with Kerala, while Mukna is a wrestling tradition from Manipur. The digital roster additions introduced their own decks and standing throws for Mukna. The characters needed tactical identities within the existing reactive ruleset, rather than familiar moves with new names. Their techniques are game interpretations, not instructions for practising the real arts.
+
+## Giving the fighters a setting
+
+Dedicated portraits, poses and arenas, including a kalari and an Imphal venue, accompanied the mechanics. The environment can communicate something about the tradition before a player reads a card.
+
+A fighting game inevitably simplifies a martial art. That makes research and cultural context especially important. Devika and Noren should invite different tactical decisions while feeling like characters rather than decorative representatives. Further review by people familiar with both traditions would be valuable.
+
+## Development records
+
+[stancebreaker PR #38](https://github.com/peterdsouza247/stancebreaker/pull/38) · [stancebreaker PR #39](https://github.com/peterdsouza247/stancebreaker/pull/39) · [stancebreaker PR #40](https://github.com/peterdsouza247/stancebreaker/pull/40)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "socialite-a-game-inside-a-social-network", "sha256": "32c448119fc5a682db7d0e7c27279c1374ef3e252407dc4ec4ffe063498e84fd", "edit_sha256": "3843566d8bc5d9567d6d51e25f96c36801b904085d004e0a7217c737c43f2ef0"} -->
+---
+title: "What If the Entire Game Took Place Inside a Social Network?"
+description: "Squawk makes the interface the setting of an investigation."
+summary: "Squawk makes the interface the setting of an investigation."
+deck: "Squawk makes the interface the setting of an investigation."
+---
+
+Socialite takes place inside a fictional social network called Squawk. Posts can contain evidence, messages can develop relationships and profiles can establish how a character wants other people to see them. The application is the setting rather than a menu leading to a separate adventure game.
+
+## Making the interface credible
+
+Consistent identities, illustrated posts and fictional brands helped establish Squawk's visual identity. Searchable public replies subsequently turned a familiar social-media interaction into part of the detective mechanics.
+
+## Exploring through information
+
+A journalist can read a statement, inspect replies and compare the record with something said earlier. The player follows connections between people and documents instead of walking around a city. Private communication and public posts have different narrative purposes even though both use text.
+
+A convincingly familiar interface can inherit real social media's irritations. Switching screens and finding the same clue repeatedly should not be the main challenge. The story needs to use the medium's particular strengths, while navigation leaves the player free to pursue the mystery.
+
+## Development records
+
+[socialite PR #2](https://github.com/peterdsouza247/socialite/pull/2) · [socialite PR #18](https://github.com/peterdsouza247/socialite/pull/18) · [socialite PR #19](https://github.com/peterdsouza247/socialite/pull/19)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "socialite-the-importance-of-meaningless-content", "sha256": "a5b78471d452e6a581fe2655446b15b910cbaf572605102ed05100691769b045", "edit_sha256": "ce66e99a771b7f498b9979b5f4f6f9916cf243bff550d4575c79037b9c3bcab2"} -->
+---
+title: "The Importance of Meaningless Content"
+description: "Ordinary posts make a fictional social network feel inhabited."
+summary: "Ordinary posts make a fictional social network feel inhabited."
+deck: "Ordinary posts make a fictional social network feel inhabited."
+---
+
+A feed in which every post advances the mystery feels less like social media than a detective's notebook. Real feeds contain advertising, family updates and conversations that are of little consequence to a stranger. Squawk needed some of that ordinary activity.
+
+## A wider world
+
+Socialite's illustrated content work introduced fictional promotions, entertainment, community posts and a wider range of characters. An advertisement can suggest the city's tastes. A wholesome post can offer relief between troubling stories. Neither needs to conceal an important clue to justify its existence.
+
+## The difficulty
+
+In a detective game, the player may feel obliged to read everything for fear of missing evidence. Optional material can therefore become exhausting. Focus mode was introduced alongside the wider content pass, giving players a way to reduce the noise.
+
+The main investigation must remain understandable with Focus mode enabled. With it disabled, the feed should suggest that the people and businesses of the city have lives beyond the protagonist's case. The purpose of meaningless content is to make the world feel wider, not to make the investigation last longer.
+
+## Development records
+
+[socialite PR #3](https://github.com/peterdsouza247/socialite/pull/3)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "socialite-designing-a-detective-game-without-a-detective-button", "sha256": "691a0ef187852faed506b55e23d985799c43eb91fba19dd8d2042c84ff1fc749", "edit_sha256": "92555ded1ca92be754c3c4e8e2f26df68caae8074b59fcba678d22c3e9fe6932"} -->
+---
+title: "Designing a Detective Game Without a Detective Button"
+description: "Search, chronology and corroboration put deduction in the player's hands."
+summary: "Search, chronology and corroboration put deduction in the player's hands."
+deck: "Search, chronology and corroboration put deduction in the player's hands."
+---
+
+A mystery game can ask the player to inspect every marked object before its protagonist explains the solution. That delivers a plot, but leaves the player with relatively little detective work. Socialite's investigation changes aimed to give players something to infer from the records they found.
+
+## Evidence has a history
+
+Searchable replies and chronology puzzles let a statement be compared with earlier information. The investigation desk introduces corroboration, and later dossiers expanded the idea into multi-stage cases and photographic evidence. Recognising the most suspicious-looking post should not be enough to establish a conclusion.
+
+## An unexpected shortcut
+
+Predictable answer positions can teach the player to recognise the puzzle's layout instead of reading the evidence. Stable per-save answer permutations were introduced to address that problem.
+
+The challenge should belong in connecting information and evaluating contradictions. The software can make records easy to access without making the deduction automatic. A wrong conclusion should give the player a reason to revisit the evidence, rather than simply inviting another guess.
+
+## Development records
+
+[socialite PR #18](https://github.com/peterdsouza247/socialite/pull/18) · [socialite PR #19](https://github.com/peterdsouza247/socialite/pull/19) · [socialite PR #24](https://github.com/peterdsouza247/socialite/pull/24) · [socialite PR #27](https://github.com/peterdsouza247/socialite/pull/27)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "technically-sound-but-not-fun", "sha256": "c7b60158236b949ca4059bd9f98082e0e15689553ce04eaaf8904f16d2f69285", "edit_sha256": "f41db2b4e72e6a8ab4fb70b165eef9475f8c1121aa99664b3d7b50224c90262e"} -->
+---
+title: "Technically Sound, But Not Fun"
+description: "Why feature completeness did not settle the question of enjoyment."
+summary: "Why feature completeness did not settle the question of enjoyment."
+deck: "Why feature completeness did not settle the question of enjoyment."
+---
+
+The four games reached a point where substantial systems were working, but playtesting exposed a more difficult question: were the games enjoyable? A list of completed features and passing regression tests establishes something about the software. It cannot establish that the player has an interesting reason to take the next action.
+
+## Four different problems
+
+Harrowick needed more satisfying movement and companion interactions. EPOC needed greater fleet density and offensive momentum. Stancebreaker needed exchanges that expressed the rhythm of martial arts. Socialite needed more meaningful deductions. The subsequent Project Fun work targeted those different activities through offensive dashes, destruction chains, guard-break finishers and evidence corroboration.
+
+## What the tests cannot answer
+
+An automated check can confirm that an action is legal, a save survives loading or a mission can finish. It cannot establish that a person wanted another mission. Each new mechanic provides a hypothesis to test, rather than evidence that the enjoyment problem has been solved.
+
+Technical checks are essential. Pairing them with specific playtest questions is what keeps development from becoming a process of adding features for their own sake.
+
+## Development records
+
+[last-lantern PR #62](https://github.com/peterdsouza247/last-lantern/pull/62) · [epoc PR #53](https://github.com/peterdsouza247/epoc/pull/53) · [stancebreaker PR #53](https://github.com/peterdsouza247/stancebreaker/pull/53) · [socialite PR #19](https://github.com/peterdsouza247/socialite/pull/19)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "small-defects-that-make-games-feel-cheap", "sha256": "c772b46d1d16edb527a7f656845a95cd70bae3939cdd1c7947366c27f7e11773", "edit_sha256": "f6a13a4ab16742289e60419dd9e4bd69376aa10500bd8d6e8df4cb72550be6a4"} -->
+---
+title: "The Small Defects That Make Games Feel Cheap"
+description: "How small interface failures undermine otherwise functioning games."
+summary: "How small interface failures undermine otherwise functioning games."
+deck: "How small interface failures undermine otherwise functioning games."
+---
+
+A game can run reliably and retain a valid save while still feeling unfinished. A popup that hides its last line, a card that appears playable when it is not and a redundant confirmation all impose small costs on a player. Those costs accumulate across a session.
+
+## Small failures, familiar consequences
+
+Harrowick's QA work improved popup reachability and roadside choice feedback. EPOC addressed clipped overlays. Stancebreaker made card-detail sheets scrollable and surfaced rejected actions. Socialite removed the redundant end-day confirmation when no actions remained and explained failed choices.
+
+## Consistency is a feature
+
+A disabled action should have a visible reason, especially in a game with limited stamina or daily decisions. A popup should fit the display or permit scrolling. Returning from a screen should preserve useful context. These changes reduce the effort spent operating the interface instead of playing.
+
+A regression suite can confirm that the popup opens and an invalid action is rejected. The remaining question is whether the person knows what to do afterwards. Testing awkward sequences of actions, small displays and long text is a useful counterpart to testing ideal routes.
+
+## Development records
+
+[last-lantern PR #74](https://github.com/peterdsouza247/last-lantern/pull/74) · [epoc PR #62](https://github.com/peterdsouza247/epoc/pull/62) · [stancebreaker PR #64](https://github.com/peterdsouza247/stancebreaker/pull/64) · [socialite PR #29](https://github.com/peterdsouza247/socialite/pull/29)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "voltron-live-action-trailer-what-the-film-needs-to-get-right", "sha256": "3efb06a9f12c569f57f350595f90975b15f14149f7961e033708b5823cc9a8fb", "edit_sha256": "89e710945e1d99edf7e64cfc9b244b3981439aab8ac9bccc485db7d406cd2bda"} -->
+---
+title: "Voltron’s Live-Action Trailer: What the Film Needs to Get Right"
+description: "The first trailer has arrived. Making the team memorable is the harder task."
+summary: "The first trailer has arrived. Making the team memorable is the harder task."
+deck: "The first trailer has arrived. Making the team memorable is the harder task."
+---
+
+The first live-action Voltron trailer arrived on 1 December 2026. Entertainment Weekly reports a Prime Video premiere on 5 May 2027 and identifies Henry Cavill as King Alrin of Altea. The cast includes a new group of lion pilots. The advance coverage provides a starting point for discussing the adaptation, rather than enough evidence to judge the finished film.
+
+## Start with the people
+
+Five mechanical lions combining into an enormous robot is a remarkably efficient premise. It also gives the film a difficult character problem. Each pilot needs a reason to matter before the transformation. Otherwise the combination risks becoming a mechanical effect with little emotional consequence.
+
+## Make the scale count
+
+Live action can convey the relationship between a person, a lion and the assembled robot. That relationship should remain clear during the action, so the audience understands how separate efforts converge. The franchise has already been reinterpreted several times; familiar designs can coexist with new characters and relationships.
+
+This is a preview based on released information, not a review or a shot-by-shot trailer analysis.
+
+## Sources and further reading
+
+[Entertainment Weekly](https://ew.com/voltron-live-action-trailer-henry-cavill-12289950) · [Nerdist](https://nerdist.com/article/voltron-movie-first-look-henry-cavill-sterling-k-brown/) · [Official Voltron site](https://voltron.com/)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "voltron-from-golion-to-legendary-defender", "sha256": "acbc2fc8e7243dbe734135ce004f86c8696c13e5e8f3adb0284faddd1527907c", "edit_sha256": "2863ebfaddddbb06c81dc5a3892575b7d1ad59d401a1b82cd9911eaa493418f9"} -->
+---
+title: "From GoLion to Legendary Defender: A Brief History of Voltron"
+description: "A short introduction to the animated incarnations before the film."
+summary: "A short introduction to the animated incarnations before the film."
+deck: "A short introduction to the animated incarnations before the film."
+---
+
+Voltron is often remembered as five mechanical lions combining into a giant defender. The American franchise debuted in 1984, adapting the Japanese Beast King GoLion. The Vehicle Team branch drew on the originally unrelated Armored Fleet Dairugger XV, making Voltron an unusual exercise in adaptation.
+
+## The reinventions
+
+The official franchise chronology lists the original Lion and Vehicle Team series, Voltron: The Third Dimension in 1998 and Voltron Force in 2011. The Third Dimension moved into computer animation; Voltron Force revisited the concept for another generation. They are distinct approaches to the property rather than required chapters in a single viewing marathon.
+
+## Where to start
+
+DreamWorks' Voltron: Legendary Defender ran from 2016 to 2018 across eight seasons, reimagining the characters in its own continuity. A newcomer who prefers contemporary animation and sustained storytelling can begin there; someone interested in the origins can sample the original Lion Force. Vehicle Team is worth exploring separately for its fleet concept.
+
+The live-action adaptation need not be treated as compulsory homework. Choose an older series for what it offers; availability varies by region.
+
+## Sources and further reading
+
+[Official Voltron site](https://voltron.com/) · [World Events Productions](https://store.voltron.com/pages/who-we-are) · [Netflix Media Center](https://media.netflix.com/en/only-on-netflix/80075595) · [DreamWorks](https://www.dreamworks.com/index.php/shows/voltron-legendary-defender)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "voltron-the-video-game-we-still-want", "sha256": "d1a4f06061c5486c0a68ca1ecafb72b07979dc6fb42666e83ab6cb24c8fbf411", "edit_sha256": "47b28c101b3b42c72d32920b74a85e9cdcb22d75b6f960bd18945deaff0d5e21"} -->
+---
+title: "The Voltron Video Game We Still Want"
+description: "A cooperative mecha game where teamwork is the ultimate ability."
+summary: "A cooperative mecha game where teamwork is the ultimate ability."
+deck: "A cooperative mecha game where teamwork is the ultimate ability."
+---
+
+A Voltron game has an appealing design problem built into its premise: five independent machines cooperate before becoming one powerful robot. That could offer more interesting choices than a conventional action game in which the robot simply appears at the boss fight.
+
+## A precedent
+
+The 2011 Voltron: Defender of the Universe game adapted the franchise as a downloadable action title. Contemporary GameSpot coverage documents lion combat and Robeast battles, as well as the reviewer's disappointment with the result. A new adaptation need not repeat its approach.
+
+## Designing for five
+
+Imagine missions where the lions have complementary responsibilities: scouting, protecting allies, controlling enemies and opening paths. Combination would be the result of successful cooperation. In the assembled robot, different players could retain tactical responsibilities, with an autonomous-companion option for single-player sessions. These are proposals, not announced features.
+
+The challenge is to make the transformation feel like a shared achievement rather than a cutscene that suspends everyone's agency. The robot's scale could change an encounter while preserving the value of the team's earlier efforts.
+
+## Sources and further reading
+
+[GameSpot 1](https://www.gamespot.com/games/voltron/) · [GameSpot 2](https://www.gamespot.com/reviews/voltron-defender-of-the-universe-review/1900-6347165/) · [Official Voltron site](https://voltron.com/)
+
+<!-- fourth-frame:end -->
+

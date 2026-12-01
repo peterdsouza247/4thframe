@@ -220,46 +220,6 @@
     ]
   },
   {
-    "slug": "master-one-way-or-mix",
-    "type": "Journal",
-    "tags": [
-      "Masters of the Way",
-      "Game development",
-      "Card games",
-      "Martial arts"
-    ],
-    "related": [
-      "what-made-elden-ring-great"
-    ]
-  },
-  {
-    "slug": "when-the-fight-stopped-moving",
-    "type": "Journal",
-    "tags": [
-      "Masters of the Way",
-      "Game development",
-      "Playtesting",
-      "Game design"
-    ],
-    "related": [
-      "master-one-way-or-mix"
-    ]
-  },
-  {
-    "slug": "from-browser-duel-to-full-game",
-    "type": "Journal",
-    "tags": [
-      "Masters of the Way",
-      "Game development",
-      "Roadmap",
-      "Card games"
-    ],
-    "related": [
-      "master-one-way-or-mix",
-      "when-the-fight-stopped-moving"
-    ]
-  },
-  {
     "slug": "why-pantheons-ai-story-feels-so-personal",
     "type": "Long read",
     "tags": [
@@ -1212,118 +1172,272 @@
     ]
   },
   {
-    "slug": "last-lantern-making-the-dark-worth-exploring",
-    "type": "Journal",
-    "tags": [
-      "Last Lantern",
-      "Game development",
-      "Game design",
-      "Loot",
-      "Roguelites"
-    ],
-    "related": [
-      "last-lantern-fewer-buttons-better-decisions",
-      "last-lantern-bosses-boons-and-another-run",
-      "master-one-way-or-mix"
-    ]
-  },
-  {
-    "slug": "last-lantern-fewer-buttons-better-decisions",
-    "type": "Journal",
-    "tags": [
-      "Last Lantern",
-      "Game development",
-      "Game design",
-      "UI and UX",
-      "Automatic combat"
-    ],
-    "related": [
-      "last-lantern-making-the-dark-worth-exploring",
-      "master-one-way-or-mix"
-    ]
-  },
-  {
-    "slug": "last-lantern-bosses-boons-and-another-run",
-    "type": "Journal",
-    "tags": [
-      "Last Lantern",
-      "Game development",
-      "Boss design",
-      "Roguelites",
-      "Progression"
-    ],
-    "related": [
-      "last-lantern-fewer-buttons-better-decisions",
-      "last-lantern-making-the-dark-worth-exploring",
-      "when-the-fight-stopped-moving"
-    ]
-  },
-  {
-    "slug": "harrowick-learning-to-read-the-road",
-    "type": "Journal",
+    "slug": "harrowick-when-more-gameplay-makes-a-game-worse",
+    "type": "Design note",
     "tags": [
       "Harrowick",
-      "Last Lantern",
-      "Game development",
-      "Game design",
-      "UI and UX"
+      "Scope",
+      "Roguelites",
+      "Game development"
     ],
     "related": [
-      "last-lantern-making-the-dark-worth-exploring",
-      "last-lantern-fewer-buttons-better-decisions",
-      "last-lantern-bosses-boons-and-another-run"
-    ],
-    "published": "2026-11-20"
+      "harrowick-three-heroes-one-thumb",
+      "harrowick-making-darkness-a-game-mechanic",
+      "harrowick-when-enemy-telegraphs-become-visual-noise"
+    ]
   },
   {
-    "slug": "stancebreaker-making-cards-feel-like-a-fight",
-    "type": "Journal",
+    "slug": "harrowick-three-heroes-one-thumb",
+    "type": "Design note",
     "tags": [
-      "Stancebreaker",
-      "Masters of the Way",
-      "Game development",
-      "Card games",
-      "UI and UX"
+      "Harrowick",
+      "Mobile games",
+      "Companion AI",
+      "Game development"
     ],
     "related": [
-      "master-one-way-or-mix",
-      "when-the-fight-stopped-moving",
-      "from-browser-duel-to-full-game"
-    ],
-    "published": "2026-11-20"
+      "harrowick-when-more-gameplay-makes-a-game-worse",
+      "harrowick-making-darkness-a-game-mechanic",
+      "harrowick-when-enemy-telegraphs-become-visual-noise"
+    ]
   },
   {
-    "slug": "stancebreaker-making-room-for-the-fight",
-    "type": "Journal",
+    "slug": "harrowick-making-darkness-a-game-mechanic",
+    "type": "Design note",
+    "tags": [
+      "Harrowick",
+      "Lighting",
+      "Combat design",
+      "Game development"
+    ],
+    "related": [
+      "harrowick-when-more-gameplay-makes-a-game-worse",
+      "harrowick-three-heroes-one-thumb",
+      "harrowick-when-enemy-telegraphs-become-visual-noise"
+    ]
+  },
+  {
+    "slug": "harrowick-when-enemy-telegraphs-become-visual-noise",
+    "type": "Design note",
+    "tags": [
+      "Harrowick",
+      "Accessibility",
+      "Sound design",
+      "Game development"
+    ],
+    "related": [
+      "harrowick-when-more-gameplay-makes-a-game-worse",
+      "harrowick-three-heroes-one-thumb",
+      "harrowick-making-darkness-a-game-mechanic"
+    ]
+  },
+  {
+    "slug": "epoc-adding-a-third-dimension-to-a-2d-shooter",
+    "type": "Design note",
+    "tags": [
+      "EPOC",
+      "Shooters",
+      "Spatial design",
+      "Game development"
+    ],
+    "related": [
+      "epoc-a-space-shooter-where-the-characters-grow-old",
+      "epoc-designing-a-spacecraft-players-care-about",
+      "epoc-why-spacecraft-should-have-physical-presence"
+    ]
+  },
+  {
+    "slug": "epoc-a-space-shooter-where-the-characters-grow-old",
+    "type": "Design note",
+    "tags": [
+      "EPOC",
+      "Narrative design",
+      "Science fiction",
+      "Game development"
+    ],
+    "related": [
+      "epoc-adding-a-third-dimension-to-a-2d-shooter",
+      "epoc-designing-a-spacecraft-players-care-about",
+      "epoc-why-spacecraft-should-have-physical-presence"
+    ]
+  },
+  {
+    "slug": "epoc-designing-a-spacecraft-players-care-about",
+    "type": "Design note",
+    "tags": [
+      "EPOC",
+      "Equipment",
+      "Pixel art",
+      "Game development"
+    ],
+    "related": [
+      "epoc-adding-a-third-dimension-to-a-2d-shooter",
+      "epoc-a-space-shooter-where-the-characters-grow-old",
+      "epoc-why-spacecraft-should-have-physical-presence"
+    ]
+  },
+  {
+    "slug": "epoc-why-spacecraft-should-have-physical-presence",
+    "type": "Design note",
+    "tags": [
+      "EPOC",
+      "Animation",
+      "Combat design",
+      "Game development"
+    ],
+    "related": [
+      "epoc-adding-a-third-dimension-to-a-2d-shooter",
+      "epoc-a-space-shooter-where-the-characters-grow-old",
+      "epoc-designing-a-spacecraft-players-care-about"
+    ]
+  },
+  {
+    "slug": "stancebreaker-making-turn-based-combat-feel-real-time",
+    "type": "Design note",
     "tags": [
       "Stancebreaker",
-      "Game development",
       "Card games",
       "Fighting games",
-      "UI and UX"
+      "Game development"
     ],
     "related": [
-      "stancebreaker-making-cards-feel-like-a-fight",
-      "when-the-fight-stopped-moving",
-      "from-browser-duel-to-full-game"
-    ],
-    "published": "2026-11-21"
+      "stancebreaker-combat-as-a-conversation",
+      "stancebreaker-indian-martial-arts-in-games"
+    ]
   },
   {
-    "slug": "harrowick-two-roads-and-a-lantern",
-    "type": "Journal",
+    "slug": "stancebreaker-combat-as-a-conversation",
+    "type": "Design note",
     "tags": [
-      "Harrowick",
-      "Last Lantern",
-      "Game development",
-      "Roguelites",
-      "Playtesting"
+      "Stancebreaker",
+      "Martial arts",
+      "Combat design",
+      "Game development"
     ],
     "related": [
-      "harrowick-learning-to-read-the-road",
-      "last-lantern-making-the-dark-worth-exploring",
-      "last-lantern-fewer-buttons-better-decisions"
+      "stancebreaker-making-turn-based-combat-feel-real-time",
+      "stancebreaker-indian-martial-arts-in-games"
+    ]
+  },
+  {
+    "slug": "stancebreaker-indian-martial-arts-in-games",
+    "type": "Design note",
+    "tags": [
+      "Stancebreaker",
+      "Indian martial arts",
+      "Character design",
+      "Game development"
     ],
-    "published": "2026-11-21"
+    "related": [
+      "stancebreaker-making-turn-based-combat-feel-real-time",
+      "stancebreaker-combat-as-a-conversation"
+    ]
+  },
+  {
+    "slug": "socialite-a-game-inside-a-social-network",
+    "type": "Design note",
+    "tags": [
+      "Socialite",
+      "Narrative design",
+      "Interface design",
+      "Game development"
+    ],
+    "related": [
+      "socialite-the-importance-of-meaningless-content",
+      "socialite-designing-a-detective-game-without-a-detective-button"
+    ]
+  },
+  {
+    "slug": "socialite-the-importance-of-meaningless-content",
+    "type": "Design note",
+    "tags": [
+      "Socialite",
+      "Worldbuilding",
+      "Satire",
+      "Game development"
+    ],
+    "related": [
+      "socialite-a-game-inside-a-social-network",
+      "socialite-designing-a-detective-game-without-a-detective-button"
+    ]
+  },
+  {
+    "slug": "socialite-designing-a-detective-game-without-a-detective-button",
+    "type": "Design note",
+    "tags": [
+      "Socialite",
+      "Detective games",
+      "Puzzles",
+      "Game development"
+    ],
+    "related": [
+      "socialite-a-game-inside-a-social-network",
+      "socialite-the-importance-of-meaningless-content"
+    ]
+  },
+  {
+    "slug": "technically-sound-but-not-fun",
+    "type": "Design note",
+    "tags": [
+      "Across the games",
+      "Playtesting",
+      "Quality assurance",
+      "Game development"
+    ],
+    "related": [
+      "small-defects-that-make-games-feel-cheap"
+    ]
+  },
+  {
+    "slug": "small-defects-that-make-games-feel-cheap",
+    "type": "Design note",
+    "tags": [
+      "Across the games",
+      "Quality assurance",
+      "UI and UX",
+      "Game development"
+    ],
+    "related": [
+      "technically-sound-but-not-fun"
+    ]
+  },
+  {
+    "slug": "voltron-live-action-trailer-what-the-film-needs-to-get-right",
+    "type": "Long read",
+    "tags": [
+      "Voltron",
+      "Film",
+      "Science fiction"
+    ],
+    "related": [
+      "voltron-from-golion-to-legendary-defender",
+      "voltron-the-video-game-we-still-want"
+    ]
+  },
+  {
+    "slug": "voltron-from-golion-to-legendary-defender",
+    "type": "Long read",
+    "tags": [
+      "Voltron",
+      "Animation",
+      "Anime history"
+    ],
+    "related": [
+      "voltron-live-action-trailer-what-the-film-needs-to-get-right",
+      "voltron-the-video-game-we-still-want"
+    ]
+  },
+  {
+    "slug": "voltron-the-video-game-we-still-want",
+    "type": "Long read",
+    "tags": [
+      "Voltron",
+      "Game design",
+      "Cooperative games"
+    ],
+    "related": [
+      "voltron-live-action-trailer-what-the-film-needs-to-get-right",
+      "voltron-from-golion-to-legendary-defender"
+    ]
   }
 ]

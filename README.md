@@ -12,7 +12,7 @@ No build step is needed. The committed `.nojekyll` file tells Pages to serve the
 
 ## Edit every article in one Markdown file
 
-Open **`content/articles-edit.md`** to edit all registered articles in one place: long reads, lists, screen articles and development journal entries. Each article has a quoted `title`, search `description`, homepage `summary`, optional `deck` (the line under its title), and its full Markdown body. Search for a title to jump to it. Keep the `fourth-frame` comments and article slugs intact.
+Open **`content/articles-edit.md`** to edit all registered articles in one place: long reads, lists, screen articles and design notes. Each article has a quoted `title`, search `description`, homepage `summary`, optional `deck` (the line under its title), and its full Markdown body. Search for a title to jump to it. Keep the `fourth-frame` comments and article slugs intact.
 
 The two scripts need **Python 3.10 or later**, with no additional packages. Run them from a checkout of the repository:
 
@@ -35,7 +35,7 @@ git diff
 
 Both commands accept a custom Markdown path, for example `python3 scripts/export_articles.py my-articles.md` and `python3 scripts/import_articles.py my-articles.md --dry-run`. Relative paths are resolved from the repository root, even when you launch the script from another directory. Export refuses to overwrite an existing file unless you pass `--overwrite`.
 
-Export reads the **current HTML**, including older articles without Markdown sources, so it does not replace newer site copy with an old draft. Import updates only articles you edited, synchronises their draft/journal Markdown sources (creating one for older articles), preserves the page shell and artwork, updates applicable homepage copy and reading times, and refreshes search, social metadata, structured data, related-story titles and sitemap modification dates. It refreshes the editing file's snapshots after a successful import, so importing it again writes nothing.
+Export reads the **current HTML**, including older articles without Markdown sources, so it does not replace newer site copy with an old draft. Import updates only articles you edited, synchronises their draft Markdown sources (creating one for older articles), preserves the page shell and artwork, updates applicable homepage copy and reading times, and refreshes search, social metadata, structured data, related-story titles and sitemap modification dates. It refreshes the editing file's snapshots after a successful import, so importing it again writes nothing.
 
 The import validates all changed articles and rebuilds the site in a temporary copy before writing anything. Missing local pages/images, broken source references, damaged section markers or a newer version of an edited article stop the import. If an article changed since export, save your offline changes separately, refresh the export and reapply that article's edits; there is no automatic overwrite of newer copy. An unchanged export also writes nothing.
 
@@ -73,9 +73,6 @@ Article files (updated by `scripts/add_article.py`):
 - when-the-world-stopped-being-the-point: `stories/when-the-world-stopped-being-the-point/index.html`
 - what-made-elden-ring-great: `stories/what-made-elden-ring-great/index.html`
 - mmos-that-transported-us: `stories/mmos-that-transported-us/index.html`
-- master-one-way-or-mix: `stories/master-one-way-or-mix/index.html`
-- when-the-fight-stopped-moving: `stories/when-the-fight-stopped-moving/index.html`
-- from-browser-duel-to-full-game: `stories/from-browser-duel-to-full-game/index.html`
 - why-pantheons-ai-story-feels-so-personal: `stories/why-pantheons-ai-story-feels-so-personal/index.html`
 - why-heroes-is-still-worth-watching: `stories/why-heroes-is-still-worth-watching/index.html`
 - who-is-a-football-club-for: `stories/who-is-a-football-club-for/index.html`
@@ -132,13 +129,25 @@ Article files (updated by `scripts/add_article.py`):
 - where-dc-movies-go-after-gunn-safran: `stories/where-dc-movies-go-after-gunn-safran/index.html`
 - dc-standalone-stories-great-movies: `stories/dc-standalone-stories-great-movies/index.html`
 - mass-effect-n7-day-galaxy-worth-caring-about: `stories/mass-effect-n7-day-galaxy-worth-caring-about/index.html`
-- last-lantern-making-the-dark-worth-exploring: `stories/last-lantern-making-the-dark-worth-exploring/index.html`
-- last-lantern-fewer-buttons-better-decisions: `stories/last-lantern-fewer-buttons-better-decisions/index.html`
-- last-lantern-bosses-boons-and-another-run: `stories/last-lantern-bosses-boons-and-another-run/index.html`
-- harrowick-learning-to-read-the-road: `stories/harrowick-learning-to-read-the-road/index.html`
-- stancebreaker-making-cards-feel-like-a-fight: `stories/stancebreaker-making-cards-feel-like-a-fight/index.html`
-- stancebreaker-making-room-for-the-fight: `stories/stancebreaker-making-room-for-the-fight/index.html`
-- harrowick-two-roads-and-a-lantern: `stories/harrowick-two-roads-and-a-lantern/index.html`
+- harrowick-when-more-gameplay-makes-a-game-worse: `stories/harrowick-when-more-gameplay-makes-a-game-worse/index.html`
+- harrowick-three-heroes-one-thumb: `stories/harrowick-three-heroes-one-thumb/index.html`
+- harrowick-making-darkness-a-game-mechanic: `stories/harrowick-making-darkness-a-game-mechanic/index.html`
+- harrowick-when-enemy-telegraphs-become-visual-noise: `stories/harrowick-when-enemy-telegraphs-become-visual-noise/index.html`
+- epoc-adding-a-third-dimension-to-a-2d-shooter: `stories/epoc-adding-a-third-dimension-to-a-2d-shooter/index.html`
+- epoc-a-space-shooter-where-the-characters-grow-old: `stories/epoc-a-space-shooter-where-the-characters-grow-old/index.html`
+- epoc-designing-a-spacecraft-players-care-about: `stories/epoc-designing-a-spacecraft-players-care-about/index.html`
+- epoc-why-spacecraft-should-have-physical-presence: `stories/epoc-why-spacecraft-should-have-physical-presence/index.html`
+- stancebreaker-making-turn-based-combat-feel-real-time: `stories/stancebreaker-making-turn-based-combat-feel-real-time/index.html`
+- stancebreaker-combat-as-a-conversation: `stories/stancebreaker-combat-as-a-conversation/index.html`
+- stancebreaker-indian-martial-arts-in-games: `stories/stancebreaker-indian-martial-arts-in-games/index.html`
+- socialite-a-game-inside-a-social-network: `stories/socialite-a-game-inside-a-social-network/index.html`
+- socialite-the-importance-of-meaningless-content: `stories/socialite-the-importance-of-meaningless-content/index.html`
+- socialite-designing-a-detective-game-without-a-detective-button: `stories/socialite-designing-a-detective-game-without-a-detective-button/index.html`
+- technically-sound-but-not-fun: `stories/technically-sound-but-not-fun/index.html`
+- small-defects-that-make-games-feel-cheap: `stories/small-defects-that-make-games-feel-cheap/index.html`
+- voltron-live-action-trailer-what-the-film-needs-to-get-right: `stories/voltron-live-action-trailer-what-the-film-needs-to-get-right/index.html`
+- voltron-from-golion-to-legendary-defender: `stories/voltron-from-golion-to-legendary-defender/index.html`
+- voltron-the-video-game-we-still-want: `stories/voltron-the-video-game-we-still-want/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`
@@ -149,7 +158,7 @@ Article files (updated by `scripts/add_article.py`):
 
 To add an article, copy [`ARTICLE-TEMPLATE.md`](ARTICLE-TEMPLATE.md) to a new `.md` file, replace its sample copy and metadata, then run `python3 scripts/add_article.py path/to/article.md --dry-run` followed by `python3 scripts/add_article.py path/to/article.md`. The script rejects duplicate slugs and broken related-story references, creates the article page, adds a homepage card or list row, updates `content/articles.json`, `sitemap.xml` and the article-file list above, then refreshes search data, topic links, related stories, social tags and Article JSON-LD. Commit the new HTML and generated files together. The `.md` draft can also be committed if you want an editable source; the publisher does not require it to be in the repository.
 
-The metadata header accepts `title`, `slug`, `type` (`Long read`, `List` or `Journal`), `description`, `summary`, `category`, `tags`, and optional `related`, `cover_label`, `art`, `section` and `published`. Tags and related slugs use JSON arrays of double-quoted strings. For a list, choose `type: "List"`; the script places it in Lists. For a TV or film essay, choose `type: "Long read"` and `section: "Screen"`; it appears in the homepage Screen section. Omit `published` until you know the actual publication date. Body Markdown supports paragraphs, `##`/`###` headings, bold, italics, inline code, links, simple lists and blockquotes. Separate lists and headings with blank lines. Raw HTML is escaped. For images, place the file in `assets/images/`, log its use in `IMAGE-RIGHTS.md`, and use a standalone line like `![Alt text](../../assets/images/example.jpg "Creator / source / licence")`. The script checks that the file exists and adds a caption. Long reads may include `[TOC]` on its own line to add a collapsible chapter menu and anchored headings. Numbered source notes use `[^1]` in the prose and a single-line `[^1]: Source text with [links](https://example.com)` definition below the article. Repeated references receive separate return links; missing, duplicate or unused definitions fail validation. Raw HTML remains escaped. Source notes and the chapter menu are excluded from search body text, and source definitions are excluded from estimated reading time. For other richer Markdown, edit the generated HTML before publishing.
+The metadata header accepts `title`, `slug`, `type` (`Long read`, `List` or `Design note`), `description`, `summary`, `category`, `tags`, and optional `related`, `cover_label`, `art`, `section` and `published`. Tags and related slugs use JSON arrays of double-quoted strings. For a list, choose `type: "List"`; the script places it in Lists. For a TV or film essay, choose `type: "Long read"` and `section: "Screen"`; it appears in the homepage Screen section. Omit `published` until you know the actual publication date. Body Markdown supports paragraphs, `##`/`###` headings, bold, italics, inline code, links, simple lists and blockquotes. Separate lists and headings with blank lines. Raw HTML is escaped. For images, place the file in `assets/images/`, log its use in `IMAGE-RIGHTS.md`, and use a standalone line like `![Alt text](../../assets/images/example.jpg "Creator / source / licence")`. The script checks that the file exists and adds a caption. Long reads may include `[TOC]` on its own line to add a collapsible chapter menu and anchored headings. Numbered source notes use `[^1]` in the prose and a single-line `[^1]: Source text with [links](https://example.com)` definition below the article. Repeated references receive separate return links; missing, duplicate or unused definitions fail validation. Raw HTML remains escaped. Source notes and the chapter menu are excluded from search body text, and source definitions are excluded from estimated reading time. For other richer Markdown, edit the generated HTML before publishing.
 
 After editing an existing article's HTML or its tags in `content/articles.json`, run `python3 scripts/build_content.py` to refresh search and article metadata. Search indexes full article text as well as titles, descriptions and tags. Changing a title or description in existing HTML still requires updating its other static `<title>`/Open Graph fields and homepage card manually. The publishing command automates these for new pages.
 
@@ -216,3 +225,7 @@ Assassin’s Creed adds five entry points and distinguishes historical setting o
 Five author spotlights (Jonathan Hickman, Grant Morrison, Alan Moore, Ed Brubaker and Brian K. Vaughan) and the linking listicle have editable Markdown in `content/drafts/`. Their matching reading guides are in `content/guides/`, registered in `comic-series.json` with `kind: "Writer"`. The comics builder renders author labels, book comparisons, guide catalogue cards, search entries and sitemap URLs.
 
 To edit an existing spotlight, update its Markdown source, regenerate its body with `parse_markdown`, `render_body` and `article_html` from `scripts/add_article.py`, then run `python3 scripts/build_content.py`. The add command itself is for new slugs. Keep the Markdown `related` array and `content/articles.json` in sync. Review completion notes and edition contents when updating a guide; do not give a future release an assumed ending. The existing HoX/PoX review links back into this series.
+
+## Design Notes
+
+The former Development Journal has been replaced with standalone design essays. Use `type: "Design note"` for new essays. The `#journal` anchor is retained for bookmarks. Old journal pages and sources remain in Git history. New articles are editorial drafts awaiting review; no publication dates are assumed. Voltron articles are filed in Screen and use linked sources.
