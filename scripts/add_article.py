@@ -67,8 +67,8 @@ def parse_markdown(source):
     for key in REQUIRED - {"tags"}:
         if not isinstance(fields[key], str) or not fields[key].strip():
             fail(f"{key} must be nonempty text")
-    if fields["type"] not in {"Long read", "List", "Journal"}:
-        fail('type must be "Long read", "List", or "Journal"')
+    if fields["type"] not in {"Long read", "List", "Design note"}:
+        fail('type must be "Long read", "List", or "Design note"')
     if fields.get("section") and (fields["section"], fields["type"]) != ("Screen", "Long read"):
         fail('section may only be "Screen" for a Long read')
     if not SLUG.fullmatch(fields["slug"]):
@@ -264,7 +264,7 @@ def article_html(meta, body_html, minutes):
     band = (meta.get("art", "pantheon") + "-band") if meta.get("section") == "Screen" else ("list-band" if meta["type"] == "List" else "warcraft-band")
     if meta.get("art") in {"gta", "krakoa", "morrison", "moore", "brubaker", "vaughan"}:
         band = meta['art'] + '-band'
-    section = "screen" if meta.get("section") == "Screen" else ("lists" if meta["type"] == "List" else ("journal" if meta["type"] == "Journal" else "long-reads"))
+    section = "screen" if meta.get("section") == "Screen" else ("lists" if meta["type"] == "List" else ("journal" if meta["type"] == "Design note" else "long-reads"))
     schema = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title,
                          "description": meta["description"], "mainEntityOfPage": canonical}, ensure_ascii=False).replace("<", "\\u003c")
     return f'''<!doctype html>
@@ -290,14 +290,14 @@ def article_html(meta, body_html, minutes):
   <header class="mast"><div class="shell">
     <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
     <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
-    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Journal</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
   </div></header>
   <main id="main">
     <header class="article-header wrap"><span class="kicker">{h(meta['category'])}</span><h1>{h(title)}</h1>{deck}<div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
     <div class="article-band {band}" aria-hidden="true"><span>{h(label)}</span></div>
     <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>{h(meta['type'])} / {minutes} min</aside><article class="article-body">
 {body_html}
-<div class="article-end"><a href="../../#{section}">← {"More screen stories" if section == 'screen' else ("More journal entries" if meta['type'] == 'Journal' else 'More ' + h(meta['type'].lower()) + 's')}</a></div>
+<div class="article-end"><a href="../../#{section}">← {"More screen stories" if section == 'screen' else ("More design notes" if meta['type'] == 'Design note' else 'More ' + h(meta['type'].lower()) + 's')}</a></div>
     </article></div>
   </main>
   <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
@@ -309,8 +309,8 @@ def article_html(meta, body_html, minutes):
 def homepage_card(meta, minutes):
     h = lambda value: escape(value, quote=True)
     slug = meta["slug"]
-    if meta["type"] == "Journal":
-        return (f'    <article class="journal-entry"><span class="eyebrow">Development journal / {h(meta["category"])}</span>'
+    if meta["type"] == "Design note":
+        return (f'    <article class="journal-entry"><span class="eyebrow">{h(meta["category"])}</span>'
                 f'<h3><a href="stories/{slug}/">{h(meta["title"])}</a></h3>'
                 f'<p>{h(meta["summary"])}</p><span class="meta">Peter D’Souza · {minutes} min</span></article>\n')
     if meta["type"] == "List":
@@ -326,7 +326,7 @@ def update_home(home, meta, minutes):
         marker = '      <!-- screen-entries:start -->\n'
         assert marker in home, "Missing Screen section marker"
         return home.replace(marker, marker + card, 1)
-    if meta["type"] == "Journal":
+    if meta["type"] == "Design note":
         marker = '    <!-- journal-entries:start -->\n'
         assert marker in home, "Missing journal section marker"
         return home.replace(marker, marker + card, 1)
