@@ -5,7 +5,7 @@ Refresh from the site (replaces this file): `python3 scripts/export_articles.py 
 Preview: `python3 scripts/import_articles.py --dry-run`
 Apply: `python3 scripts/import_articles.py`
 
-<!-- fourth-frame:bundle {"version": 1, "slugs": ["telltales-batman-reinvention", "halo-starting-over", "mass-effect-revisited", "warcraft-iii-heroes", "replay-warcraft-iii-campaigns", "vampires-in-gaming", "wolverine-storylines", "best-j2me-games", "j2me-mobile-gaming-history", "underrated-nes-games", "consoles-deserved-better", "cancelled-games-masterpieces", "when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "mmos-that-transported-us", "why-pantheons-ai-story-feels-so-personal", "why-heroes-is-still-worth-watching", "who-is-a-football-club-for", "platforming-gems-worth-revisiting", "best-nes-famicom-shooters", "retro-game-collections-worth-playing", "best-vr-games-ever", "grand-theft-auto-evolution-gta-vi", "house-of-x-powers-of-x-review", "best-jonathan-hickman-comics", "best-grant-morrison-comics", "best-alan-moore-comics", "best-ed-brubaker-comics", "best-brian-k-vaughan-comics", "comic-book-writers-worth-following", "christy-marx-jem-conan-games", "why-indian-game-studios-struggle", "yoddha-the-warrior-indias-early-pc-game", "battledust-forgotten-indian-fighting-game", "why-dragon-age-original-trilogy-mattered", "best-bioware-games-ranked", "mass-effect-universe-what-could-have-been", "games-to-play-instead-of-mass-effect-5", "best-browser-easter-eggs-hidden-games", "genji-dawn-of-the-samurai-retrospective", "short-satisfying-games-between-gta-vi-sessions", "best-platformer-games-to-play-2026", "jojo-bizarre-adventure-watch-guide-spoiler-recaps", "samurai-x-rurouni-kenshin-1996-retrospective", "saber-rider-star-sheriffs-retrospective", "conan-the-adventurer-cartoon-retrospective", "double-dragon-1993-cartoon-retrospective", "gundam-anime-watch-order-beginners-guide", "naruto-anime-watch-guide-filler-recaps", "dragon-age-veilguard-review", "jedi-survivor-review", "mass-effect-legendary-edition-review", "elden-ring-personal-review", "batman-arkham-asylum-review", "tomb-raider-2013-review", "halo-reach-review", "mortal-kombat-11-review", "god-of-war-2018-review", "best-games-2026-ranked", "every-game-of-the-year-winner-reconsidered", "greatest-game-developers-and-teams", "the-people-who-made-our-favourite-games-work", "dragonlance-reading-guide", "hearthstone-stories-expansions-adventures-guide", "world-of-warcraft-stories-expansions-raids-guide", "the-games-we-never-got-to-play", "mdk-retrospective", "actraiser-retrospective", "where-dc-movies-go-after-gunn-safran", "dc-standalone-stories-great-movies", "mass-effect-n7-day-galaxy-worth-caring-about", "harrowick-when-more-gameplay-makes-a-game-worse", "harrowick-three-heroes-one-thumb", "harrowick-making-darkness-a-game-mechanic", "harrowick-when-enemy-telegraphs-become-visual-noise", "epoc-adding-a-third-dimension-to-a-2d-shooter", "epoc-a-space-shooter-where-the-characters-grow-old", "epoc-designing-a-spacecraft-players-care-about", "epoc-why-spacecraft-should-have-physical-presence", "stancebreaker-making-turn-based-combat-feel-real-time", "stancebreaker-combat-as-a-conversation", "stancebreaker-indian-martial-arts-in-games", "socialite-a-game-inside-a-social-network", "socialite-the-importance-of-meaningless-content", "socialite-designing-a-detective-game-without-a-detective-button", "technically-sound-but-not-fun", "small-defects-that-make-games-feel-cheap", "voltron-live-action-trailer-what-the-film-needs-to-get-right", "voltron-from-golion-to-legendary-defender", "voltron-the-video-game-we-still-want"]} -->
+<!-- fourth-frame:bundle {"version": 1, "slugs": ["telltales-batman-reinvention", "halo-starting-over", "mass-effect-revisited", "warcraft-iii-heroes", "replay-warcraft-iii-campaigns", "vampires-in-gaming", "wolverine-storylines", "best-j2me-games", "j2me-mobile-gaming-history", "underrated-nes-games", "consoles-deserved-better", "cancelled-games-masterpieces", "when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "mmos-that-transported-us", "why-pantheons-ai-story-feels-so-personal", "why-heroes-is-still-worth-watching", "who-is-a-football-club-for", "platforming-gems-worth-revisiting", "best-nes-famicom-shooters", "retro-game-collections-worth-playing", "best-vr-games-ever", "grand-theft-auto-evolution-gta-vi", "house-of-x-powers-of-x-review", "best-jonathan-hickman-comics", "best-grant-morrison-comics", "best-alan-moore-comics", "best-ed-brubaker-comics", "best-brian-k-vaughan-comics", "comic-book-writers-worth-following", "christy-marx-jem-conan-games", "why-indian-game-studios-struggle", "yoddha-the-warrior-indias-early-pc-game", "battledust-forgotten-indian-fighting-game", "why-dragon-age-original-trilogy-mattered", "best-bioware-games-ranked", "mass-effect-universe-what-could-have-been", "games-to-play-instead-of-mass-effect-5", "best-browser-easter-eggs-hidden-games", "genji-dawn-of-the-samurai-retrospective", "short-satisfying-games-between-gta-vi-sessions", "best-platformer-games-to-play-2026", "jojo-bizarre-adventure-watch-guide-spoiler-recaps", "samurai-x-rurouni-kenshin-1996-retrospective", "saber-rider-star-sheriffs-retrospective", "conan-the-adventurer-cartoon-retrospective", "double-dragon-1993-cartoon-retrospective", "gundam-anime-watch-order-beginners-guide", "naruto-anime-watch-guide-filler-recaps", "dragon-age-veilguard-review", "jedi-survivor-review", "mass-effect-legendary-edition-review", "elden-ring-personal-review", "batman-arkham-asylum-review", "tomb-raider-2013-review", "halo-reach-review", "mortal-kombat-11-review", "god-of-war-2018-review", "best-games-2026-ranked", "every-game-of-the-year-winner-reconsidered", "greatest-game-developers-and-teams", "the-people-who-made-our-favourite-games-work", "dragonlance-reading-guide", "hearthstone-stories-expansions-adventures-guide", "world-of-warcraft-stories-expansions-raids-guide", "the-games-we-never-got-to-play", "mdk-retrospective", "actraiser-retrospective", "where-dc-movies-go-after-gunn-safran", "dc-standalone-stories-great-movies", "mass-effect-n7-day-galaxy-worth-caring-about", "harrowick-when-more-gameplay-makes-a-game-worse", "harrowick-three-heroes-one-thumb", "harrowick-making-darkness-a-game-mechanic", "harrowick-when-enemy-telegraphs-become-visual-noise", "epoc-adding-a-third-dimension-to-a-2d-shooter", "epoc-a-space-shooter-where-the-characters-grow-old", "epoc-designing-a-spacecraft-players-care-about", "epoc-why-spacecraft-should-have-physical-presence", "stancebreaker-making-turn-based-combat-feel-real-time", "stancebreaker-combat-as-a-conversation", "stancebreaker-indian-martial-arts-in-games", "socialite-a-game-inside-a-social-network", "socialite-the-importance-of-meaningless-content", "socialite-designing-a-detective-game-without-a-detective-button", "technically-sound-but-not-fun", "small-defects-that-make-games-feel-cheap", "voltron-live-action-trailer-what-the-film-needs-to-get-right", "voltron-from-golion-to-legendary-defender", "voltron-the-video-game-we-still-want", "seven-game-series-that-refused-to-repeat-themselves", "prince-of-persia-sands-trilogy-three-identities", "dragon-age-trilogy-experimentation-industry"]} -->
 
 <!-- fourth-frame:article {"slug": "telltales-batman-reinvention", "sha256": "100f9ea78c5d6fa7ca7a1d580d3d07af36b03e9c3b2c49c0a90bcae5f0610bea", "edit_sha256": "be9a193e68c0b9ae2ca1d82566d78325b805aaa8d3b2215603628d84f634d787"} -->
 ---
@@ -9301,6 +9301,320 @@ The challenge is to make the transformation feel like a shared achievement rathe
 ## Sources and further reading
 
 [GameSpot 1](https://www.gamespot.com/games/voltron/) · [GameSpot 2](https://www.gamespot.com/reviews/voltron-defender-of-the-universe-review/1900-6347165/) · [Official Voltron site](https://voltron.com/)
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "seven-game-series-that-refused-to-repeat-themselves", "sha256": "ccbaa634e67555a7e2ff50a741e41beb58d9788fa7213eff46c7309e0f27c68d", "edit_sha256": "8e11a4f93ac65c448ac9d8447a836ed39082f5c7fed0cf3f9563e390e63c14f8"} -->
+---
+title: "7 Great Video Game Series That Refused to Repeat Themselves"
+description: "Seven successful franchises that changed their mechanics, worlds or storytelling between instalments, and what their experiments taught the industry."
+summary: "From Jak II to Final Fantasy XVI, seven franchises that treated a sequel as a chance to try something different."
+deck: "A successful series need not give us the same game with a larger map. Sometimes its best ideas come from changing the rules."
+---
+
+There is a peculiar pleasure in recognising a game you love while discovering that its sequel expects something different from you. Some franchises build their reputation through refinement. Others survive because their developers are prepared to reconsider the rules. Both approaches have produced great games, but the second can make for particularly interesting series.
+
+The following seven franchises have at least three substantial entries and a history of consequential experimentation. Success here means an established, commercially or critically successful franchise, rather than a claim that every game sold well or received universal praise. This is not a ranking. The examples are selected because their changes affected the experience of playing, not simply the number of weapons or the size of a map.
+
+## 1. Jak and Daxter: From a platformer to a dystopian action adventure
+
+*Jak and Daxter: The Precursor Legacy* (2001) was an inviting 3D platformer, with connected environments, movement challenges and collectible Power Cells. *Jak II* (2003) moved to a darker city, introduced firearms and vehicles, and used missions in a more open environment to structure the adventure. *Jak 3* (2004) took its hero into the Wasteland, expanded vehicle combat and introduced Light Jak abilities alongside the earlier transformation.
+
+The striking thing about the trilogy is how quickly Naughty Dog committed to a different identity. The sequel was still recognisably built around Jak's movement, but the things he did with that movement had changed. Combat and travelling between missions became more important, while the new tone made the world feel far less innocent.
+
+That ambition came with costs: traffic, difficult missions and sparse checkpoints could make the second game frustrating. A return to the first game's emphasis on platforming would have been the safest response. Instead, Jak 3 tried a further combination of traversal, combat and large-scale vehicular play. A [developer retrospective in GamesRadar](https://www.gamesradar.com/games/platformer/25-years-since-jak-and-daxter-challenged-naughty-dog-to-find-the-most-beautiful-thing-we-could-pull-off-on-ps2-its-writer-still-misses-the-action-duos-world/) discusses the original seamless world, the Morph Gun and the Wasteland.
+
+## 2. Mass Effect: Three ways to travel through one galaxy
+
+The first *Mass Effect* (2007) made its galaxy tangible through conversations, equipment, planetary exploration and a combat system that owed much to conventional RPG statistics. *Mass Effect 2* (2010) brought aiming, cover and weapon handling closer to a contemporary third-person shooter. Its recruitment and loyalty missions also concentrated the narrative on the people accompanying Shepard, culminating in a mission whose outcome depended on preparation.
+
+*Mass Effect 3* (2012) refined combat further, put galactic mobilisation at the centre of the campaign and experimented with cooperative multiplayer. The first game let the player discover a civilisation; the second examined a crew; the third asked what they were prepared to sacrifice.
+
+BioWare designer Christina Norman's [2010 GDC discussion of the combat redesign](https://www.gamedeveloper.com/game-platforms/gdc-refining-the-real-time-combat-in-i-mass-effect-2-i-) documents the transition towards responsive gunplay. Some players welcomed it; others missed the inventory and mechanical complexity of the original. The third game's controversial ending is another reminder that the continuity connecting these games could be as important as their mechanics.
+
+## 3. Metal Gear Solid: Stealth without a fixed definition
+
+The original *Metal Gear Solid* (1998) made hiding, watching and listening part of a cinematic infiltration adventure. *Sons of Liberty* (2001) expanded enemy behaviour and introduced an unexpected perspective on the story. It used the player's familiarity with its predecessor as material for a narrative about information and control.
+
+*Snake Eater* (2004) moved away from industrial infiltration into wilderness survival, camouflage, hunting and injury management. *Guns of the Patriots* (2008) placed Snake in active battlefields. *Peace Walker* (2010) introduced a portable mission structure, cooperative play and the development of a military base. *The Phantom Pain* (2015) made the choice of approach a central part of open-area infiltration.
+
+The series preserved its interest in stealth, technology and war while changing the circumstances under which the player exercised those ideas. The later open-ended approach offered remarkable freedom but could leave players wanting more of the tightly directed storytelling of earlier games. [Konami's series retrospective on PlayStation Blog](https://blog.playstation.com/2023/10/20/metal-gear-solid-25th-anniversary-the-evolution-of-the-iconic-stealth-action-series/) traces those changes.
+
+## 4. The Legend of Zelda: Reinventing the adventure
+
+*Ocarina of Time* (1998) translated the adventure into three dimensions and made target-locking central to combat. *Majora's Mask* (2000) reused parts of that foundation to build a world governed by a repeating three-day schedule. Instead of simply offering another kingdom to save, it made the player learn the lives and routines of its inhabitants.
+
+*The Wind Waker* (2002 in Japan, 2003 internationally) explored a flooded world with a striking animated style. *Skyward Sword* (2011) experimented with motion-driven swordplay. *Breath of the Wild* (2017) loosened the traditional sequence of dungeons in favour of climbing, exploration and interacting physical systems. *Tears of the Kingdom* (2023) added construction and combinations of objects, letting players devise machines and solutions.
+
+Not every audience wanted the same kind of Zelda. The importance of the traditional dungeon, equipment and elaborate puzzles remained a subject of debate after the open-air games. Nintendo's [developer interview for Tears of the Kingdom](https://www.nintendo.com/ph/interview/totk/index.html) is an illuminating account of how a direct sequel can develop a different kind of play within a familiar world.
+
+## 5. Resident Evil: Horror, action and the return to fear
+
+The original *Resident Evil* (1996) used a confined environment, fixed viewpoints and resource scarcity. *Resident Evil 2* (1998) broadened the setting and offered interlocking character scenarios; *Resident Evil 3* (1999) made a persistent pursuer part of the experience.
+
+*Resident Evil 4* (2005) changed aiming and combat with its over-the-shoulder viewpoint, helping define a generation of action games. *Resident Evil 5* (2009) experimented with two-player cooperation, and *Resident Evil 6* (2012) pushed the series towards an even more elaborate action spectacle. The first-person perspective and more intimate threat of *Resident Evil 7: Biohazard* (2017) were a substantial change of direction. *Village* (2021) subsequently experimented with different flavours of horror within that perspective.
+
+The most useful lesson is that a franchise's defining emotion can survive a change of camera. Capcom's [2016 interview about Resident Evil 7](https://news.capcomusa.com/timturi/blog/2016/06/24/resident-evil-7-developers-discuss-the-new-evolution-of-horror) explains that the team wanted a modern audience to experience the vulnerability associated with the original. The experiments that pleased action fans were not always the ones that pleased survival-horror fans.
+
+## 6. Final Fantasy: Change as a tradition
+
+The numbered *Final Fantasy* games make an unusual case for reinvention because most introduce a different world and cast. Their systems can change without having to explain why the same protagonist has forgotten an old ability.
+
+*Final Fantasy V* (1992) explored flexible jobs, *VI* (1994) gave its large cast character-specific abilities, and *VII* (1997) made Materia combinations central to customisation. *VIII* (1999) introduced Junctions, while *IX* (2000) restored more distinctive party roles. *X* (2001) replaced the usual Active Time Battle rhythm with conditional turns. *XI* (2002) became an online RPG.
+
+The experiments continued with the automated Gambit tactics of *XII* (2006), role switching in *XIII* (2009 in Japan), open-world travel and real-time battles in *XV* (2016), and character-action combat in *XVI* (2023). As [Square Enix's discussion of Final Fantasy XVI](https://blog.playstation.com/2023/06/21/how-final-fantasy-xvi-respects-the-series-past-and-embraces-the-future/) makes clear, the transition towards action has a long history.
+
+The disagreements over turn-based and real-time combat are part of what makes this example interesting. The series has an audience that expects change, but different generations of that audience may have entirely different ideas about what should remain.
+
+## 7. Assassin's Creed: From social stealth to historical RPGs
+
+The first *Assassin's Creed* (2007) focused on investigating targets, blending into crowds and assassinating them in historical cities. The second game expanded progression and the economic life of its setting. *Brotherhood* (2010) introduced recruitable assassins, and *Revelations* (2011) experimented with the Hookblade and den defence.
+
+*Assassin's Creed III* (2012) broadened exploration into the wilderness and introduced substantial naval missions. *Black Flag* (2013) turned sailing and piracy into major activities. *Unity* (2014) explored cooperative assassination missions, while *Syndicate* (2015) introduced two playable siblings and gang conflicts.
+
+*Origins* (2017) was the more sweeping reinvention, with a new combat system, levels and equipment. *Odyssey* (2018) expanded role-playing choices and *Valhalla* (2020) developed raids and settlement progression. Ubisoft's [ten-year retrospective](https://news.ubisoft.com/en-us/article/6P2OoMbx17TavKwwHev2eT/looking-back-on-10-years-of-assassins-creed) documents how the series arrived at Origins.
+
+The variety is a strength, but the changes also raise an important question. How much emphasis can move towards naval action or character builds before an audience stops recognising the experience it originally came for?
+
+## Why the best experiments matter
+
+The lesson is not that every sequel should abandon its predecessor. The best experiments arise from something meaningful that was missing or something the existing formula could not express. Each of these franchises established a recognisable idea, then asked different questions of it. A game can preserve an identity through its setting, characters, themes or central player fantasy even when the controls and structure change.
+
+Two particularly revealing examples deserve their own treatment: [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) and [Dragon Age's first three games](../dragon-age-trilogy-experimentation-industry/). Both illustrate the difference between a creative risk that addresses a genuine limitation and a fashionable change that comes with consequences the original audience may not welcome.
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "prince-of-persia-sands-trilogy-three-identities", "sha256": "fa95781612c72a5570b9803a6cdd217eaa872ee8a36ba7e11bfb765afe91c2de", "edit_sha256": "4c63c2d51e4d65b5110c6611f191a2ffcbbcb6e5fed5a530301cf49a83ed979d"} -->
+---
+title: "The Prince of Persia Trilogy: Three Games, Three Identities"
+description: "How The Sands of Time, Warrior Within and The Two Thrones experimented with platforming, combat and tone amid the changing PS2-era games industry, and how critics received them."
+summary: "Three consecutive years, three different approaches to the same prince. What each experiment achieved and what it cost."
+deck: "The Sands of Time trilogy is a compact history of the early-2000s action adventure: a revival, a radical shift in tone and a third game that tried to reconcile the two."
+---
+
+It is difficult to imagine the original *Prince of Persia: The Sands of Time* and *Warrior Within* being released so close together without knowing that they belong to the same story. The prince who ran through a beautiful, ruined palace returned a year later with a harsher voice, a more violent combat system and a heavy-metal soundtrack. One further year brought *The Two Thrones*, a game in which his two identities became part of the story itself.
+
+The interesting thing about this trilogy is that none of those changes was entirely arbitrary. The first game had a clear mechanical weakness that its sequel attempted to address. The second had a problem of tone that the third attempted to reconcile. Along the way, Ubisoft Montreal was making games during a period when three-dimensional action adventures were becoming more ambitious, the market for mature action games was growing, and a new console generation was beginning to arrive.
+
+The discussion below concerns the original home-console and PC games, not their substantially different handheld adaptations. It draws on reviews from the time of release and later developer interviews; reception is described as a range of views rather than a unanimous verdict. There are mild premise and mechanical spoilers.
+
+## 2003: The Sands of Time and the problem of three-dimensional platforming
+
+By 2003, the PlayStation 2, Xbox and GameCube generation had established that platforming could work in three dimensions. Games such as *Jak and Daxter* and *Ico* had demonstrated different possibilities for connected environments, expressive animation and relationships. *Grand Theft Auto III* had made open cities a compelling alternative to traditionally authored levels, while Ubisoft itself had found success with the cinematic stealth of *Splinter Cell*.
+
+A revival of Prince of Persia could have pursued any of those directions. Instead, Ubisoft Montreal returned to the original series' attention to movement and built a relatively concentrated adventure. In its [2024 account of the trilogy's development](https://news.ubisoft.com/en-us/article/3oAqiLg5k7GazIw5OWYTO2/prince-of-persia--creating-the-sands-of-time-trilogy), the team recalls wanting to recapture the fluidity of the older 2D games while discovering that performing acrobatics in 3D could be difficult. That observation was crucial.
+
+### The experiment: making failure part of the fantasy
+
+The Dagger of Time allowed a player to reverse a recent mistake, subject to a limited supply of sand. A fall no longer had to mean repeating an entire section from its last checkpoint. Instead, a missed leap could become an opportunity to correct the timing or reconsider the route.
+
+This was a clever solution because the game's hero was supposed to be unusually agile. Frequent failures and long reloads would have undermined that fantasy. Rewinding did not make every jump automatic: the player still had to interpret the architecture, identify a sequence of ledges and wall runs, and execute it. It simply made learning the movement less punitive.
+
+The story was unusually well suited to the mechanic. The prince narrates his own misadventure; mistakes can be treated as a storyteller correcting his account. The relationship with Farah gives the largely deserted palace a human presence. She can assist with puzzles and combat while their conversations gradually establish the prince's personality.
+
+### What worked and what did not
+
+Contemporary reception strongly supported the combination of animation, forgiving controls, architecture and storytelling. GameSpot's [2003 review](https://www.gamespot.com/reviews/prince-of-persia-the-sands-of-time-review/1900-6081685/) praised the responsive movement and original mechanics while identifying a problem that becomes increasingly obvious later in the adventure: repetitive battles against groups of sand creatures. Other versions of its review also questioned the modest difficulty and the limited distinction between the final combat encounters and earlier ones.
+
+That criticism is important because combat was not a minor optional activity. The game regularly required players to defeat another group of enemies before moving on to the next environment. The most distinctive activity was acrobatics; the least distinctive one was often what stood between the player and more acrobatics.
+
+The original was commercially meaningful as well. Ubisoft's financial results, [reported by GameSpot in 2004](https://www.gamespot.com/articles/ubisoft-posts-solid-year-end-numbers/1100-6094871/), credited the game with 2.4 million copies sold. The publisher now had a successful property and an identifiable mechanical problem for its sequel to tackle.
+
+## 2004: Warrior Within and the appeal of a darker hero
+
+The next year's industry context was markedly different from the original's storybook atmosphere. *Grand Theft Auto: San Andreas* and *Halo 2* became dominant console releases of 2004. A [contemporary account of US sales](https://www.spokesman.com/stories/2005/jan/28/ps2-and-xbox-aging-well-according-to-sales/) illustrates their extraordinary commercial prominence. Action games could be large, violent and explicitly directed towards an older audience, while the hardware generation still had substantial commercial life.
+
+This context helps explain why a darker Prince of Persia might have looked attractive. It does not establish that Ubisoft copied a particular competitor. The developer retrospective provides firmer evidence: the team was asked to take the sequel in a darker direction, and the story was conceived as part of a larger arc about the consequences of the prince's earlier actions.
+
+The resulting game is about a man trying to escape the consequences of using time to alter his fate. He is older, frightened and increasingly desperate. That premise could have supported a sombre adventure even without the aggressive presentation that accompanied it.
+
+### The experiment: freedom in combat and exploration
+
+The greatest mechanical improvement was the Free-Form Fighting system. The prince had more attacks, could use different weapons and combine strikes with acrobatic movement, grapples and environmental interactions. Rather than repeatedly performing a limited sequence against waves of similar creatures, a player could consider the circumstances of an encounter and vary the approach.
+
+The island setting also permitted backtracking and exploration across different periods of its history. This made the world more interconnected than the first game's primarily directed palace journey. Pursuit sequences involving the Dahaka created a distinctive kind of pressure: the player had to execute a route while being chased, rather than pausing to consider the architecture at leisure.
+
+These changes strengthened the two major activities of the series in different ways. Combat became expressive; exploration became less predictable. The risk was that navigating familiar spaces could become confusing, especially when a player had to return to them in different states.
+
+### What worked and what divided the audience
+
+The contemporary [GameSpot review](https://www.gamespot.com/reviews/prince-of-persia-warrior-within-review/1900-6114359/) described the improved combat and longer adventure positively, but found the darker tone less effective than the original game's storybook presentation. That is a more useful judgment than simply calling the sequel worse. It recognises that a game can improve its mechanics while weakening another part of its appeal.
+
+Some of the change in personality was consistent with the narrative. The prince had a reason to be afraid of the future. The question was whether the violence, dialogue and musical direction expressed that fear convincingly or displaced the charm of the earlier game. For players who had enjoyed Farah's relationship with the prince, the loss was particularly noticeable.
+
+The experiment was not a commercial rejection. [GameSpot's reporting of Ubisoft's 2004–05 holiday results](https://www.gamespot.com/articles/ubisoft-holiday-sales-take-dive/1100-6116741/) noted 1.9 million copies of Warrior Within moved in a month. That figure is an early publisher-reported sales measure, not a comparable lifetime total. Still, it is evidence that the sequel's contested creative direction did not prevent significant demand.
+
+There is a lesson here about reception. A developer cannot treat the objections of an existing audience as irrelevant merely because a new entry sells, but neither should it interpret those objections as evidence that every change failed. Warrior Within's combat system and darker atmosphere had genuine admirers.
+
+## 2005: The Two Thrones and the search for balance
+
+By 2005, character-action games had another important point of comparison. *God of War* combined mythological spectacle, combat and environmental traversal, while *Devil May Cry 3* emphasised mastery of a demanding fighting system. The [NPD figures reported by GameSpot in mid-2005](https://www.gamespot.com/articles/npd-2005-game-sales-up-21-percent/1100-6129940/) placed God of War among the year's leading US software titles to that point. The Xbox 360 arrived in November, although the older consoles remained important.
+
+Ubisoft had to conclude its trilogy in that competitive environment while dealing with the legacy of two games that players valued for different reasons. Making another Warrior Within would have preserved the expanded combat; making a direct imitation of The Sands of Time would have discarded substantial work. The Two Thrones chose a more interesting approach.
+
+### The experiment: making the prince's contradiction playable
+
+The prince's darker impulses become a literal alternate personality, the Dark Prince. His different traversal abilities and constantly decreasing health alter the pace of his sections. Recovering sand prolongs his existence, turning a familiar resource into an urgent concern.
+
+The ordinary prince retains the acrobatics and expanded fighting options developed in the earlier titles. Speed kills give him the opportunity to approach a situation from an advantageous position and eliminate an enemy through a timed sequence. This is especially interesting as a response to the first game's combat problem: the player can use movement and planning to avoid another long conventional fight.
+
+The setting of Babylon and the return of Farah also restored some of the human relationships and architectural character associated with the first game. The prince's internal argument made the competing tones of his two previous adventures part of the story rather than pretending that the second had never happened.
+
+### What worked and what did not
+
+GameSpot's [2005 review](https://www.gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140693/) welcomed the familiar movement, puzzles and improved combat. Its coverage of the third game's speed kills particularly illustrates the value of an alternative to ordinary battles.
+
+The compromises nevertheless created new limitations. A player who enjoyed the island's interconnected structure could find the more directed adventure less exploratory. The Dark Prince's health drain made his sequences more urgent, but it could also turn an enjoyable search for a route into a rush towards another sand source. Timed execution prompts provided a clear tactical reward but were necessarily more prescribed than the free-form fighting they supplemented.
+
+A [publisher retrospective](https://www.gog.com/blog/prince-of-persia-series-history/) describes the split personality as a way to retain the previous entry's darkness without sacrificing the earlier warmth. That is an interpretation consistent with the game's construction, rather than evidence that every player agreed the balance was perfect.
+
+## What the trilogy teaches us
+
+The three games offer three distinct answers to the same design problem. The Sands of Time asks how to make an acrobatic adventure approachable. Warrior Within asks how to give that agile character satisfying fights and a more demanding journey. The Two Thrones asks how to preserve those developments while restoring some of the original identity.
+
+The most valuable changes were responses to problems that existed within the series. Rewind addressed failure in 3D traversal. Free-form fighting addressed repetitive encounters. Speed kills allowed positioning and acrobatics to shorten combat. The Dark Prince made the tonal contradiction between the earlier games into a narrative and mechanical device.
+
+The more divisive experiments are equally instructive. A franchise may respond to the tastes of its era, but a fashionable visual or tonal change does not necessarily make the original fantasy stronger. The reception to Warrior Within shows that some of the audience valued the particular personality of the earlier game as much as its movement.
+
+The industry context matters because each release was a product of a particular moment. These were three ambitious mainline games produced across consecutive years within one console generation. Their developers could revise an existing foundation without committing to the decade-long gap that separates some modern franchises. That cadence also imposed constraints and does not mean that yearly development is an ideal model.
+
+The trilogy is worth revisiting precisely because it is uneven. Each game has something the others do less well. Taken together, they make a stronger argument for experimentation than three nearly identical adventures would have made.
+
+For a comparison from a later period of the industry, read [Dragon Age and the changing shape of the RPG](../dragon-age-trilogy-experimentation-industry/).
+
+<!-- fourth-frame:end -->
+
+<!-- fourth-frame:article {"slug": "dragon-age-trilogy-experimentation-industry", "sha256": "35dee41b63ac4835eff808d9ababcb6347861c2c56a801e2e44e84c178b9abd7", "edit_sha256": "aab515215c618947ff93537a81f2d05ca41c8ad759dedacc84dde02d4e7b25ac"} -->
+---
+title: "Dragon Age: Three Games and the Changing Shape of the RPG"
+description: "The original Dragon Age trilogy examined through its changing combat, protagonists, narrative structure, contemporary industry pressures and mixed critical reception."
+summary: "Origins revived the party RPG, Dragon Age II reimagined it around a city, and Inquisition embraced vast regions. What was gained and lost?"
+deck: "BioWare's first three Dragon Age games offer a history of the Western RPG in transition, from the legacy of Baldur's Gate to the action RPG and the open-world blockbuster."
+---
+
+The first three Dragon Age games share a world, a concern with the institutions that govern it and a habit of placing the player in difficult relationships with other people. They are remarkably different in almost every other respect. In *Origins*, the player can choose from six origin stories before becoming involved in a campaign to unite Ferelden. *Dragon Age II* concentrates on one family's changing circumstances in Kirkwall. *Inquisition* puts the player in charge of an organisation whose influence reaches across nations.
+
+These choices make the games useful historical documents. Between 2009 and 2014, Western RPGs were wrestling with how to reach a larger console audience, how to incorporate the immediacy of action games and how to make increasingly expansive worlds worth exploring. BioWare attempted a different answer each time.
+
+This is a design history of the first three mainline releases, rather than a claim that Dragon Age ended in 2014. The later *Veilguard* is outside the scope of the article. Contemporary reviews and interviews are distinguished from subsequent retrospectives, and the industry context is not treated as proof of a particular publisher directive. There are mild premise and mechanical spoilers.
+
+## 2009: Origins, a traditional RPG in a changing market
+
+BioWare had built its reputation on *Baldur's Gate* and *Neverwinter Nights*, before demonstrating with *Knights of the Old Republic* and *Mass Effect* that its approach to role-playing could also attract console players. The RPG landscape around Origins was already changing. *Oblivion* (2006) had made an expansive first-person fantasy world familiar to a large audience. *Mass Effect* (2007) combined dialogue, cinematic presentation and shooting. *Fallout 3* (2008) carried an older isometric series into a first-person, open-world form.
+
+There was nevertheless an audience waiting for something closer to the older party-driven computer RPG. BioWare's [2008 interview with GameSpot](https://www.gamespot.com/articles/dragon-age-origins-updated-qanda-baldurs-gate-neverwinter-nights-and-now/1100-6201727/) framed Origins in relation to its Baldur's Gate and Neverwinter Nights heritage. Executive producer Mark Darrah's [October 2009 interview](https://www.gamewatcher.com/interviews/dragon-age-origins-interview/11395) also acknowledged how other genres were challenging conventional definitions of an RPG.
+
+In this environment, making a traditional party RPG was an experiment in its own right. The challenge was to deliver the depth of older systems while giving them the presentation and accessibility expected of a contemporary multiplatform game.
+
+### The experiment: six lives before one adventure
+
+The origin stories give the player a reason to care about Ferelden before it needs saving. A human noble, a city elf and a dwarf from the lower caste encounter the social structure of the world in very different ways. These are more substantial choices than selecting a race from a statistical menu. Later conversations and encounters can recognise aspects of the player's past.
+
+The broader campaign allows the player to recruit a company and approach important conflicts through different alliances and decisions. Combat supports real-time-with-pause orders, character builds and configurable companion tactics. On PC, a tactical overhead view makes positioning and party management more legible; the console presentation takes a closer perspective. The player can engage directly while also planning what other characters should do.
+
+The result is a game in which the protagonist's identity matters at two levels: the person they were before the crisis and the person they become through the choices made afterwards.
+
+### What was received well
+
+GameSpot's [November 2009 review](https://www.gamespot.com/reviews/dragon-age-origins-review/1900-6238631/) was enthusiastic about the story, characters, party interactions and fantasy world. The different openings made replaying the campaign particularly attractive. More importantly, the companion system let conversations outside combat become part of the experience of travelling with a group.
+
+The narrative and mechanics reinforced each other. A player who invested time in their party developed characters useful in battle and people worth talking to afterwards. The decisions governing an alliance could matter to both the story and the available support.
+
+### What was received poorly
+
+The same review found that the PC game's visuals were not especially impressive and that environments looked better at a distance than close up. The tactical interface was also not equally convenient across platforms. For some players accustomed to more direct controls, watching a character perform a queued attack was less immediately satisfying than moving and fighting directly.
+
+Those are not reasons to reject the game. They are clues to the problems that a sequel would have to consider if it sought a larger console audience. Origins had established a clear identity and a significant expectation: many players now regarded its mechanical complexity and breadth of role-playing choices as things a Dragon Age sequel ought to preserve.
+
+## 2011: Dragon Age II, the city and the action RPG
+
+The gap between the first game and its sequel was unusually short for an RPG of this scale. BioWare had to devise another adventure without reproducing the time and scope of Origins. In a [2011 RPGamer interview](https://archive.rpgamer.com/games/dragonage/dragonage2/dragonage2int.html), lead writer David Gaider discussed the limited timeline alongside the team's narrative experiments.
+
+The broader market was also increasingly comfortable with action games borrowing progression, skill trees and equipment systems from RPGs. *Mass Effect 2*, released in January 2010, had given BioWare a particularly relevant example of more responsive combat alongside character-centred storytelling.
+
+In a [February 2011 Guardian interview](https://www.theguardian.com/technology/gamesblog/2011/feb/22/gamesblog-live-mike-laidlaw-dragon-age-2), lead designer Mike Laidlaw explicitly discussed the exchange of ideas between action games and RPGs and the move towards more immediate combat. His [post-release interview with GameSpot](https://www.gamespot.com/articles/dragon-age-ii-final-thoughts/1100-6305575/) also addresses the division among players. The industry comparison is therefore supported by the team's own comments, although it does not explain every design decision or production compromise.
+
+### The experiment: a decade in one city
+
+Instead of another quest to recruit a continent's factions against a single invading force, the sequel follows Hawke's rise in Kirkwall over several years. The frame narrative, told through Varric's account of events, gives the game a different relationship with time and perspective. The protagonist is more defined, human and voiced, and the player's background choice is narrower.
+
+A smaller geographical setting can be a compelling idea. Returning to a street, home or character years later allows the player to observe how circumstances have changed. The consequences of a decision need not arrive immediately; they can emerge later as relationships and institutions evolve.
+
+The conflict between mages and templars is especially suited to that approach. An institution that initially seems distant becomes part of the city in which Hawke's friends and family live. The player is drawn into a conflict without always being in a position to resolve it.
+
+### A second experiment: making the action more immediate
+
+The combat introduces faster animations and more responsive attacks, with redesigned skill trees and altered party equipment management. Pausing and coordinating abilities remain possible, so it would be inaccurate to describe the game as having removed tactics altogether. However, the overhead tactical viewpoint of the original PC release was lost and the encounter structure often introduces enemies in waves.
+
+This changes the value of planning. Positioning a party before an encounter is less satisfying if opponents subsequently arrive from another direction without adequate warning. Faster attacks can be an improvement in responsiveness without necessarily offering better encounters.
+
+### What worked
+
+The contemporary [GameSpot review](https://www.gamespot.com/reviews/dragon-age-ii-review/1900-6301579/) recognised its political intrigue and entertaining combat while criticising aspects of the changes on PC. PC Gamer was even more enthusiastic about the game at release. Its [2024 retrospective on its own Dragon Age reviews](https://www.pcgamer.com/games/dragon-age/looking-back-on-15-years-of-dragon-age-reviews-including-that-dragon-age-2-score-weve-never-stopped-defending/) recalls praising the long-term consequences of decisions and the pace of battle.
+
+Those differing critical responses are important. Dragon Age II was not simply a game rejected by critics and rediscovered years later. The ambition of the character-driven story had advocates from the beginning.
+
+A more defined hero also allowed the companions to have relationships with someone whose family and place in the city remained consistent. The friendship and rivalry approach made sustained disagreement with a companion potentially meaningful, rather than treating every relationship as a simple approval score.
+
+### What did not work
+
+The repeated use of caves, buildings and similar environments undermined the central experiment. Returning to the same district after several years might establish familiarity and change; encountering the same dungeon layout repeatedly can reveal the limits of production instead. These are different kinds of repetition, and the latter weakened the former.
+
+The reduced character customisation, absence of distinct origin stories, wave-based encounters and narrower geographical scope also disappointed players who valued Origins for precisely those freedoms. GameSpot's review and the developer's subsequent interview make clear that these objections were part of the contemporary debate.
+
+The narrative idea of Dragon Age II remains worth separating from its execution. A more substantial, evolving Kirkwall might have made the time jumps an even stronger feature. A short production schedule helps explain the limitations, but it does not make them less apparent when playing. Nor does the existence of those limitations establish that the experiment with a single city was inherently misguided.
+
+## 2014: Inquisition, the age of expansive worlds
+
+Three years later the industry had moved towards another dominant fantasy. *Skyrim* (2011) demonstrated the appeal of exploring large regions and pursuing adventures with considerable freedom. The *Far Cry* and *Assassin's Creed* series were popularising maps filled with optional activities, discoveries and collectibles. The PlayStation 4 and Xbox One had launched in 2013; games made for both the outgoing and incoming generations had to reconcile very different technical expectations.
+
+BioWare was also moving Dragon Age to the Frostbite engine. Inquisition's environments were designed as multiple large regions rather than a single uninterrupted open world. In a [2014 interview with RPG Site](https://www.rpgsite.net/interview/3758-discussing-inquisition-and-beyond-with-dragon-ages-creative-director), Laidlaw acknowledged Skyrim as an influence while explaining the choice of distinct regions. His [PC Gamer interview](https://www.pcgamer.com/dragon-age-inquisition-interview-on-fan-feedback-romance-returning-characters-and-the-open-world/) described the effort to restore some of the clearer large-scale storytelling associated with Origins.
+
+### The experiment: leadership as a gameplay loop
+
+The player is the Inquisitor, whose organisation has to establish authority and respond to crises beyond the reach of an individual adventurer. The war table turns the wider political map into a place to make decisions, send agents and consider the interests of advisers. Power and influence give the player's regional activities a relationship to the expansion of the organisation.
+
+Exploration therefore serves a different purpose from Origins. That game sent its hero across Ferelden to secure specific alliances. Inquisition gives the player large areas where they can establish camps, discover landmarks, fight enemies and undertake a variety of optional tasks. The best of these activities express the work of establishing a foothold in contested territory.
+
+Companion conversations, substantial personal quests and the development of the Inquisition's home provide the intimate elements of the experience. The third game is attempting to combine the political and personal interests of its predecessor with the broader geographical scope associated with the original.
+
+### Combat: trying to satisfy both audiences
+
+The tactical camera returns and is available on consoles as well as PC. The player can issue orders from above or fight directly from a closer viewpoint. That was a significant acknowledgment of the criticism directed at the sequel.
+
+Yet the presence of a tactical view does not make the system identical to Origins. The controls, selection of active abilities, companion management and encounter design remain different. Inquisition seeks a compromise between two ways of playing rather than rebuilding the original computer RPG in a new engine.
+
+### What worked
+
+The [GameSpot review](https://www.gamespot.com/reviews/dragon-age-inquisition-review/1900-6415949/) welcomed the return of the tactical camera and the grander character and worldbuilding elements. [Ars Technica's contemporary review](https://arstechnica.com/gaming/2014/11/dragon-age-inquisition-review-lets-spend-some-time-together/) found that the large adventure was held together by its relationships.
+
+The sense of gradually building an influential organisation gave this game an identity of its own. The headquarters, companions and advisers made the institution more tangible than a collection of menu options. The environment provided beautiful spaces to explore, and the game's major quests demonstrated the strengths of BioWare's directed storytelling within a much larger production.
+
+The wider critical reception was strongly positive. Inquisition won Game of the Year at the [18th annual D.I.C.E. Awards](https://www.interactive.org/news/18th_dice_awards_winners_.asp), presented in 2015 for the preceding year's games. Awards are evidence of substantial recognition, not proof that the game solved every design problem.
+
+### What was received poorly
+
+The greatest weakness of the large regions was the uneven quality of their activities. PC Gamer's [November 2014 review](https://www.pcgamer.com/dragon-age-inquisition-review/) identified side quests resembling MMO errands and problems with the tactical camera, despite its positive overall assessment.
+
+The difference between an interesting region and an interesting quest matters. A large, beautiful landscape can contain a great many tasks without containing many memorable decisions. Collecting materials or travelling to another marker may contribute to progression, but when similar activities become the means of unlocking a new story chapter, a player can feel obliged to complete them. Later retrospectives regularly mention the tendency to spend too long in the opening Hinterlands.
+
+The organisation's war table likewise offers a compelling fantasy with an uneven degree of interactivity. Sending an agent on an operation can reinforce the idea of a functioning institution, but waiting for a timer to complete is not the same experience as personally negotiating a difficult alliance.
+
+The experiment succeeded sufficiently to establish Inquisition as one of the major RPG releases of 2014. Its limitations nevertheless anticipate some of the wider industry's later criticism of open-world repetition and inflated playtimes.
+
+## What remained Dragon Age?
+
+The Warden, Hawke and the Inquisitor are three different kinds of protagonists: an individual assembled through a player's background choices, a person whose relationships develop across a particular city, and the leader of an expanding institution. Their games ask the player to inhabit the world in different ways.
+
+Their shared strengths are found elsewhere. Thedas is a place where political and religious institutions have histories and competing interests. Companions have opinions that need not agree with the protagonist's. Private relationships intersect with public crises. Those ideas can survive substantial changes to the combat system and world structure.
+
+That is the real opportunity in experimenting with a sequel. A new structure can reveal a part of a fictional world that the previous one was poorly equipped to express. Dragon Age II can tell a story about years of tension in a single community; Inquisition can tell a story about the legitimacy of an institution; Origins can let the player discover the world from several social positions.
+
+The danger is that industry fashion or production constraints can undermine what made those structures compelling. Fast combat without good encounter design, a familiar city without sufficiently varied places, or a large region without interesting discoveries all carry the shape of a good idea without consistently delivering its benefits.
+
+The original Dragon Age trilogy is more rewarding to consider as three experiments than as an uninterrupted march towards a better game. Its history shows that a sequel can be both a creative achievement and a disappointing replacement for something its audience wanted to keep. The useful question is whether the changes serve the particular experience the new game is trying to create.
+
+Read the companion essay on [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) for a similar pattern of reinvention in a very different genre and hardware generation.
 
 <!-- fourth-frame:end -->
 

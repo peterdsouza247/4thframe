@@ -1439,5 +1439,59 @@
       "voltron-live-action-trailer-what-the-film-needs-to-get-right",
       "voltron-from-golion-to-legendary-defender"
     ]
+  },
+  {
+    "slug": "seven-game-series-that-refused-to-repeat-themselves",
+    "type": "List",
+    "tags": [
+      "Game design",
+      "Sequels",
+      "Jak and Daxter",
+      "Mass Effect",
+      "Metal Gear Solid",
+      "The Legend of Zelda",
+      "Resident Evil",
+      "Final Fantasy",
+      "Assassin's Creed"
+    ],
+    "related": [
+      "prince-of-persia-sands-trilogy-three-identities",
+      "dragon-age-trilogy-experimentation-industry",
+      "harrowick-when-more-gameplay-makes-a-game-worse"
+    ]
+  },
+  {
+    "slug": "prince-of-persia-sands-trilogy-three-identities",
+    "type": "Long read",
+    "tags": [
+      "Prince of Persia",
+      "Game design",
+      "Sequels",
+      "Ubisoft",
+      "PS2",
+      "Game history"
+    ],
+    "related": [
+      "seven-game-series-that-refused-to-repeat-themselves",
+      "dragon-age-trilogy-experimentation-industry",
+      "harrowick-when-more-gameplay-makes-a-game-worse"
+    ]
+  },
+  {
+    "slug": "dragon-age-trilogy-experimentation-industry",
+    "type": "Long read",
+    "tags": [
+      "Dragon Age",
+      "BioWare",
+      "RPGs",
+      "Game design",
+      "Sequels",
+      "Game history"
+    ],
+    "related": [
+      "seven-game-series-that-refused-to-repeat-themselves",
+      "prince-of-persia-sands-trilogy-three-identities",
+      "why-dragon-age-original-trilogy-mattered"
+    ]
   }
 ]
