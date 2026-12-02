@@ -151,6 +151,7 @@ Article files (updated by `scripts/add_article.py`):
 - seven-game-series-that-refused-to-repeat-themselves: `stories/seven-game-series-that-refused-to-repeat-themselves/index.html`
 - prince-of-persia-sands-trilogy-three-identities: `stories/prince-of-persia-sands-trilogy-three-identities/index.html`
 - dragon-age-trilogy-experimentation-industry: `stories/dragon-age-trilogy-experimentation-industry/index.html`
+- why-red-dead-redemption-is-worth-playing-before-gta-vi: `stories/why-red-dead-redemption-is-worth-playing-before-gta-vi/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`
