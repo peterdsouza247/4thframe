@@ -148,6 +148,9 @@ Article files (updated by `scripts/add_article.py`):
 - voltron-live-action-trailer-what-the-film-needs-to-get-right: `stories/voltron-live-action-trailer-what-the-film-needs-to-get-right/index.html`
 - voltron-from-golion-to-legendary-defender: `stories/voltron-from-golion-to-legendary-defender/index.html`
 - voltron-the-video-game-we-still-want: `stories/voltron-the-video-game-we-still-want/index.html`
+- seven-game-series-that-refused-to-repeat-themselves: `stories/seven-game-series-that-refused-to-repeat-themselves/index.html`
+- prince-of-persia-sands-trilogy-three-identities: `stories/prince-of-persia-sands-trilogy-three-identities/index.html`
+- dragon-age-trilogy-experimentation-industry: `stories/dragon-age-trilogy-experimentation-industry/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`
