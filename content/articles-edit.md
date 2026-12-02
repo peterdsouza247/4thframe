@@ -9304,7 +9304,7 @@ The challenge is to make the transformation feel like a shared achievement rathe
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "seven-game-series-that-refused-to-repeat-themselves", "sha256": "e1701e8dd04fc54a83cb6f5d5e5f54448e0db487e82bc5eddad180a062bc4e15", "edit_sha256": "005e91885fd6ccc46d2b8540fd7b59639d02e557618e12249b7c041c8df15ce6"} -->
+<!-- fourth-frame:article {"slug": "seven-game-series-that-refused-to-repeat-themselves", "sha256": "37657645fec9b907d0b9099e38a41a0b22b3a82915e6385726bc509bf7a89260", "edit_sha256": "54920fb7c35d0bf3d4de4736f12b9a76bd06ae37ea7ac6aeb177eefda406849d"} -->
 ---
 title: "12 Great Video Game Series That Refused to Repeat Themselves (Plus Mario)"
 description: "Twelve successful franchises and a Super Mario bonus that explore how sequels changed mechanics, worlds and storytelling, and what their experiments achieved."
@@ -9382,7 +9382,7 @@ The variety is a strength, but the changes also raise an important question. How
 
 *The Two Thrones* (2005) made the contrast between the first two games part of the prince's internal conflict. Speed kills rewarded the use of positioning and acrobatics to avoid extended battles, while the Dark Prince's alternate abilities and draining health gave traversal a different rhythm.
 
-The trilogy is particularly revealing because its mechanical changes often addressed genuine weaknesses in the preceding entry, while its changes in tone were less consistently successful. [Ubisoft's retrospective on the trilogy](https://news.ubisoft.com/en-us/article/3oAqiLg5k7GazIw5OWYTO2/prince-of-persia--creating-the-sands-of-time-trilogy) discusses the developers' intentions. The [companion essay on Prince of Persia](../prince-of-persia-sands-trilogy-three-identities/) examines the contemporary industry and reception in greater depth.
+The trilogy is particularly revealing because its mechanical changes often addressed genuine weaknesses in the preceding entry, while its changes in tone were less consistently successful. [Ubisoft's retrospective on the trilogy](https://news.ubisoft.com/en-us/article/3oAqiLg5k7GazIw5OWYTO2/prince-of-persia--creating-the-sands-of-time-trilogy) discusses the developers' intentions. The [companion essay on Prince of Persia](../../stories/prince-of-persia-sands-trilogy-three-identities/) examines the contemporary industry and reception in greater depth.
 
 ## 9. Dragon Age: Three protagonists, three kinds of role-playing
 
@@ -9390,7 +9390,7 @@ The trilogy is particularly revealing because its mechanical changes often addre
 
 *Dragon Age: Inquisition* (2014) responded with larger explorable regions, a returning tactical camera and the experience of leading an organisation rather than merely travelling with a party. Its acclaimed companion stories and major quests coexisted with criticism of repetitive optional tasks. BioWare's Mike Laidlaw discussed both the [move towards more immediate combat](https://www.theguardian.com/technology/gamesblog/2011/feb/22/gamesblog-live-mike-laidlaw-dragon-age-2) and the [influence of Skyrim on Inquisition](https://www.rpgsite.net/interview/3758-discussing-inquisition-and-beyond-with-dragon-ages-creative-director).
 
-The three games show how a new structure can express a different side of the same fictional world. The price of changing the rules so frequently was that players who loved one incarnation could find its successor less accommodating. Our [Dragon Age design history](../dragon-age-trilogy-experimentation-industry/) explores those trade-offs in detail. The focus here is the original trilogy, rather than the later *Veilguard*.
+The three games show how a new structure can express a different side of the same fictional world. The price of changing the rules so frequently was that players who loved one incarnation could find its successor less accommodating. Our [Dragon Age design history](../../stories/dragon-age-trilogy-experimentation-industry/) explores those trade-offs in detail. The focus here is the original trilogy, rather than the later *Veilguard*.
 
 ## 10. Fable: From becoming a hero to ruling a kingdom
 
@@ -9436,11 +9436,11 @@ Not every Mario game attempts a wholesale reinvention, and the 2D and 3D branche
 
 The lesson is not that every sequel should abandon its predecessor. The best experiments arise from something meaningful that was missing or something the existing formula could not express. Each of these franchises established a recognisable idea, then asked different questions of it. A game can preserve an identity through its setting, characters, themes or central player fantasy even when the controls and structure change.
 
-Two entries in this collection also receive a more detailed treatment: [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) and [Dragon Age's first three games](../dragon-age-trilogy-experimentation-industry/). Both illustrate the difference between a creative risk that addresses a genuine limitation and a fashionable change that comes with consequences the original audience may not welcome.
+Two entries in this collection also receive a more detailed treatment: [the Sands of Time trilogy](../../stories/prince-of-persia-sands-trilogy-three-identities/) and [Dragon Age's first three games](../../stories/dragon-age-trilogy-experimentation-industry/). Both illustrate the difference between a creative risk that addresses a genuine limitation and a fashionable change that comes with consequences the original audience may not welcome.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "prince-of-persia-sands-trilogy-three-identities", "sha256": "fa95781612c72a5570b9803a6cdd217eaa872ee8a36ba7e11bfb765afe91c2de", "edit_sha256": "4c63c2d51e4d65b5110c6611f191a2ffcbbcb6e5fed5a530301cf49a83ed979d"} -->
+<!-- fourth-frame:article {"slug": "prince-of-persia-sands-trilogy-three-identities", "sha256": "7290359673ac527a23e0a5bb52e73e61dd8d7e2a920a2dc130c5399de883cdf8", "edit_sha256": "d3d712c2f00d0423cbfb8e943804b5c15ef75db13af7e94db5a12c4efe14b731"} -->
 ---
 title: "The Prince of Persia Trilogy: Three Games, Three Identities"
 description: "How The Sands of Time, Warrior Within and The Two Thrones experimented with platforming, combat and tone amid the changing PS2-era games industry, and how critics received them."
@@ -9536,11 +9536,11 @@ The industry context matters because each release was a product of a particular 
 
 The trilogy is worth revisiting precisely because it is uneven. Each game has something the others do less well. Taken together, they make a stronger argument for experimentation than three nearly identical adventures would have made.
 
-For a comparison from a later period of the industry, read [Dragon Age and the changing shape of the RPG](../dragon-age-trilogy-experimentation-industry/).
+For a comparison from a later period of the industry, read [Dragon Age and the changing shape of the RPG](../../stories/dragon-age-trilogy-experimentation-industry/).
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "dragon-age-trilogy-experimentation-industry", "sha256": "35dee41b63ac4835eff808d9ababcb6347861c2c56a801e2e44e84c178b9abd7", "edit_sha256": "aab515215c618947ff93537a81f2d05ca41c8ad759dedacc84dde02d4e7b25ac"} -->
+<!-- fourth-frame:article {"slug": "dragon-age-trilogy-experimentation-industry", "sha256": "28feeab519cf4c1ac58b5346a0c5b9ada1e407b837102218f21c346e2d2d955b", "edit_sha256": "aad8d70da317ab05c683de31f381667251ae675eb8f70844454b120f999d201f"} -->
 ---
 title: "Dragon Age: Three Games and the Changing Shape of the RPG"
 description: "The original Dragon Age trilogy examined through its changing combat, protagonists, narrative structure, contemporary industry pressures and mixed critical reception."
@@ -9670,11 +9670,11 @@ The danger is that industry fashion or production constraints can undermine what
 
 The original Dragon Age trilogy is more rewarding to consider as three experiments than as an uninterrupted march towards a better game. Its history shows that a sequel can be both a creative achievement and a disappointing replacement for something its audience wanted to keep. The useful question is whether the changes serve the particular experience the new game is trying to create.
 
-Read the companion essay on [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) for a similar pattern of reinvention in a very different genre and hardware generation.
+Read the companion essay on [the Sands of Time trilogy](../../stories/prince-of-persia-sands-trilogy-three-identities/) for a similar pattern of reinvention in a very different genre and hardware generation.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-red-dead-redemption-is-worth-playing-before-gta-vi", "sha256": "b0fcf18eef53a70c1bb7e10d2092ae95869bc578d92b984a9f1b351922565708", "edit_sha256": "073df0d4a3d298ed5fe9b1eda60da7cfb85b329eec7995e6f4e2d6847f5fd1ed"} -->
+<!-- fourth-frame:article {"slug": "why-red-dead-redemption-is-worth-playing-before-gta-vi", "sha256": "8da6462af20f4626a2a879682230719aa221409961f3a0be625f01121e072e7d", "edit_sha256": "3ffdad5355c2b13fc192ed6aa7799a3d185dfd605852770e77de647dc78125de"} -->
 ---
 title: "Why Red Dead Redemption 2 Is Worth Playing Before GTA VI"
 description: "Why Arthur Morgan's 2018 Western is worth playing before Grand Theft Auto VI: its living world, relationships, emergent encounters and the evolution of Rockstar's design."
@@ -9806,6 +9806,6 @@ A conversation by the fire can be as memorable as a robbery. A ride into town ca
 
 Before travelling to Vice City, Arthur Morgan is very good company.
 
-For more on Rockstar's changing approach to its worlds, see [the evolution of Grand Theft Auto](../grand-theft-auto-evolution-gta-vi/).
+For more on Rockstar's changing approach to its worlds, see [the evolution of Grand Theft Auto](../../stories/grand-theft-auto-evolution-gta-vi/).
 
 <!-- fourth-frame:end -->

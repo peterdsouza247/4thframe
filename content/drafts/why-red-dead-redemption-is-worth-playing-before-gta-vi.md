@@ -136,4 +136,4 @@ A conversation by the fire can be as memorable as a robbery. A ride into town ca
 
 Before travelling to Vice City, Arthur Morgan is very good company.
 
-For more on Rockstar's changing approach to its worlds, see [the evolution of Grand Theft Auto](../grand-theft-auto-evolution-gta-vi/).
+For more on Rockstar's changing approach to its worlds, see [the evolution of Grand Theft Auto](../../stories/grand-theft-auto-evolution-gta-vi/).
