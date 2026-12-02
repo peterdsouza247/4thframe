@@ -82,7 +82,7 @@ The variety is a strength, but the changes also raise an important question. How
 
 *The Two Thrones* (2005) made the contrast between the first two games part of the prince's internal conflict. Speed kills rewarded the use of positioning and acrobatics to avoid extended battles, while the Dark Prince's alternate abilities and draining health gave traversal a different rhythm.
 
-The trilogy is particularly revealing because its mechanical changes often addressed genuine weaknesses in the preceding entry, while its changes in tone were less consistently successful. [Ubisoft's retrospective on the trilogy](https://news.ubisoft.com/en-us/article/3oAqiLg5k7GazIw5OWYTO2/prince-of-persia--creating-the-sands-of-time-trilogy) discusses the developers' intentions. The [companion essay on Prince of Persia](../prince-of-persia-sands-trilogy-three-identities/) examines the contemporary industry and reception in greater depth.
+The trilogy is particularly revealing because its mechanical changes often addressed genuine weaknesses in the preceding entry, while its changes in tone were less consistently successful. [Ubisoft's retrospective on the trilogy](https://news.ubisoft.com/en-us/article/3oAqiLg5k7GazIw5OWYTO2/prince-of-persia--creating-the-sands-of-time-trilogy) discusses the developers' intentions. The [companion essay on Prince of Persia](../../stories/prince-of-persia-sands-trilogy-three-identities/) examines the contemporary industry and reception in greater depth.
 
 ## 9. Dragon Age: Three protagonists, three kinds of role-playing
 
@@ -90,7 +90,7 @@ The trilogy is particularly revealing because its mechanical changes often addre
 
 *Dragon Age: Inquisition* (2014) responded with larger explorable regions, a returning tactical camera and the experience of leading an organisation rather than merely travelling with a party. Its acclaimed companion stories and major quests coexisted with criticism of repetitive optional tasks. BioWare's Mike Laidlaw discussed both the [move towards more immediate combat](https://www.theguardian.com/technology/gamesblog/2011/feb/22/gamesblog-live-mike-laidlaw-dragon-age-2) and the [influence of Skyrim on Inquisition](https://www.rpgsite.net/interview/3758-discussing-inquisition-and-beyond-with-dragon-ages-creative-director).
 
-The three games show how a new structure can express a different side of the same fictional world. The price of changing the rules so frequently was that players who loved one incarnation could find its successor less accommodating. Our [Dragon Age design history](../dragon-age-trilogy-experimentation-industry/) explores those trade-offs in detail. The focus here is the original trilogy, rather than the later *Veilguard*.
+The three games show how a new structure can express a different side of the same fictional world. The price of changing the rules so frequently was that players who loved one incarnation could find its successor less accommodating. Our [Dragon Age design history](../../stories/dragon-age-trilogy-experimentation-industry/) explores those trade-offs in detail. The focus here is the original trilogy, rather than the later *Veilguard*.
 
 ## 10. Fable: From becoming a hero to ruling a kingdom
 
@@ -136,4 +136,4 @@ Not every Mario game attempts a wholesale reinvention, and the 2D and 3D branche
 
 The lesson is not that every sequel should abandon its predecessor. The best experiments arise from something meaningful that was missing or something the existing formula could not express. Each of these franchises established a recognisable idea, then asked different questions of it. A game can preserve an identity through its setting, characters, themes or central player fantasy even when the controls and structure change.
 
-Two entries in this collection also receive a more detailed treatment: [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) and [Dragon Age's first three games](../dragon-age-trilogy-experimentation-industry/). Both illustrate the difference between a creative risk that addresses a genuine limitation and a fashionable change that comes with consequences the original audience may not welcome.
+Two entries in this collection also receive a more detailed treatment: [the Sands of Time trilogy](../../stories/prince-of-persia-sands-trilogy-three-identities/) and [Dragon Age's first three games](../../stories/dragon-age-trilogy-experimentation-industry/). Both illustrate the difference between a creative risk that addresses a genuine limitation and a fashionable change that comes with consequences the original audience may not welcome.

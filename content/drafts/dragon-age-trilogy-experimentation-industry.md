@@ -134,4 +134,4 @@ The danger is that industry fashion or production constraints can undermine what
 
 The original Dragon Age trilogy is more rewarding to consider as three experiments than as an uninterrupted march towards a better game. Its history shows that a sequel can be both a creative achievement and a disappointing replacement for something its audience wanted to keep. The useful question is whether the changes serve the particular experience the new game is trying to create.
 
-Read the companion essay on [the Sands of Time trilogy](../prince-of-persia-sands-trilogy-three-identities/) for a similar pattern of reinvention in a very different genre and hardware generation.
+Read the companion essay on [the Sands of Time trilogy](../../stories/prince-of-persia-sands-trilogy-three-identities/) for a similar pattern of reinvention in a very different genre and hardware generation.

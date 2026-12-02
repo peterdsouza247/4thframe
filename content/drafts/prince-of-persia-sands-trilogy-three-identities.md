@@ -100,4 +100,4 @@ The industry context matters because each release was a product of a particular 
 
 The trilogy is worth revisiting precisely because it is uneven. Each game has something the others do less well. Taken together, they make a stronger argument for experimentation than three nearly identical adventures would have made.
 
-For a comparison from a later period of the industry, read [Dragon Age and the changing shape of the RPG](../dragon-age-trilogy-experimentation-industry/).
+For a comparison from a later period of the industry, read [Dragon Age and the changing shape of the RPG](../../stories/dragon-age-trilogy-experimentation-industry/).

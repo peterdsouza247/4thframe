@@ -60,6 +60,14 @@ class ArticleExchange(unittest.TestCase):
         self.assertEqual(self.apply(), [])
         self.assertEqual(file_hashes(self.root), before)
 
+    def test_published_article_bodies_are_importable(self):
+        # Report the offending slug before running the slower bulk-edit test.
+        for entry in exchange.inventory(self.root):
+            with self.subTest(slug=entry['slug']):
+                data = exchange.current(self.root, entry)
+                rendered = render_body(data['body'])
+                self.assertEqual(article_text(rendered), article_text(data['body_html']))
+
     def test_every_article_can_be_edited_without_losing_existing_text(self):
         originals = {}
         for entry in exchange.inventory(self.root):
