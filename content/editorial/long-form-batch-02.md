@@ -1,6 +1,6 @@
 # Long-form editorial programme — Batch 2
 
-Five independent research-led essays in the approved 25-article programme (original ideas 5–9). Original idea 1 remains excluded. This branch is based on main rather than the Batch 1 draft PR, so it can be reviewed separately and has no references to unregistered Batch 1 slugs.
+Five independent research-led essays in the approved 25-article programme (original ideas 5–9). Original idea 1 remains excluded. This branch is stacked on Batch 1 (PR #46); PR #47 targets the Batch 1 branch. Its own articles have no references to unregistered Batch 1 slugs. Publish Batch 1 first, then bring its latest commits into Batch 2 before generating Batch 2. Retain the predecessor branch until the dependent PR is retargeted to main.
 
 ## Editorial plan and evidence
 
@@ -37,7 +37,7 @@ Research links were checked against accessible journal, institutional and offici
 
 All articles live in content/drafts/ and use the standard ARTICLE-TEMPLATE.md metadata. Each has a deck, SEO description, homepage summary, category, topic tags, related links, CSS cover class, TOC and linked numbered notes. No publication date is assigned.
 
-From a clean checkout of this branch:
+From a clean checkout of this branch, after the Batch 1 publication commit is included:
 
     python scripts/publish_long_form_batch_02.py --dry-run
     python scripts/publish_long_form_batch_02.py
