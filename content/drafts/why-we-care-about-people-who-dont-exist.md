@@ -78,6 +78,32 @@ The system is not perfect. A player who consults a comprehensive guide can turn 
 
 Games need not offer complete freedom for a player to experience responsibility. It is enough for the game to make their participation in an important situation comprehensible and emotionally consequential. Conversely, adding a choice between two endings will not automatically make either outcome matter if the people involved have received little attention.
 
+## A small amount of continuity goes a long way
+
+There is an interesting difference between having an impressive number of conversations and feeling that a conversation belongs to a continuing relationship. An NPC with a hundred lines of incidental dialogue may still feel quite anonymous if the player cannot see any connection between the things they say. A character with a much smaller collection of lines can become familiar if those lines refer to a recognisable history.
+
+The Normandy is an effective setting for this because the player has opportunities to return at their own pace. A conversation can end without the game immediately asking what they want to do next. Later, an event gives the player a reason to return. The setting and the spacing of the conversations create a continuity that would be difficult to reproduce if all the same exchanges took place in one long cinematic.
+
+It is worth comparing this to an RPG companion whose dialogue is exhausted very early in an adventure. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
+
+A designer need not write a response to everything. A companion might remember a few important events, react differently in the company of particular characters and occasionally initiate an exchange rather than wait to be interrogated. A relatively small number of well-placed changes can create the impression of a history because they occur in circumstances the player remembers.
+
+The opposite problem arises when the game insists on reminding the player about a relationship. Repeated requests to complete a companion quest can make it feel like another outstanding obligation. A scene that would have been touching when encountered naturally can feel rather different after three notifications. A designer needs to give players room to express interest voluntarily.
+
+There is a production consequence here. When a companion has several possible relationships, a writer and programmer must agree on what the system remembers. The history of a relationship cannot reliably be reconstructed from an approval score alone. Two players might have an identical score after making quite different choices. A few explicit facts about past events can be much more useful to a writer than another numerical measure of affection.
+
+## What happens when we replay a relationship?
+
+Replaying a role-playing game presents an odd problem. The player knows a companion more intimately than the character they are controlling ought to know them. They may recognise a motive the story has not yet revealed. They may recruit a character they distrusted on their first playthrough and find their early conversations more sympathetic this time.
+
+An authored relationship can benefit from this because the character's early behaviour acquires a second meaning. A remark that originally seemed unimportant may become evidence of an established concern. The player is not merely discovering new dialogue; they are interpreting familiar dialogue in a different way.
+
+A branching relationship introduces another possibility. The player may be curious about how the character responds to a different protagonist or a different set of decisions. This does not necessarily require dozens of endings. It requires a consistent enough personality that there is something interesting to learn from the contrast.
+
+That is one reason to be careful about evaluating companion systems by their quantity of content. A beautifully written fixed character can reward another playthrough because understanding the character has changed the meaning of the earlier scenes. The ability to say something different on each occasion is valuable only if the differences reveal something about the person.
+
+It is also a useful warning about treating replay as a contest to unlock every available relationship. The desire to see an alternative outcome is understandable, but the emotional significance of a decision may diminish when the game presents all of its consequences as entries in a collection.
+
 ## Can a relationship be meaningful if it is one-sided?
 
 People sometimes describe affection for fictional characters as a poor imitation of a real relationship. That judgement makes little room for the ordinary experience of art. A reader does not need to believe that a fictional person is available for a conversation in order to find their story comforting or upsetting.
