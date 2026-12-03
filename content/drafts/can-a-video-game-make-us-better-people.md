@@ -112,7 +112,7 @@ The study did not find a significant difference between groups in improvement on
 
 Those results are particularly valuable because they illustrate the difference between an interesting possibility and a demonstrated behavioural improvement. A change in activity within a region of the brain associated with an ability does not, on its own, establish that a person has improved that ability in ordinary life.
 
-A broader 2026 meta-analysis examined randomised trials of digital interventions designed to enhance empathy in adults. It reported a modest average effect across the included comparisons. [^6] The interventions encompassed several kinds of technology, not simply commercial video games. It would therefore be inappropriate to attribute the pooled result to ordinary gaming.
+A broader 2026 meta-analysis examined randomised trials of digital interventions designed to enhance empathy in adults. Across 26 comparisons involving 3,137 participants, the reported standardised mean effect was small (Hedges' g = 0.19). [^6] The interventions encompassed several kinds of technology, not simply commercial video games. It would therefore be inappropriate to attribute the pooled result to ordinary gaming.
 
 Taken together, these studies provide reason to investigate the educational and social possibilities of games. They do not justify treating a commercially successful narrative game as a proven intervention for improving somebody's moral character.
 
@@ -172,7 +172,7 @@ There is no reliable shortcut from completing a compassionate narrative to becom
 
 Perhaps the more interesting achievement for a game is to leave us with a question that continues to matter after the game has stopped asking it.
 
-[^1]: [Systematic Review of Gaming and Neuropsychological Assessment of Social Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC11473559/), 2023.
+[^1]: [Systematic Review of Gaming and Neuropsychological Assessment of Social Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC11473559/), online 2023; journal issue 2024.
 [^2]: 11 bit studios, [This War of Mine](https://11bitstudios.com/games/this-war-of-mine/), official game description.
 [^3]: Toby Fox, [Undertale: About](https://undertale.com/about/), official game description.
 [^4]: Tobias Greitemeyer and Dirk O. Mügge (2014), [Video games do affect social outcomes: A meta-analytic review of the effects of violent and prosocial video game play](https://pubmed.ncbi.nlm.nih.gov/24458215/), Personality and Social Psychology Bulletin.
