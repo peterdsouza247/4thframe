@@ -32,7 +32,7 @@ The same distinction applies to the possibilities of an entire game.
 
 In *Disco Elysium*, a conversation can become an important part of the player's experience because of the relationship between their character's abilities, the information available to them and the way they choose to engage with another person. The ability to decide how a conversation develops is interesting independently of whether it creates a wholly different ending.
 
-Sebastian Domsch's discussion of agency in games, and other research in interactive storytelling, has examined the ways in which authored systems can support a player's actions. A study comparing *Disco Elysium* and *Astroneer*, for example, distinguishes several dimensions of agency, including exploration and the player's influence on the narrative. [^1]
+Research in interactive storytelling has examined the ways in which authored systems can support a player's actions. A study comparing *Disco Elysium* and *Astroneer*, for example, distinguishes several dimensions of agency, including exploration and the player's influence on the narrative. [^1]
 
 That distinction is useful because different games offer different opportunities for participation. A building game may give the player enormous freedom to construct a particular arrangement of objects while providing very little control over an authored story. A narrative game may offer considerably less spatial freedom while allowing the player to express a recognisable personality.
 
@@ -128,7 +128,7 @@ Endings become particularly contentious when a game has spent considerable time 
 
 The *Mass Effect* trilogy provides an interesting example of the relationship between accumulated choices and an authored conclusion. Across the games, decisions can affect characters, available resources and the circumstances of particular conflicts. Those consequences are often experienced well before the final sequence.
 
-The original ending of *Mass Effect 3* attracted criticism for the relationship between its final alternatives and the considerable history players had developed across the trilogy. The Extended Cut subsequently provided additional context and epilogue material. The existence of that update does not establish that every criticism was justified, but it illustrates the importance of communicating what a player's accumulated history means at the end of a long narrative.
+The original ending of *Mass Effect 3* attracted criticism for the relationship between its final alternatives and the considerable history players had developed across the trilogy. The Extended Cut subsequently provided additional context and epilogue material. [^3] The existence of that update does not establish that every criticism was justified, but it illustrates the importance of communicating what a player's accumulated history means at the end of a long narrative.
 
 An argument about the ending need not dismiss all the meaningful differences in the journey. The fate of a companion, the outcome of an earlier conflict or a relationship developed over several games can remain significant even when the final sequence offers a comparatively narrow collection of alternatives.
 
@@ -200,3 +200,4 @@ The player does not need to be the author of everything that happens. They need 
 
 [^1]: [Playing stories? Narrative-dramatic agency in Disco Elysium (2019) and Astroneer (2019)](https://research.birmingham.ac.uk/en/publications/playing-stories-narrative-dramatic-agency-in-disco-elysium-2019-a/), Frontiers of Narrative Studies, 2020. Distinguishes dimensions of player agency.
 [^2]: Matthew William Fendt, Brent Harrison and colleagues (2012), [Achieving the Illusion of Agency](https://scholars.uky.edu/en/publications/achieving-the-illusion-of-agency/), Interactive Storytelling conference proceedings. The study uses a particular text-based forced-choice story.
+[^3]: BioWare (2012), [Mass Effect 3: Extended Cut announcement](https://blog.bioware.com/2012/04/05/mass-effect-3-extended-cut/) and [June release information](https://blog.bioware.com/2012/06/22/mass-effect-3-extended-cut-2/). The developer describes its aim of providing greater clarity and closure.
