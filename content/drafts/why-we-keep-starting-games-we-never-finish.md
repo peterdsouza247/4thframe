@@ -124,7 +124,7 @@ Games such as *Minecraft* make this distinction even clearer. A player can estab
 
 There are also games whose central appeal lies in playing them again. A strategy campaign or a short roguelike run has a different relationship with completion from a story that develops towards a particular resolution.
 
-For this reason, achievements that indicate the completion of a campaign are useful but limited measurements. Research using Steam achievement data has explored completion trends and their implications for project scope. [^6] Such data depends on the way a completion event was defined and recorded. It cannot reveal whether an individual was satisfied with the portion of a game they experienced.
+For this reason, achievements that indicate the completion of a campaign are useful but limited measurements. Research using Steam achievement data from a sample of 725 games reported an average main-path completion rate of 14 per cent across the sampled titles. [^6] That figure is not a current estimate for every game or platform, nor does it reveal why particular players stopped. Such data depends on the way a completion event was defined and recorded. It cannot reveal whether an individual was satisfied with the portion of a game they experienced.
 
 A developer might reasonably want to know why many players leave a narrative campaign before an important chapter. It would be less reasonable to assume that every player who stops after building a satisfactory town in an open-ended game represents a failure of retention.
 
@@ -159,4 +159,4 @@ An unplayed game can remain a possibility. A finished game can be a good memory.
 [^3]: Benjamin Scheibehenne, Rainer Greifeneder and Peter M. Todd (2010), [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.5451/unibas-ep48789), Journal of Consumer Research.
 [^4]: Alexander Chernev, Ulf Böckenholt and Joseph Goodman (2015), [Choice overload: A conceptual review and meta-analysis](https://doi.org/10.1016/j.jcps.2014.08.002), Journal of Consumer Psychology.
 [^5]: [A diary study exploring game completion and player experience](https://doi.org/10.1145/2658537.2661304), Proceedings of CHI PLAY, 2014.
-[^6]: [Improving video game project scope decisions with data: An analysis of achievements and game completion rates](https://www.sciencedirect.com/science/article/pii/S1875952118300181), Entertainment Computing.
+[^6]: Eric Bailey and colleagues, [Improving video game project scope decisions with data: An analysis of achievements and game completion rates](https://www.sciencedirect.com/science/article/pii/S1875952118300181), Entertainment Computing.
