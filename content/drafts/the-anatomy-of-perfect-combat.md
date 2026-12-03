@@ -122,6 +122,18 @@ Technical measurements and human observation are complementary. A high-speed rec
 
 A useful combat playtest asks what a person expected to happen when they pressed a button, whether the result matched that expectation and what they might do differently next time. That information makes a complaint such as "the combat is clunky" considerably easier to investigate.
 
+## The importance of a useful training room
+
+A training mode is an opportunity to make a complicated combat system comprehensible without simplifying every encounter in the campaign. A player can practise one response repeatedly and learn its timing before attempting to use it in a more demanding situation.
+
+A useful training room needs more than an enemy who stands still and absorbs damage. If the intended skill is defending against an attack, the room must be able to reproduce that attack reliably. If the intended skill is recognising a threat, it should eventually vary the opponent's behaviour so that responding to one memorised sequence is no longer sufficient.
+
+The development process benefits from the same distinction. A scripted scenario can expose a mistake in the implementation, such as a counter that is permitted outside its intended window. A less constrained scenario can reveal whether the counter is meaningful in an actual fight. Neither is a replacement for the other.
+
+This is particularly relevant to card-driven or turn-based games that try to convey the experience of a physical exchange. A tutorial can arrange a particular hand, opponent behaviour and position, giving the player a clear opportunity to understand a response before introducing uncertainty. It can then let the player encounter similar situations with different resources and decide which response is appropriate.
+
+Training should gradually transfer responsibility to the player. If the game explains precisely which command to execute every time a familiar attack begins, the training exercise has never quite finished. The eventual reward is recognising the situation independently.
+
 ## A language the player can learn
 
 The best combat systems are coherent enough for a player to develop an intuition about them. They acknowledge intent, communicate what is happening, give attacks distinct uses and provide opponents worth learning. The technical implementation and the psychological experience meet in a fraction of a second.
