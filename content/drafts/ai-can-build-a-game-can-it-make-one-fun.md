@@ -78,6 +78,44 @@ This is exploratory research, not a reliable estimate of the preferences of mill
 
 AI can help create instrumentation, summarise notes and propose alternative interpretations. It should not fabricate a participant, infer an emotion from a click without qualification or supply a favourable conclusion simply because the developer expected one.
 
+## Designing an experiment instead of ordering a feature
+
+Suppose an independent developer has written a brief for an escort game. It specifies a hero, two companions, a wagon and a map containing resources and enemies. The game should encourage the hero to make short excursions away from the wagon. An initial playtest reveals that the most sensible approach is to stay beside it throughout the level.
+
+A request to an assistant for ten new exploration mechanics might yield hidden rooms, collectible relics, special encounters and a more elaborate progression system. Any of these could become interesting. None addresses the first question, which is why remaining beside the wagon is presently the more attractive decision.
+
+The developer could instead formulate several explanations. Leaving might be too dangerous in comparison with the reward. The direction of a useful excursion might be unclear. Movement might be unpleasant. The companions might offer little protection, making their supposed purpose in the design irrelevant. These are distinct possibilities that require different remedies.
+
+The cheapest useful experiment might be a single short route on a fixed map. One variant changes movement, another changes the information available about nearby resources and a third changes the cost of leaving the wagon. Keep enemy behaviour, the route and the objective constant where possible. Ask a player to reach the destination without suggesting whether they ought to explore.
+
+Now the assistant has a tractable engineering task: construct the variants, make their settings explicit and provide a record of the relevant events. The developer has a tractable research question. If players explore only after the information changes, producing a sophisticated new dash system might have been unnecessary. If they explore but describe their excursions as unsatisfying, the experiment has uncovered another question.
+
+A more elaborate version could use a small set of seeds and alternate the order in which variants are encountered. Someone who has already learnt the map will behave differently the second time. Familiarity, hardware, previous experience with the genre and the desire to please a developer can all affect what happens. No elaborate statistical conclusion is warranted from a handful of informal trials, but identifying and recording these limitations makes the evidence more useful.
+
+AI is particularly promising here because experiment construction is a form of production work. It is less helpful if it is asked to declare that a particular experiment was successful before anybody has tried it.
+
+## The temptation to imitate a successful game
+
+An assistant is also fairly capable of proposing familiar conventions from successful games. The danger is that those conventions are often described without the conditions that make them effective.
+
+The repeated attempts in *Hades*, for example, have significance beyond their combat rewards. Returning to its central location allows conversations to progress and relationships to develop. A developer copying only the random upgrades and repeated runs would be omitting an important part of the experience. The appeal of fighting a difficult opponent in *Sifu* depends partly on learning how to defend and retaliate. Adding an interrupt command to a different game does not create that learning process by itself.
+
+Useful comparison begins by asking what activity the reference game offers the player. What information is available before a decision? What is at stake? Why would the player prefer one approach over another? What makes them want another attempt? The answer might involve a collection of modest systems working together rather than the feature that is easiest to name.
+
+An AI-generated summary is a reasonable starting point for this investigation, provided the examples are checked against the games or reliable accounts of their design. It is not an adequate substitute for playing, analysing and understanding the reference. A genre label is especially poor evidence. Two games described as roguelites might have completely different attitudes towards risk, progression and the value of repeating a run.
+
+This is why a developer can benefit from asking an assistant for several conflicting explanations instead of a single recommendation. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
+
+## The work that survives the prototype
+
+Even a useful prototype is not necessarily ready to ship. Production code has to be maintained, and the decisions behind it need to be understandable to the next person who changes it. An apparently inexpensive generated feature becomes expensive if nobody knows which state it depends on or how to reproduce its failures.
+
+There is a parallel concern with art. Concept material that helps establish a direction may be useful in early development even when it cannot appropriately be used in the shipped product. It is sensible to record where material came from, what rights are available and what replacement work remains. A prototype full of temporary assets can otherwise acquire an impressive appearance while concealing an unresolved production budget.
+
+The same principle applies to narrative material. A fluent paragraph does not establish that it belongs in a character's voice. A useful editorial process maintains a record of character motives, prior events and decisions about tone. It gives a writer permission to discard material that is technically acceptable but inappropriate to the story.
+
+These are reasons to evaluate AI-assisted work throughout the life of a project, rather than reporting only how quickly the first version was produced. The cost of making something includes the cost of understanding it, revising it and taking responsibility for it.
+
 ## What cheap experimentation changes
 
 There is a genuine opportunity here. A developer who can quickly build two implementations can afford to discard the less successful one. That is much better than spending months developing a feature and becoming unwilling to remove it. But the benefit is lost if the money or time saved merely finances a larger pile of untested features.
