@@ -71,3 +71,15 @@ If an image is only there to make the homepage look attractive, obtain an expres
 - `assets/images/stancebreaker-icon-2026.png`: 512px export of the original pixel-art launcher artwork generated for Peter D’Souza's Stancebreaker project. Subject: Reyes, red boxing gloves and combat cards. Used in the development journal with the project owner's authorisation; no third-party game screenshot or logo.
 - `assets/images/harrowick-icon-2026.png`: 512px export of the original pixel-art launcher artwork generated for Peter D’Souza's Harrowick project, using its existing lantern emblem as reference. Subject: a hooded escort with a brass lantern. Used in the development journal with the project owner's authorisation; key art, not a newly announced playable character.
 - Sources and export settings are documented in the games' `docs/ICON_ART.md` files. No external press-kit imagery is included.
+
+### Fourth Frame original engineering diagrams — December 2026
+
+The five SVG diagrams below were authored as original vector graphics for the Under the Hood editorial batch. They are illustrative models, not screenshots, reproductions of proprietary code, copied figures, or measurements from commercial games. Source files are retained in the repository. Credit in the article: Fourth Frame / original explanatory diagram. No third-party images or fonts are embedded; the diagrams use ordinary system font fallbacks.
+
+| File | Article | Subject |
+| --- | --- | --- |
+| `assets/images/ff-ai-decision-cycle.svg` | The Illusion of Intelligence | Perception, memory, decision, execution and world feedback |
+| `assets/images/ff-frame-hitch.svg` | The Stubborn Problem of Shader Stutter | Hypothetical 16 ms intervals and an 80 ms interruption |
+| `assets/images/ff-living-world.svg` | The Engineering of a Living World | Shared persistent state and simulation levels of detail |
+| `assets/images/ff-time-ticks.svg` | How Video Games Manipulate Time | Fixed simulation ticks and interpolated presentation |
+| `assets/images/ff-dungeon-graph.svg` | The Architecture of a Roguelike | Hypothetical required dungeon route and optional branches |
