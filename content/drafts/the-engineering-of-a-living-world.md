@@ -7,7 +7,7 @@ summary: "What happens in a game world when the player is somewhere else?"
 deck: "The impression that a world has a life of its own depends on what its inhabitants remember, what they do and what the game can afford to simulate."
 category: "Games / Technology"
 tags: ["Game design", "Simulation", "Software engineering", "Open worlds", "NPCs"]
-related: ["when-the-world-stopped-being-the-point", "mmos-that-transported-us", "socialite-the-importance-of-meaningless-content", "the-illusion-of-intelligence"]
+related: ["when-the-world-stopped-being-the-point", "mmos-that-transported-us", "socialite-the-importance-of-meaningless-content", "epoc-designing-a-spacecraft-players-care-about"]
 cover_label: "SIMULATION"
 art: azeroth
 ---
