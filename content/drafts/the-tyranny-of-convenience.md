@@ -132,6 +132,18 @@ The design goal matters. There is a difference between providing assistance to r
 
 A useful development test is to compare two versions of an interaction and observe what changes. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
 
+## Convenience has a technical cost as well
+
+A quality-of-life feature can sound like a simple change to a menu when its consequences extend into several other parts of the game. Consider a button that sells all unwanted equipment. The developer has to decide what qualifies as unwanted, what happens to equipment currently in use and how to handle items that are needed for a quest. The interface should make the consequences clear before any irreversible action takes place.
+
+This is a case where adding an extra confirmation for an unusual or destructive operation may be entirely appropriate. Requiring an identical confirmation for every ordinary sale is a different matter. A thoughtful interface distinguishes consequential actions from routine ones.
+
+The same is true of fast travel. A game may need to deal with active quests, companions, encounter state and resource consumption when the player moves between two distant places. If a shortcut can leave an important character behind or silently bypass a critical trigger, the convenience has introduced a software defect rather than improved the experience.
+
+An engineering team should therefore test shortcuts as alternative routes through the same underlying rules. A bulk inventory action ought to respect the restrictions of an individual action. An optional navigation aid should remain useful when a quest changes state. Saving and resuming should not reset an important cost merely because the player chose to stop for the evening.
+
+Good convenience is often the product of careful implementation, even when the resulting interface looks wonderfully simple.
+
 ## Which inconvenience is worth keeping?
 
 It would be unreasonable to ask players to preserve every old hardship merely because somebody remembers an older game fondly. Time is a resource outside the game as well. An adult with half an hour available may appreciate a checkpoint or travel option that lets them do something meaningful before they need to stop.
