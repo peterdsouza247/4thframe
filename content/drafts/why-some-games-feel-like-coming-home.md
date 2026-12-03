@@ -8,7 +8,7 @@ deck: "Sometimes the pleasure of returning to a game has very little to do with 
 category: "Games / Psychology"
 tags: ["Psychology", "Nostalgia", "Place attachment", "Game design", "Retro gaming"]
 related: ["mass-effect-revisited", "halo-starting-over", "mmos-that-transported-us", "retro-game-collections-worth-playing", "when-the-world-stopped-being-the-point"]
-cover_label: "FAMILIAR WORLDS"
+cover_label: "HOME"
 art: azeroth
 ---
 
@@ -130,4 +130,4 @@ The particularly lovely achievement of a well-designed virtual home is that it c
 
 [^1]: Nicholas David Bowman and Tim Wulf (2023), [Nostalgia in video games](https://pubmed.ncbi.nlm.nih.gov/36623440/), Current Opinion in Psychology.
 [^2]: Tim Wulf, Nicholas David Bowman and colleagues (2018), [Video Games as Time Machines: Video Game Nostalgia and the Success of Retro Gaming](https://www.cogitatiopress.com/mediaandcommunication/article/view/1317), Media and Communication.
-[^3]: Mark Coulson, Andrea Oskis, Rachel Spencer and Rebecca Gould, [Tourism, migration and the exodus to virtual worlds: Place attachment in massively multiplayer online gamers](https://discovery.ucl.ac.uk/id/eprint/10072707/), accepted manuscript (2019), DOI 10.1037/ppm0000244.
+[^3]: Mark Coulson, Andrea Oskis, Robert Spencer and Rebecca L. Gould, [Tourism, migration and the exodus to virtual worlds: Place attachment in massively multiplayer online gamers](https://discovery.ucl.ac.uk/id/eprint/10072707/), accepted manuscript (2019), DOI 10.1037/ppm0000244.
