@@ -83,3 +83,15 @@ The five SVG diagrams below were authored as original vector graphics for the Un
 | `assets/images/ff-living-world.svg` | The Engineering of a Living World | Shared persistent state and simulation levels of detail |
 | `assets/images/ff-time-ticks.svg` | How Video Games Manipulate Time | Fixed simulation ticks and interpolated presentation |
 | `assets/images/ff-dungeon-graph.svg` | The Architecture of a Roguelike | Hypothetical required dungeon route and optional branches |
+
+### Fourth Frame original design diagrams — December 2026
+
+Five original explanatory SVG graphics for the fourth long-form batch. These depict hypothetical examples and editorial models, not measurements, screenshots or reproductions of third-party figures. No external artwork or fonts are embedded. The source files remain editable in the repository. Credit: Fourth Frame / original explanatory diagram.
+
+| File | Article | Subject |
+| --- | --- | --- |
+| `assets/images/ff-optimisation-incentives.svg` | When the Optimal Way to Play Is the Least Fun | Hypothetical reward rates of 3, 2.4 and 2.25 tokens per minute |
+| `assets/images/ff-perceived-power.svg` | The Art of Making Players Feel Powerful Without Making Them Powerful | Equal damage with different feedback |
+| `assets/images/ff-discovery-loop.svg` | The Beauty of Being Lost | Curiosity, route selection, evidence and updated knowledge |
+| `assets/images/ff-choice-convergence.svg` | The Illusion of Choice | Converging story paths with persistent consequences |
+| `assets/images/ff-player-time.svg` | The Art of Wasting the Player's Time | Hypothetical 40-minute session allocation |
