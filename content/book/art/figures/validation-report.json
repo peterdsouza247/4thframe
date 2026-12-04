@@ -1,0 +1,362 @@
+[
+  {
+    "figure": 1,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 18,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 1,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 1,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 18,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 1,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 2,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 23,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 2,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 17,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 2,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 23,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 2,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 17,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 3,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 19,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 3,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 3,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 19,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 3,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 4,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 4,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 14,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 4,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 4,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 14,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 5,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 28,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 5,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 5,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 28,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 5,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 6,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 6,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 16,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 6,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9.25,
+    "text_runs": 21,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 6,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9.5,
+    "text_runs": 16,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 7,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 18,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 7,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 11,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 7,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 18,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 7,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 11,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 8,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 47,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 8,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 41,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 8,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 47,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 8,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 41,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 9,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 19,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 9,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 9,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 19,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 9,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 13,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 10,
+    "variant": "colour",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 24,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 10,
+    "variant": "colour",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 17,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 10,
+    "variant": "greyscale",
+    "art_only": false,
+    "minimum_font_pt": 9,
+    "text_runs": 24,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  },
+  {
+    "figure": 10,
+    "variant": "greyscale",
+    "art_only": true,
+    "minimum_font_pt": 9,
+    "text_runs": 17,
+    "text_bounds_checked": true,
+    "text_overlap_checked": true
+  }
+]

@@ -2131,5 +2131,22 @@
     "related": [
       "why-gta-vis-most-interesting-design-decision-is-a-relationship"
     ]
+  },
+  {
+    "slug": "game-trailers-that-lied-to-us",
+    "type": "List",
+    "tags": [
+      "Game trailers",
+      "Game marketing",
+      "Game development",
+      "Halo",
+      "Watch Dogs"
+    ],
+    "related": [
+      "why-making-a-video-game-is-so-difficult",
+      "understanding-the-human-cost-of-video-game-development",
+      "halo-starting-over"
+    ],
+    "published": "2026-12-05"
   }
 ]

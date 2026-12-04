@@ -1,0 +1,47 @@
+{
+  "repository": "peterdsouza247/4thframe",
+  "branch": "main",
+  "author": "Peter Brendan",
+  "originals": [
+    {
+      "path": "assets/images/ff-perceived-power.svg",
+      "sha": "6a055e50462310a088758beb24a77dd068cc15ee"
+    },
+    {
+      "path": "assets/images/ff-optimisation-incentives.svg",
+      "sha": "e7d8eaf7df40cef4d249e845077b6f282ff641d1"
+    },
+    {
+      "path": "assets/images/ff-choice-convergence.svg",
+      "sha": "bba712499c99782bb7a41d6b3976afa5abebd922"
+    },
+    {
+      "path": "assets/images/ff-ai-decision-cycle.svg",
+      "sha": "beb80a189ea749bedcc4ebd8798397c89f7663e4"
+    },
+    {
+      "path": "assets/images/ff-time-ticks.svg",
+      "sha": "c3971dafaa44f002600cafc21f0ec39715cba2d3"
+    },
+    {
+      "path": "assets/images/ff-dungeon-graph.svg",
+      "sha": "2f4ddae848238bcb8339013ac9f10854e42f3ff0"
+    },
+    {
+      "path": "assets/images/ff-living-world.svg",
+      "sha": "81b7994dc1e4bae421578e2630fc50ae71c9df64"
+    },
+    {
+      "path": "assets/images/ff-world-streaming.svg",
+      "sha": "75c1f084b681610591a798d1f5aaf29a3c175601"
+    },
+    {
+      "path": "assets/images/ff-frame-hitch.svg",
+      "sha": "856f0215a5134f7fe0b3799e46dd882a4d8ae720"
+    },
+    {
+      "path": "assets/images/ff-save-transaction.svg",
+      "sha": "99c7cf02ee962be8f5c574bab96cfed486a635b0"
+    }
+  ]
+}

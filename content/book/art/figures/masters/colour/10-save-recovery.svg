@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="6.111111in" viewBox="0 0 324 440" role="img" aria-labelledby="title desc"><title id="title">Figure 10. Preserve a valid save generation</title><desc id="desc">A save pipeline captures a snapshot, writes a candidate and validates it. A pass branch commits it; a failed branch rejects it. The prior valid save remains available for recovery, and the caption distinguishes atomic replacement from durability.</desc>
+<rect x="0" y="0" width="324" height="440" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#1557a0">FIGURE 10</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#142536">Preserve a valid save generation</text>
+<polyline points="0,56 324,56" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="73" width="148" height="54" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="39.7291" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">1  Snapshot</text>
+<text x="15.5017" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Capture consistent state</text>
+<rect x="176" y="73" width="148" height="54" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="213.5194" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">2  Candidate</text>
+<text x="213.8021" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Write and flush</text>
+<polyline points="148,100 176,100" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="176,100 170.8,97.6 170.8,102.4" fill="#1557a0"/>
+<polyline points="250,127 250,149" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="250,149 252.4,143.8 247.6,143.8" fill="#1557a0"/>
+<rect x="176" y="149" width="148" height="54" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="218.8746" y="166.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">3  Validate</text>
+<text x="193.9579" y="181.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Check format and state</text>
+<polyline points="176,176 148,176" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="148,176 153.2,178.4 153.2,173.6" fill="#1557a0"/>
+<rect x="144.6588134765625" y="158" width="30.682373046875" height="12" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="147.6588" y="166.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">Pass</text>
+<rect x="0" y="149" width="148" height="54" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="44.6964" y="166.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">4  Commit</text>
+<text x="10.9025" y="181.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Safe replacement protocol</text>
+<polyline points="250,203 250,247" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="250,247 252.4,241.8 247.6,241.8" fill="#12645f"/>
+<text x="261.0000" y="226.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#12645f">Fail</text>
+<rect x="176" y="247" width="148" height="54" fill="#eef4fa" stroke="#12645f" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="201.4501" y="264.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">Reject candidate</text>
+<text x="194.4542" y="279.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Keep the old valid save</text>
+<rect x="0" y="247" width="148" height="54" fill="#eef4fa" stroke="#12645f" stroke-width="0.9"/>
+<text x="29.0361" y="264.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">Prior valid save</text>
+<text x="28.2325" y="279.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Retain for recovery</text>
+<polyline points="176,274 148,274" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="148,274 153.2,276.4 153.2,271.6" fill="#12645f"/>
+<polyline points="74,203 74,247" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="74,247 76.4,241.8 71.6,241.8" fill="#12645f"/>
+<text x="0.0000" y="322.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">Replacement and durability are distinct guarantees.</text>
+<polyline points="0,342 324,342" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0.0000" y="359.5850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">Figure 10. Capture a consistent snapshot, write a separate candidate</text>
+<text x="0.0000" y="371.6850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">and request the required flushes, then validate its format and state.</text>
+<text x="0.0000" y="383.7850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">Commit the validated candidate using a storage-appropriate</text>
+<text x="0.0000" y="395.8850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">replacement protocol. If validation fails, reject the candidate and</text>
+<text x="0.0000" y="407.9850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">retain the previous valid save. Keep a recoverable prior generation</text>
+<text x="0.0000" y="420.0850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">according to the platform&#x27;s guarantees; atomic replacement alone</text>
+<text x="0.0000" y="432.1850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#142536">does not guarantee survival of a power loss.</text>
+</svg>

@@ -213,6 +213,7 @@ Article files (updated by `scripts/add_article.py`):
 - vice-city-and-the-power-of-cultural-identity: `stories/vice-city-and-the-power-of-cultural-identity/index.html`
 - why-gta-iv-was-such-a-radical-departure: `stories/why-gta-iv-was-such-a-radical-departure/index.html`
 - the-three-lives-of-gta-v: `stories/the-three-lives-of-gta-v/index.html`
+- game-trailers-that-lied-to-us: `stories/game-trailers-that-lied-to-us/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`

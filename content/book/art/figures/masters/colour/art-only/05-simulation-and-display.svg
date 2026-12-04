@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="4.611111in" viewBox="0 0 324 332" role="img" aria-labelledby="title desc"><title id="title">Figure 5. A fixed simulation, a smoother display</title><desc id="desc">Separate timelines show simulation states S0 to S3 at 0, 33.3, 66.7 and 100 ms, and display samples at 16.7 ms intervals. A worked example at wall time 83.3 ms blends S1 and S2 to present simulation time 50 ms.</desc>
+<rect x="0" y="0" width="324" height="332" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#1557a0">FIGURE 5</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#142536">A fixed simulation, a smoother display</text>
+<polyline points="0,56 324,56" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0.0000" y="79.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">SIMULATION  /  every 33.3 ms</text>
+<polyline points="28,112 296,112" fill="none" stroke="#142536" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="25.0" y="109" width="6" height="6" fill="#1557a0" stroke="#1557a0" stroke-width="0.9"/>
+<text x="21.2739" y="97.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">S0</text>
+<text x="25.1370" y="129.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">0</text>
+<rect x="114.33333333333333" y="109" width="6" height="6" fill="#1557a0" stroke="#1557a0" stroke-width="0.9"/>
+<text x="110.6073" y="97.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">S1</text>
+<text x="107.3138" y="129.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">33.3</text>
+<rect x="203.66666666666666" y="109" width="6" height="6" fill="#1557a0" stroke="#1557a0" stroke-width="0.9"/>
+<text x="199.9406" y="97.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">S2</text>
+<text x="196.6471" y="129.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">66.7</text>
+<rect x="293.0" y="109" width="6" height="6" fill="#1557a0" stroke="#1557a0" stroke-width="0.9"/>
+<text x="289.2739" y="97.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">S3</text>
+<text x="287.4109" y="129.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">100</text>
+<text x="0.0000" y="160.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">DISPLAY  /  every 16.7 ms</text>
+<polyline points="28,187 296,187" fill="none" stroke="#142536" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28.0" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="72.66666666666666" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="117.33333333333333" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="162.0" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="206.66666666666666" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="251.33333333333334" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<circle cx="296.0" cy="187" r="3" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<text x="25.1370" y="206.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">0</text>
+<text x="62.6471" y="206.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">16.7</text>
+<text x="156.2739" y="206.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">50</text>
+<text x="241.3138" y="206.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">83.3</text>
+<text x="287.4109" y="206.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">100</text>
+<rect x="0" y="229" width="324" height="94" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="12.0000" y="248.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">Example: wall time 83.3 ms</text>
+<text x="12.0000" y="265.9950" font-family="DejaVu Sans" font-size="9.75" font-weight="400" fill="#142536">Latest known states: S1 and S2</text>
+<text x="12.0000" y="282.9950" font-family="DejaVu Sans" font-size="9.75" font-weight="400" fill="#142536">Halfway blend: displayed time 50 ms</text>
+<text x="12.0000" y="304.9950" font-family="DejaVu Sans" font-size="9.75" font-weight="700" fill="#142536">Delay: one simulation step (33.3 ms)</text>
+</svg>

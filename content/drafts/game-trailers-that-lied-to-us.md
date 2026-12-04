@@ -2,6 +2,7 @@
 title: "10 Game Trailers That 'Lied' to Us"
 slug: "game-trailers-that-lied-to-us"
 type: "List"
+published: "2026-12-05"
 description: "From Halo 5 to Watch Dogs, ten game trailers and demos that sold a different experience, plus what changed before the games reached us."
 summary: "Missing missions, vanished features and a zombie holiday considerably less moving than advertised."
 deck: "Sometimes the graphics changed. Sometimes the game we wanted existed only in the trailer."

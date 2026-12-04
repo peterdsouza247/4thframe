@@ -1,0 +1,25 @@
+{
+  "book": "The Science of Play",
+  "author": "Peter Brendan",
+  "approved_concept": "C",
+  "file": "cover-front.png",
+  "width_px": 1024,
+  "height_px": 1536,
+  "sha256": "8835deca80f2db6e5dee1f2a4e0c0dd4ae7573cd4f51bdc8a5935da6ab2cab62",
+  "status": "Approved front-cover design mockup; print wrap and final production typography pending.",
+  "text_free_art": {
+    "cover-art-text-free.png": {
+      "width_px": 1024,
+      "height_px": 1536,
+      "sha256": "5543faca144a9f226cdc55f8dfd2dab595e2a168bffb7850fcd816431468133c",
+      "method": "Image-generator text removal"
+    },
+    "cover-art-text-free-4x.png": {
+      "width_px": 4096,
+      "height_px": 6144,
+      "sha256": "03e997bbc23168c2b392518a88cd9b093f9a076cf994b8fab777510627794e8f",
+      "method": "4x Lanczos resampling of the text-free original; 300 ppi metadata. Enlarged pixels, not native new detail.",
+      "encoding": "Indexed PNG with a 256-colour delivery palette"
+    }
+  }
+}
