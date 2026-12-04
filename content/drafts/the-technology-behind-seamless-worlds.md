@@ -154,6 +154,12 @@ The improvement does not remove the other stages of preparation. The CPU may sti
 
 A game that runs well on a fast development computer might conceal a problem in the amount of work it performs when activating a region. Reducing the time spent reading the data may leave the activation stage as the principal source of interruption.
 
+Insomniac's games provide useful examples of how these considerations can change the design of a journey. Its technical postmortems on *Sunset Overdrive* and *Marvel's Spider-Man* identify streaming as an important part of moving from level-based productions to large continuous environments and managing the assets required for a recognisable city. [^5] The sessions are evidence of the importance of the problem, not a basis for assuming that either title uses the illustrative grid described above.
+
+*Ratchet & Clank: Rift Apart* makes a rather different use of rapid preparation. Its dimensional transitions can change the environment as part of an authored sequence. Insomniac's GDC presentation describes rendering and input/output technology associated with those transitions. For the PC port, Nixxes also reported using DirectStorage 1.2 with GPU decompression, while recommending solid-state storage for the intended experience. [^6]
+
+These examples illustrate two distinct demands. A game about moving through a city needs to prepare for a comparatively continuous journey whose exact route may change. A dramatic transition between dimensions can present an abrupt change of destination, with an opportunity to anticipate the circumstances of a particular sequence. Both benefit from appropriate resource preparation; they need not use precisely the same prediction and activation policies.
+
 The distinction is important when testing apparent streaming problems. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
 
 A useful performance trace can record the stages of loading, the time spent waiting for dependencies, the work performed on the main thread and the relevant presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
@@ -196,3 +202,5 @@ The technology has preserved the continuity that matters.
 [^2]: Epic Games, [World Partition in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-in-unreal-engine), including streaming sources.
 [^3]: Godot Engine, [Background loading](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) and [Thread-safe APIs](https://docs.godotengine.org/en/stable/tutorials/performance/thread_safe_apis.html).
 [^4]: Epic Games, [World Partition - Hierarchical Level of Detail](https://dev.epicgames.com/documentation/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine).
+[^5]: Insomniac Games, [Streaming in Sunset Overdrive's Open World](https://www.gdcvault.com/play/1022268/Streaming-in-Sunset-Overdrive-s) (2015) and [Marvel's Spider-Man: A Technical Postmortem](https://www.gdcvault.com/play/1026496/-Marvel-s-Spider-Man) (2019), GDC session summaries.
+[^6]: Insomniac Games, [Shifts and Rifts: Dimensional Tech in Ratchet and Clank: Rift Apart](https://www.gdcvault.com/play/1027872/Shifts-and-Rifts-Dimensional-Tech), GDC session summary; Nixxes Software (18 July 2023), [Ratchet & Clank: Rift Apart PC specs and new features revealed](https://blog.playstation.com/2023/07/18/ratchet-clank-rift-apart-pc-specs-and-new-features-revealed/).
