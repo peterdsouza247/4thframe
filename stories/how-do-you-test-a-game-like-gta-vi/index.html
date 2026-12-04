@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>How Do You Test a Game Like GTA VI? | Fourth Frame</title>
+  <meta name="description" content="A software engineer&#x27;s examination of open-world quality assurance, automated gameplay, combinatorial testing, regression suites and release readiness through GTA VI.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/how-do-you-test-a-game-like-gta-vi/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How Do You Test a Game Like GTA VI?">
+  <meta property="og:description" content="A software engineer&#x27;s examination of open-world quality assurance, automated gameplay, combinatorial testing, regression suites and release readiness through GTA VI.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/how-do-you-test-a-game-like-gta-vi/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How Do You Test a Game Like GTA VI?", "description": "A software engineer's examination of open-world quality assurance, automated gameplay, combinatorial testing, regression suites and release readiness through GTA VI.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Quality assurance", "Game testing", "Automation", "Software engineering", "Regression testing"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/how-do-you-test-a-game-like-gta-vi/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="How Do You Test a Game Like GTA VI?">
+  <meta name="twitter:description" content="A software engineer&#x27;s examination of open-world quality assurance, automated gameplay, combinatorial testing, regression suites and release readiness through GTA VI.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Quality assurance">
+  <meta property="article:tag" content="Game testing">
+  <meta property="article:tag" content="Automation">
+  <meta property="article:tag" content="Software engineering">
+  <meta property="article:tag" content="Regression testing">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Development</span><h1>How Do You Test a Game Like GTA VI?</h1><p class="article-deck">There are only so many hours in a tester&#x27;s day. Unfortunately, the player has an astonishing number of ways to ruin it.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 5 min</aside><article class="article-body">
+<p>A reproducible bug report is a small act of generosity. In software development, it can save hours of investigation: here is what happened, here is how to make it happen again, and here is the build on which it occurred. A sandbox makes that modest achievement unusually difficult.</p>
+<p>In a game like <em>Grand Theft Auto VI</em>, the circumstances preceding a failure can be rather more elaborate than they are in a conventional application. The player was in a vehicle, had previously changed characters, was partway through an objective and had just resumed a saved adventure. It was raining. Whether the rain was important is anybody&#x27;s guess.</p>
+<p>Rockstar&#x27;s 30 November 2026 update describes corrections to progression, weather, character switching, audio and a range of other behaviours. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> It gives us something more concrete than the observation that big games are difficult to test: a record of the different kinds of failure that have to be investigated.</p>
+<p>Rockstar has not published its complete testing strategy. The practices below are a proposed programme for a comparable production, informed by published work from other studios.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#the-arithmetic-is-discouraging">The arithmetic is discouraging</a></li><li><a href="#start-with-things-that-must-remain-true">Start with things that must remain true</a></li><li><a href="#hire-a-player-who-never-needs-to-go-home">Hire a player who never needs to go home</a></li><li><a href="#a-human-tester-has-a-different-job">A human tester has a different job</a></li><li><a href="#what-evidence-should-a-release-require">What evidence should a release require?</a></li></ol></details></nav>
+<h2 id="the-arithmetic-is-discouraging" tabindex="-1">The arithmetic is discouraging</h2>
+<p>Imagine a modest fictional sandbox scenario with five weather states, four times of day, eight vehicle conditions, seven pursuit states, four health conditions, ten mission stages and five companion states.</p>
+<p>If we treat all these dimensions as independent, the resulting Cartesian product contains 224,000 combinations. At five minutes per combination, that would require approximately 18,667 hours, or more than nine years of work for one person working forty-hour weeks with no holidays. This is an illustrative calculation, not Rockstar&#x27;s test data. Many combinations might be invalid or irrelevant; others could require substantially longer investigations.</p>
+<p>Even after pruning the invalid cases, the arithmetic omits the player&#x27;s location, sequence of actions, hardware configuration and prior history. We have not yet attempted to test the rest of the game.</p>
+<p>A responsible test programme needs a way of choosing what to investigate. Combinatorial testing, documented extensively by the US National Institute of Standards and Technology, offers techniques for covering interactions between selected sets of input parameters without exhaustively enumerating every possible combination. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup></p>
+<p>Pairwise coverage can be a useful starting point. It is not a guarantee of correctness when a failure requires three or more conditions, a particular order of events or a lengthy accumulation of state. A team needs stronger coverage where the consequences and complexity warrant it.</p>
+<h2 id="start-with-things-that-must-remain-true" tabindex="-1">Start with things that must remain true</h2>
+<p>An automated test need not play through an entire adventure to be valuable. Some of the most important obligations can be expressed in terms of properties that should remain true under many different circumstances.</p>
+<p>An inventory item should not belong to two characters simultaneously unless the design explicitly permits it. A completed mission should not become available as a second independent instance by accident. A character switch should preserve the relevant progress of the adventure. A saved game should contain enough information to restore the state it promises to restore.</p>
+<p>Establishing these properties can require some architectural work. If the important rules are accessible only through a lengthy sequence of graphical interactions, an automated test will be expensive and difficult to diagnose. Separating the rules from their presentation creates opportunities for quicker tests, even if full integration tests remain necessary.</p>
+<p>World data also deserves scrutiny. In a GDC presentation on <em>Assassin&#x27;s Creed Origins</em>, Ubisoft described daily automated validation of authored world data and reporting to the people creating it. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> A broken navigation reference or unavailable resource can be identified much more cheaply before a tester happens upon it during a long adventure.</p>
+<h2 id="hire-a-player-who-never-needs-to-go-home" tabindex="-1">Hire a player who never needs to go home</h2>
+<p>In 2019, Ubisoft Reflections presented its work on automated players for <em>The Division</em>. Its client bots operated the game and gathered information about issues such as objectives that could not be completed and performance problems. <sup class="source-ref"><a id="source-ref-4-1" href="#source-note-4" role="doc-noteref" aria-label="Source note 4">4</a></sup></p>
+<p>This is an attractive approach for an open world. A fleet of automated clients could exercise traversal, visit representative areas, complete known objectives and create a substantial history of observations over repeated builds.</p>
+<p>The value depends on what they observe. A bot that moves continuously for eight hours has not necessarily established that a meaningful adventure is possible. A useful run would verify expected transitions, capture abnormal terminations and record performance along with the circumstances in which problems arose.</p>
+<p>Randomised choices can be helpful for discovering unexpected interactions. Preserve the random seed where applicable, but do not confuse a seed with a complete reproduction of a complex simulation. Timing, task ordering, external inputs and the initial state can all affect the result.</p>
+<p>A practical system would record the build, initial state, input sequence, important events and diagnostic information. Where full deterministic replay is not possible, state snapshots and targeted traces can narrow the search considerably.</p>
+<h2 id="a-human-tester-has-a-different-job" tabindex="-1">A human tester has a different job</h2>
+<p>The most reliable means of establishing that somebody understands an objective may still be to give the objective to somebody who has not previously seen it.</p>
+<p>A script can verify that a marker was displayed. A person can tell you that it was difficult to distinguish from another marker, that it appeared too late or that its wording led them to believe they needed to do something else. A bot can complete a fight using a prescribed sequence. A human being can recognise that the sequence is boring.</p>
+<p>Exploratory testing makes room for this distinction. Give testers a purpose rather than only an itinerary. Investigate what happens when a mission is abandoned, when the player returns after an unrelated activity, or when the circumstances are deliberately made inconvenient. Record observations separately from suspected causes.</p>
+<p>Accessibility, localisation, controller behaviour and platform-specific lifecycle events also require attention. Suspending a game, resuming it and restoring a previous save are ordinary activities for a player; they should not be treated as exotic laboratory conditions.</p>
+<h2 id="what-evidence-should-a-release-require" tabindex="-1">What evidence should a release require?</h2>
+<p>I would want a hypothetical production of this kind to maintain several complementary forms of evidence: fast checks for important rules, validation of world content, automated journeys through representative adventures, sustained performance tests, targeted investigations of high-risk interactions and human exploration of the integrated experience.</p>
+<p>None can replace the others. A passing regression suite says something about the behaviours represented in that suite. It says rather less about experiences nobody thought to include in it.</p>
+<p>Rockstar&#x27;s November patch notes are also a reminder that the testing population expands abruptly at release. <sup class="source-ref"><a id="source-ref-1-2" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> An audience can generate more diverse histories than a development team can reasonably reproduce in advance. A good post-launch process turns reports into reproducible investigations, checks that corrections do not introduce new failures and establishes how affected existing adventures can recover.</p>
+<p>That does not excuse a release whose basic promises are unfulfilled. It explains why responsible testing continues after release and why the means of investigating problems should exist well before it.</p>
+<p>The tester must turn an adventure into evidence without losing sight of the experience that evidence is meant to protect. A finished test suite matters less than what it enables a team to discover.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Rockstar Games, <a href="https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s">GTAVI Title Update 930.087.001 Notes</a>, 30 November 2026. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩1</a> <a href="#source-ref-1-2" role="doc-backlink" aria-label="Return to reference 2 for source note 1">↩2</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>D. Richard Kuhn, Raghu N. Kacker and Yu Lei, <a href="https://csrc.nist.gov/pubs/sp/800/142/final">Practical Combinatorial Testing</a>, NIST SP 800-142, 2010. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Nicholas Routhier, Ubisoft, <a href="https://www.gdcvault.com/play/1025452/Test-Automation-in-Game-Development">Assassin&#x27;s Creed Origins: Monitoring and Validation of World Design Data</a>, GDC 2018. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li><li id="source-note-4" value="4" tabindex="-1"><p>Jose Paredes and Pete Jones, Ubisoft Reflections, <a href="https://www.gdcvault.com/play/1026382/Automated-Testing-Using-AI-Controlled">Automated Testing: Using AI Controlled Players to Test The Division</a>, GDC 2019. <span class="source-returns"><a href="#source-ref-4-1" role="doc-backlink" aria-label="Return to reference 1 for source note 4">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Quality%20assurance">Quality assurance</a> <a href="../../search/?tag=Game%20testing">Game testing</a> <a href="../../search/?tag=Automation">Automation</a> <a href="../../search/?tag=Software%20engineering">Software engineering</a> <a href="../../search/?tag=Regression%20testing">Regression testing</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/designing-for-the-player-who-refuses-to-follow-the-rules/">Designing for the Player Who Refuses to Follow the Rules</a></li><li><a href="../../stories/a-thousand-things-happening-at-once-gta-vi/">A Thousand Things Happening at Once: The Systems Behind GTA VI</a></li><li><a href="../../stories/the-death-of-the-finished-game/">The Death of the Finished Game</a></li><li><a href="../../stories/why-making-a-video-game-is-so-difficult/">Why Making a Video Game Is So Difficult</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

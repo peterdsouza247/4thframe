@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>The World That Loads Before You See It | Fourth Frame</title>
+  <meta name="description" content="An explanation of open-world asset streaming, storage, memory residency, prediction and performance through the challenge posed by GTA VI.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/the-world-that-loads-before-you-see-it/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The World That Loads Before You See It">
+  <meta property="og:description" content="An explanation of open-world asset streaming, storage, memory residency, prediction and performance through the challenge posed by GTA VI.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/the-world-that-loads-before-you-see-it/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The World That Loads Before You See It", "description": "An explanation of open-world asset streaming, storage, memory residency, prediction and performance through the challenge posed by GTA VI.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Rockstar Games", "Asset streaming", "Game engines", "SSD", "Memory management"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/the-world-that-loads-before-you-see-it/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The World That Loads Before You See It">
+  <meta name="twitter:description" content="An explanation of open-world asset streaming, storage, memory residency, prediction and performance through the challenge posed by GTA VI.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Rockstar Games">
+  <meta property="article:tag" content="Asset streaming">
+  <meta property="article:tag" content="Game engines">
+  <meta property="article:tag" content="SSD">
+  <meta property="article:tag" content="Memory management">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Technology</span><h1>The World That Loads Before You See It</h1><p class="article-deck">A fast car can cover a surprising distance while a computer is preparing the next street.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 5 min</aside><article class="article-body">
+<p>The defining problem of streaming an open world is uncertainty. The next street may be needed in a few seconds, the building at the end of it a little later, and an unexpected change of direction may make both predictions useless. The machine has finite memory and cannot simply prepare everything.</p>
+<p>Asset streaming is the practice of bringing resources into usable memory as they become necessary. Since the installed game can be far larger than available memory, both loading and eviction have to be planned.</p>
+<p>GTA VI is an especially appealing case study because its world supports rapid changes in direction, different modes of travel and movement between environments with very different visual requirements. Rockstar has discussed its presentation targets and the memory pressure associated with lighting, but the precise streaming architecture, budgets and resource formats are not publicly established by the sources available for this essay. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> What follows is an explanation of the problem, informed by published techniques from the wider industry.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#the-road-ahead-is-a-deadline">The road ahead is a deadline</a></li><li><a href="#reading-a-file-is-the-beginning-of-the-job">Reading a file is the beginning of the job</a></li><li><a href="#the-things-you-leave-behind">The things you leave behind</a></li><li><a href="#what-happens-when-the-prediction-is-wrong">What happens when the prediction is wrong?</a></li><li><a href="#the-view-from-a-smaller-game">The view from a smaller game</a></li></ol></details></nav>
+<h2 id="the-road-ahead-is-a-deadline" tabindex="-1">The road ahead is a deadline</h2>
+<p>At a hypothetical speed of 120 kilometres per hour, a car covers about 33 metres every second. If preparing a particular section of road takes half a second, it needs to be requested at least 17 metres before the relevant boundary, ignoring the safety margin. If the player can see further ahead, the deadline moves earlier still.</p>
+<p>Real workloads are less cooperative than the example. Some requests may take longer than expected. The player can turn. Several different resources can become necessary at once. The streaming system needs to account for these circumstances without filling memory with every asset that might conceivably be useful.</p>
+<p>Dividing a world into spatial regions is a common starting point. The engine can prioritise regions around the player and extend that priority along the direction of travel. A region may have multiple representations, ranging from a lightweight silhouette to detailed geometry, textures, collision and interactive objects.</p>
+<p>The size and arrangement of these regions are design decisions. Very large regions may cause unnecessary loading. Very small ones may increase coordination work and expose more transitions. A city with numerous interiors presents different resource patterns from a broad area of countryside.</p>
+<p>Insomniac&#x27;s 2015 GDC postmortem on <em>Sunset Overdrive</em> describes the transition from level-based development to an open world as a substantial streaming challenge that also shaped design. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> It is a useful reminder that seamless traversal is not merely a feature an engine programmer adds after the map is finished.</p>
+<h2 id="reading-a-file-is-the-beginning-of-the-job" tabindex="-1">Reading a file is the beginning of the job</h2>
+<p>Modern console storage is considerably faster than the mechanical drives found in earlier systems. The improvement is welcome, but a resource may still require several operations before a game can use it.</p>
+<p>The relevant data has to be located and read. Compressed material needs to be decompressed. The engine may need to initialise structures, arrange for graphics resources to become available and establish the dependencies between objects. A request for a model is not very helpful if the textures or collision data it needs arrive too late.</p>
+<p>Microsoft&#x27;s DirectStorage documentation describes facilities such as batched requests, prioritisation, cancellation and hardware decompression on supported Xbox consoles. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> They illustrate the kinds of capabilities a contemporary streaming system can use. The existence of the facilities does not tell us precisely how Rockstar calls them, or whether its engine uses every one.</p>
+<p>A developer also needs to decide how to package assets. Suppose a dozen neighbouring shops all use the same material. Duplicating it in every package may simplify some reads at the cost of storage and potentially memory. Sharing it can reduce duplication while introducing dependencies that must be managed.</p>
+<p>The best arrangement depends on usage. This is why traces from representative journeys can be much more useful than theoretical peak drive bandwidth.</p>
+<h2 id="the-things-you-leave-behind" tabindex="-1">The things you leave behind</h2>
+<p>Caching becomes interesting when there is not enough room to retain everything. Removing the least recently used item is an intelligible starting policy, but it may not be appropriate for a game in which the player has just started a three-point turn.</p>
+<p>Imagine a system that eagerly removes every resource the moment the player leaves its region. A person exploring the border between two regions could cause the same expensive requests repeatedly. Retaining nearby resources for a little longer can reduce this churn, provided the system still makes room for resources that are genuinely more important.</p>
+<p>There are many different costs to consider. A small asset used everywhere may deserve a more persistent place in memory than a huge object seen only occasionally. An asset essential to collision or an imminent mission may deserve greater protection than an optional decorative texture.</p>
+<p>A good eviction policy is less about discovering which asset is objectively valuable than deciding which loss is acceptable in the current circumstances.</p>
+<h2 id="what-happens-when-the-prediction-is-wrong" tabindex="-1">What happens when the prediction is wrong?</h2>
+<p>A game can show a distant building using an economical representation, then substitute a more detailed one as it approaches. If detailed data is late, a temporary reduction in visual quality may be preferable to stopping the simulation entirely.</p>
+<p>Not every resource offers that freedom. The absence of correct collision in an area the player can enter is a more serious problem. The ability to walk through a temporarily missing wall or fall through a road is not a satisfactory price for preserving a few milliseconds of presentation time.</p>
+<p>An open-world architecture therefore benefits from separating the requirements for safe participation from the requirements for the best available picture. Different resource classes can have different deadlines and fallbacks. A degraded view should not necessarily imply a degraded set of physical rules.</p>
+<p>Testing also needs to cover the less dignified journeys. Drive in circles. Reverse course. Enter and leave the same building. Approach a crowded place from an unusual direction. Load a saved game and move immediately. The player who travels sensibly along a familiar route may be the least demanding person the test team encounters.</p>
+<h2 id="the-view-from-a-smaller-game" tabindex="-1">The view from a smaller game</h2>
+<p>These problems exist at smaller scales too. A mobile game can benefit from preparing the next scene before a transition, reusing frequently accessed assets and avoiding unnecessary allocations during a busy encounter. But it is worth measuring first: an elaborate streaming system is not an achievement if the entire game&#x27;s useful working set already fits comfortably in memory.</p>
+<p>The broader lesson is that performance depends on <em>when</em> work is done. A predictable request made early can be cheaper to accommodate than a small request made at an inconvenient instant. This is true of rendering, database queries and plenty of ordinary software too.</p>
+<p>The most useful streaming work is never noticed. A player changes their mind about a journey and the world accommodates the change, without exposing the frantic rearrangement of resources beneath it.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Wccftech, <a href="https://wccftech.com/grand-theft-auto-vi-amd-fsr-4-xbox-series-s-ray-tracing/">Rockstar&#x27;s technical responses on GTA VI console presentation</a>, 18 November 2026. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>Elan Ruskin, <a href="https://www.gdcvault.com/play/1022268/">Streaming in Sunset Overdrive&#x27;s Open World</a>, GDC 2015 session; an independently documented comparative case. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Microsoft, <a href="https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview?view=gdk-2604">DirectStorage Overview</a>, Game Development Kit documentation. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Rockstar%20Games">Rockstar Games</a> <a href="../../search/?tag=Asset%20streaming">Asset streaming</a> <a href="../../search/?tag=Game%20engines">Game engines</a> <a href="../../search/?tag=SSD">SSD</a> <a href="../../search/?tag=Memory%20management">Memory management</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/how-gta-vi-fits-an-entire-world-into-a-console/">How GTA VI Fits an Entire World into a Console</a></li><li><a href="../../stories/the-technology-behind-seamless-worlds/">The Technology Behind Seamless Worlds</a></li><li><a href="../../stories/the-engineering-behind-gta-vis-visual-fidelity/">The Engineering Behind GTA VI’s Visual Fidelity</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

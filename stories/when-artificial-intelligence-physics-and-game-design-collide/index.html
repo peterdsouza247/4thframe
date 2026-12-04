@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>When Artificial Intelligence, Physics and Game Design Collide | Fourth Frame</title>
+  <meta name="description" content="How GTA VI’s vehicle simulation and NPC interactions illuminate the engineering of emergent gameplay, system contracts and believable consequences.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/when-artificial-intelligence-physics-and-game-design-collide/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="When Artificial Intelligence, Physics and Game Design Collide">
+  <meta property="og:description" content="How GTA VI’s vehicle simulation and NPC interactions illuminate the engineering of emergent gameplay, system contracts and believable consequences.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/when-artificial-intelligence-physics-and-game-design-collide/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When Artificial Intelligence, Physics and Game Design Collide", "description": "How GTA VI’s vehicle simulation and NPC interactions illuminate the engineering of emergent gameplay, system contracts and believable consequences.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Rockstar Games", "Game AI", "Physics", "Emergent gameplay", "Systems design"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/when-artificial-intelligence-physics-and-game-design-collide/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="When Artificial Intelligence, Physics and Game Design Collide">
+  <meta name="twitter:description" content="How GTA VI’s vehicle simulation and NPC interactions illuminate the engineering of emergent gameplay, system contracts and believable consequences.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Rockstar Games">
+  <meta property="article:tag" content="Game AI">
+  <meta property="article:tag" content="Physics">
+  <meta property="article:tag" content="Emergent gameplay">
+  <meta property="article:tag" content="Systems design">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Technology</span><h1>When Artificial Intelligence, Physics and Game Design Collide</h1><p class="article-deck">An engine can obey all its local rules and still produce something ridiculous.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 5 min</aside><article class="article-body">
+<p>A physical collision has several meanings in a sandbox. The physics system calculates contact, an animation system interprets bodily movement, a traffic system finds a new path, and nearby characters may decide they have witnessed something important. A coherent response is not guaranteed simply because each calculation is correct.</p>
+<p>Game design determines which of those responses become meaningful consequences. A single collision may therefore be a physical event, a narrative event and a change in the rules governing the immediate encounter. This chapter is about the interfaces between those interpretations.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#the-car-is-more-than-an-object-that-moves">The car is more than an object that moves</a></li><li><a href="#let-each-system-have-a-clear-responsibility">Let each system have a clear responsibility</a></li><li><a href="#behaviour-is-a-question-of-interpretation">Behaviour is a question of interpretation</a></li><li><a href="#an-amusing-accident-is-not-always-a-defect">An amusing accident is not always a defect</a></li><li><a href="#build-the-rules-before-building-a-city">Build the rules before building a city</a></li></ol></details></nav>
+<h2 id="the-car-is-more-than-an-object-that-moves" tabindex="-1">The car is more than an object that moves</h2>
+<p>Rockstar&#x27;s technical director for physics, Ben Lyons, described the redevelopment of the vehicle simulation in an interview published by TechRadar on 24 November 2026. The work drew on experience with real vehicles, and the new aircraft simulation considers individual aerodynamic components and the effects of environmental conditions. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup></p>
+<p>This is valuable evidence of the ambition behind the system. It does not establish how every other system in the game consumes the information the simulation generates. That is the engineering question I find particularly interesting.</p>
+<p>Suppose a game&#x27;s simulated vehicle can lose the use of a wheel. The physics system may correctly calculate its altered movement. The driver now needs to recognise that the original route is no longer viable. An animation system needs to represent what is happening inside the vehicle. An audio system needs to know which sounds remain appropriate. A mission that required the vehicle to arrive somewhere must decide whether its objective can still be achieved.</p>
+<p>The extra detail in one system has created new obligations for four others. If they are ignored, the highly accurate vehicle may continue to be driven by an extraordinarily optimistic character.</p>
+<h2 id="let-each-system-have-a-clear-responsibility" tabindex="-1">Let each system have a clear responsibility</h2>
+<p>In enterprise software, I would be wary of several components independently deciding whether a transaction has completed. An equivalent difficulty occurs when several parts of a game can change the same piece of state without agreeing on its owner.</p>
+<p>A hypothetical character is knocked off a bicycle. The physics system determines the physical impact. The character&#x27;s state controller decides whether they remain able to act. The animation system expresses that state. Navigation recalculates the available routes. Other characters receive an event they can interpret according to their own circumstances.</p>
+<p>This arrangement is not the only one possible, but it demonstrates a useful distinction between the authoritative decision and its representation. A particularly elaborate animation should not accidentally restore movement to a character who is still incapacitated. A delayed decision from navigation should not send the character towards a bicycle that no longer exists.</p>
+<p>Events should carry enough context to be meaningful. An object identifier, the type of change and a simulation timestamp may be sufficient for one notification. A critical action may also require confirmation that the relevant object still exists and that the action remains valid. The necessary guarantees depend on how the engine schedules its work. A queue is not a substitute for agreeing on those guarantees.</p>
+<h2 id="behaviour-is-a-question-of-interpretation" tabindex="-1">Behaviour is a question of interpretation</h2>
+<p>A collision is a physical event. Fear is an interpretation of it. Two characters can witness the same incident and react differently without either being incorrect. A pedestrian may step away from a disturbance while a character responsible for public safety might approach. A driver may be unaware of something that occurred behind them.</p>
+<p>Game AI needs an appropriate representation of the world available to the character, rather than unrestricted access to everything the engine knows. It also needs the ability to change its intentions when circumstances change. A character committed to a complicated animation should not necessarily remain committed when the scene has become dangerous.</p>
+<p>There are costs to evaluating these possibilities. Updating every character&#x27;s complete decision process every simulation tick could consume resources better spent elsewhere. An engine can update less important agents less frequently, schedule costly queries or use coarser representations for distant activity. Important events can prompt an update rather than waiting for the next ordinary interval. These are general design techniques, not confirmed details of Rockstar&#x27;s implementation.</p>
+<p>IO Interactive&#x27;s GDC presentation on <em>Hitman: Absolution</em> describes multiple software layers supporting NPC decisions and animation. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> A separate <em>Hitman 2</em> session addresses scalable crowds and physical destruction. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> Both are helpful comparative examples of the need to coordinate rather different systems.</p>
+<h2 id="an-amusing-accident-is-not-always-a-defect" tabindex="-1">An amusing accident is not always a defect</h2>
+<p>The attraction of systemic play is that some incidents will be more interesting than the individual rules suggest. A plan fails in a surprising way and the player discovers an unexpected alternative. That is a rather good reason to build systems instead of scripting every incident.</p>
+<p>There are limits. A broken traffic light might create an entertaining obstruction; it should not make the rest of an adventure permanently unavailable. A frightened civilian behaving oddly can be amusing; dozens of civilians entering the same impossible state will undermine the illusion. The developer needs to establish which unexpected outcomes the game ought to accept and which violate an important promise.</p>
+<p>Rockstar&#x27;s November update corrected a number of issues involving ambient characters&#x27; reactions and partner behaviour. <sup class="source-ref"><a id="source-ref-4-1" href="#source-note-4" role="doc-noteref" aria-label="Source note 4">4</a></sup> These public symptoms illustrate the kinds of experiences that need attention, but not the internal causes of the defects. An apparent behavioural problem might originate in navigation, animation, data or a relationship between them.</p>
+<h2 id="build-the-rules-before-building-a-city" tabindex="-1">Build the rules before building a city</h2>
+<p>For a smaller studio, I would begin with a modest environment containing a few different characters and objects. Give them meaningful rules and observe what happens when those rules overlap. Identify ownership of important state, introduce checks for impossible combinations and make the decisions visible to a developer through debugging tools. If one room produces interesting interactions, there is a reason to build another room.</p>
+<p>If it produces nonsense, a thousand more rooms are unlikely to improve the situation.</p>
+<p>The incident belongs to several disciplines, but it must make sense to one person: the player. The architecture earns its complexity when their experience is more coherent, not merely more elaborate.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Rob Dwiar, TechRadar, <a href="https://www.techradar.com/gaming/gta-6-technical-director-explains-how-rockstar-completely-rewrote-the-vehicle-simulation-for-believability-and-how-unique-aircraft-offered-a-higher-fidelity-experience-every-gta-is-an-evolution-from-the-last">Rockstar&#x27;s physics director on rebuilding vehicle simulation</a>, 24 November 2026. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>IO Interactive, <a href="https://gdcvault.com/play/1019411/Creating-the-AI-for-the">Creating the AI for the Living, Breathing World of Hitman: Absolution</a>, GDC session description. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>IO Interactive, <a href="https://gdcvault.com/play/1030453/Creating-a-Scalable-and-Destructible">Creating a Scalable and Destructible World in Hitman 2</a>, GDC session description. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li><li id="source-note-4" value="4" tabindex="-1"><p>Rockstar Games Support, <a href="https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s">Title Update 930.087.001</a>, 30 November 2026. <span class="source-returns"><a href="#source-ref-4-1" role="doc-backlink" aria-label="Return to reference 1 for source note 4">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Rockstar%20Games">Rockstar Games</a> <a href="../../search/?tag=Game%20AI">Game AI</a> <a href="../../search/?tag=Physics">Physics</a> <a href="../../search/?tag=Emergent%20gameplay">Emergent gameplay</a> <a href="../../search/?tag=Systems%20design">Systems design</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/a-thousand-things-happening-at-once-gta-vi/">A Thousand Things Happening at Once: The Systems Behind GTA VI</a></li><li><a href="../../stories/the-invisible-engineering-of-believable-human-movement/">The Invisible Engineering of Believable Human Movement</a></li><li><a href="../../stories/how-do-you-make-chaos-feel-fair/">How Do You Make Chaos Feel Fair?</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

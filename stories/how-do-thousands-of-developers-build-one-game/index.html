@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>How Do Thousands of Developers Build One Game? | Fourth Frame</title>
+  <meta name="description" content="How specialist teams, shared tools, integration and organisational design help a global studio build a single coherent game.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/how-do-thousands-of-developers-build-one-game/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How Do Thousands of Developers Build One Game?">
+  <meta property="og:description" content="How specialist teams, shared tools, integration and organisational design help a global studio build a single coherent game.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/how-do-thousands-of-developers-build-one-game/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How Do Thousands of Developers Build One Game?", "description": "How specialist teams, shared tools, integration and organisational design help a global studio build a single coherent game.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Rockstar Games", "Game production", "Engineering leadership", "Team organisation"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/how-do-thousands-of-developers-build-one-game/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="How Do Thousands of Developers Build One Game?">
+  <meta name="twitter:description" content="How specialist teams, shared tools, integration and organisational design help a global studio build a single coherent game.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Rockstar Games">
+  <meta property="article:tag" content="Game production">
+  <meta property="article:tag" content="Engineering leadership">
+  <meta property="article:tag" content="Team organisation">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Industry</span><h1>How Do Thousands of Developers Build One Game?</h1><p class="article-deck">The difficulty is not finding four thousand things to do. It is making them agree.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 3 min</aside><article class="article-body">
+<p>The credits of a modern game resemble a map of a very complicated business. Many disciplines are represented, but the document does not show which people had to agree before an apparently minor change could reach the player. Those relationships are a central problem of production.</p>
+<p>Rockstar’s published credits name specialists in population writing, Spanish-language writing and other areas that a simple count of programmers would overlook. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> In October 2026, Bloomberg reported on Rockstar&#x27;s substantial expansion since Red Dead Redemption 2; its reported headcount had nearly doubled. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> This is a measure of the company, not a census of everyone who contributed to GTA VI.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#dividing-the-work-without-dividing-the-game">Dividing the work without dividing the game</a></li><li><a href="#the-expensive-business-of-putting-things-together">The expensive business of putting things together</a></li><li><a href="#the-work-that-survives-the-project">The work that survives the project</a></li></ol></details></nav>
+<h2 id="dividing-the-work-without-dividing-the-game" tabindex="-1">Dividing the work without dividing the game</h2>
+<p>In software development, giving a team responsibility for a recognisable part of a product can be a considerable improvement over giving everyone a list of unrelated tasks. The team acquires knowledge of its domain and can make some decisions without convening the rest of the company.</p>
+<p>The difficulty is choosing where the responsibilities meet. A hypothetical vehicle team might own the rules governing how a car moves and becomes damaged. Character animators need to know how to get people into it. Mission designers need to know whether a particular car is available. Audio designers need useful information about its condition. The team responsible for saving the game needs to preserve the appropriate parts of its history.</p>
+<p>Each should be able to do useful work without reading the entire implementation of every other system. They need agreements about what information can be relied on, who owns it and what happens when it changes. These agreements are as important for artists working with asset formats as they are for engineers working with interfaces.</p>
+<p>Robert Nystrom&#x27;s <em>Game Programming Patterns</em> describes several ways of arranging the relationships between software components. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> The organisational counterpart is deciding who is entitled to change those relationships and how the people affected will find out.</p>
+<h2 id="the-expensive-business-of-putting-things-together" tabindex="-1">The expensive business of putting things together</h2>
+<p>A project can appear to be progressing beautifully if every department reports its own achievements separately. The interesting demonstration is the one in which all those achievements occur at once.</p>
+<p>Consider an imaginary mission in which two characters abandon a vehicle, move through a crowded building and continue a conversation outside. If the conversation works in the dialogue tool but is interrupted by an incorrect state transition, the player does not receive the dialogue team&#x27;s accomplishment. If the environment consumes too much memory, the player&#x27;s experience is not rescued by the fact that it passed an art review.</p>
+<p>Frequent integration helps expose those problems while they are still small. Automated asset validation can catch a reference to a missing animation before a tester encounters the character standing motionless. A representative playable build can reveal expensive interactions that no departmental demonstration contains. Continuous integration is not a particular dashboard or a fashionable branching strategy; its value is making the state of the combined product intelligible.</p>
+<p>There is also a case for giving teams shared vocabulary. If the word <em>finished</em> means approved concept art to one department and ready for console certification to another, the schedule can become a very handsome work of fiction.</p>
+<h2 id="the-work-that-survives-the-project" tabindex="-1">The work that survives the project</h2>
+<p>A company retains more than the source code from its previous games. It retains people who understand why unusual rules exist, which tools are dependable, and which seemingly modest changes have repeatedly caused trouble. That knowledge is difficult to reconstruct from a ticketing system.</p>
+<p>A November 2026 report attributed to a Rockstar spokesperson an estimate that about a fifth of its employees had worked there for at least a decade. <sup class="source-ref"><a id="source-ref-4-1" href="#source-note-4" role="doc-noteref" aria-label="Source note 4">4</a></sup> Tenure is not proof of good working conditions for everybody, but it illustrates the possibility of retaining considerable institutional knowledge across projects.</p>
+<p>For a small studio, the useful lesson is not to reproduce Rockstar&#x27;s departments. It is to make responsibilities clear, integrate the game often and ensure that knowledge does not live exclusively in the head of the person most likely to be interrupted. Large teams need coordination because they are large; small teams have the wonderful advantage of being able to arrange it around a single table.</p>
+<p>What the customer eventually experiences as a single work is the product of many separate judgements. The production system succeeds when those judgements remain compatible without requiring every decision to travel through the same person.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Rockstar Games, <a href="https://www.rockstargames.com/VI/credits">Grand Theft Auto VI credits</a>, accessed 4 December 2026. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>Jason Schreier, <a href="https://bloomberg.com/features/2026-grand-theft-auto-6-making-of/">Inside the Making of Grand Theft Auto 6</a>, Bloomberg, 14 October 2026. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Robert Nystrom, <a href="https://gameprogrammingpatterns.com/">Game Programming Patterns</a>, online book. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li><li id="source-note-4" value="4" tabindex="-1"><p>GamesRadar+, <a href="https://www.gamesradar.com/games/grand-theft-auto/as-gta-6-soars-rockstar-confirms-about-1-000-of-its-employees-have-worked-there-for-at-least-10-years-suggesting-not-firing-everyone-may-be-a-good-idea/">Rockstar confirms about 1,000 employees have worked there for at least 10 years</a>, November 2026. <span class="source-returns"><a href="#source-ref-4-1" role="doc-backlink" aria-label="Return to reference 1 for source note 4">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Rockstar%20Games">Rockstar Games</a> <a href="../../search/?tag=Game%20production">Game production</a> <a href="../../search/?tag=Engineering%20leadership">Engineering leadership</a> <a href="../../search/?tag=Team%20organisation">Team organisation</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/a-thousand-things-happening-at-once-gta-vi/">A Thousand Things Happening at Once: The Systems Behind GTA VI</a></li><li><a href="../../stories/why-making-a-video-game-is-so-difficult/">Why Making a Video Game Is So Difficult</a></li><li><a href="../../stories/the-development-lifecycle-of-a-blockbuster-video-game/">The Development Lifecycle of a Blockbuster Video Game</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

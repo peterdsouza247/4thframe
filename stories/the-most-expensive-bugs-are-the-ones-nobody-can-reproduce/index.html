@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>The Most Expensive Bugs Are the Ones Nobody Can Reproduce | Fourth Frame</title>
+  <meta name="description" content="A software engineer’s examination of intermittent GTA VI defects, concurrency, state capture, deterministic replay and practical debugging strategies.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/the-most-expensive-bugs-are-the-ones-nobody-can-reproduce/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Most Expensive Bugs Are the Ones Nobody Can Reproduce">
+  <meta property="og:description" content="A software engineer’s examination of intermittent GTA VI defects, concurrency, state capture, deterministic replay and practical debugging strategies.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/the-most-expensive-bugs-are-the-ones-nobody-can-reproduce/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Most Expensive Bugs Are the Ones Nobody Can Reproduce", "description": "A software engineer’s examination of intermittent GTA VI defects, concurrency, state capture, deterministic replay and practical debugging strategies.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Rockstar Games", "Debugging", "Software engineering", "Quality assurance", "Telemetry"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/the-most-expensive-bugs-are-the-ones-nobody-can-reproduce/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Most Expensive Bugs Are the Ones Nobody Can Reproduce">
+  <meta name="twitter:description" content="A software engineer’s examination of intermittent GTA VI defects, concurrency, state capture, deterministic replay and practical debugging strategies.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Rockstar Games">
+  <meta property="article:tag" content="Debugging">
+  <meta property="article:tag" content="Software engineering">
+  <meta property="article:tag" content="Quality assurance">
+  <meta property="article:tag" content="Telemetry">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Development</span><h1>The Most Expensive Bugs Are the Ones Nobody Can Reproduce</h1><p class="article-deck">The most valuable thing a bug report can provide is the history that produced the bug.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 5 min</aside><article class="article-body">
+<p>There are few phrases in software development quite as reassuring to the person saying them and quite as irritating to everybody else as: it works on my machine.</p>
+<p>The programmer may be telling the truth. The tester may also be telling the truth. Both may have used the same version of the software and followed what appears to be the same procedure. The interesting part of the investigation is finding out what the word <em>same</em> is concealing.</p>
+<p>In an open-world game, a bug report may begin with something as simple as a character being unable to put their phone away. The problem is immediately comprehensible to the player. To the engineer, it could be a small mystery involving input, animation, character state and an event that arrived at a particularly inconvenient instant.</p>
+<p>Rockstar&#x27;s GTA VI title update of 30 November 2026 includes an assortment of corrections to player controls, phone interactions, character switching and the game&#x27;s behaviour after resuming on Xbox. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> A patch note tells us what the studio says it corrected. It very seldom tells us which engineer found the cause or how much work the investigation required.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#a-bug-can-be-an-argument-about-the-order-of-events">A bug can be an argument about the order of events</a></li><li><a href="#a-saved-game-is-not-necessarily-a-recording">A saved game is not necessarily a recording</a></li><li><a href="#the-attraction-of-going-backwards">The attraction of going backwards</a></li><li><a href="#make-the-report-useful-to-the-next-person">Make the report useful to the next person</a></li><li><a href="#invest-in-knowing-what-happened">Invest in knowing what happened</a></li></ol></details></nav>
+<h2 id="a-bug-can-be-an-argument-about-the-order-of-events" tabindex="-1">A bug can be an argument about the order of events</h2>
+<p>Imagine a hypothetical game in which a character takes out a phone. An animation starts. Before it completes, the player initiates another action that is permitted to interrupt it. The phone interaction releases its claim on the controls. A moment later, a delayed notification from the original animation arrives and reacquires that claim.</p>
+<p>The result is a character who may look perfectly ordinary while the game believes they are still doing something else.</p>
+<p>This scenario is not a proposed diagnosis of a GTA VI defect. It is an illustration of a recurring software problem. The operation that was valid when it began may no longer be valid when it finishes. Even a single-threaded engine can experience similar difficulties when asynchronous events arrive in an unexpected order across frames.</p>
+<p>A programmer could give each interaction an identity and require a delayed completion event to match the interaction that remains active. They could centralise the ownership of the controls or define explicit cancellation rules. The appropriate design depends on the engine. What matters is that the software has an intelligible answer to the question of whether an old operation is still entitled to change current state.</p>
+<p>If the defect only occurs during a narrow interval, repeating the visible actions may not recreate it. Instrumentation that exposes the actual event sequence becomes considerably more useful than asking the tester to try putting the phone away fifty more times.</p>
+<h2 id="a-saved-game-is-not-necessarily-a-recording" tabindex="-1">A saved game is not necessarily a recording</h2>
+<p>A save file generally preserves information required to reconstruct a valid experience. It need not contain every pending event, temporary object, thread state or intermediate calculation that existed when it was produced. That is sensible for a commercial product: the user is trying to continue an adventure, not perform an archaeological investigation of the program.</p>
+<p>A debugging snapshot has a different purpose. It might record the active interaction, simulation tick, recent inputs, relevant entity identifiers, current objectives, asynchronous operations and the version of the data being used. The appropriate information depends on the defect being investigated.</p>
+<p>A short rolling buffer of important events can help explain what happened immediately before a problem. When an invariant fails, the engine can preserve the buffer together with diagnostic state. The investigator now has more than a screenshot of a character standing in the wrong place.</p>
+<p>There are costs. Recording everything may affect performance, exhaust storage or change the timing of the very issue under investigation. Diagnostic tools need a budget and a policy for what they collect. Production reporting must also avoid unnecessary personal information and respect applicable consent and retention requirements. An efficient internal test recording is not a reason to collect every player&#x27;s activity indefinitely.</p>
+<h2 id="the-attraction-of-going-backwards" tabindex="-1">The attraction of going backwards</h2>
+<p>Ordinary debugging tools can stop a program at a useful moment. They are less helpful when the important moment occurred three seconds earlier and the software has already destroyed the evidence.</p>
+<p>At GDC 2013, 2K Marin&#x27;s Mark Wesley presented an approach based on rewindable in-game replay, including the storage and compression of recorded information for debugging. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> Microsoft&#x27;s WinDbg time travel debugging documentation provides an analogous example from general software engineering: recording an execution makes it possible to revisit the sequence rather than depend entirely on another successful reproduction. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup></p>
+<p>A game may also employ deterministic replay, in which a known initial state and a record of inputs are used to reconstruct events. Replaying player input alone is not sufficient if the result also depends on uncontrolled random values, external events, platform differences or nondeterministic ordering. A team must establish which aspects can be reconstructed reliably, and capture additional information where necessary.</p>
+<p>Replaying a recording and re-executing the simulation are different operations. One may reproduce what was observed, while the other attempts to generate it again. Each can be valuable. Neither is a magic button that makes every defect intelligible.</p>
+<h2 id="make-the-report-useful-to-the-next-person" tabindex="-1">Make the report useful to the next person</h2>
+<p>A good report establishes the version, platform, relevant configuration, observed result and expected result. It includes reproduction steps when known, a description of how often the problem occurs and appropriate supporting evidence. An issue that occurs once in twenty attempts is not made more respectable by pretending it occurs every time.</p>
+<p>Separate an observation from an explanation. A character becoming stuck after a switch is evidence of a symptom. Claiming that the switch manager contains a race condition requires another kind of evidence. This distinction helps the report reach the correct team without prematurely narrowing the investigation.</p>
+<p>Once the engineer has found a cause, the fix needs a test that reproduces the important circumstance. For the hypothetical phone example, that could mean deliberately interrupting the interaction and delivering its old completion event afterwards. Merely testing that the phone opens and closes is unlikely to prevent the same regression.</p>
+<p>Where the problem cannot yet be reproduced, an engineering team can introduce targeted logging, investigate related reports and establish a reasonable risk decision rather than declare it imaginary. Some intermittent symptoms may be relatively harmless. Others could threaten a person&#x27;s entire saved adventure. Severity should reflect the consequences, not merely the ease of reproducing them.</p>
+<h2 id="invest-in-knowing-what-happened" tabindex="-1">Invest in knowing what happened</h2>
+<p>A small team does not need a full industrial replay system on its first day. It can begin with meaningful event logs, stable identifiers, a build identifier in diagnostic output, controlled random seeds where suitable and a way to preserve a relevant state when an important rule fails. Each addition should earn its place by making an investigation easier.</p>
+<p>The cost of an intermittent defect is not just the time spent changing a line of code. It is the time spent determining which line deserves changing, the interruption to other work and the risk that a superficially plausible correction conceals the actual problem. Sometimes a defect is expensive because the developer knows very little about it.</p>
+<p>A team that records enough useful information to reconstruct a failure has acquired something more valuable than a quick fix. It has reduced the cost of understanding its own software.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Rockstar Games Support, <a href="https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s">Title Update 930.087.001</a>, 30 November 2026. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>Mark Wesley, 2K Marin, <a href="https://www.gdcvault.com/play/1018138/Implementing-a-Rewindable-Instant-Replay">Implementing a Rewindable Instant Replay System for Temporal Debugging</a>, GDC 2013 session description. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Microsoft, <a href="https://learn.microsoft.com/en-gb/windows-hardware/drivers/debuggercmds/time-travel-debugging-record">Time Travel Debugging: Record a trace</a> and <a href="https://learn.microsoft.com/en-gb/windows-hardware/drivers/debuggercmds/time-travel-debugging-replay">Replay a trace</a>, WinDbg documentation. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Rockstar%20Games">Rockstar Games</a> <a href="../../search/?tag=Debugging">Debugging</a> <a href="../../search/?tag=Software%20engineering">Software engineering</a> <a href="../../search/?tag=Quality%20assurance">Quality assurance</a> <a href="../../search/?tag=Telemetry">Telemetry</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/the-combinatorial-nightmare-of-open-world-quality-assurance/">The Combinatorial Nightmare of Open-World Quality Assurance</a></li><li><a href="../../stories/how-do-you-test-a-game-like-gta-vi/">How Do You Test a Game Like GTA VI?</a></li><li><a href="../../stories/the-death-of-the-finished-game/">The Death of the Finished Game</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
