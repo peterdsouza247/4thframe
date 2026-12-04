@@ -1,0 +1,239 @@
+{
+  "title": "The Science of Play",
+  "subtitle": "How Video Games Are Made, Why They Matter, and Why They Are So Difficult to Get Right",
+  "author": "Peter D’Souza",
+  "status": "in development",
+  "description": "A software engineer’s exploration of video game design, player psychology, game development technology and the economics of making games. Twenty-five essays connect the choices players make with the difficult work behind them.",
+  "parts": [
+    {
+      "title": "I. The Reasons We Play",
+      "intro": "part-1.md",
+      "figure": "ff-book-player.svg",
+      "chapters": [
+        {
+          "slug": "ai-can-build-a-game-can-it-make-one-fun",
+          "title": "A Game That Works",
+          "focus": "AI-assisted game development",
+          "bridge": "The question that begins this book is not whether software can produce another feature, but whether a person will find a reason to use it. The next chapters examine the kinds of reasons a game can provide: attachment, familiarity, curiosity and a place in ordinary life."
+        },
+        {
+          "slug": "why-we-care-about-people-who-dont-exist",
+          "title": "The People Who Aren't There",
+          "focus": "video game characters and emotional attachment",
+          "bridge": "The Normandy is more than a vessel carrying a cast of characters. Its routines have a geography. A corridor becomes a place to anticipate a conversation; a door becomes associated with a particular person. What happens when the place itself, rather than any one inhabitant, is what we miss?"
+        },
+        {
+          "slug": "why-some-games-feel-like-coming-home",
+          "title": "A Place to Return To",
+          "focus": "video game nostalgia and place attachment",
+          "bridge": "Familiarity offers one answer to why we return. Yet a fresh adventure, entirely innocent of our accumulated history, offers another. The attraction of a new beginning helps explain why the same person can spend years revisiting one game and still abandon another after its first hour."
+        },
+        {
+          "slug": "why-we-keep-starting-games-we-never-finish",
+          "title": "The Unfinished Adventure",
+          "focus": "why players abandon video games",
+          "bridge": "An unfinished adventure need not represent a failed commitment. Leisure has to fit around commitments that are real, and the character of a game can change when a person uses it to recover from them. The freedom to leave becomes as important as the invitation to return."
+        },
+        {
+          "slug": "escapism-when-is-it-healthy",
+          "title": "Somewhere Else for an Evening",
+          "focus": "gaming escapism and psychological recovery",
+          "bridge": "A fictional world can provide shelter from a problem, but it can also make us confront a problem in a form we might not otherwise encounter. The distinction depends on what the game asks of us and what we bring back from it."
+        },
+        {
+          "slug": "can-a-video-game-make-us-better-people",
+          "title": "The Things We Bring Back",
+          "focus": "video games empathy and moral decisions",
+          "bridge": "An experience can be emotionally valuable without producing a measurable change in conduct. Designers still face a practical question: which actions and circumstances give such experiences their meaning? We turn from the reasons people play to the decisions that make a game worth playing."
+        }
+      ]
+    },
+    {
+      "title": "II. The Decisions That Make a Game",
+      "intro": "part-2.md",
+      "figure": "ff-book-decisions.svg",
+      "chapters": [
+        {
+          "slug": "the-anatomy-of-perfect-combat",
+          "title": "The Language of Combat",
+          "focus": "video game combat design and game feel",
+          "bridge": "Once an attack is legible and responsive, another question remains. Does the player believe it has weight? The answer may have remarkably little to do with the damage number."
+        },
+        {
+          "slug": "the-art-of-making-players-feel-powerful",
+          "title": "The Feeling of Power",
+          "focus": "game feel audiovisual feedback",
+          "bridge": "A satisfying response to an action matters in the moment. A reward can change what the player decides to do in the next moment, or the next evening. Understanding that longer relationship is especially important when the game offers equipment and progression."
+        },
+        {
+          "slug": "the-psychology-of-loot",
+          "title": "What the Sword Is Worth",
+          "focus": "loot systems reward psychology",
+          "bridge": "A desirable item can make a particular activity worth attempting. It can also make every other activity appear irrelevant. When a reward becomes the objective rather than a welcome consequence, players have good reasons to search for the shortest route to it."
+        },
+        {
+          "slug": "when-the-optimal-way-to-play-is-the-least-fun",
+          "title": "The Shortest Route to the Wrong Thing",
+          "focus": "dominant strategies and game balance",
+          "bridge": "Efficiency can be a satisfying objective in its own right. A designer has to decide which inefficient activities are essential to the experience and which exist simply because nobody has reconsidered them. The distinction becomes especially apparent in the conveniences a game provides."
+        },
+        {
+          "slug": "the-tyranny-of-convenience",
+          "title": "The Cost of Convenience",
+          "focus": "quality of life features and meaningful friction",
+          "bridge": "A shortcut can leave a player with more room to explore, or it can replace the exploration itself. To judge it we need to understand what a journey permits a person to discover."
+        },
+        {
+          "slug": "the-beauty-of-being-lost",
+          "title": "The Beauty of Being Lost",
+          "focus": "open world exploration and environmental storytelling",
+          "bridge": "An unexplained tower is an invitation to form an intention. A choice offered through a conversation can be another invitation. The question is not how many invitations the software presents, but whether acting on one makes a recognisable difference."
+        },
+        {
+          "slug": "the-illusion-of-choice",
+          "title": "The Freedom to Decide",
+          "focus": "player agency and branching narrative",
+          "bridge": "A choice can alter the history of an adventure without altering its final destination. Its value also depends on what it asks a person to give up, including their time. Duration is one of the least informative measures of what a decision costs."
+        },
+        {
+          "slug": "the-art-of-wasting-the-players-time",
+          "title": "An Hour Well Spent",
+          "focus": "video game pacing repetition and grind",
+          "bridge": "We have considered the experience from the player's side of the screen. Each of these apparently simple experiences depends on an arrangement of software and assets that has to remain coherent under an extraordinary range of circumstances. It is time to look at that arrangement."
+        }
+      ]
+    },
+    {
+      "title": "III. The Invisible Machinery",
+      "intro": "part-3.md",
+      "figure": "ff-book-machinery.svg",
+      "chapters": [
+        {
+          "slug": "the-illusion-of-intelligence",
+          "title": "Teaching an Enemy to Be Believable",
+          "focus": "game AI behaviour trees and planning",
+          "bridge": "A guard may make a decision only when new evidence becomes available. The fight that follows, however, needs to operate according to rules precise enough for a person to learn. That brings us to the several different clocks inside a game."
+        },
+        {
+          "slug": "how-video-games-manipulate-time",
+          "title": "The Many Clocks Inside a Game",
+          "focus": "fixed timestep and rollback netcode",
+          "bridge": "Reproducibility is valuable beyond competitive networking. A procedural adventure also needs a dependable account of the conditions that produced it. Randomness becomes much more useful when the developer can reproduce its consequences."
+        },
+        {
+          "slug": "the-architecture-of-a-roguelike",
+          "title": "Designing Possibilities",
+          "focus": "procedural generation and roguelike architecture",
+          "bridge": "A generated dungeon establishes the circumstances of an adventure. A persistent world must also remember what has happened since those circumstances were established. Its inhabitants, resources and relationships have to make sense even when the player is somewhere else."
+        },
+        {
+          "slug": "the-engineering-of-a-living-world",
+          "title": "A World That Carries On",
+          "focus": "NPC simulation and persistent world state",
+          "bridge": "The simulation can know that a merchant is travelling without displaying the merchant. Bringing that person into the player's immediate surroundings creates a second problem: the resources necessary to represent the scene must be prepared in time."
+        },
+        {
+          "slug": "the-technology-behind-seamless-worlds",
+          "title": "The World Beyond the Horizon",
+          "focus": "open world streaming and memory management",
+          "bridge": "A region can be ready in memory and still fail to appear smoothly. The graphics hardware may need a programme prepared for a combination of material and rendering operations it has not encountered. That particular interruption deserves its own examination."
+        },
+        {
+          "slug": "the-stubborn-problem-of-shader-stutter",
+          "title": "The Frame That Arrived Too Late",
+          "focus": "shader compilation and frame pacing",
+          "bridge": "A late frame makes the machinery briefly visible. A lost save makes it visible in a much more consequential way. One interrupts a moment; the other can erase the history that made the moment matter."
+        },
+        {
+          "slug": "the-hidden-complexity-of-a-save-game",
+          "title": "Keeping the Past Alive",
+          "focus": "save game persistence and recovery",
+          "bridge": "Every technical decision considered in this part has a cost in time and attention. A team has to decide which guarantees it can afford, what to test and what to leave out. Those choices are the subject of the final part."
+        }
+      ]
+    },
+    {
+      "title": "IV. The People Who Have to Finish It",
+      "intro": "part-4.md",
+      "figure": "ff-book-production.svg",
+      "chapters": [
+        {
+          "slug": "the-aaa-production-trap",
+          "title": "The Price of Ambition",
+          "focus": "AAA game development costs and indie production",
+          "bridge": "A smaller scope can preserve room for experimentation. Whatever the scope, there eventually comes a moment when experimentation has to give way to evidence that the game is ready for its audience."
+        },
+        {
+          "slug": "the-death-of-the-finished-game",
+          "title": "When Is a Game Finished?",
+          "focus": "game production quality assurance and release culture",
+          "bridge": "The meaning of readiness depends partly on the circumstances of use. On a telephone, a player can be interrupted at any moment, and a game's design has to accommodate the device's resources and place in everyday life. It is a particularly revealing test of a studio's promises."
+        },
+        {
+          "slug": "why-mobile-gaming-deserves-better",
+          "title": "The Game in Your Pocket",
+          "focus": "mobile game design and monetisation",
+          "bridge": "A game that allows a person to stop comfortably has made one kind of promise about the relationship. A game that allows them to return years later makes another. The future of the software may depend on commercial and technical arrangements the player cannot control."
+        },
+        {
+          "slug": "do-we-actually-own-our-video-games",
+          "title": "Who Gets to Keep the Game?",
+          "focus": "digital game ownership and preservation",
+          "bridge": "The questions of ownership and preservation return us to the premise of the book. A game is not merely a collection of functioning systems or a commercial transaction. It becomes a place in someone's life, and the people responsible for making it have some influence over how long that place remains available."
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "behind the scenes game development",
+    "video game industry economics",
+    "player psychology and motivation",
+    "game design and combat systems",
+    "software engineering for games",
+    "independent game production",
+    "video game preservation and ownership"
+  ],
+  "categories": [
+    "Video game design and development",
+    "Video game industry and culture",
+    "Software engineering"
+  ],
+  "web": {
+    "path": "books/the-science-of-play/",
+    "title": "The Science of Play | Video Game Design, Development and Psychology",
+    "description": "Explore how video games are made, why players care, and the engineering and industry challenges behind game development. A nonfiction book in development.",
+    "tags": [
+      "Game design",
+      "Game development",
+      "Video game industry",
+      "Player psychology",
+      "Software engineering"
+    ]
+  },
+  "further_reading": [
+    {
+      "slug": "best-nonfiction-books-about-video-games",
+      "focus": "Video game history, journalism and developer memoirs"
+    },
+    {
+      "slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games",
+      "focus": "Production lessons from ten reported game projects"
+    },
+    {
+      "slug": "understanding-the-human-cost-of-video-game-development",
+      "focus": "Crunch, layoffs and sustainable careers"
+    },
+    {
+      "slug": "why-making-a-video-game-is-so-difficult",
+      "focus": "Creative uncertainty and the engineering of games"
+    },
+    {
+      "slug": "what-independent-developers-can-learn-from-aaa-studios",
+      "focus": "Practical production methods for small studios"
+    },
+    {
+      "slug": "game-development-books-every-aspiring-developer-should-read",
+      "focus": "A practical reading and learning path"
+    }
+  ]
+}
