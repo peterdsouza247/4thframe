@@ -1,0 +1,50 @@
+name: Apply reviewed author voice pass
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fourth-frame-author-voice-pass
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'editorial/author-voice-and-copyedit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply the reviewed prose, rebuild and validate
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            echo "::error::main has advanced; update this branch and recheck the editorial snapshot before retrying."
+            exit 1
+          fi
+          python scripts/apply_author_voice_pass.py
+          git diff --check
+      - name: Commit generated files to the SAME pull request
+        run: |
+          set -euo pipefail
+          git rm content/editorial/voice-pass-01.json content/editorial/voice-pass-02.json content/editorial/voice-pass-03.json scripts/apply_author_voice_pass.py .github/workflows/apply-author-voice-pass.yml
+          git add -A
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Apply reviewed 31-article voice pass and regenerate published content"
+          git push origin HEAD:refs/heads/editorial/author-voice-and-copyedit
+          echo "Revised article sources, HTML, search index, sitemap and editing snapshot committed to the existing PR. No second PR created." >> "$GITHUB_STEP_SUMMARY"
