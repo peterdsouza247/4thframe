@@ -87,14 +87,14 @@ def main():
         meta, body = parse_markdown((ROOT / relative).read_text(encoding="utf-8"))
         if old_meta["slug"] != slug or meta["slug"] != slug or slug not in live:
             raise ValueError("Missing or mismatched registered draft: " + slug)
-        # The only metadata change is the AI essay's related-story selection.
-        # Retain the live title, description, summary and deck.
-        if {k: v for k, v in old_meta.items() if k != "related"} != {k: v for k, v in meta.items() if k != "related"}:
-            raise ValueError("Unexpected source metadata change: " + slug)
         current = live[slug]["body"]
         new_canonical = canonical(body)
         if current == new_canonical:
             continue
+        # The only planned metadata change is the AI essay's related-story selection.
+        # Retain the live title, description, summary and deck.
+        if {k: v for k, v in old_meta.items() if k != "related"} != {k: v for k, v in meta.items() if k != "related"}:
+            raise ValueError("Unexpected source metadata change: " + slug)
         if current != canonical(old_body):
             raise ValueError("Live copy differs from original approved draft; resolve before replacing: " + slug)
         desired[slug] = body
