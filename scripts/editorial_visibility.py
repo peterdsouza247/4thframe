@@ -77,7 +77,17 @@ def remove_hidden_links(markup, page, root=ROOT, homepage=False):
         marker = re.compile(r"<!-- "+name+r":start -->.*?<!-- "+name+r":end -->", re.S)
         markup = marker.sub(lambda m: "" if any(forbidden(a[2],page,root) for a in HREF.finditer(m[0])) else m[0], markup)
     markup = LI.sub(lambda m: "" if (a := ANCHOR.fullmatch(m[1])) and forbidden(a[2], page, root) else m[0], markup)
-    return ANCHOR.sub(lambda m: m[3] if forbidden(m[2], page, root) else m[0], markup)
+    markup = ANCHOR.sub(lambda m: m[3] if forbidden(m[2], page, root) else m[0], markup)
+    if homepage:
+        markup = re.sub(r"(?m)^[ \t]+$", "", markup)
+        # Close gaps in long-read card numbering after withdrawing cards.
+        from itertools import count
+        counter = count(2)
+        start = markup.find('    <div class="stories">')
+        end = markup.find("    </div>\n  </section>", start)
+        if start >= 0 and end >= 0:
+            markup = markup[:start] + re.sub(r'(<span class="art-label">[^<]+ / )\d+(</span>)', lambda m: m[1] + f"{next(counter):02d}" + m[2], markup[start:end]) + markup[end:]
+    return markup
 
 def scrub_public_links(root=ROOT):
     candidates = [root / "index.html"]

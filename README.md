@@ -6,9 +6,9 @@ A dependency-free editorial portfolio for GitHub Pages. The homepage groups long
 
 Target repository: `git@github.com:peterdsouza247/4thframe.git`.
 
-The site assumes GitHub Pages serves the `main` branch from the repository root at `https://peterdsouza247.github.io/4thframe/`. In the repository's **Settings → Pages**, select **Deploy from a branch**, `main`, `/ (root)`. If Pages uses a different address, update every canonical and `og:url` tag, the JSON-LD `mainEntityOfPage` values, `robots.txt`, and `sitemap.xml`.
+The site is deployed to `https://peterdsouza247.github.io/4thframe/` by the **Deploy website-only Fourth Frame** workflow. In Settings → Pages, set Build and deployment → Source to **GitHub Actions**. Never deploy the repository root: editorial sources and book-production files must not be served. The workflow stages only allowlisted website files and fails if hidden routes or discovery entries are present. For preview, run `python scripts/stage_pages.py` and serve `.pages-site`.
 
-No build step is needed. The committed `.nojekyll` file tells Pages to serve the static files directly. To preview locally, run `python3 -m http.server 8000` in this directory and open `http://localhost:8000`.
+The committed HTML is static, but the website-only staging step is required to enforce editorial visibility. See [editorial visibility](content/editorial/book-visibility.md) for configuration and safe publication.
 
 ## Edit every article in one Markdown file
 
