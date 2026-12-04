@@ -173,6 +173,31 @@ Article files (updated by `scripts/add_article.py`):
 - prince-of-persia-sands-trilogy-three-identities: `stories/prince-of-persia-sands-trilogy-three-identities/index.html`
 - dragon-age-trilogy-experimentation-industry: `stories/dragon-age-trilogy-experimentation-industry/index.html`
 - why-red-dead-redemption-is-worth-playing-before-gta-vi: `stories/why-red-dead-redemption-is-worth-playing-before-gta-vi/index.html`
+- do-we-actually-own-our-video-games: `stories/do-we-actually-own-our-video-games/index.html`
+- the-tyranny-of-convenience: `stories/the-tyranny-of-convenience/index.html`
+- the-anatomy-of-perfect-combat: `stories/the-anatomy-of-perfect-combat/index.html`
+- why-we-care-about-people-who-dont-exist: `stories/why-we-care-about-people-who-dont-exist/index.html`
+- ai-can-build-a-game-can-it-make-one-fun: `stories/ai-can-build-a-game-can-it-make-one-fun/index.html`
+- can-a-video-game-make-us-better-people: `stories/can-a-video-game-make-us-better-people/index.html`
+- escapism-when-is-it-healthy: `stories/escapism-when-is-it-healthy/index.html`
+- why-we-keep-starting-games-we-never-finish: `stories/why-we-keep-starting-games-we-never-finish/index.html`
+- the-psychology-of-loot: `stories/the-psychology-of-loot/index.html`
+- why-some-games-feel-like-coming-home: `stories/why-some-games-feel-like-coming-home/index.html`
+- the-architecture-of-a-roguelike: `stories/the-architecture-of-a-roguelike/index.html`
+- how-video-games-manipulate-time: `stories/how-video-games-manipulate-time/index.html`
+- the-engineering-of-a-living-world: `stories/the-engineering-of-a-living-world/index.html`
+- the-stubborn-problem-of-shader-stutter: `stories/the-stubborn-problem-of-shader-stutter/index.html`
+- the-illusion-of-intelligence: `stories/the-illusion-of-intelligence/index.html`
+- the-art-of-wasting-the-players-time: `stories/the-art-of-wasting-the-players-time/index.html`
+- the-illusion-of-choice: `stories/the-illusion-of-choice/index.html`
+- the-beauty-of-being-lost: `stories/the-beauty-of-being-lost/index.html`
+- the-art-of-making-players-feel-powerful: `stories/the-art-of-making-players-feel-powerful/index.html`
+- when-the-optimal-way-to-play-is-the-least-fun: `stories/when-the-optimal-way-to-play-is-the-least-fun/index.html`
+- why-mobile-gaming-deserves-better: `stories/why-mobile-gaming-deserves-better/index.html`
+- the-death-of-the-finished-game: `stories/the-death-of-the-finished-game/index.html`
+- the-aaa-production-trap: `stories/the-aaa-production-trap/index.html`
+- the-technology-behind-seamless-worlds: `stories/the-technology-behind-seamless-worlds/index.html`
+- the-hidden-complexity-of-a-save-game: `stories/the-hidden-complexity-of-a-save-game/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`
