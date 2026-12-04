@@ -9,7 +9,7 @@ Install Pandoc and Liberation Serif fonts, then:
     python -m pip install -r book-production/engineering-the-impossible/requirements-review.txt
     python book-production/engineering-the-impossible/build_review_copy.py
 
-The current manuscript produces **48 A4 pages**, compared with the 219-page paperback proof. Print one PDF page per A4 side at 100%/actual size, black and white. Duplex uses 24 sheets; per-side print charges may still apply. The builder also writes a validation/count report and sample page renders beside its output.
+The current manuscript produces **48 A4 pages**, compared with the 219-page paperback proof. The [ready-to-print economical PDF](editions/engineering-the-impossible-economy-review.pdf) and its [count report](editions/engineering-the-impossible-economy-review.json) are committed alongside the retail proofs. Print one PDF page per A4 side at 100%/actual size, black and white. Duplex uses 24 sheets; per-side print charges may still apply. The builder also writes a validation/count report and sample page renders beside its output.
 
 This directory is intentionally excluded from the website-only Pages artifact. The public website has a 42-essay collection and a series landing page, not a book download link.
 

@@ -1,0 +1,22 @@
+{
+  "title": "Engineering the Impossible",
+  "author": "Peter Brendan",
+  "source_sha256": "362ed66853729b01611e373d0021f8633fa249f1b8947ba95edd8e1de60ac8b7",
+  "full_main_text": true,
+  "chapters": 42,
+  "parts": 7,
+  "interludes": 6,
+  "source_note_definitions": 152,
+  "tables": 3,
+  "pages": 48,
+  "original_pages": 219,
+  "page_reduction_percent": 78.1,
+  "body_font_pt": 10,
+  "notes_font_pt": 8.5,
+  "paper": "A4",
+  "columns": 2,
+  "cost_at_5_rupees_per_printed_page": 240,
+  "cost_at_10_rupees_per_printed_page": 480,
+  "duplex_sheets": 24,
+  "note": "Prices use the user-provided per-printed-page rates. Duplex saves paper; ask whether the shop bills each printed side."
+}
