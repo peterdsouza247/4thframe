@@ -26,7 +26,7 @@ If that is the sort of nonfiction you're looking for, the seven books below offe
 
 A useful first book for someone who has wondered why a seemingly straightforward game can take years to complete. Schreier's reporting covers ten projects, including *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Dragon Age: Inquisition* and the cancelled *Star Wars 1313*. [^1]
 
-The range is important. The difficulties of a solitary developer are not identical to those of a large organisation, and the completion of a game is not an inevitable consequence of the talent working on it. The book gives a reader several different circumstances in which to consider those observations.
+The choice of projects is revealing. The difficulties of a solitary developer are not identical to those of a large organisation, and the completion of a game is not an inevitable consequence of the talent working on it. The book gives a reader several different circumstances in which to consider those observations.
 
 Choose this if you enjoy hearing how a particular game came into existence. It is also an excellent starting point for the question of why software that works can be so difficult to turn into a satisfying commercial product.
 
@@ -34,7 +34,7 @@ Choose this if you enjoy hearing how a particular game came into existence. It i
 
 Schreier's second book changes the emphasis from the completion of particular games to the circumstances of the people making them. Its reporting examines studio closures and what happens to workers when the organisations around which their careers have developed cease to exist. [^2]
 
-A studio is more than a logo and a collection of intellectual properties. It is an arrangement of professional relationships, specialist knowledge and livelihoods. The dissolution of that arrangement can affect people whose work was excellent.
+Behind the logo and the games are people who have learnt to work together. It is an arrangement of professional relationships, specialist knowledge and livelihoods. The dissolution of that arrangement can affect people whose work was excellent.
 
 This is the book to choose if you want to understand why commercial success, critical recognition and a stable career do not necessarily accompany one another. It makes a natural companion to *Blood, Sweat, and Pixels*: one concerns the struggle to deliver a product, the other the uncertainty of what comes afterwards.
 
@@ -52,7 +52,7 @@ Read this one if you'd rather follow the life of a studio than the development o
 
 Kushner's account follows John Carmack and John Romero and the emergence of id Software, with the development of *Doom* and *Quake* providing important landmarks. [^4]
 
-The attraction of this subject is the meeting of technical invention, design ambition and a developing market for games. The abilities required to create an extraordinary new kind of experience are not necessarily the abilities required to manage the organisation that grows around it.
+The appeal of this story lies in the collision of technical invention, design ambition and a new market. The abilities required to create an extraordinary new kind of experience are not necessarily the abilities required to manage the organisation that grows around it.
 
 Readers interested in PC gaming, first-person shooters and the emergence of the developer as a recognisable public figure have a particularly good reason to start here.
 
@@ -60,7 +60,7 @@ Readers interested in PC gaming, first-person shooters and the emergence of the 
 
 Kent's two-volume history offers a broader view of the commercial development of games. The first volume provides historical context for the emergence of the industry; the second continues into later generations of hardware and publishers. [^5]
 
-A history of the medium is useful because many apparently new arguments have earlier counterparts. Distribution changes what developers can sell. A new machine changes what they can make. The commercial success of one type of game changes the expectations placed upon others.
+Read a history of the medium and some of today's arguments begin to sound familiar. Distribution changes what developers can sell. A new machine changes what they can make. The commercial success of one type of game changes the expectations placed upon others.
 
 These are useful books to have nearby when a particular era takes your interest. Their scope is selective, though; no one history can stand for the entire global industry.
 
@@ -68,9 +68,9 @@ These are useful books to have nearby when a particular era takes your interest.
 
 ### The Making of Prince of Persia — Jordan Mechner
 
-Mechner's published journals record the circumstances of developing the original *Prince of Persia* and the years around it. [^6] Their form makes them particularly interesting. A diary is written in the presence of uncertainty, rather than reconstructed entirely in the knowledge that a project became successful.
+Mechner's published journals record the circumstances of developing the original *Prince of Persia* and the years around it. [^6] The journal form is a big part of the appeal. A diary is written in the presence of uncertainty, rather than reconstructed entirely in the knowledge that a project became successful.
 
-There is value in seeing development as a collection of ordinary decisions, experiments and competing commitments. A famous game does not begin its life with the advantage of being famous. Somebody has to decide what to do with it on an ordinary afternoon.
+There is value in seeing development as a collection of ordinary decisions, experiments and competing commitments. A famous game begins as an unknown project. Somebody has to decide what to do with it on an ordinary afternoon.
 
 This is a particularly attractive choice for readers interested in independent creation, animation and the history of game-making as a personal craft.
 

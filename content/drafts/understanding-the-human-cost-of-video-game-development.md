@@ -26,11 +26,11 @@ I come to the subject from software engineering, where a production problem can 
 
 GDC's November 2026 industry survey preview reported that 34 per cent of respondents had experienced a layoff during the preceding two years. Among those who had been laid off, 54 per cent remained unemployed when surveyed. [^2]
 
-These figures require care. GDC itself notes that people affected by layoffs may be disproportionately represented among its participants. The survey is not a census and its figures should not be interpreted as the percentage of every game worker worldwide who lost a job. It provides evidence of respondents' experiences and a reason to examine the circumstances of employment more closely.
+Read those figures carefully. GDC itself notes that people affected by layoffs may be disproportionately represented among its participants. This was a survey, not a census of game workers worldwide. It provides evidence of respondents' experiences and a reason to examine the circumstances of employment more closely.
 
 Losing a position can mean more than losing income. Somebody may have developed specialist knowledge within a particular engine or production pipeline. They may have moved to a city where their employer is located or depended on employment for permission to live in a country. Their family may have organised its arrangements around the job.
 
-Some of the costs of a closure therefore remain largely invisible in the accounting of the product. A developer may spend months seeking work. A former colleague may leave the industry entirely. People who worked well together can lose the opportunity to undertake another project together.
+The accounts of a game studio won't necessarily capture the full cost of its closure. A developer may spend months seeking work. A former colleague may leave the industry entirely. People who worked well together can lose the opportunity to undertake another project together.
 
 A successful launch doesn't guarantee the next pay cheque. Nor does an unsuccessful launch tell us how well an individual developer performed. The circumstances in which a product is financed and sold matter as well.
 
@@ -54,7 +54,7 @@ The information available at this point should prompt a reconsideration of the p
 
 If instead the team works additional hours until four encounters are complete, the report of progress may look more reassuring than the underlying situation warrants. The project has acquired evidence that its original plan can be achieved under circumstances that cannot necessarily be maintained.
 
-This creates a feedback problem. A schedule based on the team's exceptional effort can become the basis for the next schedule. The cost of preserving the apparent rate of progress is transferred to the people whose work made it possible.
+Now the next schedule starts from the wrong information. A schedule based on the team's exceptional effort can become the basis for the next schedule. The cost of preserving the apparent rate of progress is transferred to the people whose work made it possible.
 
 A useful estimate of capacity should account for ordinary working hours, planned leave, maintenance, communication and the time needed to investigate unexpected problems. It is not a promise that every person will remain continuously occupied with visibly new features.
 
@@ -70,7 +70,7 @@ The International Game Developers Association's Developer Satisfaction Survey pr
 
 Collective representation, clear contracts, appropriate management and accessible reporting procedures can give workers different means of addressing concerns. Their practical availability and legal status vary according to the country and the circumstances of employment. No single arrangement addresses every problem.
 
-It is also important to recognise that some workers occupy particularly precarious positions. Temporary testers, contractors and people entering the industry may have fewer practical opportunities to challenge unreasonable expectations than an established specialist.
+Some workers have considerably less room to negotiate than others. Temporary testers, contractors and people entering the industry may have fewer practical opportunities to challenge unreasonable expectations than an established specialist.
 
 A healthy workplace shouldn't require everyone to be individually confident and financially secure enough to negotiate an exception.
 

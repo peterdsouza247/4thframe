@@ -26,7 +26,7 @@ Your most expensive unknown may be a design question, rather than a technical on
 
 An instructive account comes from Naughty Dog's 2008 postmortem of *Uncharted: Drake's Fortune*. The authors describe the challenges of simultaneously creating new technology and finding time to prototype gameplay, as well as the consequences of moving levels into final art production before sufficient iteration. [^1]
 
-This does not mean every small team needs a formal year-long preproduction phase. It suggests that expensive content should depend on assumptions the team has had an opportunity to examine.
+A solo developer needn't spend a year in formal preproduction. It suggests that expensive content should depend on assumptions the team has had an opportunity to examine.
 
 Build one representative encounter. Use provisional art where it allows the experiment to proceed. Ask whether the core activity is satisfying and whether the team understands how to produce more of it. A small vertical slice should demonstrate the experience and its production feasibility, rather than just the most attractive screenshot the project can produce.
 
@@ -42,7 +42,7 @@ Imagine an action game whose characters all use the same coordinate convention f
 
 A project can maintain a small asset manifest containing filenames, dimensions, animation descriptions and source or licence information. A script can detect a missing file, an invalid frame rectangle or an unexpected size before the game is packaged. A reference image can help a new contributor understand the visual standard.
 
-This is especially valuable when the team includes external artists. A clearly described integration contract gives the contributor a practical account of what the game needs. It also gives the programmer a means of distinguishing an invalid asset from an error in the software.
+The benefit becomes especially clear when an external artist needs to deliver a usable asset. A clearly described integration contract gives the contributor a practical account of what the game needs. It also gives the programmer a means of distinguishing an invalid asset from an error in the software.
 
 Don't spend a month building an asset-management tool because a large studio has a nice one. Begin with the repeated mistakes that consume time and automate the checks that would have caught them.
 
@@ -56,7 +56,7 @@ A tester's report that an enemy occasionally becomes stuck has greater value whe
 
 A small studio can begin with one automated build for its primary platform and add other configurations only when it has a reason to support them. Distribution credentials need appropriate protection; the ability to create a test package should not require unrestricted access to every production account.
 
-Treat a successful build as one piece of evidence. A successful compilation establishes that particular source can be packaged. It does not establish that a player can complete an adventure.
+Treat a successful build as one piece of evidence. Compilation establishes that you can package the source. It does not establish that a player can complete an adventure.
 
 ## Separate rule tests from experience tests
 
@@ -66,7 +66,7 @@ For a card-driven combat game, a test might establish that a technique cannot sp
 
 These checks can run much more frequently than a person could play through all the relevant circumstances. They protect explicit rules, including cases a developer might overlook during ordinary play.
 
-The more subjective experience still requires people. A perfectly functioning interrupt mechanic may be poorly explained or provide little opportunity for meaningful decisions. A test that confirms its effect is not a measure of whether it improves the fight.
+The subjective experience still needs people to play the game. A perfectly functioning interrupt mechanic may be poorly explained or provide little opportunity for meaningful decisions. A test that confirms its effect is not a measure of whether it improves the fight.
 
 Microsoft's Xbox Accessibility Guidelines provide a useful source of concrete questions for evaluating controls, readability and communication. [^3] Even a small team can examine selected relevant guidelines and test its interface on the devices it actually supports.
 

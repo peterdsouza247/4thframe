@@ -78,7 +78,7 @@ An older game whose architecture grew around internal company services can there
 
 A developer who knows a particular multiplayer mode will ultimately need to operate independently can define a narrow server interface and avoid unnecessary dependencies on internal systems. A publisher can negotiate the rights required for a future distribution of the relevant components. These decisions are considerably easier to make when the system is being designed than when its team is being reassigned.
 
-Giving a game a future needn't involve releasing private credentials, customer records or the entire commercial backend. The useful objective is to distribute a supported, lawful subset that allows meaningful play.
+Giving a game a future needn't involve releasing private credentials, customer records or the entire commercial backend. Distribute the supported, lawful subset needed for meaningful play.
 
 ## An end-of-life plan belongs in the design document
 
@@ -86,7 +86,7 @@ Software engineers spend a lot of time thinking about what happens when somethin
 
 A useful end-of-life plan begins by identifying which features are required for the ordinary use of the game. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
 
-An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. The important work is ensuring that those boundaries remain real as new features are added.
+An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. Keep those boundaries intact when adding features.
 
 For a hybrid game, the developer could define how an offline profile is created and what progress can safely be transferred. If online and offline progression can diverge, the game must communicate that. There may be good reasons not to allow an arbitrary local save into a competitive online economy.
 
@@ -128,7 +128,7 @@ No company can reasonably be expected to operate every server forever. Servers c
 
 Preservation does not necessarily require an indefinite commitment to that infrastructure. It asks whether there is a way to retain a meaningful experience without it.
 
-There is also a cultural cost to losing games. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
+Losing games has a cultural cost too. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
 
 Games are difficult cultural artefacts to preserve because so much of their significance lies in what happens when people interact with them. Keeping a trailer and a collection of screenshots can preserve some history. They do not reproduce the experience of driving across a country, working out a route or sharing a world with somebody else.
 
@@ -140,7 +140,7 @@ I'd like a storefront to answer a few fairly straightforward questions before I 
 
 The answers will differ between games, and a customer may happily pay for a clearly described online-only experience. A person who wants to revisit a game in fifteen years might make a different choice. Both should have enough information to make that decision.
 
-There is a similar opportunity for developers. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
+Developers have a similar opportunity. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
 
 The question of whether we own a video game is complicated by contracts, copyright and technical design. The question of whether a game will still start when we return to it is often much simpler to test.
 

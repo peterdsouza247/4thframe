@@ -26,11 +26,11 @@ These eight recommendations cover design, the feel of an interaction, software a
 
 Schell's book approaches the design of games through a collection of perspectives and questions. Its coverage extends beyond the arrangement of mechanics to the experience, presentation and circumstances of play. [^1]
 
-This is useful for somebody whose game has become a collection of features without a particularly clear identity. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
+I'd reach for this when a project's feature list has outgrown its identity. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
 
 Try this: make a small game in which the player has to cross a dangerous room. Describe the experience you want, then examine the room from the perspective of the player's decisions, the information available to them and the activity they will repeat. Change one thing and see whether the experience becomes closer to the one you intended.
 
-The book is a broad reference. You need not work through every perspective before making a decision.
+Treat it as a reference; you don't need to consult every lens before making a decision.
 
 ### Game Design Workshop — Tracy Fullerton
 
@@ -56,7 +56,7 @@ Try this: take a mechanic you enjoy and write down what a newcomer learns in the
 
 Swink examines the qualities of interacting with a virtual object, including control, response, perception and the contribution of presentation. [^4]
 
-This is an especially useful book for an action-game developer who has implemented movement and combat but finds the resulting experience oddly lifeless.
+Pick it up when your movement and combat work but the game still feels lifeless.
 
 Try this: create a small movement test with two versions of the same character. Alter acceleration, stopping behaviour or visual feedback while retaining the same objective. Ask players which version they prefer and why. Resist the temptation to change every variable simultaneously.
 
@@ -68,7 +68,7 @@ The experiment isn't a competition to add the most spectacular effects. Find out
 
 Nystrom's book describes recurring problems in game software and arrangements for addressing them. The online edition includes subjects such as state, game loops, components and event queues. [^5]
 
-A developer with some programming experience can use it to reconsider the responsibilities of different parts of a game. It is not necessary to implement every pattern in a new project. Choose one in response to an actual problem.
+If you're already a programmer, it gives you ways to reconsider where responsibilities belong. It is not necessary to implement every pattern in a new project. Choose one in response to an actual problem.
 
 Try this: construct an enemy that can patrol, investigate and attack. Write a clear account of when it changes between those behaviours. Then consider whether an explicit representation of its state makes the implementation easier to understand and test.
 

@@ -40,7 +40,7 @@ Imagine a character action game with movement, combat and inventory systems. Eac
 
 Now allow the player to change weapons while moving. They can be interrupted by an enemy. Their character may acquire an item at the same moment that they are defeated. The software might permit saving during the encounter.
 
-Each new permission changes the circumstances in which the existing systems have to operate. Adding the new feature may be the easy part. It is preserving the relationships between them.
+Every additional permission changes the situations the older systems have to handle. Adding the new feature may be the easy part. It is preserving the relationships between them.
 
 An animation can finish after the character has entered a different state. A delayed event can refer to an object that no longer exists. A resource can be recorded as having been spent by one system but not by another.
 
@@ -52,11 +52,11 @@ Small games need clear ownership of their important rules too. Which system owns
 
 The enemy's decision-making algorithm is only one of its many ingredients. It may require a visual identity, animations, audio, collision geometry, data describing its attacks and appropriate circumstances in which to appear.
 
-The materials need to agree. An attack whose collision becomes active considerably earlier than its animation suggests can be difficult to interpret. An enemy whose appearance implies enormous strength but behaves like a fragile ordinary opponent may undermine the intended experience.
+Those assets have to tell the same story as the rules. An attack whose collision becomes active considerably earlier than its animation suggests can be difficult to interpret. An enemy whose appearance implies enormous strength but behaves like a fragile ordinary opponent may undermine the intended experience.
 
 An appropriate asset pipeline gives the team a means of producing, validating and updating these materials. Naughty Dog's public presentation on *Uncharted 2* art direction describes the process of taking environmental concepts into interactive three-dimensional spaces. [^3] It illustrates the amount of coordination associated with making an attractive image into a place where meaningful gameplay can occur.
 
-A small studio does not need to reproduce a large studio's tools. It does need to understand the work required to turn a concept into an asset that can be used reliably.
+You needn't recreate a large studio's toolset. It does need to understand the work required to turn a concept into an asset that can be used reliably.
 
 As someone who has had to integrate sprites and other assets, I appreciate simple conventions: consistent names, known dimensions and checks that catch a missing file. They can prevent a surprisingly large amount of repeated investigation when new content is introduced.
 
@@ -82,7 +82,7 @@ An effective testing programme distinguishes those problems. Automated checks ca
 
 Accessibility adds further considerations. Microsoft's Xbox Accessibility Guidelines offer a useful collection of design and testing questions concerning how people perceive information and operate games. [^4] A game that works on the developer's machine with the developer's preferred input arrangement has not necessarily established that its intended audience can use it.
 
-The work continues across supported hardware, storage conditions, display sizes and input methods. Every new platform adds a responsibility. A successful export doesn't establish that the game is ready for somebody to play there.
+Testing has to continue across the supported hardware, storage conditions, screen sizes and controls. Every new platform adds a responsibility. A successful export doesn't establish that the game is ready for somebody to play there.
 
 ## A small game still has to be finished
 

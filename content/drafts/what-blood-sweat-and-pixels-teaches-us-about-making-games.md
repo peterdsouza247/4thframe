@@ -24,7 +24,7 @@ Schreier's book, published in 2017, follows ten projects, including one that nev
 
 The book covers *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Diablo III*, *Halo Wars*, *Dragon Age: Inquisition*, *Shovel Knight*, *Destiny*, *The Witcher 3* and *Star Wars 1313*. Its subjects range from independent projects to large productions, and from games that shipped to one that did not.
 
-That variety prevents us from treating the problems of game development as a single phenomenon. A solo developer can have an enormous degree of creative control but very little capacity to undertake simultaneous tasks. A large organisation can employ specialists for those tasks while acquiring dependencies that make changes difficult.
+Those very different projects make it difficult to pretend all production problems have the same solution. A solo developer can have an enormous degree of creative control but very little capacity to undertake simultaneous tasks. A large organisation can employ specialists for those tasks while acquiring dependencies that make changes difficult.
 
 What can the team learn before its commitments become too expensive to change?
 
@@ -44,7 +44,7 @@ The development of *Stardew Valley* is frequently cited as evidence of what an i
 
 A solo developer who undertakes the roles of artist, programmer, designer and producer has fewer organisational dependencies than a large studio. They also have fewer colleagues who can continue one part of the work when they need to concentrate on another.
 
-The important lesson is not to attempt to reproduce the hours or circumstances of another person's success. It is to identify the parts of the project that genuinely benefit from a single creative direction and the parts that can be simplified, purchased, delegated or removed.
+Don't try to reproduce the hours or circumstances behind another person's success. It is to identify the parts of the project that genuinely benefit from a single creative direction and the parts that can be simplified, purchased, delegated or removed.
 
 A production plan should include the creator's living expenses and the possibility of a disappointing release. Your time has a cost even when you're the only person who doesn't appear on the payroll.
 
@@ -70,7 +70,7 @@ For a small game, the simplest practice is to record the question an experiment 
 
 The story of *Diablo III* reminds us that release needn't be the end of development. A studio with the ability to revise a product after release has an opportunity to address problems it discovers through actual use.
 
-That possibility should not be confused with an entitlement to release something unsuitable. A later improvement does not retroactively provide a customer with the experience they were initially offered.
+That possibility should not be confused with an entitlement to release something unsuitable. A later fix doesn't change what the customer actually received at launch.
 
 Define the promises associated with the release and the resources available to maintain them. A local single-player game, a competitive online title and a continually updated service have different commitments. Each can be an excellent product if its design and its commercial arrangements support those commitments.
 
