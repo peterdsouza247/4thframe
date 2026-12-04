@@ -1518,5 +1518,430 @@
       "short-satisfying-games-between-gta-vi-sessions",
       "seven-game-series-that-refused-to-repeat-themselves"
     ]
+  },
+  {
+    "slug": "do-we-actually-own-our-video-games",
+    "type": "Long read",
+    "tags": [
+      "Digital ownership",
+      "Game preservation",
+      "Software architecture",
+      "Consumer rights",
+      "DRM"
+    ],
+    "related": [
+      "j2me-mobile-gaming-history",
+      "retro-game-collections-worth-playing",
+      "the-games-we-never-got-to-play",
+      "consoles-deserved-better"
+    ]
+  },
+  {
+    "slug": "the-tyranny-of-convenience",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Player agency",
+      "Accessibility",
+      "Open worlds",
+      "Quality of life"
+    ],
+    "related": [
+      "when-the-world-stopped-being-the-point",
+      "what-made-elden-ring-great",
+      "small-defects-that-make-games-feel-cheap",
+      "harrowick-when-more-gameplay-makes-a-game-worse"
+    ]
+  },
+  {
+    "slug": "the-anatomy-of-perfect-combat",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Combat",
+      "Software engineering",
+      "Fighting games",
+      "Game feel"
+    ],
+    "related": [
+      "stancebreaker-combat-as-a-conversation",
+      "stancebreaker-making-turn-based-combat-feel-real-time",
+      "harrowick-when-enemy-telegraphs-become-visual-noise",
+      "mortal-kombat-11-review",
+      "elden-ring-personal-review"
+    ]
+  },
+  {
+    "slug": "why-we-care-about-people-who-dont-exist",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Narrative design",
+      "Companions",
+      "Mass Effect",
+      "RPGs"
+    ],
+    "related": [
+      "mass-effect-revisited",
+      "mass-effect-n7-day-galaxy-worth-caring-about",
+      "why-dragon-age-original-trilogy-mattered",
+      "telltales-batman-reinvention"
+    ]
+  },
+  {
+    "slug": "ai-can-build-a-game-can-it-make-one-fun",
+    "type": "Long read",
+    "tags": [
+      "Game development",
+      "Artificial intelligence",
+      "Game design",
+      "Playtesting"
+    ],
+    "related": [
+      "technically-sound-but-not-fun",
+      "harrowick-when-more-gameplay-makes-a-game-worse",
+      "stancebreaker-combat-as-a-conversation",
+      "small-defects-that-make-games-feel-cheap"
+    ]
+  },
+  {
+    "slug": "can-a-video-game-make-us-better-people",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Empathy",
+      "Ethics",
+      "Narrative design",
+      "Game design"
+    ],
+    "related": [
+      "telltales-batman-reinvention",
+      "why-dragon-age-original-trilogy-mattered",
+      "mass-effect-revisited",
+      "socialite-designing-a-detective-game-without-a-detective-button"
+    ]
+  },
+  {
+    "slug": "escapism-when-is-it-healthy",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Escapism",
+      "Well-being",
+      "Gaming disorder",
+      "Game design"
+    ],
+    "related": [
+      "mmos-that-transported-us",
+      "mass-effect-revisited",
+      "short-satisfying-games-between-gta-vi-sessions",
+      "technically-sound-but-not-fun"
+    ]
+  },
+  {
+    "slug": "why-we-keep-starting-games-we-never-finish",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Motivation",
+      "Backlogs",
+      "RPGs",
+      "Game design"
+    ],
+    "related": [
+      "short-satisfying-games-between-gta-vi-sessions",
+      "mass-effect-revisited",
+      "what-made-elden-ring-great",
+      "harrowick-when-more-gameplay-makes-a-game-worse"
+    ]
+  },
+  {
+    "slug": "the-psychology-of-loot",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Loot",
+      "Reward systems",
+      "RPGs",
+      "Game design"
+    ],
+    "related": [
+      "best-bioware-games-ranked",
+      "what-made-elden-ring-great",
+      "elden-ring-personal-review",
+      "technically-sound-but-not-fun"
+    ]
+  },
+  {
+    "slug": "why-some-games-feel-like-coming-home",
+    "type": "Long read",
+    "tags": [
+      "Psychology",
+      "Nostalgia",
+      "Place attachment",
+      "Game design",
+      "Retro gaming"
+    ],
+    "related": [
+      "mass-effect-revisited",
+      "halo-starting-over",
+      "mmos-that-transported-us",
+      "retro-game-collections-worth-playing",
+      "when-the-world-stopped-being-the-point"
+    ]
+  },
+  {
+    "slug": "the-architecture-of-a-roguelike",
+    "type": "Long read",
+    "tags": [
+      "Roguelikes",
+      "Procedural generation",
+      "Software engineering",
+      "Randomness",
+      "Game design"
+    ],
+    "related": [
+      "harrowick-making-darkness-a-game-mechanic",
+      "harrowick-when-more-gameplay-makes-a-game-worse",
+      "technically-sound-but-not-fun",
+      "the-psychology-of-loot"
+    ]
+  },
+  {
+    "slug": "how-video-games-manipulate-time",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Software engineering",
+      "Physics",
+      "Game loops",
+      "Netcode"
+    ],
+    "related": [
+      "stancebreaker-making-turn-based-combat-feel-real-time",
+      "stancebreaker-combat-as-a-conversation",
+      "the-anatomy-of-perfect-combat",
+      "halo-starting-over"
+    ]
+  },
+  {
+    "slug": "the-engineering-of-a-living-world",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Simulation",
+      "Software engineering",
+      "Open worlds",
+      "NPCs"
+    ],
+    "related": [
+      "when-the-world-stopped-being-the-point",
+      "mmos-that-transported-us",
+      "socialite-the-importance-of-meaningless-content",
+      "epoc-designing-a-spacecraft-players-care-about"
+    ]
+  },
+  {
+    "slug": "the-stubborn-problem-of-shader-stutter",
+    "type": "Long read",
+    "tags": [
+      "Graphics",
+      "Software engineering",
+      "Performance",
+      "PC gaming",
+      "Shaders"
+    ],
+    "related": [
+      "jedi-survivor-review",
+      "small-defects-that-make-games-feel-cheap",
+      "the-anatomy-of-perfect-combat",
+      "technically-sound-but-not-fun"
+    ]
+  },
+  {
+    "slug": "the-illusion-of-intelligence",
+    "type": "Long read",
+    "tags": [
+      "Artificial intelligence",
+      "Game design",
+      "Software engineering",
+      "Enemy design"
+    ],
+    "related": [
+      "halo-starting-over",
+      "harrowick-when-enemy-telegraphs-become-visual-noise",
+      "the-anatomy-of-perfect-combat",
+      "ai-can-build-a-game-can-it-make-one-fun"
+    ]
+  },
+  {
+    "slug": "the-art-of-wasting-the-players-time",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Pacing",
+      "Repetition",
+      "Grinding",
+      "Player experience"
+    ],
+    "related": [
+      "the-tyranny-of-convenience",
+      "why-we-keep-starting-games-we-never-finish",
+      "escapism-when-is-it-healthy",
+      "short-satisfying-games-between-gta-vi-sessions"
+    ]
+  },
+  {
+    "slug": "the-illusion-of-choice",
+    "type": "Long read",
+    "tags": [
+      "Player agency",
+      "Narrative design",
+      "Game design",
+      "RPGs",
+      "Interactive storytelling"
+    ],
+    "related": [
+      "why-we-care-about-people-who-dont-exist",
+      "can-a-video-game-make-us-better-people",
+      "mass-effect-revisited",
+      "telltales-batman-reinvention"
+    ]
+  },
+  {
+    "slug": "the-beauty-of-being-lost",
+    "type": "Long read",
+    "tags": [
+      "Exploration",
+      "Game design",
+      "Curiosity",
+      "Open worlds",
+      "Environmental storytelling"
+    ],
+    "related": [
+      "the-tyranny-of-convenience",
+      "why-some-games-feel-like-coming-home",
+      "what-made-elden-ring-great",
+      "when-the-world-stopped-being-the-point"
+    ]
+  },
+  {
+    "slug": "the-art-of-making-players-feel-powerful",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Game feel",
+      "Combat",
+      "Animation",
+      "Player experience"
+    ],
+    "related": [
+      "the-anatomy-of-perfect-combat",
+      "the-illusion-of-intelligence",
+      "epoc-why-spacecraft-should-have-physical-presence",
+      "god-of-war-2018-review"
+    ]
+  },
+  {
+    "slug": "when-the-optimal-way-to-play-is-the-least-fun",
+    "type": "Long read",
+    "tags": [
+      "Game design",
+      "Player motivation",
+      "Strategy",
+      "Game balance",
+      "Optimisation"
+    ],
+    "related": [
+      "the-psychology-of-loot",
+      "the-anatomy-of-perfect-combat",
+      "the-architecture-of-a-roguelike",
+      "technically-sound-but-not-fun"
+    ]
+  },
+  {
+    "slug": "why-mobile-gaming-deserves-better",
+    "type": "Long read",
+    "tags": [
+      "Mobile gaming",
+      "Game design",
+      "Accessibility",
+      "Monetisation",
+      "Independent games"
+    ],
+    "related": [
+      "j2me-mobile-gaming-history",
+      "harrowick-three-heroes-one-thumb",
+      "socialite-a-game-inside-a-social-network",
+      "the-psychology-of-loot"
+    ]
+  },
+  {
+    "slug": "the-death-of-the-finished-game",
+    "type": "Long read",
+    "tags": [
+      "Game industry",
+      "Software engineering",
+      "Quality assurance",
+      "Production",
+      "Live service"
+    ],
+    "related": [
+      "do-we-actually-own-our-video-games",
+      "ai-can-build-a-game-can-it-make-one-fun",
+      "small-defects-that-make-games-feel-cheap",
+      "the-stubborn-problem-of-shader-stutter"
+    ]
+  },
+  {
+    "slug": "the-aaa-production-trap",
+    "type": "Long read",
+    "tags": [
+      "Game industry",
+      "Independent games",
+      "Production",
+      "Project management",
+      "Game development"
+    ],
+    "related": [
+      "ai-can-build-a-game-can-it-make-one-fun",
+      "why-indian-game-studios-struggle",
+      "dragon-age-trilogy-experimentation-industry",
+      "greatest-game-developers-and-teams"
+    ]
+  },
+  {
+    "slug": "the-technology-behind-seamless-worlds",
+    "type": "Long read",
+    "tags": [
+      "Software engineering",
+      "Open worlds",
+      "Streaming",
+      "Graphics",
+      "Performance"
+    ],
+    "related": [
+      "the-engineering-of-a-living-world",
+      "the-stubborn-problem-of-shader-stutter",
+      "the-beauty-of-being-lost",
+      "jedi-survivor-review"
+    ]
+  },
+  {
+    "slug": "the-hidden-complexity-of-a-save-game",
+    "type": "Long read",
+    "tags": [
+      "Software engineering",
+      "Save games",
+      "Persistence",
+      "Game development",
+      "Testing"
+    ],
+    "related": [
+      "the-engineering-of-a-living-world",
+      "the-architecture-of-a-roguelike",
+      "do-we-actually-own-our-video-games",
+      "why-we-keep-starting-games-we-never-finish"
+    ]
   }
 ]
