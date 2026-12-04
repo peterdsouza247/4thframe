@@ -1,0 +1,31 @@
+name: Build Science of Play manuscript
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assemble and validate the manuscript
+        run: |
+          python scripts/build_book.py
+          cat .book-build/build-report.json
+      - name: Upload editorial manuscript and illustrations
+        uses: actions/upload-artifact@v4
+        with:
+          name: the-science-of-play-manuscript
+          path: .book-build/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
