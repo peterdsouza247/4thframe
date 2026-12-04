@@ -33,6 +33,7 @@ This distinction matters. A player choosing to make a character behave foolishly
 Consider a hypothetical story about a couple trying to establish a modest, stable life. If every worthwhile reward comes from escalating their troubles, the game has expressed something about their predicament. That might be a deliberate tragedy about people who cannot escape the incentives surrounding them. It might also be an unintended consequence of designing the progression economy separately from the story.
 
 The difference lies in how the work makes sense of its own rules.
+
 ## Grand Theft Auto already has an argument with itself
 
 The series has long used freedom and transgression as part of its appeal. The player is allowed to be mischievous in ways that would be entirely inappropriate outside a fictional game. Its humour often depends on the absurdity of the situation.
