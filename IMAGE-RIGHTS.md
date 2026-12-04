@@ -95,3 +95,15 @@ Five original explanatory SVG graphics for the fourth long-form batch. These dep
 | `assets/images/ff-discovery-loop.svg` | The Beauty of Being Lost | Curiosity, route selection, evidence and updated knowledge |
 | `assets/images/ff-choice-convergence.svg` | The Illusion of Choice | Converging story paths with persistent consequences |
 | `assets/images/ff-player-time.svg` | The Art of Wasting the Player's Time | Hypothetical 40-minute session allocation |
+
+### Fourth Frame original engineering and industry diagrams — December 2026
+
+Five original SVG explanatory graphics for Batch 5, depicting illustrative models and hypothetical arithmetic rather than screenshots, measured performance, copied figures or published budgets. No third-party images or fonts are embedded. The source vectors remain editable. Credit: Fourth Frame / original explanatory diagram.
+
+| File | Article | Subject |
+| --- | --- | --- |
+| `assets/images/ff-save-transaction.svg` | The Hidden Complexity of a Save Game | Consistent snapshot, candidate, validation, replacement and recovery |
+| `assets/images/ff-world-streaming.svg` | The Technology Behind Seamless Worlds | Resident, preparing and unloaded cells |
+| `assets/images/ff-production-break-even.svg` | The AAA Production Trap | Hypothetical cost recovery at $25 retained per copy |
+| `assets/images/ff-release-gates.svg` | The Death of the Finished Game | Release acceptance, revision and delay |
+| `assets/images/ff-mobile-interface.svg` | Why Mobile Gaming Deserves Better | Conceptual portrait layout; not measured thumb-reach zones |
