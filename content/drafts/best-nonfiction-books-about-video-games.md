@@ -12,11 +12,11 @@ cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-The credits of a video game are an extraordinary document. They contain the names of people whose work we have experienced for dozens of hours, frequently without knowing anything about the circumstances in which that work was undertaken. A favourite character may have survived several changes of direction. A memorable level may have been constructed when the rest of the project was in considerable difficulty.
+There is a peculiar pleasure in finishing a game you love and discovering that the story of making it is almost as interesting as the story you just played.
 
-There is a literature about these things, and it is worth exploring even if you have no intention of making a game.
+Jason Schreier's books are among the works that made me particularly interested in the people behind games. I like learning why a studio abandoned an idea, how a project acquired its identity and what happened to the developers after release. The credits tell us who was there. They rarely tell us what it was like to be there.
 
-The books below are selected for the different perspectives they offer, not ranked according to sales or an imaginary score. This reading guide draws on their documented contents, author and publisher descriptions rather than claiming a fresh cover-to-cover review of every edition.
+If that is the sort of nonfiction you're looking for, the seven books below offer rather different ways into the subject: investigative reporting, industry history and accounts from developers themselves. I've selected them using their documented contents and publisher or author descriptions, rather than presenting this as a fresh cover-to-cover review of every book.
 
 [TOC]
 
@@ -44,7 +44,7 @@ For readers particularly interested in Blizzard, *Play Nice* follows the company
 
 A company that creates memorable worlds may become an institution whose decisions affect millions of people. Its internal priorities can change as it expands, acquires new owners or attempts to maintain the commercial arrangements that its earlier successes made possible.
 
-Choose this for the longer history of an organisation rather than a collection of individual game-development accounts. It is especially relevant to readers interested in the relationship between corporate culture and the games associated with a particular studio.
+Read this one if you'd rather follow the life of a studio than the development of ten individual projects. It is especially relevant to readers interested in the relationship between corporate culture and the games associated with a particular studio.
 
 ## Learn how the industry acquired its identity
 
@@ -62,7 +62,7 @@ Kent's two-volume history offers a broader view of the commercial development of
 
 A history of the medium is useful because many apparently new arguments have earlier counterparts. Distribution changes what developers can sell. A new machine changes what they can make. The commercial success of one type of game changes the expectations placed upon others.
 
-The books are worth considering as historical references as well as reading experiences. Their scope is necessarily selective; no single account can represent the history of every regional game industry.
+These are useful books to have nearby when a particular era takes your interest. Their scope is selective, though; no one history can stand for the entire global industry.
 
 ## Read accounts from the other side of the desk
 
@@ -80,21 +80,21 @@ A memoir from a writer associated with games including *Spec Ops: The Line*, *Si
 
 Game writing is a collaborative activity whose material may need to survive changes to level design, mechanics, schedules and commercial requirements. A story can be excellent on paper while being difficult to express through the activities the game actually permits.
 
-Choose this if you are interested in the professional experience of creative work inside a studio, particularly the relationship between storytelling and the conditions under which it is produced.
+This is a good choice for someone curious about the distance between writing a story and getting that story into a game.
 
 ## What should you read after Jason Schreier?
 
-The answer depends on what drew you to his work. If it was the personalities and technical breakthroughs, try Kushner. If it was the uncertainty of creative work, try Mechner. If it was the institutional history, Kent supplies a broader chronology. Williams provides a more personal account of the business of making stories for games.
+I'd follow the part of Schreier's work that interests you most. Kushner is a natural next stop for the personalities and technical breakthroughs; Mechner for the uncertain process of creating something; Kent for the history. Williams takes us closer to the daily frustrations of writing for games.
 
 For someone beginning with only three books, the combination of *Blood, Sweat, and Pixels*, *Press Reset* and *The Making of Prince of Persia* would offer three complementary perspectives: a project's development, the careers of its workers and the day-to-day experience of an individual creator.
 
-Someone who wants to learn to build games should follow a slightly different route. Production histories are valuable, but they cannot substitute for learning how to prototype an interaction, organise software or test a design. The most useful reading programme combines accounts of what happened with the practical means of deciding what to do next.
+If you're hoping to make a game yourself, I'd add a different kind of book to the pile. Production histories are valuable, but they cannot substitute for learning how to prototype an interaction, organise software or test a design. Read a production history alongside a practical design book, then see what both teach you about the project you're working on.
 
 ## A note about this collection
 
-Fourth Frame is also developing *The Science of Play*, a separate nonfiction book about game design, psychology, engineering and production. It approaches the subject through analytical essays, public research and independent-development experience rather than claiming the firsthand investigative reporting of Schreier's books. The book is not included in the recommendations above; this is a disclosure of our own related project.
+I'm working on a related book, *The Science of Play*, about design, psychology, engineering and production. It draws on my software engineering and independent-development experience and published research, rather than original studio interviews. I've kept it out of the recommendations above: this is a disclosure, not a review of my own work.
 
-There is considerable pleasure in discovering the work behind a favourite game. It can make an old encounter seem newly interesting, and it can make the name of somebody in the credits a little more significant. These books are a good place to begin.
+The next time the credits roll, you may find yourself wondering why one of those names sounds familiar. That's a particularly satisfying thing a good book about games can do for you.
 
 [^1]: Smithsonian Libraries, [Blood, Sweat, and Pixels catalogue and contents](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850).
 [^2]: Hachette, [Press Reset](https://www.hachettebookgroup.com/titles/jason-schreier/press-reset/9781538735497/).
