@@ -60,3 +60,11 @@ Read paragraphs aloud. When a line could be moved unchanged to a review of anoth
 **Prefer:** “Switching from a greatsword to daggers changed my range and timing enough that I had to relearn some fights.”
 
 The goal is a trustworthy writer with a recognisable point of view, not prose that has had every rough edge polished away.
+
+## Long-form narrative voice
+
+Begin with a concrete action, a particular game or a documented production decision. Let the reader encounter the problem before defining it. Use the author's engineering experience to explain cause and consequence in ordinary language, and bring in first-person judgments when they add a real point of view. Draw personal examples from confirmed notes and reviews (for example, Elden Ring weapon changes and exploration, or documented Harrowick playtesting); do not invent a scene, interview, completed game or private studio decision.
+
+Vary the rhythm: an occasional dry observation can make a demanding technical idea approachable, but don't add jokes to every paragraph. Avoid recurring stock sentences such as “The useful distinction is…”, “There is a particular pleasure…”, “It is worth noticing…” and “The difficulty arises…”. Replace them with the actual fact, decision or consequence. A conclusion should add a final implication or return to the opening example in a new light, rather than repeat the thesis. Preserve evidence and caveats when shortening prose.
+
+Discuss tools when relevant to the subject. Do not imply that a named project was wholly created by a tool merely by juxtaposing it with a general discussion of generative AI. Keep actual attribution, licence records, publisher/platform disclosures and any material provenance statements accurate; no unsupported claims about exclusively human production or fabricated development history. Ordinary game AI and procedural generation are distinct topics.

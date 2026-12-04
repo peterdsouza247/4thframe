@@ -1,0 +1,68 @@
+name: Validate and generate editorial voice revision
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fourth-frame-voice-revision-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    # Only the explicitly authorised same-repository editorial branch.
+    if: github.repository == 'peterdsouza247/4thframe' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'editorial/voice-revision-31'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the editorial branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify current main and editorial head
+        run: |
+          set -euo pipefail
+          git fetch origin main editorial/voice-revision-31
+          git merge-base --is-ancestor origin/main HEAD || {
+            echo "::error::main has advanced. Update the editorial branch before regenerating."
+            exit 1
+          }
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/editorial/voice-revision-31)"
+      - name: Apply revised articles and regenerate site
+        run: python scripts/apply_voice_revision.py
+      - name: Validate publication and book consistency
+        run: |
+          set -euo pipefail
+          python scripts/test_article_rendering.py
+          python scripts/test_article_exchange.py
+          python scripts/test_reviews.py
+          python scripts/test_book_discovery.py
+          python scripts/build_book.py --check
+          git diff --check
+      - name: Commit generated files to the same PR
+        run: |
+          set -euo pipefail
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Generated site is already current." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git diff --cached --check
+          git fetch origin main editorial/voice-revision-31
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/editorial/voice-revision-31)"
+          git merge-base --is-ancestor origin/main HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render all 31 revised articles and refresh discovery files"
+          git push origin HEAD:refs/heads/editorial/voice-revision-31
+          echo "Generated pages, indexes and bulk snapshot committed to this PR after tests passed." >> "$GITHUB_STEP_SUMMARY"
