@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="4.611111in" viewBox="0 0 324 332" role="img" aria-labelledby="title desc"><title id="title">Figure 3. A shared scene can retain distinct histories</title><desc id="desc">A branching diagram splits from enter the building into route A, negotiate, and route B, find another entrance. Both converge on the same interior while their route-specific facts are retained.</desc>
+<rect x="0" y="0" width="324" height="332" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#1557a0">FIGURE 3</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#142536">A shared scene can retain distinct histories</text>
+<polyline points="0,56 324,56" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="82" y="73" width="160" height="43" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="115.7874" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">Shared problem</text>
+<text x="119.4100" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Enter the building</text>
+<polyline points="162,116 162,131 75,131 75,148" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="75,148 77.4,142.8 72.6,142.8" fill="#1557a0"/>
+<polyline points="162,131 249,131 249,148" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="249,148 251.4,142.8 246.6,142.8" fill="#12645f"/>
+<rect x="0" y="148" width="150" height="66" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="38.9198" y="165.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">A  Negotiate</text>
+<text x="31.5333" y="180.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">The guard agrees.</text>
+<text x="22.0519" y="192.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Record: guard helped.</text>
+<rect x="174" y="148" width="150" height="66" fill="#eef4fa" stroke="#12645f" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="206.3008" y="165.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">B  Find a route</text>
+<text x="195.8176" y="180.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Use another entrance.</text>
+<text x="199.8927" y="192.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Record: route found.</text>
+<polyline points="75,214 75,236 144,236 144,252" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="144,252 146.4,246.8 141.6,246.8" fill="#1557a0"/>
+<polyline points="249,214 249,236 180,236 180,252" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="180,252 182.4,246.8 177.6,246.8" fill="#12645f"/>
+<rect x="51" y="252" width="222" height="66" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="104.1135" y="269.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">Same interior scene</text>
+<text x="84.9354" y="284.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Retain A or B in the saved state.</text>
+<text x="98.4247" y="296.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Later responses can differ.</text>
+</svg>

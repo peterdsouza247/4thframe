@@ -1,0 +1,24 @@
+{
+  "book": "Engineering the Impossible",
+  "author": "Peter Brendan",
+  "approved_concept": "B",
+  "file": "cover-front.png",
+  "width_px": 1024,
+  "height_px": 1536,
+  "sha256": "4067d351cbb6847a55abad22a2d3f921754bd1fe798bf963030e9b2b0effd16d",
+  "status": "Approved front-cover design mockup; print wrap and final production typography pending.",
+  "text_free_art": {
+    "cover-art-text-free.png": {
+      "width_px": 1024,
+      "height_px": 1536,
+      "sha256": "1d37684529347ccf54dcd2ccc4d6848a8693e38bf5ec4796f51d26bfa6906b2f",
+      "method": "Image-generator text removal"
+    },
+    "cover-art-text-free-4x.png": {
+      "width_px": 4096,
+      "height_px": 6144,
+      "sha256": "bf3ec1786402eadb2b73381d707c00d5a70e1ee862a908458a3d88cf153adc2c",
+      "method": "4x Lanczos resampling of the text-free original; 300 ppi metadata. Enlarged pixels, not native new detail."
+    }
+  }
+}

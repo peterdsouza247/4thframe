@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="4.611111in" viewBox="0 0 324 332" role="img" aria-labelledby="title desc"><title id="title">Figure 9. One long interval interrupts the flow</title><desc id="desc">Two aligned timelines run from 0 to 128 ms. The regular sequence has a marker every 16 ms; the interrupted sequence has markers at 0, 16, 32, 112 and 128 ms, leaving a hatched 80 ms interval.</desc>
+<rect x="0" y="0" width="324" height="332" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#1557a0">FIGURE 9</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#142536">One long interval interrupts the flow</text>
+<polyline points="0,56 324,56" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0.0000" y="94.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">REGULAR  /  16 ms intervals</text>
+<polyline points="15,123 309,123" fill="none" stroke="#142536" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="15.0" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="51.75" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="88.5" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="125.25" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="162.0" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="198.75" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="235.5" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="272.25" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="309.0" cy="123" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<text x="0.0000" y="199.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">INTERRUPTED  /  one 80 ms interval</text>
+<polyline points="15,228 309,228" fill="none" stroke="#142536" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="88.5" y="218" width="183.75" height="20" fill="#ffffff" stroke="#12645f" stroke-width="0.9"/>
+<polyline points="88.5,224 94.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="88.5,230 100.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="88.5,236 106.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="92.5,238 112.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.5,238 118.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="104.5,238 124.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="110.5,238 130.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.5,238 136.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="122.5,238 142.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.5,238 148.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="134.5,238 154.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.5,238 160.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="146.5,238 166.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="152.5,238 172.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.5,238 178.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="164.5,238 184.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="170.5,238 190.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="176.5,238 196.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182.5,238 202.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="188.5,238 208.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="194.5,238 214.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="200.5,238 220.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.5,238 226.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212.5,238 232.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.5,238 238.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224.5,238 244.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230.5,238 250.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.5,238 256.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242.5,238 262.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="248.5,238 268.5,218" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="254.5,238 272.25,220.25" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="260.5,238 272.25,226.25" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="266.5,238 272.25,232.25" fill="none" stroke="#12645f" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="15.0" cy="228" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="51.75" cy="228" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="88.5" cy="228" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="272.25" cy="228" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<circle cx="309.0" cy="228" r="3.25" fill="#1557a0" stroke="#142536" stroke-width="0.9"/>
+<polyline points="15.0,146 51.75,146" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="15.0,142 15.0,150" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="51.75,142 51.75,150" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19.4905" y="162.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">16 ms</text>
+<text x="107.1536" y="213.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">80 ms without a new frame</text>
+<polyline points="15.0,249 15.0,254" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12.1370" y="269.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">0</text>
+<polyline points="88.5,249 88.5,254" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.7739" y="269.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">32</text>
+<polyline points="162.0,249 162.0,254" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.2739" y="269.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">64</text>
+<polyline points="235.5,249 235.5,254" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.7739" y="269.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">96</text>
+<polyline points="309.0,249 309.0,254" fill="none" stroke="#142536" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300.4109" y="269.3800" font-family="DejaVu Sans" font-size="9" font-weight="400" fill="#142536">128</text>
+<text x="113.5769" y="293.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#142536">Elapsed time (ms)</text>
+<text x="0.0000" y="320.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Marker = a presented frame</text>
+</svg>
