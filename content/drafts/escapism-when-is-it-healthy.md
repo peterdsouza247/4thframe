@@ -12,19 +12,17 @@ cover_label: "WELL-BEING"
 art: azeroth
 ---
 
-After a difficult day, somebody sits down to play *Stardew Valley*. There are crops to water, a few people to visit and a decision to make about tomorrow. For the next hour, the problems that occupied much of the day cease to demand immediate attention.
+After a difficult day, the farm in *Stardew Valley* has a rather appealing set of problems. Water the crops, visit a neighbour, decide what to plant tomorrow. For an hour, the rest of the day can recede.
 
-Another person spends an evening in the same game because there is a difficult conversation they would rather not have. They keep playing long after they intended to stop, go to bed later than planned and wake up with less time and energy to address the problem.
+Imagine a second evening on the same farm. This time someone keeps playing to avoid a conversation they need to have, stays up later than intended and wakes with less energy to deal with it.
 
-Both experiences could reasonably be described as escapism. Neither the title of the game nor the number of minutes spent playing it tells us everything we need to know about the difference.
+Same game, perhaps even the same number of minutes. Different consequences.
 
-The capacity of games to absorb our attention is often discussed as either an advantage or a danger. It can be both. There are circumstances in which taking a break from an unpleasant situation makes it easier to deal with that situation later. There are others in which the means of taking a break begins to create additional difficulties.
-
-A useful discussion of escapism needs to consider what a person is seeking from an activity, what happens while they are doing it and what happens when they return to the rest of their life.
+I dislike arguments that try to classify a hobby as healthy or unhealthy purely by the hours spent on it. The relevant questions are what we're seeking, whether the break actually helps and how easily we can return to the rest of our lives.
 
 [TOC]
 
-## There is nothing unusual about wanting a break
+## An ordinary reason to play
 
 People have long used stories, music, physical activity and conversations to take their attention away from immediate concerns. Games belong among these ordinary forms of recreation.
 
@@ -40,7 +38,7 @@ Different people will find different sorts of games suitable for this purpose. A
 
 ## Relief is not the only possible outcome
 
-A useful distinction in the escapism literature concerns the difference between engaging in an activity to expand one's experience and engaging in it primarily to suppress uncomfortable aspects of one's experience.
+Researchers distinguish between escaping to expand one's experience and escaping primarily to suppress uncomfortable feelings.
 
 The labels commonly used are self-expansion and self-suppression. A person may become absorbed in a story because it offers interesting perspectives, possibilities or feelings. They may also seek absorption because it temporarily makes some painful thoughts less prominent.
 
@@ -56,7 +54,7 @@ An uncomfortable situation outside a game can increase the appeal of a break. If
 
 ## The appeal of a problem with a solution
 
-Games often offer a satisfying relationship between effort and progress. A player tries something, receives information about the result and has an opportunity to try again.
+A game can offer a wonderfully clear relationship between effort and progress. A player tries something, receives information about the result and has an opportunity to try again.
 
 A difficult encounter in *Hades*, for example, is part of a system in which another attempt is possible. The player can learn something about an opponent and consider a different approach. Returning to the familiar setting between attempts offers opportunities to talk to characters and make preparations.
 
@@ -72,7 +70,7 @@ Neither experience is inevitable. The question is whether the activity belongs w
 
 ## A place in which to spend time with others
 
-Multiplayer games complicate the notion that escapism is a solitary withdrawal from life. A group of friends may meet in a game because they live in different cities, have incompatible schedules or enjoy a particular shared activity.
+A multiplayer evening can be a social occasion, not a withdrawal from social life. A group of friends may meet in a game because they live in different cities, have incompatible schedules or enjoy a particular shared activity.
 
 A familiar online world can offer a place in which to maintain friendships. Completing a difficult encounter might be part of the attraction, but so might discussing ordinary events while travelling to it.
 
@@ -86,7 +84,7 @@ Developers have some influence over the circumstances in which these relationshi
 
 ## When the length of a session is misleading
 
-Arguments about gaming often focus on the amount of time spent playing. Time is an important resource, but the number of hours cannot by itself describe the consequences of an activity.
+Arguments about gaming tend to begin with a stopwatch. Time matters, but a number of hours tells us remarkably little about what they did for the person playing.
 
 Consider two hypothetical players who spend an entire Saturday playing a game. One has set aside the day for an anticipated release, has taken care of other commitments and enjoys the occasion. The other has repeatedly failed to stop despite wanting to attend to important responsibilities. The numerical description of their activity is similar. Its circumstances are quite different.
 
@@ -96,7 +94,7 @@ That is not evidence that every amount of gaming is harmless. Averages can conce
 
 It is also worth distinguishing the time somebody intended to spend from the time they actually spent. An absorbing activity can occasionally continue longer than expected without creating a significant problem. Repeatedly being unable to stop despite wanting to do so is a different matter, especially if the pattern has important consequences.
 
-The context in which a session takes place matters too. A long holiday session may fit comfortably around a person's obligations, while a short session undertaken at the wrong moment may interfere with something important. There is no single duration that adequately describes the value of recreation for everybody.
+Timing and circumstances matter. A long holiday session may fit comfortably around a person's obligations, while a short session undertaken at the wrong moment may interfere with something important. There is no single duration that adequately describes the value of recreation for everybody.
 
 ## When concern is warranted
 
@@ -114,7 +112,7 @@ When distress, loss of control or impairment is persistent, professional support
 
 ## Rest can be demanding
 
-It is tempting to think of the games best suited to recreation as those that ask very little of the player. A pleasant farming game certainly offers a useful kind of experience, but it is not the only one.
+Relaxation needn't mean an easy game. A pleasant farming game certainly offers a useful kind of experience, but it is not the only one.
 
 A challenging game may help a person direct their attention towards something they have chosen. A demanding platforming sequence has the advantage of providing a problem with recognisable boundaries and an opportunity to learn. A strategy game may offer an interesting decision to somebody whose work has involved a succession of repetitive tasks.
 
@@ -124,11 +122,11 @@ This is why recommendations about games for relaxation ought to consider what a 
 
 A game can support several of these experiences. *Journey* makes movement through a landscape and occasional encounters with another traveller part of its appeal. A familiar *Animal Crossing* village can offer an entirely different experience through routine and recognisable inhabitants.
 
-The relevant distinction is between the effort somebody is willing to devote to an activity they value and effort that is being demanded of them against their wishes.
+Effort freely chosen can be restorative; effort a person feels unable to stop is a different concern.
 
 ## What responsibility does a developer have?
 
-A designer cannot determine why every person has chosen to play a game. Nor can the designer assume responsibility for all the circumstances of the player's life.
+Developers cannot know why everybody opens their game, or manage the rest of their lives.
 
 There are, however, decisions that make a game easier or harder to fit into ordinary life. A useful save system allows people to stop without losing an unreasonable amount of progress. Clearly described session lengths help players make informed decisions about starting an activity. Options for disabling nonessential notifications allow somebody to decide when they wish to return.
 
@@ -138,7 +136,7 @@ The aim should be to support the player's own intentions rather than to infer ho
 
 This is also a reason to exercise caution when interpreting engagement metrics. A session that continues far beyond its expected length may indicate enthusiasm. It may also indicate that a player feels unable to leave without losing progress. A number recording the duration of the session cannot distinguish those circumstances.
 
-A studio interested in understanding the quality of the experience should consider whether people can leave at a satisfactory stopping point and whether they describe their return as something they wanted to do.
+A studio can still test whether stopping is comfortable and whether people return because they want to.
 
 ## Returning to the rest of the day
 
@@ -150,7 +148,7 @@ When the activity begins to have consequences the person repeatedly wishes to av
 
 The ideal is not a life in which nobody feels a desire to escape. It is a life in which people have several ways of recovering from difficulties and retain the freedom to choose among them.
 
-A game can be a very good place to spend an evening. Part of its value may lie in the fact that we can enjoy the visit, close the game and come back to it another time.
+The farm, the Normandy or a demanding boss fight can be a wonderful place to spend an evening. Ideally we can close the game, do the other things that matter to us, and come back when we feel like another visit.
 
 [^1]: Leonard Reinecke (2009), [Games and Recovery: The Use of Video and Computer Games to Recuperate from Stress and Strain](https://doi.org/10.1027/1864-1105.21.3.126), Journal of Media Psychology.
 [^2]: [When the going gets tough, does gaming make it tougher? A shortitudinal study of escapism motivations and subjective well-being among adult gamers](https://doi.org/10.1016/j.chbr.2026.101119), Computers in Human Behavior Reports, 2026.
