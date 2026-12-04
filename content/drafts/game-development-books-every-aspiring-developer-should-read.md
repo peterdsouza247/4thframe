@@ -114,7 +114,7 @@ Read a production history alongside those activities. It can provide a useful re
 
 The best test of a development book is not the number of pages you have read. It is whether you can identify a better question to ask about the game you are making.
 
-[^1]: Jesse Schell, [The Art of Game Design, third edition](https://www.routledge.com/The-Visual-Story-Creating-the-Visual-Structure-of-Film-TV-and-Digital-Media/Block/p/book/9781138632059), publisher record identified by ISBN.
+[^1]: Jesse Schell, [The Art of Game Design, third edition](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), publisher record identified by ISBN.
 [^2]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site.
 [^3]: Raph Koster, [A Theory of Fun for Game Design](https://theoryoffun.com/), official book site.
 [^4]: Steve Swink, [Game Feel](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282), publisher description.
