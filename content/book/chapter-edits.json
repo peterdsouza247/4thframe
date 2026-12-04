@@ -1,63 +1,22 @@
 {
-  "ai-can-build-a-game-can-it-make-one-fun": [
-    [
-      "There is an awkward moment in independent game development when the list of things that work starts to become rather impressive.",
-      "A project can accumulate a surprisingly impressive list of working features before anyone has established that the game is enjoyable."
-    ],
-    [
-      "Fourth Frame's own development notes document a version of this problem across four small games:",
-      "The development notes for my four small games document a version of this problem:"
-    ],
-    [
-      "The distinction becomes clearer in the four projects documented on Fourth Frame.",
-      "The distinction becomes clearer in the four projects introduced at the beginning of this book."
-    ]
-  ],
-  "why-we-care-about-people-who-dont-exist": [
-    [
-      "There is a small ritual aboard the Normandy in *Mass Effect 2*.",
-      "Between battles in *Mass Effect 2*, there is a small ritual aboard the Normandy."
-    ]
-  ],
+  "ai-can-build-a-game-can-it-make-one-fun": [],
+  "why-we-care-about-people-who-dont-exist": [],
   "why-some-games-feel-like-coming-home": [
     [
       "The Normandy in *Mass Effect 2* has this quality. Its corridors are modest compared with the scale of the galaxy the player is supposed to be saving. The ship's significance comes partly from the regularity of life aboard it. There are familiar people in familiar rooms, and a return to the ship offers a recognisable interval between unfamiliar adventures.",
       "We have already encountered the inhabitants of the Normandy. Consider the ship now as a place: a layout we learn, a familiar interval between unfamiliar adventures. Its corridors are modest compared with the scale of the galaxy. Their significance comes partly from knowing where we are and what returning there means."
     ]
   ],
-  "why-we-keep-starting-games-we-never-finish": [
-    [
-      "There is a peculiar attraction to the first few minutes of a role-playing game.",
-      "At the character-creation screen of a role-playing game, an entire adventure is still open to interpretation."
-    ]
-  ],
-  "escapism-when-is-it-healthy": [
-    [
-      "After a difficult day, somebody sits down to play *Stardew Valley*.",
-      "After a difficult day, a player returns to the farm in *Stardew Valley*."
-    ]
-  ],
-  "can-a-video-game-make-us-better-people": [
-    [
-      "In *Papers, Please*, the player works at a border checkpoint.",
-      "The border checkpoint in *Papers, Please* asks the player to administer rules whose human consequences are difficult to ignore."
-    ]
-  ],
+  "why-we-keep-starting-games-we-never-finish": [],
+  "escapism-when-is-it-healthy": [],
+  "can-a-video-game-make-us-better-people": [],
   "the-anatomy-of-perfect-combat": [
-    [
-      "There is a particular pleasure in recovering from a difficult exchange in *Sifu*.",
-      "Recovering from a difficult exchange in *Sifu* can be immensely satisfying."
-    ],
     [
       "Fourth Frame's own design note about enemy telegraphs discusses a related problem in *Harrowick*.",
       "My design notes about enemy telegraphs describe a related problem in *Harrowick*."
     ]
   ],
   "the-art-of-making-players-feel-powerful": [
-    [
-      "There is a surprisingly large difference between watching a health bar decline and feeling that a character has struck something with considerable force.",
-      "Watching a health bar decline is quite different from feeling that a character has struck something with considerable force."
-    ],
     [
       "This essay is concerned with perceived power rather than primarily with the technical responsiveness of controls, which Fourth Frame examined in *The Anatomy of Perfect Combat*.",
       "The preceding chapter examined the responsiveness and legibility of combat. Here the concern is perceived power."
@@ -67,27 +26,14 @@
       "My EPOC design notes"
     ]
   ],
-  "the-psychology-of-loot": [
-    [
-      "A rather ordinary sword can be an exciting discovery in a role-playing game.",
-      "The sword that changes an adventure need not be the rarest weapon in it."
-    ]
-  ],
+  "the-psychology-of-loot": [],
   "when-the-optimal-way-to-play-is-the-least-fun": [
-    [
-      "A player begins a role-playing game intending to become an accomplished swordsman.",
-      "Consider the aspiring swordsman in a role-playing game."
-    ],
     [
       "The preceding Fourth Frame essay on loot considers the experience of acquiring and using rewards.",
       "The preceding chapter considered the experience of acquiring and using rewards."
     ]
   ],
   "the-tyranny-of-convenience": [
-    [
-      "A player in an open-world role-playing game reaches a mountain village after a long journey.",
-      "At the end of a long journey through an open-world role-playing game, a player reaches a mountain village."
-    ],
     [
       "Fourth Frame previously examined this question through *World of Warcraft*,",
       "My earlier writing about *World of Warcraft* examined this question in a game"
@@ -101,19 +47,11 @@
   ],
   "the-illusion-of-choice": [
     [
-      "A player approaches a locked door.",
-      "Consider a player who approaches a locked door."
-    ],
-    [
       "a subject discussed in the preceding Fourth Frame essay on living worlds.",
       "a subject we will encounter again in Part III when examining living worlds."
     ]
   ],
   "the-art-of-wasting-the-players-time": [
-    [
-      "A player spends half an hour in *Red Dead Redemption 2* riding through the countryside.",
-      "A player spends half an hour on horseback in *Red Dead Redemption 2* without much progress in the main story."
-    ],
     [
       "The earlier Fourth Frame essay on loot",
       "The chapter on loot"
@@ -127,12 +65,7 @@
       "Here we examine how those costs accumulate"
     ]
   ],
-  "the-illusion-of-intelligence": [
-    [
-      "An enemy in *Halo: Combat Evolved* is surprisingly capable of changing the character of a fight simply by reacting to what has happened around it.",
-      "In *Halo: Combat Evolved*, a change in an enemy's behaviour can transform an encounter without any change to the environment."
-    ]
-  ],
+  "the-illusion-of-intelligence": [],
   "how-video-games-manipulate-time": [
     [
       "The preceding essay on combat examines hitstop",
@@ -153,10 +86,6 @@
   ],
   "the-technology-behind-seamless-worlds": [
     [
-      "A player leaves a town and rides towards a mountain.",
-      "The town recedes behind the player as they ride towards a mountain."
-    ],
-    [
       "The earlier Fourth Frame essay on living worlds",
       "The preceding chapter on living worlds"
     ],
@@ -165,43 +94,21 @@
       "The next chapter examines another possible cause of the same visible symptom."
     ]
   ],
-  "the-stubborn-problem-of-shader-stutter": [
-    [
-      "A player rounds a corner in a beautifully rendered environment and encounters an enemy whose armour, weapon and attack effects have not appeared before.",
-      "Around a corner in a beautifully rendered environment stands an enemy whose armour, weapon and attack effects have not appeared before."
-    ]
-  ],
+  "the-stubborn-problem-of-shader-stutter": [],
   "the-hidden-complexity-of-a-save-game": [
-    [
-      "A player has spent an evening completing an expedition.",
-      "An evening's expedition is over, and the player is ready to stop."
-    ],
     [
       "The earlier essay on living worlds",
       "The chapter on living worlds"
     ]
   ],
-  "the-aaa-production-trap": [
-    [
-      "The first interesting thing about *Balatro* is not the size of the project that produced it. It is the discovery that a recognisable collection of playing cards can become the basis for an extraordinary variety of decisions.",
-      "*Balatro* demonstrates how a familiar collection of playing cards can become the basis for an extraordinary variety of decisions."
-    ]
-  ],
+  "the-aaa-production-trap": [],
   "the-death-of-the-finished-game": [
-    [
-      "There was a particular kind of finality to completing a game that would be distributed on a cartridge.",
-      "Manufacturing a cartridge imposed a particular kind of finality on a game's development."
-    ],
     [
       "The Fourth Frame essay on ownership considers those circumstances in more detail.",
       "The final chapter examines those circumstances in more detail."
     ]
   ],
   "why-mobile-gaming-deserves-better": [
-    [
-      "There is something wonderfully appropriate about the act of touching the architecture in *Monument Valley*.",
-      "In *Monument Valley*, the act of touching the architecture belongs naturally to the game."
-    ],
     [
       "Fourth Frame's development notes for Socialite",
       "My development notes for Socialite"
