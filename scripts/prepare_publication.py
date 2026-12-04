@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
 from add_article import parse_markdown, render_body
 from export_articles import edit_digest
@@ -128,6 +129,29 @@ def plan(selection, registered):
     return ordered
 
 
+def verify_outputs(ordered):
+    entries = json.loads((ROOT / "content/articles.json").read_text(encoding="utf-8"))
+    search = json.loads((ROOT / "search-index.json").read_text(encoding="utf-8"))
+    registered = [entry["slug"] for entry in entries]
+    urls = [entry["url"] for entry in search]
+    if len(registered) != len(set(registered)) or len(urls) != len(set(urls)):
+        raise ValueError("Duplicate registry or search entries after generation.")
+    sitemap = {node.text for node in ET.parse(ROOT / "sitemap.xml").getroot().iter(
+        "{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    for slug in registered:
+        relative = f"stories/{slug}/"
+        if not (ROOT / relative / "index.html").is_file() or relative not in urls:
+            raise ValueError(f"Missing article HTML or search entry: {slug}")
+    for source in ordered:
+        slug = source.stem
+        relative = f"stories/{slug}/"
+        if slug not in registered or relative not in home or not any(
+                url and url.endswith("/" + relative) for url in sitemap):
+            raise ValueError(f"New article missing from registry, homepage or sitemap: {slug}")
+    print(f"Verified {len(registered)} registered pages and their search entries.", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--articles", default="programme",
@@ -152,6 +176,8 @@ def main():
         run("add_article.py", source)
     run("build_content.py")
     run("export_articles.py", "--overwrite")
+    verify_outputs(ordered)
+    run("test_prepare_publication.py")
     run("test_article_rendering.py")
     run("test_article_exchange.py")
     run("test_reviews.py")
