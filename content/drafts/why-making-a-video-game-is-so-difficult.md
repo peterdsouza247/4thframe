@@ -6,21 +6,19 @@ description: "Why game development is difficult even with modern engines: uncert
 summary: "The surprising distance between a successful prototype and a game that a stranger can enjoy from beginning to end."
 deck: "Building the software is an enormous task. Finding out what software is worth building is another one."
 category: "Games / Industry"
-tags: ["Game development","Software engineering","Game design","Game production","Testing"]
-related: ["ai-can-build-a-game-can-it-make-one-fun","the-hidden-complexity-of-a-save-game","the-technology-behind-seamless-worlds"]
+tags: ["Game development", "Software engineering", "Game design", "Game production", "Testing"]
+related: ["ai-can-build-a-game-can-it-make-one-fun", "the-hidden-complexity-of-a-save-game", "the-technology-behind-seamless-worlds"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-A programmer creates a character that can move around a room. They add an opponent, a means of attacking and a condition under which the opponent can be defeated. The encounter works.
-
-A surprisingly large proportion of the difficult questions remain unanswered.
+A character walks across a room. An enemy attacks. You hit it a few times, its health reaches zero and it falls over. Congratulations: you've built a functional fight. Unfortunately, you've also arrived at the point where the expensive questions begin.
 
 Is the opponent interesting to fight? Can the player understand what it is doing? Does the encounter remain interesting when it is repeated? Can the team create twenty variations of the room without making all of them feel identical? Will the software behave appropriately when the player performs an action the programmer did not anticipate?
 
 A video game is difficult to make because its success depends on more than the correctness of its individual parts. Those parts have to create an experience that somebody else has good reasons to enjoy.
 
-Modern engines and tools have made an impressive range of tasks available to small teams. They have not removed the need to discover which tasks are worth undertaking.
+Modern engines give small teams capabilities that once required a much larger production. They can't tell a team which of those capabilities its game needs.
 
 [TOC]
 
@@ -42,7 +40,7 @@ Consider a hypothetical character action game with a movement system, combat sys
 
 Now allow the player to change weapons while moving. They can be interrupted by an enemy. Their character may acquire an item at the same moment that they are defeated. The software might permit saving during the encounter.
 
-Each new permission changes the circumstances in which the existing systems have to operate. The difficulty is not simply adding another procedure to a collection of procedures. It is preserving the relationships between them.
+Each new permission changes the situations in which the existing systems have to operate. The difficulty is not simply adding another procedure to a collection of procedures. It is preserving the relationships between them.
 
 An animation can finish after the character has entered a different state. A delayed event can refer to an object that no longer exists. A resource can be recorded as having been spent by one system but not by another.
 
@@ -98,10 +96,14 @@ A small studio can benefit from defining the smallest complete experience it can
 
 Making a video game is difficult because software engineering, creative judgement and production decisions continually influence one another. Making a good one requires the team to recognise when an accomplishment in one area has failed to address a problem in another.
 
-The moment a stranger plays the game is still one of the most useful moments in development. It is when the things that have been built acquire a purpose beyond the work required to build them.
+The person who plays your game has no idea how much trouble the inventory gave you or how many evenings you spent on a save bug. They're going to care whether the adventure is worth having. That's a wonderfully unforgiving measure of the work, and one of the reasons I find game development so interesting.
 
 [^1]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site and overview.
+
 [^2]: Robert Nystrom, [Game Programming Patterns](https://gameprogrammingpatterns.com/), online book.
+
 [^3]: Naughty Dog, [Uncharted 2 Art Direction](https://www.gdcvault.com/play/1012449/), GDC session description.
+
 [^4]: Microsoft, [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines).
+
 [^5]: Supergiant Games, [Hades FAQ](https://www.supergiantgames.com/blog/hades-faq/), including its account of Early Access.

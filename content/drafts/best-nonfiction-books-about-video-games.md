@@ -6,15 +6,15 @@ description: "Discover nonfiction books about video game history, game developme
 summary: "A reading guide for anyone who wants to understand the people, studios and extraordinary decisions behind video games."
 deck: "There is another adventure waiting on the other side of the credits."
 category: "Games / Industry"
-tags: ["Video game books","Jason Schreier","Game history","Game industry","Nonfiction"]
-related: ["the-aaa-production-trap","the-death-of-the-finished-game","greatest-game-developers-and-teams"]
+tags: ["Video game books", "Jason Schreier", "Game history", "Game industry", "Nonfiction"]
+related: ["the-aaa-production-trap", "the-death-of-the-finished-game", "greatest-game-developers-and-teams"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-The credits of a video game are an extraordinary document. They contain the names of people whose work we have experienced for dozens of hours, frequently without knowing anything about the circumstances in which that work was undertaken. A favourite character may have survived several changes of direction. A memorable level may have been constructed when the rest of the project was in considerable difficulty.
+The names that roll past at the end of a game rarely tell you what happened before the game reached you. A favourite character might have survived three competing versions of the story. A wonderful level might have been built during the worst month of a production. I enjoy reading about the games industry for much the same reason I enjoy understanding the software: the apparently finished thing conceals a history of decisions.
 
-There is a literature about these things, and it is worth exploring even if you have no intention of making a game.
+I don't think you need to be a developer to enjoy that history.
 
 The books below are selected for the different perspectives they offer, not ranked according to sales or an imaginary score. This reading guide draws on their documented contents, author and publisher descriptions rather than claiming a fresh cover-to-cover review of every edition.
 
@@ -24,7 +24,7 @@ The books below are selected for the different perspectives they offer, not rank
 
 ### Blood, Sweat, and Pixels — Jason Schreier (2017)
 
-A useful first book for someone who has wondered why a seemingly straightforward game can take years to complete. Schreier's reporting covers ten projects, including *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Dragon Age: Inquisition* and the cancelled *Star Wars 1313*. [^1]
+I'd start here if you've ever looked at a game and wondered what on earth took so long to make. Schreier's reporting covers ten projects, including *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Dragon Age: Inquisition* and the cancelled *Star Wars 1313*. [^1]
 
 The range is important. The difficulties of a solitary developer are not identical to those of a large organisation, and the completion of a game is not an inevitable consequence of the talent working on it. The book gives a reader several different circumstances in which to consider those observations.
 
@@ -36,7 +36,7 @@ Schreier's second book changes the emphasis from the completion of particular ga
 
 A studio is more than a logo and a collection of intellectual properties. It is an arrangement of professional relationships, specialist knowledge and livelihoods. The dissolution of that arrangement can affect people whose work was excellent.
 
-This is the book to choose if you want to understand why commercial success, critical recognition and a stable career do not necessarily accompany one another. It makes a natural companion to *Blood, Sweat, and Pixels*: one concerns the struggle to deliver a product, the other the uncertainty of what comes afterwards.
+Read this to understand why making a critically acclaimed game doesn't guarantee that you'll have a studio to go back to. It makes a natural companion to *Blood, Sweat, and Pixels*: one concerns the struggle to deliver a product, the other the uncertainty of what comes afterwards.
 
 ### Play Nice — Jason Schreier (2024)
 
@@ -72,7 +72,7 @@ Mechner's published journals record the circumstances of developing the original
 
 There is value in seeing development as a collection of ordinary decisions, experiments and competing commitments. A famous game does not begin its life with the advantage of being famous. Somebody has to decide what to do with it on an ordinary afternoon.
 
-This is a particularly attractive choice for readers interested in independent creation, animation and the history of game-making as a personal craft.
+If you're curious about what goes on in one creator's working day, Mechner's journals are a lovely place to look.
 
 ### Significant Zero — Walt Williams (2017)
 
@@ -94,12 +94,18 @@ Someone who wants to learn to build games should follow a slightly different rou
 
 Fourth Frame is also developing *The Science of Play*, a separate nonfiction book about game design, psychology, engineering and production. It approaches the subject through analytical essays, public research and independent-development experience rather than claiming the firsthand investigative reporting of Schreier's books. The book is not included in the recommendations above; this is a disclosure of our own related project.
 
-There is considerable pleasure in discovering the work behind a favourite game. It can make an old encounter seem newly interesting, and it can make the name of somebody in the credits a little more significant. These books are a good place to begin.
+If you're new to this kind of nonfiction, pick a game or studio that fascinates you and start there. The next time you reach the credits, you might find that a name you once skipped has become part of a story you want to follow.
 
 [^1]: Smithsonian Libraries, [Blood, Sweat, and Pixels catalogue and contents](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850).
+
 [^2]: Hachette, [Press Reset](https://www.hachettebookgroup.com/titles/jason-schreier/press-reset/9781538735497/).
+
 [^3]: Hachette, [Play Nice](https://www.hachettebookgroup.com/titles/jason-schreier/play-nice/9781538725429/).
+
 [^4]: Penguin Random House, [Masters of Doom](https://www.penguinrandomhouse.com/books/96382/masters-of-doom-by-david-kushner/).
+
 [^5]: Penguin Random House, [Ultimate History of Video Games series](https://www.penguinrandomhouse.com/series/UHV/ultimate-history-of-video-games/).
+
 [^6]: Jordan Mechner, [The Making of Prince of Persia](https://www.jordanmechner.com/en/books/journals/).
+
 [^7]: Simon & Schuster, [Significant Zero](https://www.simonandschuster.com/books/Significant-Zero/Walt-Williams/9781501129971).

@@ -1,6 +1,6 @@
 ---
 title: "Why We Keep Starting Games We Never Finish"
-slug: why-we-keep-starting-games-we-never-finish
+slug: "why-we-keep-starting-games-we-never-finish"
 type: "Long read"
 description: "From the appeal of character creation to overwhelming libraries and forgotten saves, why starting a game can be more attractive than finishing one."
 summary: "The pleasures of unrealised potential, the problems of returning to a game and the peculiar guilt of a gaming backlog."
@@ -9,16 +9,16 @@ category: "Games / Psychology"
 tags: ["Psychology", "Motivation", "Backlogs", "RPGs", "Game design"]
 related: ["short-satisfying-games-between-gta-vi-sessions", "mass-effect-revisited", "what-made-elden-ring-great", "harrowick-when-more-gameplay-makes-a-game-worse"]
 cover_label: "POSSIBILITY"
-art: campaigns
+art: "campaigns"
 ---
 
-There is a peculiar attraction to the first few minutes of a role-playing game. A new character can become almost anything. The player has not spent a valuable skill point in the wrong place, made an unfortunate decision about equipment or upset somebody whose help they might later require. An entire adventure lies ahead of them, with very few of its possibilities settled.
+The character-creation screen is a dangerous place for an RPG player. Nobody has wasted a skill point yet. Nobody has upset the wrong quest giver. Your magnificently impractical build is still a possibility, and the entire adventure lies ahead. Several hours from now you may be back at that very screen, convinced the next character will get it right.
 
-Several evenings later, the same player might abandon the character and begin again. The previous adventure has acquired a complicated set of decisions, half-finished quests and obligations. The new one offers the pleasure of considering the possibilities before committing to them.
+By then, the old character has become considerably less tempting. The previous adventure has acquired a complicated set of decisions, half-finished quests and obligations. The new one offers the pleasure of considering the possibilities before committing to them.
 
 Something similar happens when people buy a new game despite having several unfinished games in their libraries. An untouched adventure can be attractive even when the person has very little time in which to experience it.
 
-It is tempting to explain all of this as a failure of discipline. That is a rather unhelpful starting point for thinking about a leisure activity. The experiences that make starting a game enjoyable are not necessarily the experiences that make finishing it enjoyable. Understanding the difference tells us something about what players want and how games change over the course of an adventure.
+Calling this a failure of discipline makes a hobby sound suspiciously like an office job. The experiences that make starting a game enjoyable are not necessarily the experiences that make finishing it enjoyable. Understanding the difference tells us something about what players want and how games change over the course of an adventure.
 
 [TOC]
 
@@ -34,7 +34,7 @@ A new character can be appealing because the player is interested in a different
 
 *Baldur's Gate 3* makes character construction interesting through the interaction between classes, backgrounds, abilities and narrative opportunities. A player can be curious about what a different build would do in a familiar situation. Trying another approach can be a legitimate way of experiencing the game rather than evidence that the previous one failed.
 
-There is a distinction, however, between wanting to explore another approach and wanting to avoid the consequences of having chosen one. A game that makes the player anxious about an imperfect decision may encourage repeated restarts even when there would have been plenty to enjoy in the existing adventure.
+Starting over out of curiosity feels different from restarting because you're afraid you chose badly. A game that makes the player anxious about an imperfect decision may encourage repeated restarts even when there would have been plenty to enjoy in the existing adventure.
 
 For designers, this is a reason to communicate the significance of early decisions. Which choices are difficult to reverse? Which are relatively unimportant? Can a player experiment with a build without losing the character's narrative history? Clear answers can preserve the appeal of planning while reducing the fear of committing to a plan.
 
@@ -92,9 +92,9 @@ Imagine returning to a complex RPG after three months. The game opens in a locat
 
 Before enjoying the next encounter, the player must reconstruct what they were doing. The work may include remembering the controls, understanding the story, discovering which character is equipped for which task and identifying a sensible objective. A new game will usually explain at least some of these things as part of its opening.
 
-This is a design problem that deserves as much attention as a good tutorial. The game does not have to know precisely why somebody stopped playing. It can provide an effective means of recovering the information needed to continue.
+A returning player deserves as much thought as a newcomer. The game does not have to know precisely why somebody stopped playing. It can provide an effective means of recovering the information needed to continue.
 
-A useful quest journal can distinguish a central objective from miscellaneous opportunities. A concise recap can describe the significant decisions already made without revealing events the player has not encountered. A training room can allow someone to reacquaint themselves with a combat system without immediately risking the progress of their character.
+A good quest journal tells a returning player what they were actually trying to accomplish. A concise recap can describe the significant decisions already made without revealing events the player has not encountered. A training room can allow someone to reacquaint themselves with a combat system without immediately risking the progress of their character.
 
 A saved game could also preserve a player's own note about their intentions. A few words indicating that the character was gathering supplies before a particular journey might be more useful than a lengthy list of everything they have accomplished.
 
@@ -106,13 +106,13 @@ The quality of resuming a game is a distinct part of the experience. It is parti
 
 A sale can create an attractive opportunity to acquire a game that somebody has wanted for a long time. The decision may be perfectly sensible even if they cannot play the game immediately.
 
-The difficulty arises when acquisition becomes confused with the activity itself. Choosing what to buy, comparing editions and imagining a future adventure can be enjoyable. The purchase settles the question of whether the game is available. It does not create any additional time in which to play it.
+Buying the next adventure can become a hobby of its own. Choosing what to buy, comparing editions and imagining a future adventure can be enjoyable. The purchase settles the question of whether the game is available. It does not create any additional time in which to play it.
 
 A library may represent several different intentions. Some games were bought to play with friends. Others were acquired in a bundle, received as gifts or purchased because a particular series was important to the owner. Some might have been tried and deliberately abandoned. A single count of unfinished games tells us little about the significance of the collection.
 
-It is easy to turn a hobby into a set of administrative obligations by treating every acquisition as a promise to finish something. The player begins selecting games according to which outstanding obligation can be discharged most efficiently. A leisure activity acquires the language of project management.
+Treat every purchase as a commitment to finish it and leisure starts to resemble administration. The player begins selecting games according to which outstanding obligation can be discharged most efficiently. A leisure activity acquires the language of project management.
 
-There is a perfectly reasonable case for spending more time with the things one already owns. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
+Playing something you already own can be a pleasure in its own right. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
 
 The money spent on a disappointing game cannot be recovered by devoting several more unpleasant evenings to it. A decision about whether to continue should depend primarily on the value of the experience still available, not on a desire to justify the original purchase.
 
@@ -132,7 +132,7 @@ The metric has to correspond to the experience the game intends to provide.
 
 ## How developers can investigate the decision to stop
 
-A useful study of game abandonment would distinguish several circumstances. Some players leave because they have achieved a personal goal. Some are interrupted by other responsibilities. Others are discouraged by difficulty, lose interest in the story, find the controls unpleasant or discover that the game is not what they expected.
+A study of unfinished games would have to separate several different reasons for stopping. Some players leave because they have achieved a personal goal. Some are interrupted by other responsibilities. Others are discouraged by difficulty, lose interest in the story, find the controls unpleasant or discover that the game is not what they expected.
 
 The observation that a player stopped at a particular point is not enough to distinguish those explanations. A long gap between sessions might precede an enthusiastic return or indicate that somebody has lost interest entirely.
 
@@ -146,17 +146,22 @@ A system that retains players by making departure costly is answering a differen
 
 There is nothing wrong with enjoying beginnings. Character creation, a first expedition into an unfamiliar landscape and learning an unusual combat system are legitimate pleasures. Some games may provide all that a particular player wants in their first few hours.
 
-It is worth noticing when the attraction of starting again is preventing someone from experiencing something they genuinely want to experience. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
+Notice when the delight of another beginning is keeping you from an adventure you actually want to finish. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
 
 It is equally worth noticing when the desire to finish is preventing someone from enjoying a different activity. Games do not become valuable only when their final credits appear.
 
 A well-designed adventure gives its player reasons to continue and enough support to return when circumstances permit. It also provides worthwhile experiences along the way, so that stopping does not render the time already spent meaningless.
 
-An unplayed game can remain a possibility. A finished game can be a good memory. There is room in a collection for both, and no requirement that every possibility become another completed task.
+A backlog isn't a sprint backlog, and nobody is waiting for you to close the ticket. Keep the adventures you still want to have. Leave the others alone without guilt. A good evening with a game doesn't become worthless just because you never saw its credits.
 
 [^1]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
+
 [^2]: [Exploration of Novelty as Part of the Player Experience of Need Satisfaction in Games](https://doi.org/10.1093/iwc/iwae006), Interacting with Computers, 2024.
+
 [^3]: Benjamin Scheibehenne, Rainer Greifeneder and Peter M. Todd (2010), [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.5451/unibas-ep48789), Journal of Consumer Research.
+
 [^4]: Alexander Chernev, Ulf Böckenholt and Joseph Goodman (2015), [Choice overload: A conceptual review and meta-analysis](https://doi.org/10.1016/j.jcps.2014.08.002), Journal of Consumer Psychology.
+
 [^5]: [A diary study exploring game completion and player experience](https://doi.org/10.1145/2658537.2661304), Proceedings of CHI PLAY, 2014.
+
 [^6]: Eric Bailey and colleagues, [Improving video game project scope decisions with data: An analysis of achievements and game completion rates](https://www.sciencedirect.com/science/article/pii/S1875952118300181), Entertainment Computing.

@@ -1,6 +1,6 @@
 ---
 title: "The Illusion of Intelligence"
-slug: the-illusion-of-intelligence
+slug: "the-illusion-of-intelligence"
 type: "Long read"
 description: "How game AI creates believable opponents through perception, state machines, behaviour trees, planning, navigation and the design of readable encounters."
 summary: "Why enemies that appear clever are often the product of carefully chosen rules and surprisingly modest algorithms."
@@ -9,22 +9,22 @@ category: "Games / Technology"
 tags: ["Artificial intelligence", "Game design", "Software engineering", "Enemy design"]
 related: ["halo-starting-over", "harrowick-when-enemy-telegraphs-become-visual-noise", "the-anatomy-of-perfect-combat", "ai-can-build-a-game-can-it-make-one-fun"]
 cover_label: "GAME AI"
-art: halo
+art: "halo"
 ---
 
-An enemy in *Halo: Combat Evolved* is surprisingly capable of changing the character of a fight simply by reacting to what has happened around it. A group of Grunts accompanied by an Elite presents a different problem from the same group once its leader is gone. The player has an immediate reason to pay attention to relationships between opponents rather than simply to the quantity of health remaining on the screen.
+Kill an Elite in *Halo: Combat Evolved* and the Grunts around it may scatter. That's one of the things I love about *Halo*: the enemies aren't simply a collection of targets with different quantities of health. The loss of their leader changes the fight, and it gives you a reason to think about which opponent matters most.
 
 In a different sort of game, an opponent might investigate a sound, search the wrong room and eventually abandon the search. The fact that it has failed to find the player may be a particularly convincing demonstration of its intelligence. It appears to have formed a reasonable belief about something it does not know.
 
 Neither example requires an opponent with a human understanding of its circumstances. The developer has to provide enough machinery for characters to receive information, decide what to do and perform an action. The level and encounter designers have to give those actions an interesting purpose. The presentation then has to allow the player to recognise enough of the process to respond.
 
-This is what makes traditional game AI such an interesting branch of software engineering. Its success is partly a property of the algorithm, partly a property of the world in which the algorithm operates and partly a property of the person watching the result.
+For an engineer, traditional game AI offers a delightful problem: the success of the code depends partly on how someone interprets it. Its success is partly a property of the algorithm, partly a property of the world in which the algorithm operates and partly a property of the person watching the result.
 
 [TOC]
 
 ## What does the enemy actually know?
 
-A useful place to begin is the distinction between the state of the game and the information available to an individual character.
+Start by separating the game's actual state from what an individual enemy knows about it.
 
 The game engine usually knows the position of every relevant object. A guard need not be given access to that information when deciding whether to search for a player. The perception system can provide a more limited account of the environment based on the guard's location, the direction it faces, obstructions and events such as a nearby sound.
 
@@ -98,7 +98,7 @@ Goal-oriented action planning represents actions in terms of their conditions, e
 
 Imagine an opponent whose goal is to attack from a defensible position. It might know of two locations it could use. One is immediately accessible but provides little protection. The other requires moving around an obstacle. A planning system could consider the actions that lead to either location and their respective costs.
 
-Jeff Orkin's 2006 GDC presentation on *F.E.A.R.* describes an architecture in which a small finite-state machine executes actions while a planner searches for appropriate sequences. The use of A* extended beyond navigation to the selection of actions. [^3]
+Jeff Orkin's 2006 GDC presentation on *F.E.A.R.* describes an architecture in which a small finite-state machine executes actions while a planner searches for appropriate sequences. The use of A\* extended beyond navigation to the selection of actions. [^3]
 
 The attraction of this approach is the possibility of combining a set of reusable actions in circumstances the designer did not enumerate individually. It also requires careful engineering. The planner's representation must contain enough information to distinguish useful states. Its actions must describe effects accurately, and a plan may need to be reconsidered when the world changes.
 
@@ -110,7 +110,7 @@ The visible impression of tactics in a game such as *F.E.A.R.* also owes much to
 
 An AI that has chosen to investigate a location still needs to reach it. Navigation is closely related to decision-making but has a different responsibility.
 
-A navigation mesh represents regions through which a character can move. A pathfinding system can search connections between regions to identify a route. A* uses accumulated cost and an estimate of the remaining cost to prioritise the search. With appropriate assumptions about the graph and heuristic, it can find a lowest-cost path.
+A navigation mesh represents regions through which a character can move. A pathfinding system can search connections between regions to identify a route. A\* uses accumulated cost and an estimate of the remaining cost to prioritise the search. With appropriate assumptions about the graph and heuristic, it can find a lowest-cost path.
 
 The cheapest route according to a navigation graph is not necessarily the best tactical route. An enemy might prefer an area that provides protection, avoid a hazard or take a longer path that does not interfere with an ally. These preferences can be represented in costs or in the process that selects destinations.
 
@@ -144,21 +144,24 @@ The interval between decisions is also a design parameter. An opponent that inst
 
 Random selection among plausible alternatives can make encounters less predictable, but randomness is not a substitute for coherent behaviour. A character should not abandon an advantageous position merely because an arbitrary number changed. Repeated encounters benefit from variation when the alternatives make sense in their circumstances.
 
-A useful test is to provide a fixed set of circumstances and a reproducible random seed, record the character's observations and decisions, and compare the resulting behaviour when an AI rule is changed. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
+Fix the scenario and random seed, log the character's observations and decisions, then change one rule and compare the result. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
 
 The traces establish how the software behaved. They do not establish that a person found it convincing.
 
 ## An interesting opponent is the objective
 
-It is easy to make an opponent extremely effective by giving it information the player lacks, eliminating its response delays and allowing it to pursue the most advantageous action at every opportunity.
+Making a brutally effective opponent is relatively easy: give it information the player lacks, instant reactions and an unwavering preference for the best move.
 
 That may be appropriate for a narrow kind of simulation. Most entertainment games have a rather different objective. They need opponents whose actions provide opportunities to understand, anticipate and respond. The enemies must occasionally be allowed to make mistakes, and those mistakes should make sense within the rules of the game.
 
 A guard that investigates a misleading sound, a frightened Grunt and a fighter that commits to the wrong attack all give the player something interesting to do. They create a relationship between the intelligence represented by the software and the intelligence exercised by the person playing.
 
-The achievement of a well-designed opponent is not that it leaves us astonished by the complexity of the program behind it. It is that we spend the encounter thinking about the opponent instead of the program.
+A frightened Grunt isn't interesting because its source code is clever. It's interesting because you can understand why it ran, change your tactics accordingly and enjoy what happens next. When the enemy gets your attention and the algorithm doesn't, the programmer has done their job.
 
 [^1]: Epic Games, [AI Perception in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/ai-perception-in-unreal-engine).
+
 [^2]: Epic Games, [Behavior Tree Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview), including blackboards and event-driven execution.
+
 [^3]: Jeff Orkin (2006), [Three States and a Plan: The AI of F.E.A.R.](https://gdcvault.com/play/1013459/Three-States-and-a-Plan), Game Developers Conference.
+
 [^4]: Epic Games, [Artificial Intelligence in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/artificial-intelligence-in-unreal-engine?lang=en-US), overview of the perception, navigation and decision-making tools.

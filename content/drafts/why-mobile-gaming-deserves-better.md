@@ -1,6 +1,6 @@
 ---
 title: "Why Mobile Gaming Deserves Better"
-slug: why-mobile-gaming-deserves-better
+slug: "why-mobile-gaming-deserves-better"
 type: "Long read"
 description: "The creative potential of touchscreens, interruptible sessions and accessible design, and why mobile games need not be defined by intrusive monetisation or compromised ports."
 summary: "Making games for phones means designing for a different relationship between the player, the device and everyday life."
@@ -9,12 +9,12 @@ category: "Games / Industry"
 tags: ["Mobile gaming", "Game design", "Accessibility", "Monetisation", "Independent games"]
 related: ["j2me-mobile-gaming-history", "harrowick-three-heroes-one-thumb", "socialite-a-game-inside-a-social-network", "the-psychology-of-loot"]
 cover_label: "MOBILE DESIGN"
-art: campaigns
+art: "campaigns"
 ---
 
-There is something wonderfully appropriate about the act of touching the architecture in *Monument Valley*. An apparently impossible structure changes its arrangement in response to a gesture. The player is not necessarily required to learn a collection of conventional game controls before discovering what is interesting about the world.
+You touch an impossible building in *Monument Valley*, turn part of it and discover a route that wasn't there before. There is no need to imagine where a shoulder button might be on a sheet of glass. The screen itself is the toy. I find that a far more exciting starting point for mobile games than the prospect of shrinking a console controller.
 
-A telephone is an unusually direct device on which to offer such an experience. The player can see a thing, place a finger on it and attempt to change it. The device fits into circumstances in which many other forms of gaming would be inconvenient.
+A phone has a natural advantage in this sort of interaction. The player can see a thing, place a finger on it and attempt to change it. The device fits into circumstances in which many other forms of gaming would be inconvenient.
 
 It is peculiar, then, that discussions of mobile gaming can become almost entirely concerned with advertisements, in-app purchases and the ways commercial products persuade their audiences to return. These are important subjects. They are not a complete description of what it means to make a game for a touchscreen.
 
@@ -34,7 +34,7 @@ It also helps explain some of the incentives that shape the products offered on 
 
 There is nothing inherently objectionable about a business attempting to understand whether its product can support its development. A studio needs revenue to employ people, maintain software and make further games.
 
-The difficulty appears when a measure of commercial activity takes the place of an assessment of the experience itself. A person may spend considerable time with an interface because it is difficult to complete a necessary task. They may return frequently because the game creates a substantial cost for being absent. Neither observation establishes that they are receiving an experience they particularly value.
+Trouble starts when a business measures its success at keeping the player occupied and forgets to ask whether they enjoyed it. A person may spend considerable time with an interface because it is difficult to complete a necessary task. They may return frequently because the game creates a substantial cost for being absent. Neither observation establishes that they are receiving an experience they particularly value.
 
 A successful commercial model and a worthwhile game are compatible ambitions. They are distinct ambitions, and a designer needs to understand the relationship between them.
 
@@ -58,7 +58,7 @@ Not every game can be expressed effectively through a small collection of gestur
 
 ## A small screen can contain a substantial game
 
-It is easy to assume that designing for a telephone requires removing complexity from a game. In some circumstances, the more useful approach is to change where the complexity resides.
+A touchscreen needn't make the game simpler. It might make the act of expressing a complicated decision simpler.
 
 *Slice & Dice* is an instructive example. Its decisions concern a party of characters, dice, resources and the relationships between the actions available to them. The game can present a substantial tactical problem without requiring the player to perform a large number of rapid physical inputs. [^3]
 
@@ -80,13 +80,13 @@ A portrait-oriented game can be especially appropriate when the intended activit
 
 ![Illustrative portrait interface separating the primary view, status information and a reachable control region](../../assets/images/ff-mobile-interface.svg "Fourth Frame / original explanatory diagram; conceptual interface, not a device-specific reach measurement")
 
-The useful arrangement depends on the game and the player. Important visual information may belong in an area that is unlikely to be covered by a finger. Frequently used controls may benefit from a position that can be reached comfortably. Less urgent interactions can occupy a different part of the interface.
+There isn't a universally comfortable place for every button. Important visual information may belong in an area that is unlikely to be covered by a finger. Frequently used controls may benefit from a position that can be reached comfortably. Less urgent interactions can occupy a different part of the interface.
 
 A design can also offer several appropriate arrangements. A left-handed player may prefer a different placement. Someone with limited reach may benefit from adjustable controls. A tablet may provide enough room for an interface that would be quite impractical on a smaller phone.
 
-Apple's guidance recommends appropriately sized touch targets and consideration of safe areas and accessibility. [^2] The dimensions of a particular interface still need to be examined in the circumstances in which it will actually be used.
+Apple's guidance recommends appropriately sized touch targets and consideration of safe areas and accessibility. [^2] The dimensions of a particular interface still need to be examined in the situations in which it will actually be used.
 
-This is a reason to test on physical devices rather than rely exclusively on a large desktop preview. Text that appears perfectly legible on a development monitor may become difficult to read on the intended screen. A tooltip may extend beyond the visible area, and a collection of individually reasonable buttons may leave very little room for the game itself.
+Put the game on a phone before declaring the interface finished. Text that appears perfectly legible on a development monitor may become difficult to read on the intended screen. A tooltip may extend beyond the visible area, and a collection of individually reasonable buttons may leave very little room for the game itself.
 
 The designer can also examine how the interface behaves when the player performs the ordinary actions associated with the device. System gestures, notifications, changes in orientation and the appearance of a software keyboard can affect the space available to the game.
 
@@ -134,7 +134,7 @@ A phone is a battery-powered computer whose temperature can affect its performan
 
 Android's game-development guidance discusses power efficiency, frame pacing and thermal throttling. Its Dynamic Performance Framework provides facilities for observing certain aspects of the device's performance and thermal circumstances. [^8]
 
-A useful performance target therefore needs to account for more than the highest frame rate a device can achieve during a short test.
+Measure the frame rate the device can sustain, not just the impressive figure it reaches in the opening minutes.
 
 A game might offer several rendering settings, adjust some nonessential effects or choose a frame-rate target that can be maintained more consistently on a particular device. These decisions should account for the demands of the game. A change to the presentation rate must not accidentally alter the rules governing movement and combat.
 
@@ -176,13 +176,20 @@ A smaller game can concentrate its resources on interactions that belong natural
 
 Mobile games deserve better than being treated as a lesser version of another medium or as a collection of opportunities to extract revenue from ordinary moments of leisure.
 
-They deserve to be designed as games in their own right.
+The phone is already in our pockets. It doesn't need a game that invents a reason to demand our attention every hour. It needs one worth opening when we have some time of our own. There's a lot of creative territory left for the developer who takes that proposition seriously.
 
 [^1]: Sensor Tower (26 February 2026), [State of Gaming 2026 press release](https://sensortower.com/press/press-release-sensor-tower-state-of-gaming-gaming-drove-52-billion-downloads-82b-iap-revenue-on-mobile-and-12b-premium-revenue-on-steam), reporting estimates for 2025.
+
 [^2]: Apple Developer, [Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games) and [Game controls](https://developer.apple.com/design/human-interface-guidelines/game-controls), Human Interface Guidelines.
+
 [^3]: Tann, [Slice & Dice](https://tann.itch.io/slice-dice), official developer distribution page.
+
 [^4]: Poncle and Future Friends Games, [Vampire Survivors mobile FAQ](https://press.futurefriendsgames.com/Vampire-Survivors-mobile-FAQ-04f1edbd0e0542dcaba33a58a6dbeb34), launch approach; [official Google Play listing](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors). Monetisation details may change.
+
 [^5]: Android Developers, [The activity lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle) and [Processes and app lifecycle](https://developer.android.com/guide/components/activities/process-lifecycle).
+
 [^6]: Annapurna Interactive, [Florence](https://annapurnainteractive.com/games/florence), official game description.
+
 [^7]: Ustwo, [Monument Valley](https://ustwo.com/work/monument-valley/), project overview.
+
 [^8]: Android Developers, [Optimise power efficiency](https://developer.android.com/games/optimize/power) and [Android Dynamic Performance Framework](https://developer.android.com/games/optimize/adpf).

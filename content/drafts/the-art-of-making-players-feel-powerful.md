@@ -1,6 +1,6 @@
 ---
 title: "The Art of Making Players Feel Powerful Without Making Them Powerful"
-slug: the-art-of-making-players-feel-powerful
+slug: "the-art-of-making-players-feel-powerful"
 type: "Long read"
 description: "How animation, sound, enemy reactions, spatial design and combat feedback make players feel powerful without removing challenge or meaningful decisions."
 summary: "Why the feeling of strength depends on considerably more than the amount of damage a character inflicts."
@@ -9,10 +9,10 @@ category: "Games / Design"
 tags: ["Game design", "Game feel", "Combat", "Animation", "Player experience"]
 related: ["the-anatomy-of-perfect-combat", "the-illusion-of-intelligence", "epoc-why-spacecraft-should-have-physical-presence", "god-of-war-2018-review"]
 cover_label: "POWER"
-art: heroes
+art: "heroes"
 ---
 
-There is a surprisingly large difference between watching a health bar decline and feeling that a character has struck something with considerable force. The amount of damage can be identical. One attack may appear to have passed through the opponent without much consequence, while another makes the opponent stagger, changes the sound of the encounter and provides an opening for a subsequent action.
+Two attacks take twenty points off an enemy's health bar. One looks like a sword passing through a character made of cardboard. The other makes the opponent stagger, interrupts the sound of the fight and opens a chance to follow up. The numbers agree. My hands and ears are telling me two very different stories.
 
 Games have an unusual opportunity to explore this difference. They can decide how the world responds to an action, what information the player receives about that response and how the action is situated within a larger encounter.
 
@@ -30,7 +30,7 @@ In the first version, the attack produces an unremarkable visual effect and a sm
 
 The rules governing damage and the opponent's subsequent behaviour need not change. Its visual reaction might be an animation that does not interrupt its next gameplay action. Nevertheless, the second version can provide much more convincing evidence that the player has affected the world.
 
-The distinction between these two versions matters because increasing the damage would solve a different problem. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
+Increasing the damage solves the wrong problem. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
 
 ![Illustrative comparison of equal damage values with distinct visual, sound and reaction feedback](../../assets/images/ff-perceived-power.svg "Fourth Frame / original explanatory diagram; hypothetical values")
 
@@ -52,7 +52,7 @@ A designer attempting to achieve a similar effect need not reproduce that partic
 
 Weight is often communicated through acceleration, changes of direction, anticipation and recovery. A heavy object need not move slowly at every moment. Its movement can appear powerful when the player sees the effort involved in beginning it and the consequences of bringing it to an end.
 
-The difficulty is maintaining the player's ability to express an intention. Excessive delay can make a character feel incapable rather than strong. The movement needs to communicate weight without making the controls seem indifferent to the person operating them.
+The challenge is keeping the character under the player's control. Excessive delay can make a character feel incapable rather than strong. The movement needs to communicate weight without making the controls seem indifferent to the person operating them.
 
 ## What the opponent contributes
 
@@ -60,13 +60,13 @@ A great deal of perceived strength comes from the things a character acts upon. 
 
 Enemy reactions can provide a vocabulary for communicating outcomes. A small flinch can acknowledge a minor impact. A more substantial reaction can indicate an interruption, a failed defence or a loss of balance. The player can learn to recognise a useful difference between these results without constantly consulting an interface.
 
-It is important to distinguish presentation from changes to the rules. A stagger that prevents an opponent from attacking is a gameplay effect with implications for balance. An animation that merely conveys the impact may leave the opponent able to continue its intended action. Both can be useful, but they are not interchangeable.
+A dramatic reaction can be cosmetic or a genuine change to the rules; the distinction matters for balance. A stagger that prevents an opponent from attacking is a gameplay effect with implications for balance. An animation that merely conveys the impact may leave the opponent able to continue its intended action. Both can be useful, but they are not interchangeable.
 
 A misleading reaction can cause difficulties. If an enemy appears completely incapacitated but immediately produces a dangerous attack, the player has been given a poor account of the situation. The same applies when an opponent gives little indication that a successful strike has created an opening.
 
 In *Gears of War*, the relationship between the movement of a heavy character, the forceful presentation of weapons and the behaviour of opponents is an important part of its identity. The player does not need to be invulnerable for the encounter to convey considerable physical force. Cover, distance and the threats presented by enemies still matter.
 
-This is a useful design principle for games that want to establish a particularly strong protagonist. Give the character things whose behaviour changes in recognisable ways when they act. The environment can participate too. Objects might respond to movement, a piece of equipment can be displaced or a surface can retain evidence of an encounter.
+A powerful protagonist needs a world that looks and sounds affected by what they do. Give the character things whose behaviour changes in recognisable ways when they act. The environment can participate too. Objects might respond to movement, a piece of equipment can be displaced or a surface can retain evidence of an encounter.
 
 Those responses must be consistent with the kind of world the game is presenting. A small decorative reaction may establish more convincing physical continuity than an enormous effect that occurs indiscriminately whenever the player touches something.
 
@@ -100,7 +100,7 @@ The subsequent *DOOM Eternal* develops a related relationship between combat, mo
 
 These games demonstrate a distinction between being powerful and being free from consequences. An exceptionally capable protagonist can still need to make urgent decisions. Indeed, a threatening encounter may be one of the things that establishes the significance of those capabilities.
 
-This is not an argument that every game should reproduce the resource economy of *DOOM*. It is an example of a more general relationship between danger and agency. The game can give the player an effective means of responding to a problem without removing the problem itself.
+There's no need for every game to inherit *DOOM*'s resource economy. It is an example of a more general relationship between danger and agency. The game can give the player an effective means of responding to a problem without removing the problem itself.
 
 A character who has little to fear may appear powerful in a cutscene. A character who has several interesting ways to address a dangerous situation can allow the player to experience that power through their decisions.
 
@@ -114,7 +114,7 @@ A weapon that affects a group of opponents can be impressive when the game provi
 
 The architecture of an arena can establish a relationship between the player's abilities and the things they want to accomplish. A platform, a route around an obstacle or an object that can be used during a fight may give the same movement system additional purpose.
 
-This is particularly relevant to a game about a spacecraft. A ship that can move rapidly and fire powerful secondary weapons may still feel ineffective if every encounter consists of a few dispersed opponents that offer little opportunity for an offensive response.
+Consider a spacecraft. A ship that can move rapidly and fire powerful secondary weapons may still feel ineffective if every encounter consists of a few dispersed opponents that offer little opportunity for an offensive response.
 
 Fourth Frame's earlier EPOC design notes consider the physical presence of ships and the role of collisions. Those questions illustrate how a player's impression of a vehicle can depend on how other objects behave around it. A more convincing vessel need not acquire additional numerical advantages. It may benefit from a world that gives its existing properties meaningful consequences.
 
@@ -126,7 +126,7 @@ An unusually powerful character benefits from a world that provides a scale agai
 
 A game can establish that scale by allowing the player to encounter opponents of different capabilities. An ordinary opponent can provide a useful demonstration of something the character has learnt. A more demanding opponent can then require those same capabilities to be exercised with greater precision.
 
-There is a temptation to increase every opponent's health and damage whenever a player acquires new equipment. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
+Increasing every enemy's health and damage whenever the player upgrades their equipment is a tempting solution. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
 
 If the player acquires a considerably stronger weapon and every subsequent opponent requires exactly as many attacks as before, the improvement may have little practical meaning. The game needs another way of expressing the difference.
 
@@ -160,7 +160,7 @@ Construct two versions of a short encounter with identical damage values, collis
 
 If one version seems more powerful but also makes it more difficult to recognise the opponent's next action, the developer has discovered a trade-off. If players infer that the attack interrupts an enemy when it does not, the presentation needs to be reconsidered.
 
-The test can be extended to a group of encounters. Keep the player's abilities the same and change the circumstances in which they are used. A movement ability may become more interesting when there are several valuable positions to occupy. An area attack may acquire a useful purpose when opponents approach in different arrangements.
+The test can be extended to a group of encounters. Keep the player's abilities the same and change the situations in which they are used. A movement ability may become more interesting when there are several valuable positions to occupy. An area attack may acquire a useful purpose when opponents approach in different arrangements.
 
 It is also worth examining what happens after the initial novelty has diminished. An elaborate animation may be impressive on its first appearance and become frustrating after a dozen repetitions. A brief presentation that communicates an important event consistently may have greater value over the course of a campaign.
 
@@ -168,8 +168,10 @@ None of these observations requires the developer to invent a numerical measure 
 
 A game can of course make a character stronger if that is an intended part of its progression. The useful discipline is to understand whether the player needs a new capability, a more interesting opportunity to exercise an existing one or a clearer account of what it has achieved.
 
-The best power fantasies are not necessarily those in which the player has the fewest problems. They are the ones in which the player has good reasons to believe they can do something remarkable about the problems they face.
+The power fantasy I'd rather play is the one that puts something formidable in my way and gives me an equally formidable answer. An impressive weapon deserves an interesting fight.
 
 [^1]: [Designing Game Feel: A Survey](https://doi.org/10.1109/TG.2021.3072241), IEEE Transactions on Games; discussion of amplification, feedback and the execution of player intentions.
+
 [^2]: [The effects of juiciness in an action RPG](https://www.sciencedirect.com/science/article/pii/S1875952118300879), Entertainment Computing, 2020; experimental results from four feedback conditions.
+
 [^3]: Kurt Loudy and Jake Campbell, id Software (2018), [Embracing Push Forward Combat in DOOM](https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-), GDC Vault session abstract.

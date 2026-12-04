@@ -6,15 +6,15 @@ description: "Practical lessons from Jason Schreier's Blood, Sweat, and Pixels o
 summary: "Ten very different projects offer a useful starting point for understanding the uncertainty of making games."
 deck: "The most interesting lesson of a production history may be the decision a developer makes before the next project begins."
 category: "Games / Industry"
-tags: ["Jason Schreier","Blood Sweat and Pixels","Game production","Game development","Independent games"]
-related: ["ai-can-build-a-game-can-it-make-one-fun","the-aaa-production-trap","the-death-of-the-finished-game"]
+tags: ["Jason Schreier", "Blood Sweat and Pixels", "Game production", "Game development", "Independent games"]
+related: ["ai-can-build-a-game-can-it-make-one-fun", "the-aaa-production-trap", "the-death-of-the-finished-game"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-There is a comforting assumption in the early stages of a software project: the difficult part will be implementing the things we have decided to make. Once the systems exist, the project will gradually acquire the character of the product we imagined.
+A familiar temptation in software development is to imagine that the difficult part will be implementing the plan. Draw the architecture, estimate the work, finish the tickets. Then you hand a build to somebody and discover that the software you've been steadily making is not quite the game they want to play.
 
-Games have a rather inconvenient way of exposing the weakness of that assumption. The systems may all exist and the intended experience may remain elusive.
+A progress report can tell us the systems exist. It can't tell us whether they're worth playing.
 
 Jason Schreier's 2017 book *Blood, Sweat, and Pixels* offers ten production histories through which to consider this problem. This article is not a substitute for the book or a chapter-by-chapter reconstruction of its reporting. It uses the publicly documented subjects and premise as a starting point for an independent examination of practical development decisions. [^1]
 
@@ -26,7 +26,7 @@ The book covers *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Diablo 
 
 That variety prevents us from treating the problems of game development as a single phenomenon. A solo developer can have an enormous degree of creative control but very little capacity to undertake simultaneous tasks. A large organisation can employ specialists for those tasks while acquiring dependencies that make changes difficult.
 
-The useful question is what each project is capable of learning before its remaining commitments become too expensive to reconsider.
+How much can a studio learn while it can still afford to change direction?
 
 ## 1. A vision is not a production plan
 
@@ -44,7 +44,7 @@ The development of *Stardew Valley* is frequently cited as evidence of what an i
 
 A solo developer who undertakes the roles of artist, programmer, designer and producer has fewer organisational dependencies than a large studio. They also have fewer colleagues who can continue one part of the work when they need to concentrate on another.
 
-The important lesson is not to attempt to reproduce the hours or circumstances of another person's success. It is to identify the parts of the project that genuinely benefit from a single creative direction and the parts that can be simplified, purchased, delegated or removed.
+Don't copy another developer's punishing schedule. Decide which decisions need your attention and which parts of the work you can simplify, buy, delegate or cut.
 
 A production plan should include the creator's living expenses and the possibility of a disappointing release. Their time is not free merely because nobody else is paying their salary.
 
@@ -100,9 +100,12 @@ The value of a production history is that it permits us to examine decisions und
 
 A developer can take something practical from the ten projects without imagining that they have discovered a universal recipe. Investigate the risky assumptions before building extensive content. Protect the people doing the work. Give a release an intelligible definition. Preserve enough flexibility to change an unhelpful decision.
 
-And occasionally stop to play the thing being made. A list of completed features is a remarkably poor substitute for discovering whether the game is enjoyable.
+The next time I look at a project plan, I'd rather ask what the team has learned than how many tickets it has closed. A finished inventory system is a useful milestone. A game that makes somebody want to use it is the much more interesting one.
 
 [^1]: Smithsonian Libraries, [catalogue and contents of Blood, Sweat, and Pixels](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850), 2017.
+
 [^2]: Publisher description via [OverDrive](https://www.overdrive.com/media/3070561/blood-sweat-and-pixels).
+
 [^3]: Jason Schreier (22 February 2017), [author's announcement of the book](https://kotaku.com/i-wrote-a-book-about-the-making-of-uncharted-4-star-wa-1792635169).
+
 [^4]: Matthew Davis, Subset Games (2019), [Into the Breach Design Postmortem](https://www.gdcvault.com/play/1025772/-Into-the-Breach-Design), session description.

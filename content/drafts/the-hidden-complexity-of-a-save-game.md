@@ -1,6 +1,6 @@
 ---
 title: "The Hidden Complexity of a Save Game"
-slug: the-hidden-complexity-of-a-save-game
+slug: "the-hidden-complexity-of-a-save-game"
 type: "Long read"
 description: "Why saving a game involves persistent identity, consistent snapshots, versioned data, crash recovery, cloud conflicts and compatibility across years of updates."
 summary: "The engineering behind a button that promises to preserve hours of somebody's life."
@@ -9,12 +9,12 @@ category: "Games / Technology"
 tags: ["Software engineering", "Save games", "Persistence", "Game development", "Testing"]
 related: ["the-engineering-of-a-living-world", "the-architecture-of-a-roguelike", "do-we-actually-own-our-video-games", "why-we-keep-starting-games-we-never-finish"]
 cover_label: "PERSISTENCE"
-art: mass
+art: "mass"
 ---
 
-A player has spent an evening completing an expedition. They have acquired a piece of equipment, lost another, spoken to several characters and made a decision about the next part of the adventure. Before switching off the machine, they choose to save.
+It's been a good evening's expedition. You've picked up equipment, lost some of it, spoken to several characters and decided where to head next. Time to turn the machine off. A small confirmation appears when you save, and you trust it with the last few hours of your life.
 
-It is a reassuringly ordinary action. A small message appears, the player puts down the controller and the game becomes something they can return to another day. There is very little reason for them to consider what the software has undertaken to make that possible.
+Most of us don't give that confirmation much thought until the day it turns out to have been wrong.
 
 Several months later, the circumstances may be rather different. The game has been updated, an old item has been redesigned and the machine on which the adventure began has been replaced. The player still expects to find the same character in the same circumstances, with an intelligible account of everything that happened.
 
@@ -30,7 +30,7 @@ The computer may also contain thousands of other values associated with presenti
 
 A save game need not retain every one of these values. Some are meaningful facts about the adventure; others are temporary means of producing its current presentation.
 
-The distinction matters. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
+A sword you've given away shouldn't magically reappear in your inventory when a scene reloads. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
 
 The developer can define a persistent representation that describes the things the game promises to remember. An item record might contain an identifier, its type, its owner and any attributes that were deliberately altered during the adventure. Other systems can reconstruct the appropriate model, animation and interface when the item becomes relevant again.
 
@@ -46,7 +46,7 @@ To the player these are encounters with the same person. To the program they may
 
 Persistent identifiers help maintain that relationship. The merchant's record can be associated with an identifier that remains stable across scene loads. An item borrowed from the merchant, a promise made to them and an outstanding conversation can refer to that identifier rather than to a temporary object in memory.
 
-This is familiar territory for developers who have worked with databases. A persistent identity gives different records a way of referring to the same thing without requiring it to be present in memory at the time.
+As someone who has worked with business systems, I recognise the importance of this immediately: identity has to survive changes in representation. A persistent identity gives different records a way of referring to the same thing without requiring it to be present in memory at the time.
 
 There are pitfalls when identifiers are derived from circumstances that can change. A reference based on the position of a character in a list might point to a different person after the list is rearranged. A reference based on an editable file name may cease to work after an innocent change to the organisation of the project.
 
@@ -64,13 +64,13 @@ If the save records the inventory before the item is removed from the ground but
 
 Neither subsystem necessarily contains a defect when examined independently. The problem lies in the relationship between the moments at which their states were captured.
 
-A useful snapshot represents a consistent logical point in the simulation. The game can arrange for important changes to be completed before collecting the relevant state. It can then pass an immutable representation to a background task for serialisation and storage.
+A snapshot must capture the world at one consistent logical point. The game can arrange for important changes to be completed before collecting the relevant state. It can then pass an immutable representation to a background task for serialisation and storage.
 
 For a small game, taking a snapshot at an appropriate boundary in the game loop may be sufficient. A more complicated simulation could require a versioned state representation or a more explicit arrangement for coordinating transactions.
 
 Saving asynchronously does not remove the requirement for consistency. A background thread reading live mutable objects while the simulation continues might produce an equally inconsistent result. Unreal's documentation recommends asynchronous saving for larger amounts of data or saving during active play, but the game's responsibility for the data being saved remains. [^2]
 
-There is also an ordering problem when several autosaves are initiated close together. An older save operation might finish after a newer one. Without an appropriate policy, the older operation could replace more recent progress.
+Rapid autosaves create another trap: they can finish out of order. An older save operation might finish after a newer one. Without an appropriate policy, the older operation could replace more recent progress.
 
 A single ordered writer, explicit revision identifiers or a suitable transaction mechanism can address this problem. The principle is that a successful operation must not quietly move the player's adventure backwards.
 
@@ -108,7 +108,7 @@ The loader can examine the version, lengths and important relationships before r
 
 A good recovery policy distinguishes a damaged candidate from an older valid generation. It should give the player useful information about which progress can be recovered rather than automatically replacing everything with a new game.
 
-This is one of the reasons to test recovery separately from ordinary saving. A perfectly functioning save operation tells us relatively little about what happens when the next one fails.
+Test recovery independently of the happy path. A perfectly functioning save operation tells us relatively little about what happens when the next one fails.
 
 ## Updates change what the numbers mean
 
@@ -120,7 +120,7 @@ A save format can contain an explicit schema version. The loader recognises the 
 
 A series of relatively small migration functions may be easier to test than a collection of special conditions spread throughout the game. Each transformation can have a recognisable input and output. Older examples can be retained as fixtures, providing evidence that the migration still works after subsequent changes.
 
-It is useful to distinguish a migration that changes representation from one that changes gameplay. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
+Distinguish a migration that changes representation from one that changes gameplay. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
 
 The latter can be unavoidable. Balance changes and content updates are legitimate parts of development. Players should nevertheless be able to understand what has happened, particularly when an update affects an important part of a character they have spent considerable time developing.
 
@@ -174,9 +174,9 @@ Migration tests can retain representative files from previous releases. They sho
 
 Failure-injection tests can interrupt a save at several stages. The system should recover an appropriate valid generation after each simulated interruption. The tests can also examine disk exhaustion, invalid data and the failure of an optional cloud operation.
 
-The useful lesson of SQLite's crash-testing approach is that the behaviour under failure should be examined deliberately, rather than inferred from the behaviour under favourable conditions. [^3]
+SQLite's crash-testing approach offers a good example of testing failure deliberately instead of extrapolating from a successful save. [^3]
 
-There is also value in testing the circumstances in which the player is allowed to save. A game that permits saving during a complicated encounter needs to restore enough information to resume that encounter coherently. A game that only saves at recognised checkpoints can reduce some complexity, but should make the boundary clear.
+Test the places and moments at which the game permits a save. A game that permits saving during a complicated encounter needs to restore enough information to resume that encounter coherently. A game that only saves at recognised checkpoints can reduce some complexity, but should make the boundary clear.
 
 A mobile game deserves particular attention because the operating system can interrupt its activities without allowing the player to complete a conventional exit procedure. Persistent progress should not rely on an assumption that a particular final callback will always occur.
 
@@ -192,9 +192,12 @@ That is why the appearance of a confirmation saying that progress has been saved
 
 The engineering may involve stable identifiers, carefully defined state, versioned schemas, transactions, backups and deliberately unpleasant tests. The player need not know about any of these arrangements.
 
-They should simply be able to put the game down, attend to the rest of their life and return to an adventure that remembers them.
+A game can replace a texture from the installation files. It can't download the particular adventure you had last Tuesday. The modest little save confirmation ought to mean that when you come back, the world will remember.
 
 [^1]: Godot Engine, [Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html), introductory persistent-object serialisation example.
+
 [^2]: Epic Games, [Saving and Loading Your Game in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/saving-and-loading-your-game-in-unreal-engine), save-game classes and asynchronous saving.
+
 [^3]: SQLite, [Atomic Commit In SQLite](https://sqlite.org/atomiccommit.html), including durability assumptions and crash testing; and [How To Corrupt An SQLite Database File](https://www.sqlite.org/howtocorrupt.html).
+
 [^4]: Valve, [Steam Cloud support](https://help.steampowered.com/en/faqs/view/68D2-35AB-09A9-7678), including local and remote file conflicts.

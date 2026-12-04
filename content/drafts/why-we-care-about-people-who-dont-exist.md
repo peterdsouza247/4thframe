@@ -1,6 +1,6 @@
 ---
 title: "Why We Care About People Who Don't Exist"
-slug: why-we-care-about-people-who-dont-exist
+slug: "why-we-care-about-people-who-dont-exist"
 type: "Long read"
 description: "Why do fictional video game companions inspire affection, loyalty and grief? Exploring character attachment, player agency and the craft of relationships."
 summary: "The psychology and narrative design behind the companions we remember long after the game ends."
@@ -9,10 +9,10 @@ category: "Games / Psychology"
 tags: ["Psychology", "Narrative design", "Companions", "Mass Effect", "RPGs"]
 related: ["mass-effect-revisited", "mass-effect-n7-day-galaxy-worth-caring-about", "why-dragon-age-original-trilogy-mattered", "telltales-batman-reinvention"]
 cover_label: "PSYCHOLOGY"
-art: mass
+art: "mass"
 ---
 
-There is a small ritual aboard the Normandy in *Mass Effect 2*. After a mission, Shepard walks through the ship to see whether anybody has something new to say. No spectacular battle awaits at the other end of the corridor. There may be a conversation about calibrations. Even so, the prospect of hearing from these people can be a reason to return to the ship.
+After a mission in *Mass Effect 2*, Shepard has a perfectly good reason to ignore the galaxy map and wander around the Normandy. Someone might have something to say. Garrus, admittedly, might have more calibrations to do. But that's part of the charm. It's one of my favourite games, and the conversations between missions are a big part of why its cast matters to me.
 
 A less interesting game might have put the same dialogue in a menu. It would have been considerably faster to open Garrus's profile, select the latest conversation and return to the galaxy map. The fact that this sounds like a poor substitute tells us something about the way fictional characters acquire significance. We have learnt where to find them, what matters to them and what sort of company they are. The Normandy is partly a place because it has inhabitants.
 
@@ -52,9 +52,9 @@ A character who always praises the player may be agreeable company, at least for
 
 Part of the appeal of a well-written companion is learning to recognise a perspective that differs from one's own. Lae'zel's attitudes in *Baldur's Gate 3* are initially shaped by a culture and set of obligations the player may not share. Morrigan in *Dragon Age: Origins* has priorities that can be very different from those of a conventionally heroic protagonist. Neither requires the player to agree with everything she says.
 
-This is where consistency becomes more important than constant approval. A disagreement that arises naturally from a character's established beliefs can make a relationship more convincing. An unexpected objection that appears to have been inserted merely to extend a quest may have the opposite effect.
+A convincing friend needs a consistent character more than a permanently approving expression. A disagreement that arises naturally from a character's established beliefs can make a relationship more convincing. An unexpected objection that appears to have been inserted merely to extend a quest may have the opposite effect.
 
-There is also a useful distinction between understanding and liking. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
+Understanding a companion doesn't require liking everything they do. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
 
 Approval systems can support this process by recording reactions and opening or closing opportunities. They become less convincing when the player is encouraged to treat somebody's personality as a score to maximise. If a guide can prescribe exactly the flattering words required for a romance, the game has made it possible to optimise a relationship without necessarily understanding the person involved.
 
@@ -80,17 +80,17 @@ Games need not offer complete freedom for a player to experience responsibility.
 
 ## A small amount of continuity goes a long way
 
-There is an interesting difference between having an impressive number of conversations and feeling that a conversation belongs to a continuing relationship. An NPC with a hundred lines of incidental dialogue may still feel quite anonymous if the player cannot see any connection between the things they say. A character with a much smaller collection of lines can become familiar if those lines refer to a recognisable history.
+A hundred conversations can still add up to a very lonely adventure. An NPC with a hundred lines of incidental dialogue may still feel quite anonymous if the player cannot see any connection between the things they say. A character with a much smaller collection of lines can become familiar if those lines refer to a recognisable history.
 
 The Normandy is an effective setting for this because the player has opportunities to return at their own pace. A conversation can end without the game immediately asking what they want to do next. Later, an event gives the player a reason to return. The setting and the spacing of the conversations create a continuity that would be difficult to reproduce if all the same exchanges took place in one long cinematic.
 
-It is worth comparing this to an RPG companion whose dialogue is exhausted very early in an adventure. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
+Compare that with a companion who runs out of dialogue halfway through an RPG. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
 
 A designer need not write a response to everything. A companion might remember a few important events, react differently in the company of particular characters and occasionally initiate an exchange rather than wait to be interrogated. A relatively small number of well-placed changes can create the impression of a history because they occur in circumstances the player remembers.
 
 The opposite problem arises when the game insists on reminding the player about a relationship. Repeated requests to complete a companion quest can make it feel like another outstanding obligation. A scene that would have been touching when encountered naturally can feel rather different after three notifications. A designer needs to give players room to express interest voluntarily.
 
-There is a production consequence here. When a companion has several possible relationships, a writer and programmer must agree on what the system remembers. The history of a relationship cannot reliably be reconstructed from an approval score alone. Two players might have an identical score after making quite different choices. A few explicit facts about past events can be much more useful to a writer than another numerical measure of affection.
+The writer and programmer have to solve this together. When a companion has several possible relationships, a writer and programmer must agree on what the system remembers. The history of a relationship cannot reliably be reconstructed from an approval score alone. Two players might have an identical score after making quite different choices. A few explicit facts about past events can be much more useful to a writer than another numerical measure of affection.
 
 ## What happens when we replay a relationship?
 
@@ -106,7 +106,7 @@ It is also a useful warning about treating replay as a contest to unlock every a
 
 ## Can a relationship be meaningful if it is one-sided?
 
-People sometimes describe affection for fictional characters as a poor imitation of a real relationship. That judgement makes little room for the ordinary experience of art. A reader does not need to believe that a fictional person is available for a conversation in order to find their story comforting or upsetting.
+People sometimes describe affection for fictional characters as a poor imitation of a real relationship. That judgement makes little room for the ordinary experience of art. A reader does not need to believe that a fictional person is available for a conversation to find their story comforting or upsetting.
 
 Research has examined relationships between adult attachment patterns and engagement with fictional characters, including identification and parasocial interaction. [^4] The findings should be interpreted as relationships among psychological measures, not a means of diagnosing a particular player from their choice of favourite companion. There is no reason to conclude that somebody who enjoys Garrus's company must be lonely, or that enjoying a fictional romance demonstrates an inability to form a real one.
 
@@ -122,7 +122,7 @@ Imagine asking Garrus about something that happened earlier in the story. A gene
 
 A hybrid design could restrict generation to less consequential exchanges while retaining authored decisions, beliefs and major emotional scenes. A reliable record of events, carefully defined boundaries and explicit consent for any use of real performers' voices or likenesses would also matter. Long conversations should not be taken as evidence of a healthy or valuable relationship merely because an engagement metric improves.
 
-There is an additional responsibility when systems are designed to simulate affection. A fictional character can be written to disagree and occasionally leave the player alone. An adaptive system optimised to keep somebody talking might instead have incentives to flatter them, encourage dependence or avoid acknowledging that it is software. The design of such a system deserves scrutiny beyond whether the dialogue sounds natural.
+Simulating affection brings a separate ethical responsibility. A fictional character can be written to disagree and occasionally leave the player alone. An adaptive system optimised to keep somebody talking might instead have incentives to flatter them, encourage dependence or avoid acknowledging that it is software. The design of such a system deserves scrutiny beyond whether the dialogue sounds natural.
 
 ## The people who make the place
 
@@ -130,9 +130,12 @@ Some of the most memorable moments with companions are undramatic. Checking a sh
 
 That is a considerable achievement in writing and game design. It requires the character to have a recognisable identity, a place within the world and reasons to be there other than attending to the protagonist. It requires room for the player to become familiar with them.
 
-Fictional people cannot care about us independently of their creators. We can care about them, and what they represent, without forgetting that distinction. Good games make that possible by giving us enough time and enough shared experience to understand why a particular person matters.
+Garrus doesn't have a life outside the script. He has enough of a life within it that we can understand why he's busy, why he disagrees with us and why we might want to see him again. For a handful of lines of dialogue and an ordinary walk down a corridor, that's quite an achievement.
 
 [^1]: [Characterising the Influence of Parasocial Experience on the Media Figures' Audiences: A Scoping Review](https://pubmed.ncbi.nlm.nih.gov/42193687/), 2026.
+
 [^2]: Melissa L. Lewis, René Weber and Nicholas David Bowman (2008), [They May Be Pixels, But They're MY Pixels: Developing a Metric of Character Attachment in Role-Playing Video Games](https://pubmed.ncbi.nlm.nih.gov/18721102/).
+
 [^3]: [Transportability and Presence as Predictors of Avatar Identification Within Narrative Video Games](https://pubmed.ncbi.nlm.nih.gov/26919032/), 2016.
+
 [^4]: [Adult attachment and engagement with fictional characters](https://pubmed.ncbi.nlm.nih.gov/34504387/), 2021.

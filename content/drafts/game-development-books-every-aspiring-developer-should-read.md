@@ -6,13 +6,13 @@ description: "A practical reading path for aspiring game developers, covering ga
 summary: "Which game development books to read first, what each teaches and how to put the ideas into practice."
 deck: "A useful book about making games ought to change the next game you make."
 category: "Games / Industry"
-tags: ["Game development books","Game design","Game programming","Learning","Independent games"]
-related: ["the-anatomy-of-perfect-combat","how-video-games-manipulate-time","ai-can-build-a-game-can-it-make-one-fun"]
+tags: ["Game development books", "Game design", "Game programming", "Learning", "Independent games"]
+related: ["the-anatomy-of-perfect-combat", "how-video-games-manipulate-time", "ai-can-build-a-game-can-it-make-one-fun"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-An aspiring game developer can acquire an impressive collection of books without finishing a single game. There is nothing wrong with enjoying the books. If the intention is to make something, however, it is worth choosing reading material according to the questions the project actually needs to answer.
+You can assemble a magnificent library on game development and still have no game to show for it. I like the idea of using books differently. Build something small enough to finish, find a problem you don't understand and pick a book that can help you investigate it.
 
 The following recommendations form a practical learning path. They are selected for their documented coverage rather than presented as newly completed personal reviews. The exercises accompanying them are original suggestions for putting the subjects into practice.
 
@@ -26,7 +26,7 @@ You do not need to read all of these before beginning. A small game and one usef
 
 Schell's book approaches the design of games through a collection of perspectives and questions. Its coverage extends beyond the arrangement of mechanics to the experience, presentation and circumstances of play. [^1]
 
-This is useful for somebody whose game has become a collection of features without a particularly clear identity. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
+I'd reach for this when a feature list has become more impressive than the prototype. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
 
 Try this: make a small game in which the player has to cross a dangerous room. Describe the experience you want, then examine the room from the perspective of the player's decisions, the information available to them and the activity they will repeat. Change one thing and see whether the experience becomes closer to the one you intended.
 
@@ -36,7 +36,7 @@ The book is a broad reference. You need not work through every perspective befor
 
 Fullerton's book takes a playcentric approach, with exercises that develop the ability to prototype, examine game systems and investigate the experience through playtesting. [^2]
 
-This is a particularly appropriate starting point for someone who can describe an ambitious game but has little experience of testing one. You can begin with cards, counters or an extremely simple digital prototype.
+I'd put this near the top of the pile for somebody with a grand design and nobody who's played it. You can begin with cards, counters or an extremely simple digital prototype.
 
 Try this: design a two-player game involving a limited resource and three possible actions. Ask somebody to play without receiving strategic advice. Observe whether the decisions they make correspond to the ones you expected. Change a rule and repeat the experiment.
 
@@ -56,7 +56,7 @@ Try this: take a mechanic you enjoy and write down what a newcomer learns in the
 
 Swink examines the qualities of interacting with a virtual object, including control, response, perception and the contribution of presentation. [^4]
 
-This is an especially useful book for an action-game developer who has implemented movement and combat but finds the resulting experience oddly lifeless.
+If your character can move and fight but feels like a shopping trolley with a sword, this is the book to reach for.
 
 Try this: create a small movement test with two versions of the same character. Alter acceleration, stopping behaviour or visual feedback while retaining the same objective. Ask players which version they prefer and why. Resist the temptation to change every variable simultaneously.
 
@@ -112,13 +112,20 @@ For a programmer, begin with a small playable project and *Game Programming Patt
 
 Read a production history alongside those activities. It can provide a useful reminder that technical competence is only one of the things a project needs. You should also be learning how to evaluate scope, take feedback and bring a small experience to a satisfactory conclusion.
 
-The best test of a development book is not the number of pages you have read. It is whether you can identify a better question to ask about the game you are making.
+Pick a book and an experiment small enough to finish this week. Let the book help you change something, then see what happens when somebody plays. You've done more useful reading than the person who bought the whole list and never opened an editor.
 
 [^1]: Jesse Schell, [The Art of Game Design, third edition](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), publisher record identified by ISBN.
+
 [^2]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site.
+
 [^3]: Raph Koster, [A Theory of Fun for Game Design](https://theoryoffun.com/), official book site.
+
 [^4]: Steve Swink, [Game Feel](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282), publisher description.
+
 [^5]: Robert Nystrom, [Game Programming Patterns](https://gameprogrammingpatterns.com/), author-hosted online edition.
+
 [^6]: Jason Gregory, [Game Engine Architecture](https://gameenginebook.com/), book site and edition information.
+
 [^7]: Smithsonian Libraries, [Blood, Sweat, and Pixels catalogue and contents](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850).
+
 [^8]: Jordan Mechner, [The Making of Prince of Persia](https://www.jordanmechner.com/en/books/journals/).

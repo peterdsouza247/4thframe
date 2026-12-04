@@ -1,6 +1,6 @@
 ---
 title: "The Beauty of Being Lost: The Death of Discovery"
-slug: the-beauty-of-being-lost
+slug: "the-beauty-of-being-lost"
 type: "Long read"
 description: "How landmarks, curiosity, environmental clues and uncertainty make exploration in games meaningful, and how guidance can support rather than replace discovery."
 summary: "Why finding our own way through a virtual world can matter more than arriving at the next objective."
@@ -9,10 +9,10 @@ category: "Games / Design"
 tags: ["Exploration", "Game design", "Curiosity", "Open worlds", "Environmental storytelling"]
 related: ["the-tyranny-of-convenience", "why-some-games-feel-like-coming-home", "what-made-elden-ring-great", "when-the-world-stopped-being-the-point"]
 cover_label: "DISCOVERY"
-art: azeroth
+art: "azeroth"
 ---
 
-A player standing on a hill in an unfamiliar game world notices a tower beyond a forest. It does not appear to be part of the immediate objective. There is something about its shape, however, that suggests it might be worth visiting. The player decides to find a way across the valley.
+The tower is visible from the hilltop, just beyond the forest. There's no quest marker on it and nobody has offered you a reward for going there. But you've spotted it, and now you want to know whether you can cross the valley. The game has given you an objective without writing one down.
 
 The same journey could begin with a notification that identifies the tower, lists the reward available there and draws a line through the forest. Both versions might lead the player to the same place. The second has changed the nature of the journey rather substantially.
 
@@ -30,13 +30,13 @@ It is difficult to become curious about a subject of which we have absolutely no
 
 George Loewenstein's information-gap account of curiosity describes the importance of becoming aware of a gap in one's understanding. A familiar object behaving unexpectedly, a question whose answer seems within reach or a fragment of a story can draw attention towards something still unknown. [^1]
 
-This is a useful perspective on exploration because it distinguishes curiosity from the mere absence of information. A large landscape containing thousands of unidentified objects may be bewildering without providing a convincing reason to examine any particular one.
+Mystery requires a clue. An empty map isn't inherently intriguing. A large landscape containing thousands of unidentified objects may be bewildering without providing a convincing reason to examine any particular one.
 
 A player who discovers a damaged bridge, notices a road continuing on the other side and learns that a settlement once stood nearby has several possible questions. What happened to the bridge? Is there another way across? Does the settlement still exist? These questions arise from relationships between the things the player has observed.
 
 The game need not answer all of them. Some may be useful simply because they encourage the player to consider the history and geography of the place. Others may lead to something the developer deliberately placed there.
 
-There is a particular pleasure in discovering that a question one formulated was worth pursuing. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
+It is enormously satisfying to find out that something you noticed was worth investigating. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
 
 The information-gap account does not establish that every player will be drawn to the same object. Prior knowledge, preferences and the activities people expect from a particular genre all affect what they find interesting. A good world can contain several kinds of invitation.
 
@@ -50,15 +50,15 @@ A landmark need not be exceptionally large to perform this function. A distincti
 
 Consider two possible landscapes. One contains several valleys whose paths and vegetation are almost indistinguishable. The other contains a few distinctive formations, each visible from several places, with different routes connecting them. The second can be easier to learn without providing the player with any additional interface guidance.
 
-This is the distinction between withholding navigation instructions and providing an intelligible environment. A game that removes its minimap but offers very little useful information in the world may have made navigation unnecessarily difficult rather than interesting.
+Removing a compass is easy. Giving the world enough visual information to navigate without one is the harder design job. A game that removes its minimap but offers very little useful information in the world may have made navigation unnecessarily difficult rather than interesting.
 
-A useful landmark can also provide information about the kind of activity that might be available nearby. A settlement suggests inhabitants. A ruined structure suggests history. The presence of a previously encountered species may tell the player something about the conditions of a region.
+A landmark can tell us what we might find nearby. A settlement suggests inhabitants. A ruined structure suggests history. The presence of a previously encountered species may tell the player something about the conditions of a region.
 
 These are not necessarily promises about the precise reward available. They are invitations to form a reasonable expectation and examine whether it is correct.
 
 ## The map as a record of understanding
 
-There is a difference between a map that presents the player's acquired knowledge and a map that describes everything worth doing in advance.
+A map can be your record of a journey, or it can be an itinerary someone has drawn for you.
 
 The first can be a remarkably useful tool for exploration. It allows a player to establish relationships between places, plan a route and remember where they have already been. It can reduce the administrative difficulty of maintaining knowledge without resolving every interesting question about the world.
 
@@ -68,7 +68,7 @@ Neither map is necessarily inappropriate. A game about efficiently managing a la
 
 *Elden Ring* offers an interesting compromise. Its map fragments provide information about the geography of regions, and its map supports navigation and markers. The player can still notice unusual places in the landscape and establish their own reasons for visiting them.
 
-A useful map need not be a perfect representation of the player's memory. It can contain information supplied by people within the world or indicate opportunities the character has been told about. The distinction is between providing a means of interpreting evidence and presenting every interesting conclusion as an instruction.
+A map can contain more than what you've seen yourself. It can contain information supplied by people within the world or indicate opportunities the character has been told about. The distinction is between providing a means of interpreting evidence and presenting every interesting conclusion as an instruction.
 
 Personal markers can be particularly valuable because they allow the player to express an intention without requiring them to follow it immediately. Something seen in the distance can become a plan for a subsequent adventure rather than another mandatory entry in a list.
 
@@ -80,7 +80,7 @@ The player has had a small opportunity to author the structure of their own expl
 
 A GDC session by narrative designer Kelsey Beachum discusses how the game's narrative was arranged to encourage curiosity-driven exploration. [^3] The unusual structure of the adventure requires the player to find reasons for choosing destinations rather than simply follow a prescribed succession of objectives.
 
-This is an important distinction from a conventional progression system. A character can become more capable because their equipment has changed or because they have been granted permission to enter a previously inaccessible region. A player can also become more capable because they understand something they did not understand before.
+Here, progress works differently from the usual unlocks. A character can become more capable because their equipment has changed or because they have been granted permission to enter a previously inaccessible region. A player can also become more capable because they understand something they did not understand before.
 
 The latter form of progress can transform the significance of a familiar place. A detail that appeared unimportant on an earlier visit may provide the answer to a question that arose elsewhere. The player returns with a different understanding of what they are looking at.
 
@@ -102,15 +102,15 @@ Environmental storytelling works especially well when the evidence is consistent
 
 A collection of random decorative objects can create an attractive room without establishing a particularly meaningful history. A smaller collection arranged in relation to a specific event may provide more to discover.
 
-There is a risk in making every detail part of a puzzle. A believable place ought to contain ordinary objects that have no concealed significance. If the player learns that every unusual item is necessarily an objective, their curiosity can become another form of following instructions.
+If every detail is a clue, a world can start to look like a puzzle box. A believable place ought to contain ordinary objects that have no concealed significance. If the player learns that every unusual item is necessarily an objective, their curiosity can become another form of following instructions.
 
 Some observations can remain valuable because they establish atmosphere or provide a more convincing account of the people who inhabited the place. The world need not provide a reward every time someone pays attention to it.
 
-This is one of the advantages of combining environmental narrative with recognisable physical geography. A route can acquire significance through the history the player discovers along it. The same route may have been nothing more than a connection between objectives when they first encountered it.
+Recognisable geography gives the environmental narrative somewhere to belong. A route can acquire significance through the history the player discovers along it. The same route may have been nothing more than a connection between objectives when they first encountered it.
 
 ## Getting lost without becoming stranded
 
-There is a difference between losing one's bearings temporarily and having no reasonable means of continuing.
+A moment of disorientation is quite different from being stranded.
 
 Imagine a player searching for a village on the far side of a mountain. They have been told that a river leads towards it and that an old road crosses the mountain near a ruined watchtower. The description may leave room for uncertainty while providing several useful references.
 
@@ -126,7 +126,7 @@ A designer can provide several overlapping forms of guidance. A landmark may be 
 
 A route can also contain intermediate confirmation. The discovery of a bridge mentioned in the directions provides evidence that the player has understood the description correctly. It does not need to reveal everything awaiting them at the destination.
 
-This is especially important when the destination is necessary for progress. An optional mystery can remain unresolved without preventing the player from enjoying the rest of the game. A mandatory objective needs a more dependable means of obtaining help.
+A mandatory destination calls for particular care. An optional mystery can remain unresolved without preventing the player from enjoying the rest of the game. A mandatory objective needs a more dependable means of obtaining help.
 
 ## Guidance is not the enemy of discovery
 
@@ -164,7 +164,7 @@ The question is what the journey allows the player to learn and decide. Difficul
 
 A small development team can learn a great deal by observing people encountering a region for the first time. Give them a broad reason to explore without explaining every intended destination. Ask what they notice, what they think might be interesting and what they expect to encounter on the way.
 
-A useful observation is whether the player's decisions are informed by the world or principally by the interface. Another is whether they can describe the relationship between several places after visiting them.
+Watch whether the player reads the landscape or looks primarily at the interface. Another is whether they can describe the relationship between several places after visiting them.
 
 The team might compare two versions of an area. One contains a more distinctive landmark, a clearer route through the terrain or another piece of evidence connecting two locations. The goal is to establish whether the change creates more useful opportunities to form intentions independently.
 
@@ -186,9 +186,12 @@ These are opportunities for the adventure to acquire a structure that was not co
 
 Not every world needs this sort of freedom, and not every player wants to exercise it on every occasion. There is nevertheless something worth preserving in the ability to notice a place, decide to go there and discover something whose significance was not announced in advance.
 
-The player will probably remember the tower. They may also remember the rather unexpected reason they ended up somewhere else.
+The tower might turn out to be a ruin, an entrance to a dungeon or simply the beginning of a much longer walk. What I'd want to remember is that I went looking for it because I'd noticed something, not because somebody put a diamond on the compass.
 
 [^1]: Association for Psychological Science (2013), [How to Stimulate Curiosity](https://www.psychologicalscience.org/news/how-to-stimulate-curiosity.html), discussion of George Loewenstein's 1994 information-gap account.
+
 [^2]: Hidemaro Fujibayashi, Satoru Takizawa and Takuhiro Dohta (2017), [Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild](https://gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions), GDC session overview.
+
 [^3]: Kelsey Beachum (2021), [Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds](https://www.gdcvault.com/play/1027368/Independent-Games-Summit-Sparking-Curiosity), GDC session overview.
+
 [^4]: Microsoft, [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines).

@@ -1,6 +1,6 @@
 ---
 title: "The Illusion of Choice: The Paradox of Player Freedom"
-slug: the-illusion-of-choice
+slug: "the-illusion-of-choice"
 type: "Long read"
 description: "Why player agency depends on meaningful action, understandable consequences and coherent constraints rather than a vast number of choices or endings."
 summary: "How games can offer genuine freedom within an authored story, and when their promises of choice become misleading."
@@ -9,10 +9,10 @@ category: "Games / Design"
 tags: ["Player agency", "Narrative design", "Game design", "RPGs", "Interactive storytelling"]
 related: ["why-we-care-about-people-who-dont-exist", "can-a-video-game-make-us-better-people", "mass-effect-revisited", "telltales-batman-reinvention"]
 cover_label: "AGENCY"
-art: mass
+art: "mass"
 ---
 
-A player approaches a locked door. They could use a key, persuade the person on the other side to open it or find a way into the building through another entrance. All three actions might eventually lead to the same room.
+A locked door sounds like an obstacle until a game gives you a key, a person you can persuade and a window around the back. Each option might take you into the very same room. For the player who chose to talk their way in, the encounter has already become a different story.
 
 In another game, the player is given three dialogue responses. Each produces the same reply from the character they are speaking to, opens the same door and leaves no recognisable difference in the circumstances that follow.
 
@@ -60,7 +60,7 @@ This also illustrates why alternatives need to be designed in relation to their 
 
 The difference might be practical, expressive or narrative. It need not always be numerical. A player may prefer to negotiate because negotiation belongs to the personality they have established for their character, even when a more efficient approach is available.
 
-A useful design gives such a preference enough room to be expressed.
+A good role-playing game makes room for that preference.
 
 ## What does a choice need to change?
 
@@ -72,13 +72,13 @@ These are different scales of consequence, not necessarily different degrees of 
 
 A conversation with a companion in *Mass Effect* may matter because it establishes how the player understands that companion. A subsequent conversation can acquire a different significance because of the earlier exchange, even if the central mission remains the same.
 
-There is a useful distinction between changing the external circumstances of a story and changing the way a relationship is expressed. A player can value both.
+A decision can change what happens next, or it can change how two people relate to one another. Both matter.
 
 Imagine a game that allows a protagonist to respond to an accusation angrily or apologetically. If the other person recognises the difference and responds appropriately, the exchange can provide an opportunity to establish the protagonist's manner. It need not change which region the protagonist visits next.
 
 The problem would arise if the game repeatedly implies that important relationships depend on such decisions but never permits those relationships to behave differently. The choice is being presented at one scale and implemented at another.
 
-This is particularly significant for decisions that appear to involve a considerable sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
+The stakes are higher when an option appears to demand a sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
 
 Meaningful play does not require every consequence to be announced. Surprise and uncertainty have legitimate roles in stories. It does require some consistency between the actions the game offers and the kinds of differences those actions are supposed to produce.
 
@@ -86,17 +86,17 @@ Meaningful play does not require every consequence to be announced. Surprise and
 
 In a 2012 study, Matthew Fendt and colleagues compared a branching text-based story with a largely linear version that acknowledged decisions through immediate feedback. For most of the measures or choice situations examined, they did not find a significant difference in reported agency between the relevant conditions. [^2]
 
-This is an intriguing result. It suggests that recognition of an action can contribute to the experience of agency even when the larger structure of the story is constrained.
+Recognition may contribute to perceived agency even when the plot has little room to branch.
 
 It is also easy to draw too broad a conclusion from it. The experiment concerned a particular text-based story and forced-choice interactions. A failure to find a significant difference is not proof of equivalence under all conditions, nor does it establish that players of a lengthy commercial RPG will be equally satisfied by any form of apparent choice.
 
 A player who expects to determine the fate of a faction may have rather different expectations from someone who wants the protagonist to respond in a manner consistent with their personality.
 
-The useful lesson is that agency has a perceptual component. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
+Agency has a perceptual component: the player needs to be able to tell what changed. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
 
 It does not follow that acknowledging a decision is a satisfactory substitute for implementing the consequence that was promised.
 
-The distinction is important for designers working within limited budgets. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
+For a designer with a small budget, that is good news. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
 
 The game should be honest about the type of participation it offers. A tightly authored story can provide a rich opportunity for expression. It need not pretend to offer unlimited control over its plot.
 
@@ -174,7 +174,7 @@ For a designer, this is a useful distinction between restricting the range of po
 
 ## Testing the relationship between intention and outcome
 
-A useful test of agency is to ask a player what they thought they were doing when they selected an action.
+Ask players what they believed they were choosing when they selected an action.
 
 What difference did they expect it to make? Did the resulting circumstances provide a recognisable account of the decision? If the consequence was unexpected, did it make sense in retrospect?
 
@@ -194,10 +194,12 @@ It may be the opportunity to approach a familiar problem in an unfamiliar way, e
 
 A developer can support these experiences within a clearly authored adventure. They can allow several routes to the same destination without pretending those routes lead to entirely different worlds. They can also recognise when a decision deserves a substantial consequence and devote the necessary resources to it.
 
-There is an important difference between a game that has chosen the limits of its freedom carefully and one that repeatedly promises more freedom than it can support.
+A game can make a modest promise of freedom and fulfil it remarkably well.
 
-The player does not need to be the author of everything that happens. They need some worthwhile opportunity to participate in determining what the adventure means.
+I don't expect an RPG to contain an entirely separate campaign for every decision I make. I do expect it to acknowledge the character I've chosen to play. A few lines of honest recognition can matter more than three extravagant promises that lead nowhere.
 
 [^1]: [Playing stories? Narrative-dramatic agency in Disco Elysium (2019) and Astroneer (2019)](https://research.birmingham.ac.uk/en/publications/playing-stories-narrative-dramatic-agency-in-disco-elysium-2019-a/), Frontiers of Narrative Studies, 2020. Distinguishes dimensions of player agency.
+
 [^2]: Matthew William Fendt, Brent Harrison and colleagues (2012), [Achieving the Illusion of Agency](https://scholars.uky.edu/en/publications/achieving-the-illusion-of-agency/), Interactive Storytelling conference proceedings. The study uses a particular text-based forced-choice story.
+
 [^3]: BioWare (2012), [Mass Effect 3: Extended Cut announcement](https://blog.bioware.com/2012/04/05/mass-effect-3-extended-cut/) and [June release information](https://blog.bioware.com/2012/06/22/mass-effect-3-extended-cut-2/). The developer describes its aim of providing greater clarity and closure.

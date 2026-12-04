@@ -1,22 +1,22 @@
 ---
 title: "AI Can Build a Game. Can It Make One Fun?"
-slug: ai-can-build-a-game-can-it-make-one-fun
+slug: "ai-can-build-a-game-can-it-make-one-fun"
 type: "Long read"
 description: "AI can accelerate game production, but can it improve play? A developer's look at prototypes, feedback, creative judgement and the evidence of fun."
 summary: "What AI-assisted development reveals about the difference between working software and enjoyable games."
 deck: "The difficult part of game development starts when all the features work."
 category: "Games / Development"
 tags: ["Game development", "Artificial intelligence", "Game design", "Playtesting"]
-related: ["technically-sound-but-not-fun", "harrowick-when-more-gameplay-makes-a-game-worse", "stancebreaker-combat-as-a-conversation", "small-defects-that-make-games-feel-cheap"]
+related: ["why-making-a-video-game-is-so-difficult", "when-the-optimal-way-to-play-is-the-least-fun", "the-death-of-the-finished-game", "what-independent-developers-can-learn-from-aaa-studios"]
 cover_label: "DEVELOPMENT"
-art: mass
+art: "mass"
 ---
 
-There is an awkward moment in independent game development when the list of things that work starts to become rather impressive. The enemies move, the menus open, the character gains experience and the save game survives a restart. A test suite can establish that these things happen reliably. Then somebody plays the game and discovers that they have very little desire to do any of them again.
+A game can pass every automated test and still be a bore. The enemies move, the menus open, the character gains experience and the save survives a restart. On paper, the development team has made excellent progress. Put that build in somebody else's hands, though, and the most important defect may not even be on the bug tracker: they don't want another go.
 
-Generative AI makes it much easier to reach this moment. Whether it helps us get past it is a more interesting question than whether it can generate another inventory system.
+Generative AI can shorten the route to a working prototype. The harder question is whether it can help the people making a game discover what's worth keeping.
 
-Fourth Frame's own development notes document a version of this problem across four small games: *Harrowick*, *EPOC*, *Stancebreaker* and *Socialite*. The projects had quite different ambitions, but the practical lesson was similar. Working systems were not enough. Each game needed a more convincing reason for the player to take the next action. [^1]
+As a software engineer, I recognise the attraction of a green test suite. It tells us something important about the software. Enjoyment is a separate claim, and it needs a different kind of evidence.
 
 [TOC]
 
@@ -26,39 +26,39 @@ AI-assisted programming can be useful when a task has a clear specification. A d
 
 An instruction to make a game more fun is quite different. It does not identify an observable behaviour with an agreed expected result. Fun also describes a variety of experiences. The satisfaction of winning a close fighting-game match has little in common with the pleasure of walking through a peaceful village in *Stardew Valley*. A good horror game may be enjoyable precisely because its immediate effect is unpleasant.
 
-This distinction is worth keeping in mind when reading the industry's arguments over AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^2]
+This distinction is worth keeping in mind when reading the industry's arguments over AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^1]
 
-The practical questions extend beyond productivity. Who owns the material used in a project? Is a particular tool permitted by an employer or publisher? Does a cheaper production process displace the people whose expertise previously guided that process? Is a prototype being mistaken for finished art? None of these is resolved by the claim that a program compiles.
+Speed is only one consideration. Who owns the material used in a project? Is a particular tool permitted by an employer or publisher? Does a cheaper production process displace the people whose expertise previously guided that process? Is a prototype being mistaken for finished art? None of these is resolved by the claim that a program compiles.
 
 ## Why a mechanic is only a proposal
 
-In their 2004 paper on the MDA framework, Robin Hunicke, Marc LeBlanc and Robert Zubek distinguished the rules and components of a game from the behaviour that emerges when they operate and the experience they create for the player. [^3] It is a useful distinction for understanding what an AI coding assistant can and cannot establish.
+In their 2004 paper on the MDA framework, Robin Hunicke, Marc LeBlanc and Robert Zubek distinguished the rules and components of a game from the behaviour that emerges when they operate and the experience they create for the player. [^2] It is a useful distinction for understanding what an AI coding assistant can and cannot establish.
 
-Imagine a small escort game with a lantern wagon, a limited supply of oil and enemies in the surrounding darkness. The developer adds a dash. At the implementation level the dash is fairly easy to describe: a burst of movement in a direction, a cooldown and rules governing its interaction with obstacles and damage.
+Imagine a platform game in which a runner crosses a hazardous factory. The developer adds a dash. At the implementation level the dash is fairly easy to describe: a burst of movement in a direction, a cooldown and rules governing its interaction with obstacles and damage.
 
-What happens in play depends on the rest of the system. A dash that allows escape from every encounter may make the lantern irrelevant. A dash that is too short may be ignored. If the enemies advertise their attacks for long enough, the dash may become a satisfying counterattack tool. If the screen is buried under warning icons, the player may spend more time watching the interface than the creatures.
+What happens in play depends on the rest of the system. A dash that bypasses every obstacle may make the factory's routes irrelevant. A dash that is too short may be ignored. If the enemies advertise their attacks for long enough, the dash may become a satisfying counterattack tool. If the screen is buried under warning icons, the player may spend more time watching the interface than the creatures.
 
 The design question is therefore about a relationship between systems. A seemingly good feature can have a bad effect when it joins an existing game. The reverse is possible too: a modest change to enemy positioning can make an existing weapon interesting without requiring any new weapon at all.
 
 This makes the common suggestion to add more features particularly dangerous. An assistant supplied with a description of the genre can produce a plausible list of things other games have. That list says very little about which of them belongs in this particular game.
 
-## Four projects, four different problems
+## Four prototypes, four different design problems
 
-The distinction becomes clearer in the four projects documented on Fourth Frame. Their development notes are evidence of design decisions and questions raised in testing, not controlled studies or proof that subsequent changes solved those questions.
+Consider four hypothetical prototypes. Each is technically functional; each still has a design problem. None of the examples is a report of an actual production or playtest.
 
-In *Harrowick*, controlling a rogue while escorting a lantern wagon creates a useful tension between exploration and protection. A more responsive dash potentially makes a trip into the darkness feel like a deliberate risk rather than a slow commute. Adding a second, more elaborate strategy layer, on the other hand, can divert attention away from the escort itself. The important test is whether the player makes an interesting decision about leaving and returning to the lantern.
+A platformer has a double jump, but its levels rarely give the player a reason to use it. The obvious response might be to add a third jump or a grappling hook. I'd start by moving a few platforms. Can the original double jump make a route interesting when the distances and hazards actually demand it?
 
-*EPOC* presents a different problem. A vertical shooter can contain technically correct bullets and enemies while failing to create any offensive rhythm. More enemies, heavier secondary weapons and physical ship interactions are possible remedies, but only if the player can recognise priorities in the resulting chaos. Increasing projectile density alone could make a dull game exhausting.
+A racing prototype has accurate lap timing and competent opponents, but every bend feels the same. Altering the road surface, the visibility of a corner or the consequences of braking late may do more for the race than doubling the number of competitors.
 
-For *Stancebreaker*, the question was whether the exchanges in a card-driven duel could convey the rhythm of martial arts. A hand of cards offers strategic choice, but if every exchange feels like waiting to take another turn, the presentation undermines the intended fantasy. Reactive opportunities, interrupts and counters are hypotheses about how the game might recover that rhythm.
+A tactics prototype offers twelve units, yet the safest answer to every encounter is to wait behind cover. Adding units won't necessarily change that habit. An objective that rewards movement, or an opponent that threatens a stationary formation, provides something worth investigating.
 
-*Socialite* puts the player inside a simulated social network. It would be quite possible to generate a large feed containing hundreds of plausible posts and still leave the player with nothing interesting to investigate. Meaning depends on relationships between clues, what sources know and what a journalist can reasonably infer. A smaller number of carefully connected posts may do more work than a much larger feed.
+A puzzle game might contain a hundred valid arrangements of its pieces and still be tedious if the solution is always apparent at a glance. A few carefully chosen arrangements can teach the rules, challenge an assumption and invite a satisfying discovery. Volume alone won't do that work.
 
-All four problems concern the quality of the activity, not merely its presence. That makes them poor candidates for a generic feature checklist.
+Each prototype needs a question answered, not a longer feature list.
 
 ## A psychological vocabulary for play
 
-A useful starting point is self-determination theory. In a 2006 series of studies, Richard Ryan, Scott Rigby and Andrew Przybylski examined game motivation in relation to perceived competence, autonomy and relatedness. Their work provides a framework for thinking about why an activity can be rewarding beyond a numerical prize. [^4]
+Start with self-determination theory. In a 2006 series of studies, Richard Ryan, Scott Rigby and Andrew Przybylski examined game motivation in relation to perceived competence, autonomy and relatedness. Their work provides a framework for thinking about why an activity can be rewarding beyond a numerical prize. [^3]
 
 Competence might explain why a player wants to return to a difficult encounter after learning how an enemy attacks. Autonomy helps explain the appeal of finding an approach that feels like one's own. Relatedness offers a way to consider the importance of playing alongside other people or caring about relationships within a game. These are useful research questions rather than three sliders that can simply be turned up.
 
@@ -74,19 +74,19 @@ Take the proposed dash. Software tests should establish that the cooldown works,
 
 A small studio can do useful work here without a large analytics platform. Give a few players the same short scenario under two variants. Avoid explaining the intended tactic in advance. Record where they hesitate, which enemies they ignore, when they stop and what they say they were trying to do. Ask what they would change before revealing the design intention. Separate novelty from sustained interest by testing the scenario again later.
 
-This is exploratory research, not a reliable estimate of the preferences of millions of players. It can still expose a broken assumption. A person who could not tell which of two attacks was safe to parry has provided more actionable information than a large dashboard showing that the combat system was used a thousand times.
+An experiment with a handful of people can reveal a broken assumption; it can't tell us what millions of players prefer. It can still expose a broken assumption. A person who could not tell which of two attacks was safe to parry has provided more actionable information than a large dashboard showing that the combat system was used a thousand times.
 
 AI can help create instrumentation, summarise notes and propose alternative interpretations. It should not fabricate a participant, infer an emotion from a click without qualification or supply a favourable conclusion simply because the developer expected one.
 
 ## Designing an experiment instead of ordering a feature
 
-Suppose an independent developer has written a brief for an escort game. It specifies a hero, two companions, a wagon and a map containing resources and enemies. The game should encourage the hero to make short excursions away from the wagon. An initial playtest reveals that the most sensible approach is to stay beside it throughout the level.
+Suppose a hypothetical platformer is meant to reward occasional detours along an elevated route. In an imagined first test, staying on the main path turns out to be the most sensible approach.
 
-A request to an assistant for ten new exploration mechanics might yield hidden rooms, collectible relics, special encounters and a more elaborate progression system. Any of these could become interesting. None addresses the first question, which is why remaining beside the wagon is presently the more attractive decision.
+A request to an assistant for ten new exploration mechanics might yield hidden rooms, collectible relics, special encounters and a more elaborate progression system. Any of these could become interesting. None addresses the first question: why is the main path the more attractive choice?
 
-The developer could instead formulate several explanations. Leaving might be too dangerous in comparison with the reward. The direction of a useful excursion might be unclear. Movement might be unpleasant. The companions might offer little protection, making their supposed purpose in the design irrelevant. These are distinct possibilities that require different remedies.
+The developer could instead formulate several explanations. A detour might be too dangerous for its reward. Its entrance might be difficult to spot. Movement might feel unpleasant. The alternative route might simply deposit the player somewhere they don't want to be. These are distinct possibilities that require different remedies.
 
-The cheapest useful experiment might be a single short route on a fixed map. One variant changes movement, another changes the information available about nearby resources and a third changes the cost of leaving the wagon. Keep enemy behaviour, the route and the objective constant where possible. Ask a player to reach the destination without suggesting whether they ought to explore.
+The cheapest experiment might use one short level. Change movement in one variant, the visibility of the alternate route in another, and the risk of taking it in a third. Keep the objective and other rules constant where possible. Ask the player to reach the exit without suggesting a detour.
 
 Now the assistant has a tractable engineering task: construct the variants, make their settings explicit and provide a record of the relevant events. The developer has a tractable research question. If players explore only after the information changes, producing a sophisticated new dash system might have been unnecessary. If they explore but describe their excursions as unsatisfying, the experiment has uncovered another question.
 
@@ -104,13 +104,13 @@ Useful comparison begins by asking what activity the reference game offers the p
 
 An AI-generated summary is a reasonable starting point for this investigation, provided the examples are checked against the games or reliable accounts of their design. It is not an adequate substitute for playing, analysing and understanding the reference. A genre label is especially poor evidence. Two games described as roguelites might have completely different attitudes towards risk, progression and the value of repeating a run.
 
-This is why a developer can benefit from asking an assistant for several conflicting explanations instead of a single recommendation. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
+Ask for competing explanations before committing to a remedy. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
 
 ## The work that survives the prototype
 
 Even a useful prototype is not necessarily ready to ship. Production code has to be maintained, and the decisions behind it need to be understandable to the next person who changes it. An apparently inexpensive generated feature becomes expensive if nobody knows which state it depends on or how to reproduce its failures.
 
-There is a parallel concern with art. Concept material that helps establish a direction may be useful in early development even when it cannot appropriately be used in the shipped product. It is sensible to record where material came from, what rights are available and what replacement work remains. A prototype full of temporary assets can otherwise acquire an impressive appearance while concealing an unresolved production budget.
+Art brings its own questions about authorship and judgement. Concept material that helps establish a direction may be useful in early development even when it cannot appropriately be used in the shipped product. It is sensible to record where material came from, what rights are available and what replacement work remains. A prototype full of temporary assets can otherwise acquire an impressive appearance while concealing an unresolved production budget.
 
 The same principle applies to narrative material. A fluent paragraph does not establish that it belongs in a character's voice. A useful editorial process maintains a record of character motives, prior events and decisions about tone. It gives a writer permission to discard material that is technically acceptable but inappropriate to the story.
 
@@ -118,9 +118,9 @@ These are reasons to evaluate AI-assisted work throughout the life of a project,
 
 ## What cheap experimentation changes
 
-There is a genuine opportunity here. A developer who can quickly build two implementations can afford to discard the less successful one. That is much better than spending months developing a feature and becoming unwilling to remove it. But the benefit is lost if the money or time saved merely finances a larger pile of untested features.
+Cheaper experiments can change a project's prospects. A developer who can quickly build two implementations can afford to discard the less successful one. That is much better than spending months developing a feature and becoming unwilling to remove it. But the benefit is lost if the money or time saved merely finances a larger pile of untested features.
 
-A useful workflow would begin with a specific experience: a duel should feel like both fighters are reading and responding to one another. It would identify a mechanism likely to produce that experience, build the smallest testable version and observe how people actually play it. It would keep technical regression checks and make room for revising or removing the mechanism. Asset provenance, licensing and platform disclosure requirements would be tracked throughout, rather than investigated after production.
+Begin with an experience you can describe: a race should reward learning when to brake and when to accelerate. It would identify a mechanism likely to produce that experience, build the smallest testable version and observe how people actually play it. It would keep technical regression checks and make room for revising or removing the mechanism. Asset provenance, licensing and platform disclosure requirements would be tracked throughout, rather than investigated after production.
 
 The person making the design decision remains responsible for its consequences. That includes recognising when a generated suggestion is derivative, when a piece of writing does not suit a character and when a system is working beautifully towards an experience nobody wanted.
 
@@ -130,9 +130,10 @@ Can AI make a game fun? It can participate in a process that produces an enjoyab
 
 The more useful question for a developer is what the tool has made possible that would otherwise have been difficult to try. If the answer is another dozen systems, the project may simply have acquired another dozen obligations. If the answer is the ability to test several versions of one important encounter, discover why it fails and throw away the wrong version, the tool has helped with something valuable.
 
-The proof still arrives when somebody plays.
+A faster tool earns its place when it lets a designer test a better idea, not when it merely adds another item to the feature list. The game is still going to have to earn that second round.
 
-[^1]: Fourth Frame, [Technically Sound, But Not Fun](../../stories/technically-sound-but-not-fun/), and its linked development records.
-[^2]: GDC Festival of Gaming, [State of the Game Industry: November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/), survey preview.
-[^3]: Robin Hunicke, Marc LeBlanc and Robert Zubek (2004), [MDA: A Formal Approach to Game Design and Game Research](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
-[^4]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
+[^1]: GDC Festival of Gaming, [State of the Game Industry: November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/), survey preview.
+
+[^2]: Robin Hunicke, Marc LeBlanc and Robert Zubek (2004), [MDA: A Formal Approach to Game Design and Game Research](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
+
+[^3]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.

@@ -6,15 +6,15 @@ description: "An examination of crunch, layoffs, employment uncertainty and sust
 summary: "What happens to the people behind a game when the organisation treats exceptional effort as ordinary capacity?"
 deck: "A successful game and a healthy workplace are two distinct achievements. We should expect the industry to pursue both."
 category: "Games / Industry"
-tags: ["Game industry","Crunch","Layoffs","Game development","Working conditions"]
-related: ["the-death-of-the-finished-game","the-aaa-production-trap","escapism-when-is-it-healthy"]
+tags: ["Game industry", "Crunch", "Layoffs", "Game development", "Working conditions"]
+related: ["the-death-of-the-finished-game", "the-aaa-production-trap", "escapism-when-is-it-healthy"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-The release of a much-anticipated video game can be a wonderful occasion. People take time away from their usual commitments to experience a world they have been looking forward to visiting. Somewhere else, the people who spent several years building that world may be trying to recover from the effort required to make it available.
+Launch day belongs to the players for a few glorious hours. We've cleared the evening, downloaded the game and started exploring. The people who spent years making it might be celebrating too. They might also be recovering from an exhausting finish, or wondering whether they'll still have a job when the next project begins.
 
-It is tempting to regard the latter circumstance as the unfortunate price of the former. The relationship deserves more scrutiny than that. Creative work can be demanding without requiring a production arrangement that repeatedly transfers its problems to the health, livelihoods and personal lives of the people doing it.
+None of that uncertainty ought to be treated as an automatic condition of making something wonderful. Creative work is demanding enough without repeatedly making employees pay for a bad schedule with their health and their personal lives.
 
 Jason Schreier's *Press Reset* is especially relevant because it follows people beyond the apparent conclusion of a game's development. The studio closures and career disruptions that form the subject of his reporting provide a perspective rarely available to the player examining the finished product. [^1]
 
@@ -44,7 +44,7 @@ The November GDC preview reported mandatory overtime among 8 per cent of respond
 
 The World Health Organization and International Labour Organization have also examined the health risks associated with long working weeks across occupations. Their 2021 joint assessment linked working at least 55 hours per week with increased risks of stroke and ischaemic heart disease compared with standard working hours. [^3] This evidence concerns work generally, not a study specifically of game developers.
 
-The distinction is important. We do not need to invent a game-industry-specific medical statistic to take prolonged overwork seriously.
+The evidence concerns workers generally. That is already ample reason to take prolonged overwork seriously.
 
 ## When overtime conceals the production problem
 
@@ -56,7 +56,7 @@ If instead the team works additional hours until four encounters are complete, t
 
 This creates a feedback problem. A schedule based on the team's exceptional effort can become the basis for the next schedule. The cost of preserving the apparent rate of progress is transferred to the people whose work made it possible.
 
-A useful estimate of capacity should account for ordinary working hours, planned leave, maintenance, communication and the time needed to investigate unexpected problems. It is not a promise that every person will remain continuously occupied with visibly new features.
+Estimate ordinary capacity: working hours, leave, maintenance, meetings and the problems nobody has discovered yet. It is not a promise that every person will remain continuously occupied with visibly new features.
 
 The ability to finish a project sustainably is itself a production capability.
 
@@ -88,7 +88,7 @@ These practices are useful for protecting creative freedom as well as personal c
 
 ## What can a player reasonably do?
 
-It is worth becoming curious about how games are made without assuming that a player can solve the industry's labour problems through individual purchasing decisions.
+Learning how games are made doesn't make players personally responsible for solving labour problems through their shopping baskets.
 
 A delay may be inconvenient, but it is not in itself evidence that a studio has treated its audience badly. Criticism of a game's performance, design or advertised functionality remains legitimate. It need not become an attack on an individual artist or programmer whose responsibilities are unknown.
 
@@ -96,9 +96,12 @@ Readers can also support careful reporting, pay attention to the contributions o
 
 The more substantial responsibilities belong to the organisations and people making production decisions. A publisher or studio can reduce unnecessary scope, preserve time for testing, communicate uncertainty accurately, provide appropriate employment protections and establish a meaningful ability to postpone an unsuitable release.
 
-The achievement is not simply a better schedule. It is a working environment that gives people an opportunity to make another worthwhile game after this one.
+The industry's victories deserve to be celebrated. So does a developer being able to go home at an ordinary hour, take a holiday and come back to a job that still exists. A studio that can make a wonderful game and give its people a chance to make another one has accomplished something worth preserving.
 
 [^1]: Hachette, [Press Reset by Jason Schreier](https://www.hachettebookgroup.com/titles/jason-schreier/press-reset/9781538735497/).
+
 [^2]: GDC Festival of Gaming, [State of the Game Industry: November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/). Survey preview, including its caveat about participation by people affected by layoffs.
+
 [^3]: WHO and ILO (17 May 2021), [Long working hours increasing deaths from heart disease and stroke](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo).
+
 [^4]: International Game Developers Association, [Developer Satisfaction Survey](https://igda.org/dss/).

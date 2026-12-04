@@ -9807,7 +9807,7 @@ For more on Rockstar's changing approach to its worlds, see [the evolution of Gr
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "do-we-actually-own-our-video-games", "sha256": "b60b57297209c9636d524ed4cb238643600769f28d1e2dc851481dfcdd7dfd07", "edit_sha256": "c22c7a9aae3075f3949e0ba1ad482389000057fe44a1a1376e0130278e6abe4c"} -->
+<!-- fourth-frame:article {"slug": "do-we-actually-own-our-video-games", "sha256": "ab2cc0dbb803e466a2f95b735ec914931b7ff45b07b7766ed2513c9d34ed3391", "edit_sha256": "3b90c92b4113794199895e834d1a89ea2253a48c9e9bc228571cc1c6f079e38e"} -->
 ---
 title: "Do We Actually Own Our Video Games?"
 description: "Digital game ownership, server shutdowns and DRM examined through The Crew, offline installers and the engineering of an end-of-life plan."
@@ -9815,9 +9815,9 @@ summary: "Why the right to use a game and the ability to keep playing it are two
 deck: "The most important question about a game in your library may be what happens when its publisher no longer wants to operate it."
 ---
 
-On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had announced its withdrawal from sale and explained that server infrastructure and licensing constraints were behind the decision to shut down the service. Owners were told that they would be able to play until that date. [^1]
+On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had withdrawn it from sale and cited server infrastructure and licensing constraints in announcing the shutdown. Players could race until that date. After it, even a perfectly functioning copy of the software could no longer offer the official game. [^1]
 
-This is a peculiar fate for a racing game. An old console may break and a disc may be scratched. Both are familiar risks when keeping a collection of games. In this case, even a functioning machine with a copy of the software could no longer provide the official experience after the publisher stopped operating the necessary service.
+A damaged disc and a broken console are familiar hazards of keeping a game collection. In this case the failure was outside the player's machine: the necessary service had stopped.
 
 Less than two years later, on 16 October 2025, Ubisoft introduced Hybrid Mode for *The Crew 2*, offering an offline alternative alongside the existing online game. [^2] That did not restore the first game, but it demonstrated a different possible outcome for a closely related product.
 
@@ -9833,7 +9833,7 @@ There is ownership of copyright and other intellectual property. Purchasing an o
 
 There is possession of a copy. Someone might have a cartridge on a shelf, a disc in a case or an installer stored on a drive. Digital media can be possessed in this practical sense, although the terms governing its use may be different from those associated with a physical copy.
 
-There is an entitlement to access and use the product under a licence. Steam's Subscriber Agreement, for example, distinguishes licensed software and services from an ordinary sale of goods. [^3] The precise terms vary across storefronts and games, and applicable consumer law may limit what a contract can validly do.
+A licence can confer an entitlement to access and use a product. Steam's Subscriber Agreement, for example, distinguishes licensed software and services from an ordinary sale of goods. [^3] The precise terms vary across storefronts and games, and applicable consumer law may limit what a contract can validly do.
 
 Finally, there is the actual ability to run the game. This is a technical question. A player may have a valid entitlement, a working computer and all the data they were offered for download, yet be unable to get beyond an authentication screen because the system that answers it is gone.
 
@@ -9843,7 +9843,7 @@ For the ordinary customer, the last distinction can be particularly important. A
 
 ## A physical copy is not a complete answer
 
-It is tempting to treat physical media as the solution to all of these problems. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
+A disc or cartridge looks like the obvious answer. Sometimes it is. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
 
 More recent physical games do not always have that property. A disc might contain only part of the required data, rely on a download for a playable version or require the same authentication service as the digital edition. A box with a disc in it does not guarantee an offline game.
 
@@ -9851,7 +9851,7 @@ Conversely, a complete digital installer for a DRM-free game can provide a consi
 
 GOG's Preservation Program is interesting in this respect because the company explicitly offers offline installers and describes ongoing compatibility work for selected older games. [^4] The installers address one part of preservation; the compatibility work addresses another. An executable that survives a company's closure may still fail to run on a future operating system.
 
-The useful comparison is therefore not simply between a disc and a download. It is between a game that retains enough of its dependencies to function independently and one whose crucial dependencies remain outside the customer's control.
+The question is whether the game contains what it needs to run or depends on something the customer can't control. A download can be self-contained; a disc can be anything but.
 
 ## The server is sometimes part of the game
 
@@ -9865,7 +9865,7 @@ The third is a genuinely server-dependent game. Its important rules may run remo
 
 Turning the first game into an offline product may be straightforward. The second may need changes to several integrations, along with migration of data the player was previously obtaining from the server. The third may require a substantial redesign or distribution of some form of server software. None of those tasks is accomplished merely by removing a login screen.
 
-This is why demands to make every online game work offline deserve careful interpretation. A local version of a massively multiplayer world without other players would not reproduce its social experience. A small self-hosted server might preserve an important part of the experience without reproducing the original scale or economy.
+Preservation doesn't always mean turning an online game into a single-player one. A local version of a massively multiplayer world without other players would not reproduce its social experience. A small self-hosted server might preserve an important part of the experience without reproducing the original scale or economy.
 
 Preservation can have degrees. The goal may be continued access to a reasonable version of the product rather than a guarantee that its original population and every commercial service will remain forever.
 
@@ -9887,7 +9887,7 @@ There is no need to publish private production credentials, customer information
 
 Software engineers routinely consider what happens when an external service fails. A payment system should not charge somebody twice because a response timed out. A local application should not corrupt its files because its cloud synchronisation service is unavailable. A game ought to consider a longer-lived version of the same problem: what happens when the external service never returns?
 
-A useful end-of-life plan begins by identifying which features are required for the ordinary use of the game. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
+Begin an end-of-life plan by listing what the game needs to remain playable. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
 
 An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. The important work is ensuring that those boundaries remain real as new features are added.
 
@@ -9917,7 +9917,7 @@ California's AB 2426, effective from 1 January 2025, regulates the use of purcha
 
 In Europe, the Stop Destroying Videogames citizens' initiative requested measures to prevent games from being rendered unplayable when commercial support ends. It gathered 1,294,188 verified statements of support according to the European Commission. On 16 June 2026 the Commission adopted its response, declining to propose the requested legislative obligation and instead committing to initiate exchanges with industry and consumer representatives by the end of 2026, with the possibility of an industry code of conduct concerning end-of-life management. [^7]
 
-This is a significant official response, but it is not a law requiring all games to provide an offline patch. The proposal, the existing consumer-law framework and any eventual industry standards are distinct. The position described here concerns the Commission's June 2026 communication; readers should consult the relevant authorities for subsequent developments.
+The official response is significant, but it isn't a law requiring an offline patch for every game. The proposal, the existing consumer-law framework and any eventual industry standards are distinct. The position described here concerns the Commission's June 2026 communication; readers should consult the relevant authorities for subsequent developments.
 
 The examples also illustrate two different policy questions. One concerns whether the purchaser was given adequate information about what they were acquiring. The other concerns what should happen to the product when the services needed to use it cease.
 
@@ -9927,11 +9927,11 @@ Consumer rights depend on jurisdiction, the contract and the circumstances of a 
 
 ## Why preserve something that nobody is buying?
 
-There is a reasonable commercial argument against operating every old game indefinitely. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
+Keeping every old service running forever would be a substantial commercial burden. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
 
 Preservation does not necessarily require an indefinite commitment to that infrastructure. It asks whether there is a way to retain a meaningful experience without it.
 
-There is also a cultural cost to losing games. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
+Losing games comes at a cultural cost. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
 
 Games are difficult cultural artefacts to preserve because so much of their significance lies in what happens when people interact with them. Keeping a trailer and a collection of screenshots can preserve some history. They do not reproduce the experience of driving across a country, working out a route or sharing a world with somebody else.
 
@@ -9943,11 +9943,11 @@ A storefront could make a game easier to understand by answering a few straightf
 
 The answers will differ between games, and a customer may happily pay for a clearly described online-only experience. A person who wants to revisit a game in fifteen years might make a different choice. Both should have enough information to make that decision.
 
-There is a similar opportunity for developers. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
+Developers can plan for the same question. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
 
 The question of whether we own a video game is complicated by contracts, copyright and technical design. The question of whether a game will still start when we return to it is often much simpler to test.
 
-Perhaps that is where a better relationship between publishers and players can begin. If someone pays to explore a world, it should be clear whether they are receiving a world they can keep visiting or a ticket to a place whose doors may eventually close.
+I can accept that some games depend on services that won't operate forever. What I'd like to know, before buying one, is which parts of the experience I'll be able to keep. A racing game whose finish line is the day its publisher turns off a server ought to say so.
 
 [^1]: Ubisoft, [An Update on The Crew](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/3u0la29yUBGBzYlwKp5QMZ), announcing the planned closure on 31 March 2024.
 
@@ -9965,7 +9965,7 @@ Perhaps that is where a better relationship between publishers and players can b
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-tyranny-of-convenience", "sha256": "877826990254f22269d3e7282e10b2cf99314b567ba24e178d086ddac633d68c", "edit_sha256": "13dd3433e2884a7ddc0e34cec6b2edfb89f236ab5ee4d1c7baf8e29f62eba9ce"} -->
+<!-- fourth-frame:article {"slug": "the-tyranny-of-convenience", "sha256": "e7f3179078953badb645adcfb4a8bca5c5299c45184112bf49db3c42c14d2ed9", "edit_sha256": "033f5d532770a166c48ea5087c17ba126a597ae08a7df834c301e5eb85ceaa8b"} -->
 ---
 title: "The Tyranny of Convenience"
 description: "Fast travel, checkpoints, quest markers and quality-of-life features can change what games ask of us. When does convenience improve play, and when does it diminish it?"
@@ -9973,11 +9973,11 @@ summary: "Distinguishing meaningful friction from the avoidable chores and barri
 deck: "Saving the player's time is worthwhile. The difficulty is deciding which parts of the experience are worth saving it from."
 ---
 
-A player in an open-world role-playing game reaches a mountain village after a long journey. They have had to find a way across a river, avoid some creatures and work out which fork in the road leads towards the mountains. They may be delighted to discover that they can now travel back to the village almost instantly.
+You've crossed a river, avoided several unpleasant creatures and taken a gamble at a fork in the road. At last, there's a mountain village. Finding out that you can fast-travel back here is a lovely reward for learning the route.
 
 The same player might find the journey considerably less interesting if the game had offered to transport them there at the beginning.
 
-Fast travel is a rather good illustration of why convenience is difficult to discuss in games. The same feature can remove a tedious repetition or remove the adventure itself. Its value depends on what the player would otherwise have been doing and whether that activity was important to the experience.
+Fast travel exposes the problem with a blanket defence or condemnation of convenience. The same feature can remove a tedious repetition or remove the adventure itself. Its value depends on what the player would otherwise have been doing and whether that activity was important to the experience.
 
 Fourth Frame previously examined this question through *World of Warcraft*, where faster travel and easier grouping solved real problems while changing the importance of the places players inhabited. [^1] The issue extends well beyond MMOs. It affects combat, exploration, resource management, the use of menus and even the way a player returns to a game after putting it down for several months.
 
@@ -9987,7 +9987,7 @@ Some inconveniences make games better. A surprising number simply make them inco
 
 ## What sort of friction are we removing?
 
-A useful way to examine a proposed quality-of-life feature is to distinguish four kinds of friction.
+Before removing a nuisance, work out which kind of friction it belongs to.
 
 The first is friction that creates a decision. A player who must choose between spending a scarce healing item now and preserving it for an uncertain encounter is engaged in resource management. Removing that scarcity could change the meaning of the encounter.
 
@@ -9999,7 +9999,7 @@ Finally, there are access barriers. Small text, essential information conveyed t
 
 These categories are a proposed editorial framework rather than a scientific taxonomy. A single action can belong to more than one, and its function can change over the course of a game. Walking through a dangerous valley the first time may create meaningful decisions and establish a sense of place. Walking through the same empty valley for the twentieth time may be administration.
 
-The difficulty is that all four categories consume time. Measuring time saved alone tells the developer very little about which category a new feature has affected.
+All four consume time, which makes a stopwatch a misleading judge of their value. Measuring time saved alone tells the developer very little about which category a new feature has affected.
 
 ## First journeys and familiar routes
 
@@ -10017,7 +10017,7 @@ There is no need to impose such restrictions on every game. A game built around 
 
 ## A map that gives information rather than instructions
 
-It is tempting to explain the appeal of older games through the absence of quest markers. That does not account for how effectively some newer games use them.
+The absence of quest markers isn't, on its own, what made older games appealing. That does not account for how effectively some newer games use them.
 
 *The Legend of Zelda: Breath of the Wild* gives players a map and ways of placing markers. Its visible terrain, towers and landmarks can also suggest destinations before the player has any instructions to visit them. The map is useful partly because the player has reasons to consult it.
 
@@ -10037,7 +10037,7 @@ Inventory systems are a good example because people often discuss their convenie
 
 A similar argument applies to crafting. If assembling a weapon requires the player to decide which scarce ingredients to spend, the choice may be interesting. Requiring the player to open several menus and watch an identical animation every time they assemble it is an additional cost that may add nothing to that decision.
 
-A useful design question is what the player would still need to decide if the interface were excellent. If nothing remains, the apparent complexity of the activity may have been almost entirely administrative. If a difficult choice remains, the interface probably need not be difficult as well.
+Here's the question I'd ask of a difficult interface: if we fixed it, what decisions would remain? If nothing remains, the apparent complexity of the activity may have been almost entirely administrative. If a difficult choice remains, the interface probably need not be difficult as well.
 
 The best quality-of-life features tend to make the underlying game easier to perceive. They remove the work involved in expressing a decision, leaving the decision itself intact.
 
@@ -10047,7 +10047,7 @@ In an action game, failure can be an opportunity to learn. A player discovers th
 
 A long journey back to the encounter may serve a purpose if managing the journey and the resources it consumes is part of the challenge. It may become tedious if the player has already mastered the route and is trying to learn the boss at the end of it.
 
-The important variable here is the cost of practising the skill the game is testing. *Celeste* generally allows rapid retries of its short platforming challenges. That makes it possible to practise a demanding movement sequence repeatedly without making the sequence itself easy. The convenient checkpoint supports the difficulty rather than undermining it.
+Ask how much it costs the player to practise the skill. *Celeste* generally allows rapid retries of its short platforming challenges. That makes it possible to practise a demanding movement sequence repeatedly without making the sequence itself easy. The convenient checkpoint supports the difficulty rather than undermining it.
 
 Other games use scarcity and persistence to make failure carry more substantial consequences. A survival game may ask whether an expedition is worth risking because returning unsuccessfully consumes resources that are difficult to replace. The cost of failure is one of the things the player is choosing to accept.
 
@@ -10063,7 +10063,7 @@ That does not mean every slow animation is worth preserving. Its effect changes 
 
 It is possible to respect a game's atmosphere while finding particular interactions tiresome. An animation might be interruptible after its essential information has been conveyed. The first journey through a region might remain substantial while later journeys are abbreviated. A familiar routine might become easier to perform as the player becomes proficient.
 
-This is also an argument for distinguishing atmosphere from an arbitrary delay. A walk through a camp can be valuable because of the conversations and small changes the player encounters. A forced waiting period in which nothing can be done provides a less convincing experience of inhabiting that world.
+Atmosphere can justify a little time; an arbitrary delay has no such defence. A walk through a camp can be valuable because of the conversations and small changes the player encounters. A forced waiting period in which nothing can be done provides a less convincing experience of inhabiting that world.
 
 Some players will prefer a slower rhythm even on repeated journeys. Others will be satisfied after the first experience. Giving them a choice need not be a betrayal of the original design, particularly in a single-player game.
 
@@ -10079,7 +10079,7 @@ Microsoft's Xbox Accessibility Guidelines separately address difficulty, input, 
 
 Some competitive games have constraints around fairness, standardised information and matchmaking. Those deserve specific solutions. They do not excuse unnecessary barriers in menus or single-player content.
 
-It is worth remembering that the default control scheme, the default camera and the default difficulty were already choices made by designers. Providing an alternative does not inherently make an experience less authentic.
+The default control scheme, the default camera and the default difficulty were already choices made by designers. Providing an alternative does not inherently make an experience less authentic.
 
 ## The psychological value of doing it yourself
 
@@ -10091,13 +10091,13 @@ Neither consequence is guaranteed. Somebody who chooses to use an optional short
 
 The design goal matters. There is a difference between providing assistance to reach an intended experience and designing an experience in which the player has nothing of consequence left to do.
 
-A useful development test is to compare two versions of an interaction and observe what changes. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
+Try two versions of the interaction and watch what changes. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
 
 ## Convenience has a technical cost as well
 
 A quality-of-life feature can sound like a simple change to a menu when its consequences extend into several other parts of the game. Consider a button that sells all unwanted equipment. The developer has to decide what qualifies as unwanted, what happens to equipment currently in use and how to handle items that are needed for a quest. The interface should make the consequences clear before any irreversible action takes place.
 
-This is a case where adding an extra confirmation for an unusual or destructive operation may be entirely appropriate. Requiring an identical confirmation for every ordinary sale is a different matter. A thoughtful interface distinguishes consequential actions from routine ones.
+An unusual or destructive operation can justify an extra confirmation. Requiring an identical confirmation for every ordinary sale is a different matter. A thoughtful interface distinguishes consequential actions from routine ones.
 
 The same is true of fast travel. A game may need to deal with active quests, companions, encounter state and resource consumption when the player moves between two distant places. If a shortcut can leave an important character behind or silently bypass a critical trigger, the convenience has introduced a software defect rather than improved the experience.
 
@@ -10115,7 +10115,7 @@ A developer considering a shortcut should identify the activity it replaces, dec
 
 The answer might be an optional marker, a quicker interface, an unlocked shortcut or a redesigned encounter. It might also be to remove an entire system that exists mainly to occupy time.
 
-Good convenience leaves more room for the parts of a game worth playing. The rest is simply a decision about how many minutes the game wants to take from us.
+Once I've found the village, I'm quite happy to use a shortcut to get back. I still want that first crossing of the river to belong to me. That's the convenience worth designing for.
 
 [^1]: Fourth Frame, [When the World Stopped Being the Point](../../stories/when-the-world-stopped-being-the-point/).
 
@@ -10127,7 +10127,7 @@ Good convenience leaves more room for the parts of a game worth playing. The res
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-anatomy-of-perfect-combat", "sha256": "22b54dbeb930aa55d358342cd41053d4c69be08c4813cade8b8cf5e9b6f2719e", "edit_sha256": "4b1631a9cf2713b6e9d443af310a9cfd4db71fce69f1214ec8dfbd9f2de34abb"} -->
+<!-- fourth-frame:article {"slug": "the-anatomy-of-perfect-combat", "sha256": "e6f1f24ea0f554cc333f172480023076681e8712089f4ace3f02897bd79bc595", "edit_sha256": "52f5599d15c8f95dfc33c71e554b3db40e3e81cf258c74cb71da861dd0a94d97"} -->
 ---
 title: "The Anatomy of Perfect Combat"
 description: "From input buffers and hitboxes to anticipation and enemy design, an explanation of the technology and psychology behind satisfying video game combat."
@@ -10135,7 +10135,7 @@ summary: "What happens between pressing a button and feeling that a fight was wo
 deck: "A good combat system has to teach the player a physical language that exists only on a screen."
 ---
 
-There is a particular pleasure in recovering from a difficult exchange in *Sifu*. An opponent begins an attack, the player recognises its shape, avoids it and finds a small opening in which to retaliate. None of these actions requires an especially elaborate visual effect. The pleasure comes from understanding what the opponent was about to do and discovering that the understanding was useful.
+The appeal of *Sifu*, for me, lies in the moment a fight begins to make sense. An opponent commits to an attack; you recognise it, avoid it and spot the opening. The same movement that seemed impossible to defend against a few minutes ago is now something you can answer. There's more satisfaction in that exchange than in a dozen spectacular explosions.
 
 Another game could reproduce the same sequence of punches, use a more expensive animation system and add considerably more sparks, yet feel worse to play. There are plenty of opportunities for this to happen between the moment an attack button is pressed and the moment a character reacts to a blow.
 
@@ -10153,7 +10153,7 @@ A game that runs at 60 frames per second presents a new frame roughly every 16.7
 
 The simulation and the renderer also need not advance at the same rate. Godot's documentation, for instance, explains fixed physics ticks and interpolation between simulated positions to produce smoother movement. Interpolation can introduce a latency trade-off. [^2] A game's frame rate is consequently only one part of how responsive it feels.
 
-There is another important distinction. An attack may be deliberately slow even in an exceptionally responsive game. A giant axe ought to require some commitment in a game where weapon weight is important. If the moment the player presses the button the character begins a readable wind-up, the game has acknowledged the command. If the character remains still for an unexplained interval before moving, the same nominal attack duration can feel quite different.
+Responsive doesn't mean instantaneous. A deliberately slow attack can still acknowledge the player's input immediately. A giant axe ought to require some commitment in a game where weapon weight is important. If the moment the player presses the button the character begins a readable wind-up, the game has acknowledged the command. If the character remains still for an unexplained interval before moving, the same nominal attack duration can feel quite different.
 
 An engineer investigating a complaint about sluggish controls needs to know whether the problem is a delay in acknowledging the input, a deliberate rule about when an attack becomes effective or a presentation that fails to communicate what the character is doing.
 
@@ -10179,7 +10179,7 @@ Too much buffering creates a different problem. A player may press an attack dur
 
 A cancellation rule answers a related but different question: whether the current action can end early in favour of another. A successful hit may allow a follow-up that a missed attack would not. A defensive action may interrupt selected attacks at a particular moment. A designer can use these rules to create deliberate commitments without forcing the player to tolerate arbitrary unresponsiveness.
 
-It is useful to keep the two concepts separate in the implementation. Buffering records the player's intention. Cancellation determines whether and when the rules permit that intention to change the current action.
+Keep buffering and cancellation separate in the code. Buffering records the player's intention. Cancellation determines whether and when the rules permit that intention to change the current action.
 
 The difference matters in genres such as character action games, where fluid transitions are part of the intended experience, and in slower duelling games, where the inability to retract an ill-advised swing can be central to the challenge.
 
@@ -10201,9 +10201,9 @@ A strike that reduces an enemy's health by twenty points can still feel as thoug
 
 Hitstop is a short, deliberate pause around an impact. It can give the player time to register the contact and make a blow appear weightier. The pause need not freeze every subsystem: camera effects, audio, timers and other characters may follow different rules. A poorly implemented pause can create inconsistent input handling or affect other actions that were not supposed to stop.
 
-A useful comparison is the difference between a missed strike, a blocked strike and a clean hit. If the three have similar sounds and reactions, the player has to watch a health bar to discover what happened. Distinct presentation can provide that information much more quickly.
+Compare three versions of the same swing: a miss, a block and a clean hit. If the three have similar sounds and reactions, the player has to watch a health bar to discover what happened. Distinct presentation can provide that information much more quickly.
 
-This is why the work of an animator, a sound designer and a gameplay programmer is so closely related. A large screen shake may be an effective way of communicating one particularly heavy strike. Repeating the same shake for every attack destroys the distinction and can make it difficult to see the next threat.
+The animator, sound designer and programmer are effectively writing the same sentence in three different languages. A large screen shake may be an effective way of communicating one particularly heavy strike. Repeating the same shake for every attack destroys the distinction and can make it difficult to see the next threat.
 
 In competitive play, long visual effects must not obscure information about the outcome of an exchange. In single-player action, the same effects can be tuned to help the player recognise an opening. It is also worth giving players control over effects that cause discomfort or make the screen harder to read.
 
@@ -10229,7 +10229,7 @@ A good telegraph depends on context. A slow overhead strike may be communicated 
 
 The answer is not always to add more warnings. If every enemy produces an icon, a flashing outline and a large ground marker, the player may be forced to concentrate on the interface instead of the fight. Fourth Frame's own design note about enemy telegraphs discusses a related problem in *Harrowick*.
 
-There is an important distinction between demanding a particular tactical judgement and demanding that it be expressed through a narrow physical input window. The Xbox Accessibility Guidelines address time-sensitive input and alternative ways of performing actions. [^4] Longer timing windows, remapping, optional cues and different difficulty settings can make the intended judgement accessible to more people.
+Recognising the right tactic and executing it within a narrow input window are different demands. The Xbox Accessibility Guidelines address time-sensitive input and alternative ways of performing actions. [^4] Longer timing windows, remapping, optional cues and different difficulty settings can make the intended judgement accessible to more people.
 
 A precise timing requirement is a defensible part of a game designed around rhythm. It is not a reason to leave an unrelated menu inaccessible or to rely exclusively on one colour to announce a threat.
 
@@ -10243,17 +10243,17 @@ A small debugging overlay showing the current state, tick, buffered command and 
 
 Technical measurements and human observation are complementary. A high-speed recording may establish input-to-display latency. It cannot tell the designer whether a particular recovery period creates a satisfying sense of commitment. Watching someone learn an encounter can reveal that question, but will not identify a race condition responsible for a missed input.
 
-A useful combat playtest asks what a person expected to happen when they pressed a button, whether the result matched that expectation and what they might do differently next time. That information makes a complaint such as "the combat is clunky" considerably easier to investigate.
+In a combat playtest, ask what the player expected when they pressed the button, what happened and what they'd do differently next time. That information makes a complaint such as "the combat is clunky" considerably easier to investigate.
 
 ## The importance of a useful training room
 
 A training mode is an opportunity to make a complicated combat system comprehensible without simplifying every encounter in the campaign. A player can practise one response repeatedly and learn its timing before attempting to use it in a more demanding situation.
 
-A useful training room needs more than an enemy who stands still and absorbs damage. If the intended skill is defending against an attack, the room must be able to reproduce that attack reliably. If the intended skill is recognising a threat, it should eventually vary the opponent's behaviour so that responding to one memorised sequence is no longer sufficient.
+An immobile punching bag makes a poor teacher of defensive timing. If the intended skill is defending against an attack, the room must be able to reproduce that attack reliably. If the intended skill is recognising a threat, it should eventually vary the opponent's behaviour so that responding to one memorised sequence is no longer sufficient.
 
 The development process benefits from the same distinction. A scripted scenario can expose a mistake in the implementation, such as a counter that is permitted outside its intended window. A less constrained scenario can reveal whether the counter is meaningful in an actual fight. Neither is a replacement for the other.
 
-This is particularly relevant to card-driven or turn-based games that try to convey the experience of a physical exchange. A tutorial can arrange a particular hand, opponent behaviour and position, giving the player a clear opportunity to understand a response before introducing uncertainty. It can then let the player encounter similar situations with different resources and decide which response is appropriate.
+Card-driven and turn-based combat expose the same problem particularly clearly. A tutorial can arrange a particular hand, opponent behaviour and position, giving the player a clear opportunity to understand a response before introducing uncertainty. It can then let the player encounter similar situations with different resources and decide which response is appropriate.
 
 Training should gradually transfer responsibility to the player. If the game explains precisely which command to execute every time a familiar attack begins, the training exercise has never quite finished. The eventual reward is recognising the situation independently.
 
@@ -10263,7 +10263,7 @@ The best combat systems are coherent enough for a player to develop an intuition
 
 Different games can use that relationship to different ends. One can make a powerful fighter feel quick and agile; another can make a duel feel exhausting and dangerous. Neither needs to reproduce the other's timing or presentation.
 
-When a player reads an opponent correctly, chooses a response and sees the result they were expecting, the game has accomplished something rather remarkable. It has taught somebody a physical language without a physical fight having taken place.
+The finest compliment I can pay a combat system is that I stopped thinking about the controls. I read the opponent, chose a response and understood why it worked. The software had taught me the language of a fight without anyone having to land a real punch.
 
 [^1]: Steve Swink, [Game Feel: A Game Designer's Guide to Virtual Sensation](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282), 2009 edition.
 
@@ -10277,7 +10277,7 @@ When a player reads an opponent correctly, chooses a response and sees the resul
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-we-care-about-people-who-dont-exist", "sha256": "5ee05b254327d6e5bba4bcfbefd2fbd4f55c401876d0460895d86d47835ab645", "edit_sha256": "ad1144f2f5bd37ce7486cedf1b5f6ba3caef3a32ffd72e476522f84bcbf4a603"} -->
+<!-- fourth-frame:article {"slug": "why-we-care-about-people-who-dont-exist", "sha256": "2adbdeb1a8caf1adbc5d5fb77584cb4fd294c3dcf8a7c3557ef00f7c30450899", "edit_sha256": "dcbd1eef8f6ff06b4037f0d30499453e271b90ef7176fdb6bba9437e03de1ef6"} -->
 ---
 title: "Why We Care About People Who Don't Exist"
 description: "Why do fictional video game companions inspire affection, loyalty and grief? Exploring character attachment, player agency and the craft of relationships."
@@ -10285,7 +10285,7 @@ summary: "The psychology and narrative design behind the companions we remember 
 deck: "A character can be fictional without the feelings they inspire being imaginary."
 ---
 
-There is a small ritual aboard the Normandy in *Mass Effect 2*. After a mission, Shepard walks through the ship to see whether anybody has something new to say. No spectacular battle awaits at the other end of the corridor. There may be a conversation about calibrations. Even so, the prospect of hearing from these people can be a reason to return to the ship.
+After a mission in *Mass Effect 2*, Shepard has a perfectly good reason to ignore the galaxy map and wander around the Normandy. Someone might have something to say. Garrus, admittedly, might have more calibrations to do. But that's part of the charm. It's one of my favourite games, and the conversations between missions are a big part of why its cast matters to me.
 
 A less interesting game might have put the same dialogue in a menu. It would have been considerably faster to open Garrus's profile, select the latest conversation and return to the galaxy map. The fact that this sounds like a poor substitute tells us something about the way fictional characters acquire significance. We have learnt where to find them, what matters to them and what sort of company they are. The Normandy is partly a place because it has inhabitants.
 
@@ -10325,9 +10325,9 @@ A character who always praises the player may be agreeable company, at least for
 
 Part of the appeal of a well-written companion is learning to recognise a perspective that differs from one's own. Lae'zel's attitudes in *Baldur's Gate 3* are initially shaped by a culture and set of obligations the player may not share. Morrigan in *Dragon Age: Origins* has priorities that can be very different from those of a conventionally heroic protagonist. Neither requires the player to agree with everything she says.
 
-This is where consistency becomes more important than constant approval. A disagreement that arises naturally from a character's established beliefs can make a relationship more convincing. An unexpected objection that appears to have been inserted merely to extend a quest may have the opposite effect.
+A convincing friend needs a consistent character more than a permanently approving expression. A disagreement that arises naturally from a character's established beliefs can make a relationship more convincing. An unexpected objection that appears to have been inserted merely to extend a quest may have the opposite effect.
 
-There is also a useful distinction between understanding and liking. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
+Understanding a companion doesn't require liking everything they do. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
 
 Approval systems can support this process by recording reactions and opening or closing opportunities. They become less convincing when the player is encouraged to treat somebody's personality as a score to maximise. If a guide can prescribe exactly the flattering words required for a romance, the game has made it possible to optimise a relationship without necessarily understanding the person involved.
 
@@ -10353,17 +10353,17 @@ Games need not offer complete freedom for a player to experience responsibility.
 
 ## A small amount of continuity goes a long way
 
-There is an interesting difference between having an impressive number of conversations and feeling that a conversation belongs to a continuing relationship. An NPC with a hundred lines of incidental dialogue may still feel quite anonymous if the player cannot see any connection between the things they say. A character with a much smaller collection of lines can become familiar if those lines refer to a recognisable history.
+A hundred conversations can still add up to a very lonely adventure. An NPC with a hundred lines of incidental dialogue may still feel quite anonymous if the player cannot see any connection between the things they say. A character with a much smaller collection of lines can become familiar if those lines refer to a recognisable history.
 
 The Normandy is an effective setting for this because the player has opportunities to return at their own pace. A conversation can end without the game immediately asking what they want to do next. Later, an event gives the player a reason to return. The setting and the spacing of the conversations create a continuity that would be difficult to reproduce if all the same exchanges took place in one long cinematic.
 
-It is worth comparing this to an RPG companion whose dialogue is exhausted very early in an adventure. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
+Compare that with a companion who runs out of dialogue halfway through an RPG. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
 
 A designer need not write a response to everything. A companion might remember a few important events, react differently in the company of particular characters and occasionally initiate an exchange rather than wait to be interrogated. A relatively small number of well-placed changes can create the impression of a history because they occur in circumstances the player remembers.
 
 The opposite problem arises when the game insists on reminding the player about a relationship. Repeated requests to complete a companion quest can make it feel like another outstanding obligation. A scene that would have been touching when encountered naturally can feel rather different after three notifications. A designer needs to give players room to express interest voluntarily.
 
-There is a production consequence here. When a companion has several possible relationships, a writer and programmer must agree on what the system remembers. The history of a relationship cannot reliably be reconstructed from an approval score alone. Two players might have an identical score after making quite different choices. A few explicit facts about past events can be much more useful to a writer than another numerical measure of affection.
+The writer and programmer have to solve this together. When a companion has several possible relationships, a writer and programmer must agree on what the system remembers. The history of a relationship cannot reliably be reconstructed from an approval score alone. Two players might have an identical score after making quite different choices. A few explicit facts about past events can be much more useful to a writer than another numerical measure of affection.
 
 ## What happens when we replay a relationship?
 
@@ -10379,7 +10379,7 @@ It is also a useful warning about treating replay as a contest to unlock every a
 
 ## Can a relationship be meaningful if it is one-sided?
 
-People sometimes describe affection for fictional characters as a poor imitation of a real relationship. That judgement makes little room for the ordinary experience of art. A reader does not need to believe that a fictional person is available for a conversation in order to find their story comforting or upsetting.
+People sometimes describe affection for fictional characters as a poor imitation of a real relationship. That judgement makes little room for the ordinary experience of art. A reader does not need to believe that a fictional person is available for a conversation to find their story comforting or upsetting.
 
 Research has examined relationships between adult attachment patterns and engagement with fictional characters, including identification and parasocial interaction. [^4] The findings should be interpreted as relationships among psychological measures, not a means of diagnosing a particular player from their choice of favourite companion. There is no reason to conclude that somebody who enjoys Garrus's company must be lonely, or that enjoying a fictional romance demonstrates an inability to form a real one.
 
@@ -10395,7 +10395,7 @@ Imagine asking Garrus about something that happened earlier in the story. A gene
 
 A hybrid design could restrict generation to less consequential exchanges while retaining authored decisions, beliefs and major emotional scenes. A reliable record of events, carefully defined boundaries and explicit consent for any use of real performers' voices or likenesses would also matter. Long conversations should not be taken as evidence of a healthy or valuable relationship merely because an engagement metric improves.
 
-There is an additional responsibility when systems are designed to simulate affection. A fictional character can be written to disagree and occasionally leave the player alone. An adaptive system optimised to keep somebody talking might instead have incentives to flatter them, encourage dependence or avoid acknowledging that it is software. The design of such a system deserves scrutiny beyond whether the dialogue sounds natural.
+Simulating affection brings a separate ethical responsibility. A fictional character can be written to disagree and occasionally leave the player alone. An adaptive system optimised to keep somebody talking might instead have incentives to flatter them, encourage dependence or avoid acknowledging that it is software. The design of such a system deserves scrutiny beyond whether the dialogue sounds natural.
 
 ## The people who make the place
 
@@ -10403,7 +10403,7 @@ Some of the most memorable moments with companions are undramatic. Checking a sh
 
 That is a considerable achievement in writing and game design. It requires the character to have a recognisable identity, a place within the world and reasons to be there other than attending to the protagonist. It requires room for the player to become familiar with them.
 
-Fictional people cannot care about us independently of their creators. We can care about them, and what they represent, without forgetting that distinction. Good games make that possible by giving us enough time and enough shared experience to understand why a particular person matters.
+Garrus doesn't have a life outside the script. He has enough of a life within it that we can understand why he's busy, why he disagrees with us and why we might want to see him again. For a handful of lines of dialogue and an ordinary walk down a corridor, that's quite an achievement.
 
 [^1]: [Characterising the Influence of Parasocial Experience on the Media Figures' Audiences: A Scoping Review](https://pubmed.ncbi.nlm.nih.gov/42193687/), 2026.
 
@@ -10415,7 +10415,7 @@ Fictional people cannot care about us independently of their creators. We can ca
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "ai-can-build-a-game-can-it-make-one-fun", "sha256": "7832f44ec47dd1fe70d02592c1e159095706fb5f711d84e084dede11c9c44b0c", "edit_sha256": "2e8eff5fe6f573ba456abe989aa79f00320566d95e0098472060357661d46dfd"} -->
+<!-- fourth-frame:article {"slug": "ai-can-build-a-game-can-it-make-one-fun", "sha256": "dac67e168c711524eb5998a658a5801491552a7bc9de45401a3c0caee5beb87d", "edit_sha256": "03fe9e3d9484404e44978cbedb41554e70b255ccc37e391a518b8412b3063844"} -->
 ---
 title: "AI Can Build a Game. Can It Make One Fun?"
 description: "AI can accelerate game production, but can it improve play? A developer's look at prototypes, feedback, creative judgement and the evidence of fun."
@@ -10423,11 +10423,11 @@ summary: "What AI-assisted development reveals about the difference between work
 deck: "The difficult part of game development starts when all the features work."
 ---
 
-There is an awkward moment in independent game development when the list of things that work starts to become rather impressive. The enemies move, the menus open, the character gains experience and the save game survives a restart. A test suite can establish that these things happen reliably. Then somebody plays the game and discovers that they have very little desire to do any of them again.
+A game can pass every automated test and still be a bore. The enemies move, the menus open, the character gains experience and the save survives a restart. On paper, the development team has made excellent progress. Put that build in somebody else's hands, though, and the most important defect may not even be on the bug tracker: they don't want another go.
 
-Generative AI makes it much easier to reach this moment. Whether it helps us get past it is a more interesting question than whether it can generate another inventory system.
+Generative AI can shorten the route to a working prototype. The harder question is whether it can help the people making a game discover what's worth keeping.
 
-Fourth Frame's own development notes document a version of this problem across four small games: *Harrowick*, *EPOC*, *Stancebreaker* and *Socialite*. The projects had quite different ambitions, but the practical lesson was similar. Working systems were not enough. Each game needed a more convincing reason for the player to take the next action. [^1]
+As a software engineer, I recognise the attraction of a green test suite. It tells us something important about the software. Enjoyment is a separate claim, and it needs a different kind of evidence.
 
 [TOC]
 
@@ -10437,39 +10437,39 @@ AI-assisted programming can be useful when a task has a clear specification. A d
 
 An instruction to make a game more fun is quite different. It does not identify an observable behaviour with an agreed expected result. Fun also describes a variety of experiences. The satisfaction of winning a close fighting-game match has little in common with the pleasure of walking through a peaceful village in *Stardew Valley*. A good horror game may be enjoyable precisely because its immediate effect is unpleasant.
 
-This distinction is worth keeping in mind when reading the industry's arguments over AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^2]
+This distinction is worth keeping in mind when reading the industry's arguments over AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^1]
 
-The practical questions extend beyond productivity. Who owns the material used in a project? Is a particular tool permitted by an employer or publisher? Does a cheaper production process displace the people whose expertise previously guided that process? Is a prototype being mistaken for finished art? None of these is resolved by the claim that a program compiles.
+Speed is only one consideration. Who owns the material used in a project? Is a particular tool permitted by an employer or publisher? Does a cheaper production process displace the people whose expertise previously guided that process? Is a prototype being mistaken for finished art? None of these is resolved by the claim that a program compiles.
 
 ## Why a mechanic is only a proposal
 
-In their 2004 paper on the MDA framework, Robin Hunicke, Marc LeBlanc and Robert Zubek distinguished the rules and components of a game from the behaviour that emerges when they operate and the experience they create for the player. [^3] It is a useful distinction for understanding what an AI coding assistant can and cannot establish.
+In their 2004 paper on the MDA framework, Robin Hunicke, Marc LeBlanc and Robert Zubek distinguished the rules and components of a game from the behaviour that emerges when they operate and the experience they create for the player. [^2] It is a useful distinction for understanding what an AI coding assistant can and cannot establish.
 
-Imagine a small escort game with a lantern wagon, a limited supply of oil and enemies in the surrounding darkness. The developer adds a dash. At the implementation level the dash is fairly easy to describe: a burst of movement in a direction, a cooldown and rules governing its interaction with obstacles and damage.
+Imagine a platform game in which a runner crosses a hazardous factory. The developer adds a dash. At the implementation level the dash is fairly easy to describe: a burst of movement in a direction, a cooldown and rules governing its interaction with obstacles and damage.
 
-What happens in play depends on the rest of the system. A dash that allows escape from every encounter may make the lantern irrelevant. A dash that is too short may be ignored. If the enemies advertise their attacks for long enough, the dash may become a satisfying counterattack tool. If the screen is buried under warning icons, the player may spend more time watching the interface than the creatures.
+What happens in play depends on the rest of the system. A dash that bypasses every obstacle may make the factory's routes irrelevant. A dash that is too short may be ignored. If the enemies advertise their attacks for long enough, the dash may become a satisfying counterattack tool. If the screen is buried under warning icons, the player may spend more time watching the interface than the creatures.
 
 The design question is therefore about a relationship between systems. A seemingly good feature can have a bad effect when it joins an existing game. The reverse is possible too: a modest change to enemy positioning can make an existing weapon interesting without requiring any new weapon at all.
 
 This makes the common suggestion to add more features particularly dangerous. An assistant supplied with a description of the genre can produce a plausible list of things other games have. That list says very little about which of them belongs in this particular game.
 
-## Four projects, four different problems
+## Four prototypes, four different design problems
 
-The distinction becomes clearer in the four projects documented on Fourth Frame. Their development notes are evidence of design decisions and questions raised in testing, not controlled studies or proof that subsequent changes solved those questions.
+Consider four hypothetical prototypes. Each is technically functional; each still has a design problem. None of the examples is a report of an actual production or playtest.
 
-In *Harrowick*, controlling a rogue while escorting a lantern wagon creates a useful tension between exploration and protection. A more responsive dash potentially makes a trip into the darkness feel like a deliberate risk rather than a slow commute. Adding a second, more elaborate strategy layer, on the other hand, can divert attention away from the escort itself. The important test is whether the player makes an interesting decision about leaving and returning to the lantern.
+A platformer has a double jump, but its levels rarely give the player a reason to use it. The obvious response might be to add a third jump or a grappling hook. I'd start by moving a few platforms. Can the original double jump make a route interesting when the distances and hazards actually demand it?
 
-*EPOC* presents a different problem. A vertical shooter can contain technically correct bullets and enemies while failing to create any offensive rhythm. More enemies, heavier secondary weapons and physical ship interactions are possible remedies, but only if the player can recognise priorities in the resulting chaos. Increasing projectile density alone could make a dull game exhausting.
+A racing prototype has accurate lap timing and competent opponents, but every bend feels the same. Altering the road surface, the visibility of a corner or the consequences of braking late may do more for the race than doubling the number of competitors.
 
-For *Stancebreaker*, the question was whether the exchanges in a card-driven duel could convey the rhythm of martial arts. A hand of cards offers strategic choice, but if every exchange feels like waiting to take another turn, the presentation undermines the intended fantasy. Reactive opportunities, interrupts and counters are hypotheses about how the game might recover that rhythm.
+A tactics prototype offers twelve units, yet the safest answer to every encounter is to wait behind cover. Adding units won't necessarily change that habit. An objective that rewards movement, or an opponent that threatens a stationary formation, provides something worth investigating.
 
-*Socialite* puts the player inside a simulated social network. It would be quite possible to generate a large feed containing hundreds of plausible posts and still leave the player with nothing interesting to investigate. Meaning depends on relationships between clues, what sources know and what a journalist can reasonably infer. A smaller number of carefully connected posts may do more work than a much larger feed.
+A puzzle game might contain a hundred valid arrangements of its pieces and still be tedious if the solution is always apparent at a glance. A few carefully chosen arrangements can teach the rules, challenge an assumption and invite a satisfying discovery. Volume alone won't do that work.
 
-All four problems concern the quality of the activity, not merely its presence. That makes them poor candidates for a generic feature checklist.
+Each prototype needs a question answered, not a longer feature list.
 
 ## A psychological vocabulary for play
 
-A useful starting point is self-determination theory. In a 2006 series of studies, Richard Ryan, Scott Rigby and Andrew Przybylski examined game motivation in relation to perceived competence, autonomy and relatedness. Their work provides a framework for thinking about why an activity can be rewarding beyond a numerical prize. [^4]
+Start with self-determination theory. In a 2006 series of studies, Richard Ryan, Scott Rigby and Andrew Przybylski examined game motivation in relation to perceived competence, autonomy and relatedness. Their work provides a framework for thinking about why an activity can be rewarding beyond a numerical prize. [^3]
 
 Competence might explain why a player wants to return to a difficult encounter after learning how an enemy attacks. Autonomy helps explain the appeal of finding an approach that feels like one's own. Relatedness offers a way to consider the importance of playing alongside other people or caring about relationships within a game. These are useful research questions rather than three sliders that can simply be turned up.
 
@@ -10485,19 +10485,19 @@ Take the proposed dash. Software tests should establish that the cooldown works,
 
 A small studio can do useful work here without a large analytics platform. Give a few players the same short scenario under two variants. Avoid explaining the intended tactic in advance. Record where they hesitate, which enemies they ignore, when they stop and what they say they were trying to do. Ask what they would change before revealing the design intention. Separate novelty from sustained interest by testing the scenario again later.
 
-This is exploratory research, not a reliable estimate of the preferences of millions of players. It can still expose a broken assumption. A person who could not tell which of two attacks was safe to parry has provided more actionable information than a large dashboard showing that the combat system was used a thousand times.
+An experiment with a handful of people can reveal a broken assumption; it can't tell us what millions of players prefer. It can still expose a broken assumption. A person who could not tell which of two attacks was safe to parry has provided more actionable information than a large dashboard showing that the combat system was used a thousand times.
 
 AI can help create instrumentation, summarise notes and propose alternative interpretations. It should not fabricate a participant, infer an emotion from a click without qualification or supply a favourable conclusion simply because the developer expected one.
 
 ## Designing an experiment instead of ordering a feature
 
-Suppose an independent developer has written a brief for an escort game. It specifies a hero, two companions, a wagon and a map containing resources and enemies. The game should encourage the hero to make short excursions away from the wagon. An initial playtest reveals that the most sensible approach is to stay beside it throughout the level.
+Suppose a hypothetical platformer is meant to reward occasional detours along an elevated route. In an imagined first test, staying on the main path turns out to be the most sensible approach.
 
-A request to an assistant for ten new exploration mechanics might yield hidden rooms, collectible relics, special encounters and a more elaborate progression system. Any of these could become interesting. None addresses the first question, which is why remaining beside the wagon is presently the more attractive decision.
+A request to an assistant for ten new exploration mechanics might yield hidden rooms, collectible relics, special encounters and a more elaborate progression system. Any of these could become interesting. None addresses the first question: why is the main path the more attractive choice?
 
-The developer could instead formulate several explanations. Leaving might be too dangerous in comparison with the reward. The direction of a useful excursion might be unclear. Movement might be unpleasant. The companions might offer little protection, making their supposed purpose in the design irrelevant. These are distinct possibilities that require different remedies.
+The developer could instead formulate several explanations. A detour might be too dangerous for its reward. Its entrance might be difficult to spot. Movement might feel unpleasant. The alternative route might simply deposit the player somewhere they don't want to be. These are distinct possibilities that require different remedies.
 
-The cheapest useful experiment might be a single short route on a fixed map. One variant changes movement, another changes the information available about nearby resources and a third changes the cost of leaving the wagon. Keep enemy behaviour, the route and the objective constant where possible. Ask a player to reach the destination without suggesting whether they ought to explore.
+The cheapest experiment might use one short level. Change movement in one variant, the visibility of the alternate route in another, and the risk of taking it in a third. Keep the objective and other rules constant where possible. Ask the player to reach the exit without suggesting a detour.
 
 Now the assistant has a tractable engineering task: construct the variants, make their settings explicit and provide a record of the relevant events. The developer has a tractable research question. If players explore only after the information changes, producing a sophisticated new dash system might have been unnecessary. If they explore but describe their excursions as unsatisfying, the experiment has uncovered another question.
 
@@ -10515,13 +10515,13 @@ Useful comparison begins by asking what activity the reference game offers the p
 
 An AI-generated summary is a reasonable starting point for this investigation, provided the examples are checked against the games or reliable accounts of their design. It is not an adequate substitute for playing, analysing and understanding the reference. A genre label is especially poor evidence. Two games described as roguelites might have completely different attitudes towards risk, progression and the value of repeating a run.
 
-This is why a developer can benefit from asking an assistant for several conflicting explanations instead of a single recommendation. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
+Ask for competing explanations before committing to a remedy. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
 
 ## The work that survives the prototype
 
 Even a useful prototype is not necessarily ready to ship. Production code has to be maintained, and the decisions behind it need to be understandable to the next person who changes it. An apparently inexpensive generated feature becomes expensive if nobody knows which state it depends on or how to reproduce its failures.
 
-There is a parallel concern with art. Concept material that helps establish a direction may be useful in early development even when it cannot appropriately be used in the shipped product. It is sensible to record where material came from, what rights are available and what replacement work remains. A prototype full of temporary assets can otherwise acquire an impressive appearance while concealing an unresolved production budget.
+Art brings its own questions about authorship and judgement. Concept material that helps establish a direction may be useful in early development even when it cannot appropriately be used in the shipped product. It is sensible to record where material came from, what rights are available and what replacement work remains. A prototype full of temporary assets can otherwise acquire an impressive appearance while concealing an unresolved production budget.
 
 The same principle applies to narrative material. A fluent paragraph does not establish that it belongs in a character's voice. A useful editorial process maintains a record of character motives, prior events and decisions about tone. It gives a writer permission to discard material that is technically acceptable but inappropriate to the story.
 
@@ -10529,9 +10529,9 @@ These are reasons to evaluate AI-assisted work throughout the life of a project,
 
 ## What cheap experimentation changes
 
-There is a genuine opportunity here. A developer who can quickly build two implementations can afford to discard the less successful one. That is much better than spending months developing a feature and becoming unwilling to remove it. But the benefit is lost if the money or time saved merely finances a larger pile of untested features.
+Cheaper experiments can change a project's prospects. A developer who can quickly build two implementations can afford to discard the less successful one. That is much better than spending months developing a feature and becoming unwilling to remove it. But the benefit is lost if the money or time saved merely finances a larger pile of untested features.
 
-A useful workflow would begin with a specific experience: a duel should feel like both fighters are reading and responding to one another. It would identify a mechanism likely to produce that experience, build the smallest testable version and observe how people actually play it. It would keep technical regression checks and make room for revising or removing the mechanism. Asset provenance, licensing and platform disclosure requirements would be tracked throughout, rather than investigated after production.
+Begin with an experience you can describe: a race should reward learning when to brake and when to accelerate. It would identify a mechanism likely to produce that experience, build the smallest testable version and observe how people actually play it. It would keep technical regression checks and make room for revising or removing the mechanism. Asset provenance, licensing and platform disclosure requirements would be tracked throughout, rather than investigated after production.
 
 The person making the design decision remains responsible for its consequences. That includes recognising when a generated suggestion is derivative, when a piece of writing does not suit a character and when a system is working beautifully towards an experience nobody wanted.
 
@@ -10541,19 +10541,17 @@ Can AI make a game fun? It can participate in a process that produces an enjoyab
 
 The more useful question for a developer is what the tool has made possible that would otherwise have been difficult to try. If the answer is another dozen systems, the project may simply have acquired another dozen obligations. If the answer is the ability to test several versions of one important encounter, discover why it fails and throw away the wrong version, the tool has helped with something valuable.
 
-The proof still arrives when somebody plays.
+A faster tool earns its place when it lets a designer test a better idea, not when it merely adds another item to the feature list. The game is still going to have to earn that second round.
 
-[^1]: Fourth Frame, [Technically Sound, But Not Fun](../../stories/technically-sound-but-not-fun/), and its linked development records.
+[^1]: GDC Festival of Gaming, [State of the Game Industry: November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/), survey preview.
 
-[^2]: GDC Festival of Gaming, [State of the Game Industry: November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/), survey preview.
+[^2]: Robin Hunicke, Marc LeBlanc and Robert Zubek (2004), [MDA: A Formal Approach to Game Design and Game Research](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
 
-[^3]: Robin Hunicke, Marc LeBlanc and Robert Zubek (2004), [MDA: A Formal Approach to Game Design and Game Research](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
-
-[^4]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
+[^3]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "can-a-video-game-make-us-better-people", "sha256": "f60e215efbb7c37eed72167f183c5ba4b7bbde973c58ddc25b7637ad203c62e5", "edit_sha256": "001f3fe99babfed03f683ea2fd6bcbb7f8c2a79e707a251e8f8b00cff1979ff5"} -->
+<!-- fourth-frame:article {"slug": "can-a-video-game-make-us-better-people", "sha256": "098c00b769eff6c128b7aea4001f5db4c6e9a933e82517761b2e28d6c87aa8fb", "edit_sha256": "7e7b4fa013b7401079154a1f0cb4addb8a91d71cf25d09e43be3fc37cee14037"} -->
 ---
 title: "Can a Video Game Make Us Better People?"
 description: "Can games teach empathy or moral judgement? Exploring ethical choices, perspective-taking, the evidence for prosocial behaviour and the limits of simulation."
@@ -10561,9 +10559,9 @@ summary: "What moral choices and simulated experiences can teach us, and what th
 deck: "Understanding somebody else's circumstances is an achievement. Acting differently because of that understanding is another."
 ---
 
-In *Papers, Please*, the player works at a border checkpoint. The task initially looks like the sort of administrative problem that a computer game is especially well suited to present. Examine some documents, compare the information with a set of rules and decide whether someone can be admitted.
+The paperwork in *Papers, Please* is initially the sort of problem a computer ought to be excellent at presenting. You're a border inspector. Check the documents, compare them with the regulations and decide who can enter. Simple enough, until the rules and the person standing at the window give you different reasons to reach a decision.
 
-The difficulty is that the documents belong to people. A decision that is correct according to the current regulations may have consequences that are difficult to accept. The player also has their own obligations and cannot ignore the costs of making exceptions indefinitely.
+The regulations are clear. The consequences are much less comfortable. A decision that is correct according to the current regulations may have consequences that are difficult to accept. The player also has their own obligations and cannot ignore the costs of making exceptions indefinitely.
 
 The game has found a remarkably economical way of making an ethical problem part of an ordinary activity. The player does not merely watch somebody confront a dilemma. They spend much of the game performing the work that gives rise to it.
 
@@ -10601,7 +10599,7 @@ That limitation is worth acknowledging precisely because the game has something 
 
 An advantage of both examples is that their subjects are expressed through the activities they ask the player to undertake. A game about compassion that consists principally of unrelated combat encounters followed by speeches about compassion would have a more difficult time making its central concern apparent through play.
 
-This does not mean that every serious subject requires an unusual mechanic. It means that designers have an opportunity to consider what their existing rules imply about the subject they have chosen.
+An unusual mechanic isn't a prerequisite for moral reflection. It means that designers have an opportunity to consider what their existing rules imply about the subject they have chosen.
 
 ## The problem with a morality score
 
@@ -10615,7 +10613,7 @@ The situation becomes more interesting when the player has to understand what th
 
 There are good reasons for games to communicate important consequences clearly. Making a decision impossible to understand is not a reliable way of making it ethically complex. A player ought to have sufficient information to consider what they are doing, even if some uncertainty remains.
 
-A useful approach is to distinguish what the character knows from what the player knows about the rules. The latter may be important for operating the game. It need not be the primary basis on which every ethical decision is made.
+Separate what the character knows from what we know about the rules. The latter may be important for operating the game. It need not be the primary basis on which every ethical decision is made.
 
 A fixed moral outcome can be an appropriate part of an authored story. But a game that intends to encourage reflection has to provide room for something more than the recognition of a preferred dialogue colour.
 
@@ -10645,7 +10643,7 @@ The reverse is just as important. Somebody who consistently chooses generous act
 
 A game can make an ethical decision feel significant by giving it intelligible consequences. It cannot recreate every circumstance under which a related decision would have to be made in the physical world.
 
-This is why measuring the proportion of players who select a particular choice would not establish the moral qualities of the people playing. It might reveal something useful about the way the situation was presented, the incentives attached to the options or the expectations players brought to the encounter.
+Counting how many people choose the benevolent response won't establish what sort of people they are. It might reveal something useful about the way the situation was presented, the incentives attached to the options or the expectations players brought to the encounter.
 
 Designers should be cautious about treating a player's behaviour in fiction as a psychological profile of the person behind the controller.
 
@@ -10653,7 +10651,7 @@ Designers should be cautious about treating a player's behaviour in fiction as a
 
 A 2014 meta-analysis by Tobias Greitemeyer and Dirk O. Mügge examined studies of violent and prosocial game content and social outcomes. The authors reported associations and effects consistent with the idea that the content of play can matter for social behaviour. [^4]
 
-This is a useful body of evidence, but it needs to be considered in relation to the outcomes measured, the nature of the games, the study designs and the times at which observations were made. A finding concerning a short experimental measure of helping does not establish a lasting change in a person's general conduct.
+These studies are worth reading with their methods in mind: which games were used, what behaviour was measured, and how soon after play the researchers looked. A finding concerning a short experimental measure of helping does not establish a lasting change in a person's general conduct.
 
 An instructive example of an intervention designed around a specific ability is *Crystals of Kaydor*. In a randomised trial reported in 2018, Tammi Kral and colleagues compared an empathy-training game with the commercial game *Bastion* in a sample of 74 adolescents. [^5]
 
@@ -10673,7 +10671,7 @@ They may become better at communicating in that particular situation. The game g
 
 It is possible that some of those skills will be useful elsewhere. Establishing that transfer requires more evidence than observing improvement within the original game.
 
-A useful experiment would distinguish at least three outcomes. First, did the player learn to perform the task presented by the game? Second, could they apply what they learnt to a different task involving similar demands? Third, could they use the skill in a sufficiently different setting, where the cues and incentives were not the same?
+An experiment would need to measure at least three different outcomes. First, did the player learn to perform the task presented by the game? Second, could they apply what they learnt to a different task involving similar demands? Third, could they use the skill in a sufficiently different setting, where the cues and incentives were not the same?
 
 The last question is often the one people have in mind when they ask whether games can make somebody more empathetic or cooperative. It is also the most difficult question to answer.
 
@@ -10685,7 +10683,7 @@ There is value in discovering that an intervention teaches a specific skill. The
 
 ## The people on the other side of the screen
 
-There is another aspect of this subject that is easy to overlook when focusing on fictional characters. Multiplayer games regularly give people opportunities to interact with other human beings.
+The other human beings playing the game deserve attention too. Multiplayer games regularly give people opportunities to interact with other human beings.
 
 A veteran who helps a newcomer understand a complicated encounter is performing a genuinely helpful action, even if the encounter itself is imaginary. Someone who listens to another person's explanation, apologises for a mistake or changes an approach to accommodate a teammate is participating in a real social interaction.
 
@@ -10719,7 +10717,7 @@ Those experiences are not trivial. They can enrich a person's understanding of t
 
 There is no reliable shortcut from completing a compassionate narrative to becoming a compassionate person. A game can provide an opportunity for thought and sometimes an opportunity for useful practice. The person still has to decide what to do when the relevant circumstances arise outside it.
 
-Perhaps the more interesting achievement for a game is to leave us with a question that continues to matter after the game has stopped asking it.
+A game can't issue a certificate of good character at the credits. It can put us in the position of the inspector at that window, long enough to notice what a neatly written rule leaves out. What we do with that thought afterwards is up to us.
 
 [^1]: [Systematic Review of Gaming and Neuropsychological Assessment of Social Cognition](https://pmc.ncbi.nlm.nih.gov/articles/PMC11473559/), online 2023; journal issue 2024.
 
@@ -10735,7 +10733,7 @@ Perhaps the more interesting achievement for a game is to leave us with a questi
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "escapism-when-is-it-healthy", "sha256": "994bb5f17dd28f369a67d196858541c022e0711e73750f68b80240c3cffbb586", "edit_sha256": "7067d2ccd770938e5caca1fb1f350785e92ffc838ef13847f8981c47e013c531"} -->
+<!-- fourth-frame:article {"slug": "escapism-when-is-it-healthy", "sha256": "e8886a1f64794bb8117d8d2e8fc0acaa9354893372373459ae869305d9ad9952", "edit_sha256": "a54708daa918799ec89959e4c20891503fb0ea32ac8dfa21db39d0e519880b4c"} -->
 ---
 title: "Escapism: When Is It Healthy?"
 description: "Gaming can offer rest, connection and relief from stress. An examination of when escape helps us recover and when it becomes a costly form of avoidance."
@@ -10743,7 +10741,7 @@ summary: "Why the purpose and consequences of play tell us more than an arbitrar
 deck: "An evening spent somewhere imaginary can be a perfectly sensible response to a difficult day."
 ---
 
-After a difficult day, somebody sits down to play *Stardew Valley*. There are crops to water, a few people to visit and a decision to make about tomorrow. For the next hour, the problems that occupied much of the day cease to demand immediate attention.
+In *Stardew Valley*, an evening can have a reassuring shape: water the crops, visit somebody in town, decide what to plant tomorrow. After a difficult day, those ordinary jobs may offer precisely the change of pace a person needs.
 
 Another person spends an evening in the same game because there is a difficult conversation they would rather not have. They keep playing long after they intended to stop, go to bed later than planned and wake up with less time and energy to address the problem.
 
@@ -10751,7 +10749,7 @@ Both experiences could reasonably be described as escapism. Neither the title of
 
 The capacity of games to absorb our attention is often discussed as either an advantage or a danger. It can be both. There are circumstances in which taking a break from an unpleasant situation makes it easier to deal with that situation later. There are others in which the means of taking a break begins to create additional difficulties.
 
-A useful discussion of escapism needs to consider what a person is seeking from an activity, what happens while they are doing it and what happens when they return to the rest of their life.
+To understand an escape, look at what brought someone to the game, what the game offers and how they feel or function afterwards.
 
 [TOC]
 
@@ -10771,7 +10769,7 @@ Different people will find different sorts of games suitable for this purpose. A
 
 ## Relief is not the only possible outcome
 
-A useful distinction in the escapism literature concerns the difference between engaging in an activity to expand one's experience and engaging in it primarily to suppress uncomfortable aspects of one's experience.
+Researchers distinguish between playing to enrich one's experience and playing primarily to suppress uncomfortable feelings or thoughts.
 
 The labels commonly used are self-expansion and self-suppression. A person may become absorbed in a story because it offers interesting perspectives, possibilities or feelings. They may also seek absorption because it temporarily makes some painful thoughts less prominent.
 
@@ -10797,7 +10795,7 @@ Self-determination theory research on video games examines perceived competence,
 
 The experience is valuable in its own right. It need not be regarded as a substitute for some more legitimate accomplishment outside the game.
 
-There is also a limitation. An activity that offers competence and control does not necessarily address the circumstances that have made those experiences difficult to find elsewhere. If a person regularly emerges from their recreation feeling less able to deal with their responsibilities, the immediate satisfaction of play may be accompanied by another cost.
+The relief has limits. An activity that offers competence and control does not necessarily address the circumstances that have made those experiences difficult to find elsewhere. If a person regularly emerges from their recreation feeling less able to deal with their responsibilities, the immediate satisfaction of play may be accompanied by another cost.
 
 Neither experience is inevitable. The question is whether the activity belongs within a life that the person finds manageable, or whether it is beginning to make that life less manageable.
 
@@ -10813,7 +10811,7 @@ The quality of those relationships matters. A game can provide enjoyable compani
 
 It would therefore be unhelpful to assume that time spent with friends in a game has less significance than time spent with them in another recreational activity. It would be equally unhelpful to assume that every online community provides the kind of company a person needs.
 
-Developers have some influence over the circumstances in which these relationships develop. Effective moderation, useful privacy controls, options for managing invitations and the ability to leave an interaction without unnecessary penalties can contribute to a healthier social environment. The game should give people reasons to enjoy the group rather than make membership difficult to refuse.
+Developers have some influence over the situations in which these relationships develop. Effective moderation, useful privacy controls, options for managing invitations and the ability to leave an interaction without unnecessary penalties can contribute to a healthier social environment. The game should give people reasons to enjoy the group rather than make membership difficult to refuse.
 
 ## When the length of a session is misleading
 
@@ -10833,7 +10831,7 @@ The context in which a session takes place matters too. A long holiday session m
 
 The World Health Organization includes gaming disorder in ICD-11. Its description concerns a persistent pattern involving difficulty controlling play, gaming taking precedence over other important activities and continued or increased gaming despite harmful consequences. A diagnosis involves substantial impairment in functioning and the pattern is ordinarily evident over at least a year. [^6]
 
-The important point is that a diagnosis is not determined by enthusiasm for a game. A person who spends many hours on a hobby, discusses it regularly and looks forward to playing is not necessarily experiencing a disorder.
+Enthusiasm alone is not a diagnosis. A person who spends many hours on a hobby, discusses it regularly and looks forward to playing is not necessarily experiencing a disorder.
 
 Nor does somebody have to wait until a clinical threshold has been reached before taking an unwanted pattern seriously. A person might notice that gaming is repeatedly interfering with sleep, work, study, finances or relationships. They may be dissatisfied with the way they are spending their time even when the situation does not amount to a clinical condition.
 
@@ -10845,13 +10843,13 @@ When distress, loss of control or impairment is persistent, professional support
 
 ## Rest can be demanding
 
-It is tempting to think of the games best suited to recreation as those that ask very little of the player. A pleasant farming game certainly offers a useful kind of experience, but it is not the only one.
+Recreation needn't mean choosing the easiest game. A pleasant farming game certainly offers a useful kind of experience, but it is not the only one.
 
 A challenging game may help a person direct their attention towards something they have chosen. A demanding platforming sequence has the advantage of providing a problem with recognisable boundaries and an opportunity to learn. A strategy game may offer an interesting decision to somebody whose work has involved a succession of repetitive tasks.
 
 Conversely, a game with an apparently gentle presentation can become stressful if it presents a long series of tasks that the player feels compelled to complete. The absence of violent imagery or difficult combat is not enough to establish that an experience is restful.
 
-This is why recommendations about games for relaxation ought to consider what a person is seeking. They may want something familiar and predictable, or something sufficiently interesting to occupy their thoughts. They may want company, solitude, an amusing story or an opportunity to practise a skill.
+Before recommending a game for relaxation, ask what sort of relief the person wants. They may want something familiar and predictable, or something sufficiently interesting to occupy their thoughts. They may want company, solitude, an amusing story or an opportunity to practise a skill.
 
 A game can support several of these experiences. *Journey* makes movement through a landscape and occasional encounters with another traveller part of its appeal. A familiar *Animal Crossing* village can offer an entirely different experience through routine and recognisable inhabitants.
 
@@ -10867,7 +10865,7 @@ A multiplayer encounter can be designed with a clear opportunity to conclude. A 
 
 The aim should be to support the player's own intentions rather than to infer how much leisure is appropriate for them. Someone might want to spend an entire evening with a game, and a useful design does not need to interrupt them unnecessarily. It can still give them a reliable means of ending the experience when they choose.
 
-This is also a reason to exercise caution when interpreting engagement metrics. A session that continues far beyond its expected length may indicate enthusiasm. It may also indicate that a player feels unable to leave without losing progress. A number recording the duration of the session cannot distinguish those circumstances.
+Engagement figures need the same care in interpretation. A session that continues far beyond its expected length may indicate enthusiasm. It may also indicate that a player feels unable to leave without losing progress. A number recording the duration of the session cannot distinguish those circumstances.
 
 A studio interested in understanding the quality of the experience should consider whether people can leave at a satisfactory stopping point and whether they describe their return as something they wanted to do.
 
@@ -10875,13 +10873,13 @@ A studio interested in understanding the quality of the experience should consid
 
 The attraction of an imaginary world does not imply a rejection of the real one. Recreation is one of the things that makes ordinary life worth living, and an enjoyable game can be a substantial part of it.
 
-A useful form of escape may give somebody a little distance from an unpleasant situation, an opportunity to enjoy the company of friends or the experience of becoming better at something. It may provide nothing more complicated than a pleasant evening.
+A break can offer distance from an unpleasant situation, company or the satisfaction of learning a skill. It may provide nothing more complicated than a pleasant evening.
 
-When the activity begins to have consequences the person repeatedly wishes to avoid, the question changes. There may be good reasons to examine the original source of distress, the circumstances in which the game is being used and the kinds of support available outside it.
+When the activity begins to have consequences the person repeatedly wishes to avoid, the question changes. There may be good reasons to examine the original source of distress, the situations in which the game is being used and the kinds of support available outside it.
 
 The ideal is not a life in which nobody feels a desire to escape. It is a life in which people have several ways of recovering from difficulties and retain the freedom to choose among them.
 
-A game can be a very good place to spend an evening. Part of its value may lie in the fact that we can enjoy the visit, close the game and come back to it another time.
+An enjoyable evening on the farm doesn't have to earn its keep by making tomorrow more productive. The useful question is whether the game leaves room for the rest of your life. You should be able to return to both.
 
 [^1]: Leonard Reinecke (2009), [Games and Recovery: The Use of Video and Computer Games to Recuperate from Stress and Strain](https://doi.org/10.1027/1864-1105.21.3.126), Journal of Media Psychology.
 
@@ -10897,7 +10895,7 @@ A game can be a very good place to spend an evening. Part of its value may lie i
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-we-keep-starting-games-we-never-finish", "sha256": "153bd47e4e1075655ee49e2ea0828aae29588317b48f2509c266663f4ecd6d43", "edit_sha256": "c70fcf4ff38ee5cdb566855c14702474951c3b440ea376e320368161326f48f9"} -->
+<!-- fourth-frame:article {"slug": "why-we-keep-starting-games-we-never-finish", "sha256": "636e191df36037b3b860100d46da6f7cfd2791367229671635b0d97afbe30a27", "edit_sha256": "c6a6ae43daf0af6c604f569a85e60ed55a14fbd019eb949c1580ed0453b11f24"} -->
 ---
 title: "Why We Keep Starting Games We Never Finish"
 description: "From the appeal of character creation to overwhelming libraries and forgotten saves, why starting a game can be more attractive than finishing one."
@@ -10905,13 +10903,13 @@ summary: "The pleasures of unrealised potential, the problems of returning to a 
 deck: "A collection of unplayed games is a collection of possible adventures, not necessarily a list of outstanding obligations."
 ---
 
-There is a peculiar attraction to the first few minutes of a role-playing game. A new character can become almost anything. The player has not spent a valuable skill point in the wrong place, made an unfortunate decision about equipment or upset somebody whose help they might later require. An entire adventure lies ahead of them, with very few of its possibilities settled.
+The character-creation screen is a dangerous place for an RPG player. Nobody has wasted a skill point yet. Nobody has upset the wrong quest giver. Your magnificently impractical build is still a possibility, and the entire adventure lies ahead. Several hours from now you may be back at that very screen, convinced the next character will get it right.
 
-Several evenings later, the same player might abandon the character and begin again. The previous adventure has acquired a complicated set of decisions, half-finished quests and obligations. The new one offers the pleasure of considering the possibilities before committing to them.
+By then, the old character has become considerably less tempting. The previous adventure has acquired a complicated set of decisions, half-finished quests and obligations. The new one offers the pleasure of considering the possibilities before committing to them.
 
 Something similar happens when people buy a new game despite having several unfinished games in their libraries. An untouched adventure can be attractive even when the person has very little time in which to experience it.
 
-It is tempting to explain all of this as a failure of discipline. That is a rather unhelpful starting point for thinking about a leisure activity. The experiences that make starting a game enjoyable are not necessarily the experiences that make finishing it enjoyable. Understanding the difference tells us something about what players want and how games change over the course of an adventure.
+Calling this a failure of discipline makes a hobby sound suspiciously like an office job. The experiences that make starting a game enjoyable are not necessarily the experiences that make finishing it enjoyable. Understanding the difference tells us something about what players want and how games change over the course of an adventure.
 
 [TOC]
 
@@ -10927,7 +10925,7 @@ A new character can be appealing because the player is interested in a different
 
 *Baldur's Gate 3* makes character construction interesting through the interaction between classes, backgrounds, abilities and narrative opportunities. A player can be curious about what a different build would do in a familiar situation. Trying another approach can be a legitimate way of experiencing the game rather than evidence that the previous one failed.
 
-There is a distinction, however, between wanting to explore another approach and wanting to avoid the consequences of having chosen one. A game that makes the player anxious about an imperfect decision may encourage repeated restarts even when there would have been plenty to enjoy in the existing adventure.
+Starting over out of curiosity feels different from restarting because you're afraid you chose badly. A game that makes the player anxious about an imperfect decision may encourage repeated restarts even when there would have been plenty to enjoy in the existing adventure.
 
 For designers, this is a reason to communicate the significance of early decisions. Which choices are difficult to reverse? Which are relatively unimportant? Can a player experiment with a build without losing the character's narrative history? Clear answers can preserve the appeal of planning while reducing the fear of committing to a plan.
 
@@ -10985,9 +10983,9 @@ Imagine returning to a complex RPG after three months. The game opens in a locat
 
 Before enjoying the next encounter, the player must reconstruct what they were doing. The work may include remembering the controls, understanding the story, discovering which character is equipped for which task and identifying a sensible objective. A new game will usually explain at least some of these things as part of its opening.
 
-This is a design problem that deserves as much attention as a good tutorial. The game does not have to know precisely why somebody stopped playing. It can provide an effective means of recovering the information needed to continue.
+A returning player deserves as much thought as a newcomer. The game does not have to know precisely why somebody stopped playing. It can provide an effective means of recovering the information needed to continue.
 
-A useful quest journal can distinguish a central objective from miscellaneous opportunities. A concise recap can describe the significant decisions already made without revealing events the player has not encountered. A training room can allow someone to reacquaint themselves with a combat system without immediately risking the progress of their character.
+A good quest journal tells a returning player what they were actually trying to accomplish. A concise recap can describe the significant decisions already made without revealing events the player has not encountered. A training room can allow someone to reacquaint themselves with a combat system without immediately risking the progress of their character.
 
 A saved game could also preserve a player's own note about their intentions. A few words indicating that the character was gathering supplies before a particular journey might be more useful than a lengthy list of everything they have accomplished.
 
@@ -10999,13 +10997,13 @@ The quality of resuming a game is a distinct part of the experience. It is parti
 
 A sale can create an attractive opportunity to acquire a game that somebody has wanted for a long time. The decision may be perfectly sensible even if they cannot play the game immediately.
 
-The difficulty arises when acquisition becomes confused with the activity itself. Choosing what to buy, comparing editions and imagining a future adventure can be enjoyable. The purchase settles the question of whether the game is available. It does not create any additional time in which to play it.
+Buying the next adventure can become a hobby of its own. Choosing what to buy, comparing editions and imagining a future adventure can be enjoyable. The purchase settles the question of whether the game is available. It does not create any additional time in which to play it.
 
 A library may represent several different intentions. Some games were bought to play with friends. Others were acquired in a bundle, received as gifts or purchased because a particular series was important to the owner. Some might have been tried and deliberately abandoned. A single count of unfinished games tells us little about the significance of the collection.
 
-It is easy to turn a hobby into a set of administrative obligations by treating every acquisition as a promise to finish something. The player begins selecting games according to which outstanding obligation can be discharged most efficiently. A leisure activity acquires the language of project management.
+Treat every purchase as a commitment to finish it and leisure starts to resemble administration. The player begins selecting games according to which outstanding obligation can be discharged most efficiently. A leisure activity acquires the language of project management.
 
-There is a perfectly reasonable case for spending more time with the things one already owns. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
+Playing something you already own can be a pleasure in its own right. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
 
 The money spent on a disappointing game cannot be recovered by devoting several more unpleasant evenings to it. A decision about whether to continue should depend primarily on the value of the experience still available, not on a desire to justify the original purchase.
 
@@ -11025,7 +11023,7 @@ The metric has to correspond to the experience the game intends to provide.
 
 ## How developers can investigate the decision to stop
 
-A useful study of game abandonment would distinguish several circumstances. Some players leave because they have achieved a personal goal. Some are interrupted by other responsibilities. Others are discouraged by difficulty, lose interest in the story, find the controls unpleasant or discover that the game is not what they expected.
+A study of unfinished games would have to separate several different reasons for stopping. Some players leave because they have achieved a personal goal. Some are interrupted by other responsibilities. Others are discouraged by difficulty, lose interest in the story, find the controls unpleasant or discover that the game is not what they expected.
 
 The observation that a player stopped at a particular point is not enough to distinguish those explanations. A long gap between sessions might precede an enthusiastic return or indicate that somebody has lost interest entirely.
 
@@ -11039,13 +11037,13 @@ A system that retains players by making departure costly is answering a differen
 
 There is nothing wrong with enjoying beginnings. Character creation, a first expedition into an unfamiliar landscape and learning an unusual combat system are legitimate pleasures. Some games may provide all that a particular player wants in their first few hours.
 
-It is worth noticing when the attraction of starting again is preventing someone from experiencing something they genuinely want to experience. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
+Notice when the delight of another beginning is keeping you from an adventure you actually want to finish. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
 
 It is equally worth noticing when the desire to finish is preventing someone from enjoying a different activity. Games do not become valuable only when their final credits appear.
 
 A well-designed adventure gives its player reasons to continue and enough support to return when circumstances permit. It also provides worthwhile experiences along the way, so that stopping does not render the time already spent meaningless.
 
-An unplayed game can remain a possibility. A finished game can be a good memory. There is room in a collection for both, and no requirement that every possibility become another completed task.
+A backlog isn't a sprint backlog, and nobody is waiting for you to close the ticket. Keep the adventures you still want to have. Leave the others alone without guilt. A good evening with a game doesn't become worthless just because you never saw its credits.
 
 [^1]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
 
@@ -11061,7 +11059,7 @@ An unplayed game can remain a possibility. A finished game can be a good memory.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-psychology-of-loot", "sha256": "806fb3313967e47d518614c5f64090d64cbb1f818fe5aaf21a4f9693b9fe3dac", "edit_sha256": "71a59840d313b62d54ee681fc30a6b436748f46384d7d3db4d4b7753100540a7"} -->
+<!-- fourth-frame:article {"slug": "the-psychology-of-loot", "sha256": "9189f0fa541c519565cc49910e222b746728df44c2a9754913533095cc0a4739", "edit_sha256": "d5269c977fdd71902527deca19355c662580deb83862fed3d4343a5b84f7e98e"} -->
 ---
 title: "The Psychology of Loot: The Science of Wanting More"
 description: "What makes a rare item worth searching for? Reward learning, uncertain outcomes, equipment choices and the risks of paid random rewards."
@@ -11069,13 +11067,13 @@ summary: "Why finding an item can change how we play, and why some reward system
 deck: "The appeal of a good treasure chest begins before it is opened and need not end when its contents are revealed."
 ---
 
-A rather ordinary sword can be an exciting discovery in a role-playing game. It might be the first weapon that allows a character to survive an encounter that has previously been difficult. Another sword with an elaborate name, an impressive colour and a considerably higher rarity might go straight into the inventory of unwanted equipment.
+A plain sword that finally lets you survive a difficult fight can be the best thing you've found all evening. The gleaming legendary weapon from the next chest might go straight into the pile of things you'll never equip. Somewhere between those two discoveries lies the problem with treating loot as a hierarchy of colours.
 
-This is a problem for the idea that loot is interesting simply because it is rare. A player has reasons to be pleased about finding something that have little to do with its statistical likelihood. They may have an idea for a new character, a specific opponent in mind or a fondness for a particular weapon. Rarity can enhance the significance of a discovery; it cannot provide all of that significance by itself.
+Rarity alone can't explain that preference. A player has reasons to be pleased about finding something that have little to do with its statistical likelihood. They may have an idea for a new character, a specific opponent in mind or a fondness for a particular weapon. Rarity can enhance the significance of a discovery; it cannot provide all of that significance by itself.
 
 *Diablo II*, *Borderlands 2* and *Monster Hunter: World* offer rather different reasons to look forward to the end of an encounter. Each makes the acquisition of equipment or materials part of a continuing activity. Understanding what happens between anticipation, discovery and subsequent use helps explain both the appeal of these systems and their potential to become unpleasant.
 
-There is also an ethical distinction worth establishing at the outset. A chance-based reward obtained through play is not the same transaction as paying real money for an uncertain outcome. Both may involve anticipation and randomness, but the financial risk changes the relationship between player and developer.
+Before going any further, separate earned rewards from purchases. A chance-based reward obtained through play is not the same transaction as paying real money for an uncertain outcome. Both may involve anticipation and randomness, but the financial risk changes the relationship between player and developer.
 
 [TOC]
 
@@ -11085,7 +11083,7 @@ A piece of equipment can make a character more effective, provide a new way to a
 
 An early shield with a useful resistance may matter because the player has been struggling against a particular damage type. An unusual weapon may encourage them to learn an attack pattern they have ignored. A trophy with no statistical benefit may remain valuable because it is associated with a memorable challenge.
 
-It is useful to distinguish these functions because a developer can accidentally design a reward system that is very good at one and poor at the others. A progression system might consistently make the next weapon slightly stronger than the previous one, while providing few reasons to change tactics. The player becomes more effective in numerical terms but continues performing essentially the same activity.
+A loot system can excel at one of these jobs and do a miserable job of the others. A progression system might consistently make the next weapon slightly stronger than the previous one, while providing few reasons to change tactics. The player becomes more effective in numerical terms but continues performing essentially the same activity.
 
 The reverse is possible as well. A weapon with a lower nominal damage figure might provide a valuable alternative because it attacks at a different distance, has a useful secondary property or performs particularly well against an enemy the player expects to meet.
 
@@ -11105,7 +11103,7 @@ Dopamine is also not a simple quantity of pleasure that can be inferred from the
 
 Randomness can make discovery less predictable. It can also make a system frustrating if the player has no reasonable way to pursue the thing they actually want.
 
-This is a crucial distinction in the design of a reward. There is uncertainty that invites a player to adapt to an unexpected discovery, and uncertainty that merely delays the opportunity to use something they have already decided they want. The first can open up possibilities. The second can turn an interesting game into an increasingly tiresome search for permission to play it in a particular way.
+Those two kinds of uncertainty lead to different designs. There is uncertainty that invites a player to adapt to an unexpected discovery, and uncertainty that merely delays the opportunity to use something they have already decided they want. The first can open up possibilities. The second can turn an interesting game into an increasingly tiresome search for permission to play it in a particular way.
 
 ## The difference between a drop and a build
 
@@ -11121,7 +11119,7 @@ This gives the process of trying a weapon some value of its own. A gun that look
 
 A less useful system might offer an enormous number of possible items whose most important distinction is a marginal increase in a statistic. The quantity of variation can be technically impressive while the range of interesting decisions remains small.
 
-The important measure is not how many possible combinations a generator can produce. It is how many of those combinations give the player a reason to approach an encounter differently.
+Forget the total number of possible combinations for a moment. It is how many of those combinations give the player a reason to approach an encounter differently.
 
 ## Materials, objectives and purposeful acquisition
 
@@ -11133,7 +11131,7 @@ This arrangement can make a repeated encounter meaningful for more than one reas
 
 They can also come apart. If the player has already mastered the encounter and repeatedly receives materials that do not address the remaining objective, another hunt may offer little beyond another chance at the missing item. The repeated activity has become less interesting even though the reason for repeating it remains intact.
 
-It is useful to distinguish a game that offers several worthwhile routes towards a goal from one in which progress is largely dependent on the outcome of a single repeated activity. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
+Distinguish a game that offers several worthwhile routes towards a goal from one in which progress is largely dependent on the outcome of a single repeated activity. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
 
 The point is not that a desired item must be available immediately. A difficult acquisition can be an enjoyable project. Its value depends partly on whether the journey towards the item remains worth undertaking.
 
@@ -11143,11 +11141,11 @@ Random reward systems are sometimes difficult to understand because a probabilit
 
 Consider a purely hypothetical game with an independently determined, ten per cent chance of an item appearing after a particular encounter. It does not follow that the item will necessarily appear once every ten attempts. If the chance stays constant and the outcomes are independent, some players will see it very quickly and others will wait much longer. The mean number of attempts is not a guarantee for any individual player.
 
-This is a mathematical illustration, not a description of the drop rates in any of the games discussed here. Actual systems may use changing probabilities, guaranteed rewards, restrictions on duplicates or other rules that alter the calculation.
+These figures are hypothetical; they aren't actual drop rates from the games discussed here. Actual systems may use changing probabilities, guaranteed rewards, restrictions on duplicates or other rules that alter the calculation.
 
-The distinction is important for expectations. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
+Players need to know which sort of probability they're dealing with. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
 
-There is also a distinction between a rare reward and a reward that is difficult to earn. Rarity concerns how often something occurs. Difficulty concerns what the player must accomplish. A trophy awarded for completing a particularly demanding challenge may be rare among players without being randomly distributed.
+Rarity and difficulty aren't interchangeable. Rarity concerns how often something occurs. Difficulty concerns what the player must accomplish. A trophy awarded for completing a particularly demanding challenge may be rare among players without being randomly distributed.
 
 These two qualities can produce rather different satisfaction. The trophy records an achievement. A chance discovery records an unusual outcome. Many good games give players opportunities for both, but they should not be mistaken for one another.
 
@@ -11161,9 +11159,9 @@ An item that is desirable to collectors may be valuable to a trader for quite di
 
 Fairness, the security of accounts and the treatment of fraud can become important to the ordinary enjoyment of the game. An economy also creates opportunities for disputes that may not exist in a self-contained role-playing game.
 
-There is a significant distinction between an optional collection that can be pursued at a player's own pace and an arrangement in which somebody is encouraged to spend money to avoid missing a particular item. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
+A collection completed at one's own pace is a different proposition from being pressured to pay before an item disappears. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
 
-A useful principle for a collection is that it should remain interesting even if the player decides not to complete it. A good collection records things the player enjoyed acquiring. An exhausting one can make the things that are still missing seem more important than the things they have obtained.
+A collection ought to be enjoyable even if it remains incomplete. A good collection records things the player enjoyed acquiring. An exhausting one can make the things that are still missing seem more important than the things they have obtained.
 
 ## When the reward is bought
 
@@ -11191,13 +11189,13 @@ The equipment can support those experiences. It can also come to dominate them. 
 
 The designer might examine whether the activity itself has become too predictable, whether different encounters offer worthwhile alternatives or whether equipment upgrades actually lead to new possibilities. The answer need not be a larger reward.
 
-This is particularly relevant to endgames. Once a player has completed the story and understands the basic rules, the continued attraction of the game needs to come from something. Improving equipment can be a legitimate purpose, provided the improvements create a worthwhile experience rather than simply enabling the acquisition of further improvements.
+Endgames make the problem more apparent. Once a player has completed the story and understands the basic rules, the continued attraction of the game needs to come from something. Improving equipment can be a legitimate purpose, provided the improvements create a worthwhile experience rather than simply enabling the acquisition of further improvements.
 
 A character who becomes more powerful can eventually make earlier challenges irrelevant. The game then has to decide whether that is the intended fantasy, whether new challenges are appropriate and whether the player has opportunities to explore other approaches. Those are game design questions that cannot be resolved merely by creating another rarity tier.
 
 ## Designing rewards that deserve attention
 
-A useful way for a small studio to evaluate an equipment system is to follow the item after it has been acquired.
+For a small studio, I'd start by following the item beyond the moment it drops.
 
 Did the player understand its properties? Did they consider changing their equipment? Did they try a new approach because of it? Could they explain why an item with a less impressive rating might still be useful? These questions reveal more about the design than a count of how many boxes were opened.
 
@@ -11205,11 +11203,11 @@ Playtesting should distinguish the initial excitement of a discovery from the ex
 
 A developer should also inspect the time spent handling rewards. Too many marginally different items can produce administrative work that interrupts the activity the player came to enjoy. A clear comparison interface, predictable storage rules and sensible options for managing unwanted equipment can preserve meaningful decisions while removing unnecessary work.
 
-There is an ethical measure too. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
+The reward system deserves an ethical test as well. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
 
 None of these questions requires the developer to make the game less surprising. They encourage a distinction between curiosity about what an adventure contains and anxiety about what might be lost by stopping.
 
-The most memorable loot is often memorable because of the adventure it enabled or the circumstances in which it was found. Its colour, rarity and presentation may help communicate its significance. What gives it a continuing purpose is the game on the other side of the discovery.
+I'd rather remember the battered sword that changed a fight than the sixth legendary item I sold without reading. Rarity makes the discovery exciting; the adventure that follows is what gives the treasure a story.
 
 [^1]: Wolfram Schultz (2016), [Dopamine reward prediction error coding](https://pubmed.ncbi.nlm.nih.gov/27069377/), Dialogues in Clinical Neuroscience.
 
@@ -11223,7 +11221,7 @@ The most memorable loot is often memorable because of the adventure it enabled o
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-some-games-feel-like-coming-home", "sha256": "4f82ce285af6e51e40920b4c5c5f4669045d5a0e0007b18af72d4b5019e52105", "edit_sha256": "3fe679c228078697035b22387cd96fd88d4a973fb1e16959b35835e863b4f823"} -->
+<!-- fourth-frame:article {"slug": "why-some-games-feel-like-coming-home", "sha256": "7493e2ce0c2b237d0cab0949c27d391bc98ea43f5f8bc0524c5452cf572d1d6a", "edit_sha256": "f45baf1fbb1f6bf98978746dd0a94838cdb71cc0152b5a9bd3a61ee417159e8c"} -->
 ---
 title: "Why Some Games Feel Like Coming Home"
 description: "Why do familiar video game worlds feel like home? Exploring nostalgia, place attachment, memory, music and the pleasure of returning."
@@ -11231,7 +11229,7 @@ summary: "How places that exist only in software become part of our personal his
 deck: "Sometimes the pleasure of returning to a game has very little to do with finishing it again."
 ---
 
-The first few minutes of a familiar game can be surprisingly uneventful. The player loads a save, walks through a town, checks a cupboard or takes a ship somewhere they have visited dozens of times. There is no immediate prospect of a new discovery. In fact, knowing precisely what awaits them is part of the appeal.
+Sometimes a favourite game asks very little of us. Load an old save, walk into town, open a familiar cupboard, take the road you've taken a dozen times. If you were visiting the place for the first time, none of that would sound especially exciting. Knowing exactly where you're going is the pleasure.
 
 The Normandy in *Mass Effect 2* has this quality. Its corridors are modest compared with the scale of the galaxy the player is supposed to be saving. The ship's significance comes partly from the regularity of life aboard it. There are familiar people in familiar rooms, and a return to the ship offers a recognisable interval between unfamiliar adventures.
 
@@ -11251,7 +11249,7 @@ This helps explain why a faithful remake can produce such contradictory response
 
 Nostalgia can also be bittersweet. Revisiting a game may be a pleasant reminder of an earlier friendship and an uncomfortable reminder that the two people have not spoken for years. The renewed ability to visit a familiar world does not provide the renewed ability to live at the time in which it was first experienced.
 
-There is no need to claim that older games were generally better in order to take this seriously. The fact that a particular game matters to someone is not a verdict on the relative quality of the industry in two different decades.
+There is no need to claim that older games were generally better to take this seriously. The fact that a particular game matters to someone is not a verdict on the relative quality of the industry in two different decades.
 
 ## A place is more than a collection of coordinates
 
@@ -11275,9 +11273,9 @@ This can make it possible to notice things that were less apparent when survival
 
 It also makes some activities easier to enjoy in short intervals. A player returning to a familiar campaign does not necessarily need to spend twenty minutes remembering an inventory system or reading a series of tutorials. The controls and the structure of the game may already be understood.
 
-This is one reason a familiar game may appeal on an evening when a new one seems unnecessarily demanding. The player may have enough energy for a difficult encounter but little enthusiasm for learning an entirely new interface. The difference is between effort directed towards an activity one understands and effort directed towards working out what the activity is.
+That's part of the appeal of an old favourite when the thought of learning another game feels like work. The player may have enough energy for a difficult encounter but little enthusiasm for learning an entirely new interface. The difference is between effort directed towards an activity one understands and effort directed towards working out what the activity is.
 
-There is another aspect of this familiarity that does not depend on nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
+A sense of home can develop without childhood nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
 
 For designers, the lesson is that the environment needs some continuity. If a place is rebuilt or replaced so frequently that the player cannot learn its layout, it loses one means of becoming familiar. There are good reasons to use procedural maps in games that emphasise uncertainty, but a persistent hub can provide something different: a place whose increasing familiarity records the player's progress.
 
@@ -11303,9 +11301,9 @@ Sound is particularly well suited to distinguishing a place of rest from the act
 
 *Animal Crossing* gives familiar spaces another kind of rhythm by allowing the time of day and the calendar to affect aspects of village life. The experience of arriving in the morning can be different from arriving at night, even though the player knows the layout. Familiarity does not have to mean that everything remains unchanged.
 
-A useful hub needs some balance between continuity and variation. If nothing in it changes, a player may eventually stop paying attention. If everything changes, the act of returning can lose its meaning. A few differences in a largely familiar environment can be more noticeable than an entirely new environment because the player knows what to expect.
+The trick is to make a hub familiar without making it inert. If nothing in it changes, a player may eventually stop paying attention. If everything changes, the act of returning can lose its meaning. A few differences in a largely familiar environment can be more noticeable than an entirely new environment because the player knows what to expect.
 
-This is one reason companion conversations after a mission can be effective. The ship is familiar, but a recent event may have given someone aboard it something worth discussing. The pleasure of returning to the ship is supported by the possibility that the ordinary routine will produce something unexpected.
+A post-mission conversation can turn a familiar journey into a small discovery. The ship is familiar, but a recent event may have given someone aboard it something worth discussing. The pleasure of returning to the ship is supported by the possibility that the ordinary routine will produce something unexpected.
 
 ## What happens when the people are gone?
 
@@ -11339,13 +11337,13 @@ These are qualitative questions. They do not prove that attachment has formed, n
 
 Nostalgia may be valuable when it provides a connection between different periods of a person's life. The review literature on gaming nostalgia describes possible contributions to well-being while treating the field as one that still requires further research. [^1] A familiar game may offer comfort or a chance to reconnect with a former interest. It should not be expected to perform the work of repairing every difficulty outside it.
 
-This is where the difference between remembering and trying to recover the past matters. A game can still be enjoyable when a familiar playthrough feels different from the remembered one. The difference might reflect a change in the player rather than a defect in the game.
+Remembering an old game and trying to recreate the evening you first played it are different ambitions. A game can still be enjoyable when a familiar playthrough feels different from the remembered one. The difference might reflect a change in the player rather than a defect in the game.
 
 It is possible to appreciate a remake while preferring some of the original's presentation. It is possible to revisit an old campaign and discover that the opening remains wonderful but the later levels are less interesting than remembered. Neither discovery invalidates the significance the game once had.
 
 A favourite world does not have to be the place in which a person spends all their time. Its appeal might be that it remains available when they want to visit. Some games will become familiar precisely because they leave sufficient room for a player to live the rest of their life and return when they choose.
 
-The particularly lovely achievement of a well-designed virtual home is that it can preserve a little history without requiring the player to stand still. There may be a new adventure waiting outside the door. There is also a place the player knows how to find again.
+I like the idea of a game that can surprise me on the road and still give me somewhere familiar to sleep. It doesn't need to keep me there every evening. It just needs to be a place I can find again when I want to go back.
 
 [^1]: Nicholas David Bowman and Tim Wulf (2023), [Nostalgia in video games](https://pubmed.ncbi.nlm.nih.gov/36623440/), Current Opinion in Psychology.
 
@@ -11355,7 +11353,7 @@ The particularly lovely achievement of a well-designed virtual home is that it c
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-architecture-of-a-roguelike", "sha256": "7709e147b1328640afb60b006972f03929ae563fb4816bfed322676a84713962", "edit_sha256": "69313bd01021dd1c5afd60fdf46112240498dcb91d512553380f208acd4d30b3"} -->
+<!-- fourth-frame:article {"slug": "the-architecture-of-a-roguelike", "sha256": "9dcb82cdb063b6609d8abc961ffee4a2caa89d3c4fc8b6c9d12da15146df4d25", "edit_sha256": "5154438301e2a30dbe7863c97c0f227b09ff6e2d182f560764d7314a8ee94ba0"} -->
 ---
 title: "The Architecture of a Roguelike"
 description: "How roguelikes and roguelites use seeded randomness, level generation, constraints, progression and reproducible tests to create playable variation."
@@ -11363,13 +11361,13 @@ summary: "The engineering behind dungeons that can surprise the player without s
 deck: "A random dungeon is easy to produce. A dungeon worth exploring is a rather different proposition."
 ---
 
-A game that generates a new dungeon every time a player begins an adventure has a substantial advantage over a game that sends the player through the same arrangement of rooms. It can ask them to make decisions about a place they do not already know.
+A door in a hand-built dungeon can surprise you once. A well-designed roguelike can make you curious about what's behind that door on the fiftieth run. The trick is to create enough uncertainty that the next decision matters, without letting the computer produce an adventure that makes no sense.
 
-That is a rather different achievement from creating a large number of possible maps. An algorithm that places objects without regard for their relationships can produce extraordinary variety while creating remarkably few worthwhile adventures.
+Generating a million different maps is the easy part of that ambition. An algorithm that places objects without regard for their relationships can produce extraordinary variety while creating remarkably few worthwhile adventures.
 
 The early *Rogue* tradition, the platforming of *Spelunky* and the repeated combat encounters of *Hades* do not all use randomness for the same purpose. Their players encounter different kinds of uncertainty and retain different things from one attempt to another. The term roguelike has historically referred to a narrower set of conventions than the term is sometimes used for today. This essay considers the broader engineering problems shared by games with procedurally varied runs, including those more commonly called roguelites.
 
-A useful design begins by considering which parts of an adventure should be familiar and which should remain uncertain. The architecture then has to produce that uncertainty within rules the player can learn.
+Decide which parts of the adventure players should learn and which should continue to surprise them. The architecture then has to produce that uncertainty within rules the player can learn.
 
 [TOC]
 
@@ -11387,7 +11385,7 @@ The version of the generator and its relevant content are consequently part of t
 
 For a saved game, there may be good reasons to store the generated layout itself rather than rely entirely on reconstructing it from a seed after an update. The developer can then decide how old layouts should remain compatible with newer rules.
 
-The important distinction is between a seed as a convenient description of an initial condition and a complete record of everything that occurred during a run.
+A seed records an initial condition, not the entire history of a run.
 
 ## Different kinds of randomness should not interfere
 
@@ -11403,7 +11401,7 @@ The derivation must be specified and stable. A platform-dependent hash function 
 
 Separate streams do not make the entire run immutable. Changing a room template may still alter which encounter is suitable for that room. They reduce accidental coupling between decisions that have no legitimate reason to affect one another.
 
-This is a particularly useful distinction when generating content in advance. A developer might want to add a new visual variation without changing an established collection of daily challenges. Keeping the two kinds of random choice separate makes that ambition considerably easier to achieve.
+Separate random streams are especially helpful when content is generated in advance. A developer might want to add a new visual variation without changing an established collection of daily challenges. Keeping the two kinds of random choice separate makes that ambition considerably easier to achieve.
 
 A test can generate a map with a fixed seed, consume several additional values from the presentation stream and verify that the resulting gameplay layout remains identical. It is a small test of an architectural boundary that will become increasingly valuable as the project grows.
 
@@ -11433,7 +11431,7 @@ A room template can include explicit information about its entrances, exits and 
 
 If rooms are assembled by searching for a valid combination of templates, the search needs a sensible limit. It is not useful to wait indefinitely for a combination that cannot exist. The generator can reject an impossible placement, reconsider an earlier choice or use a known valid arrangement when its permitted number of attempts has been exhausted.
 
-There is a distinction between choosing from valid possibilities and generating arbitrary possibilities before checking them. Both approaches can be useful.
+We can construct valid choices directly or generate candidates and reject the invalid ones. Both approaches can be useful.
 
 Constructing a valid result by design can reduce the number of failures that need to be considered. Generating candidates and evaluating them can be attractive when the requirements are more complex or when a developer wants to compare several interesting possibilities.
 
@@ -11471,7 +11469,7 @@ The more interesting space lies between these possibilities. A player can learn 
 
 An encounter generator can take advantage of this by choosing combinations according to the relationships between their parts. Several individually manageable enemies might produce a difficult encounter when their attacks interfere with the player's usual escape route. Another collection with a similar nominal difficulty might be much easier.
 
-A useful encounter budget can provide a first approximation of the intended challenge. It might assign costs to enemies or environmental hazards and limit the total cost allowed in an area.
+An encounter budget gives the designer a rough starting point for challenge. It might assign costs to enemies or environmental hazards and limit the total cost allowed in an area.
 
 That should not be mistaken for a complete measure of difficulty. Position, timing, available resources and the player's current abilities can affect an encounter more substantially than the sum of its assigned costs.
 
@@ -11499,15 +11497,15 @@ This balance matters because the player needs to distinguish the consequences of
 
 A traditional roguelike may ask the player to begin a new character after a failed attempt. Many roguelites retain some form of progress between runs. The player can acquire knowledge in either case, while the software may also preserve unlocked content, resources or improvements.
 
-It is useful to separate the state of the run from the state of the player profile. The run contains the current adventure, its generated map, resources, characters and the state needed to resume it. The profile contains the information intended to survive its conclusion.
+Keep run state separate from the player profile. The run contains the current adventure, its generated map, resources, characters and the state needed to resume it. The profile contains the information intended to survive its conclusion.
 
 The system that transfers progress from one to the other needs particular care. If a player completes an adventure and the application closes during the transfer, the game should not accidentally discard the promised reward or grant it repeatedly when the saved state is reopened.
 
 An implementation might record a unique completed-run identifier and ensure that its associated profile update is applied only once. The details depend on the persistence mechanism, but the underlying requirement is clear.
 
-The distinction also affects balancing. A player with a large collection of permanent upgrades may experience a different game from a newcomer. The generator and encounter systems should be evaluated against both circumstances when the differences are important to the design.
+The distinction matters for balance as well. A player with a large collection of permanent upgrades may experience a different game from a newcomer. The generator and encounter systems should be evaluated against both circumstances when the differences are important to the design.
 
-There is a design choice here rather than an obligation to provide permanent statistical improvements. A game may prefer to unlock alternative approaches or rely on what the player learns. Permanent progress is one way of giving a failed run some continuing significance. It is not the only one.
+Permanent statistical upgrades are a design choice, not a requirement. A game may prefer to unlock alternative approaches or rely on what the player learns. Permanent progress is one way of giving a failed run some continuing significance. It is not the only one.
 
 ## Test more adventures than anybody can play
 
@@ -11521,7 +11519,7 @@ Testing a large collection of seeds does not prove the correctness of every poss
 
 Reproducibility is particularly valuable when a player reports an unfortunate adventure. A bug report can record the seed, generator version, difficulty and relevant progress. The developer can retain that combination as a regression test after correcting the cause.
 
-There is also a useful performance measure. Record how long generation takes, how often a candidate is rejected and which constraints are responsible for repeated failures. A system that generally produces a map quickly but occasionally spends a very long time searching for a valid arrangement may cause problems at the beginning of a run.
+Generation time deserves measurement too. Record how long generation takes, how often a candidate is rejected and which constraints are responsible for repeated failures. A system that generally produces a map quickly but occasionally spends a very long time searching for a valid arrangement may cause problems at the beginning of a run.
 
 The tests can provide considerable confidence about the structural quality of the generated content. The question of whether the resulting adventures offer interesting decisions still requires playtesting. A designer should examine the alternatives players encounter, the decisions they make and whether different runs feel meaningfully different.
 
@@ -11535,7 +11533,7 @@ The most useful question is what that adventure asks of the player. Can they lea
 
 If the generated variety gives them reasons to do those things, the architecture has accomplished something considerably more interesting than producing a large collection of unique maps.
 
-The dungeon is worth exploring because its possibilities are meaningful. The developer has simply chosen not to decide in advance which particular possibilities the player will encounter.
+A dungeon generator has done its job when the player takes a risk, changes their plans and tells a story about the run afterwards. The seed is useful for the developer who wants to reproduce it. The adventure is what the player came for.
 
 [^1]: Godot Engine, [RandomNumberGenerator documentation](https://docs.godotengine.org/en/stable/classes/class_randomnumbergenerator.html). The documentation cautions that implementation details can change.
 
@@ -11545,7 +11543,7 @@ The dungeon is worth exploring because its possibilities are meaningful. The dev
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "how-video-games-manipulate-time", "sha256": "23793c6dbe74d2e72e0cba8181cf1c9978704d267143d7c72a2beec570af12bc", "edit_sha256": "3f32cfbb77a3210570566f6c10dda70ab7f4c2db85b52c71fbfbeb8765061bb4"} -->
+<!-- fourth-frame:article {"slug": "how-video-games-manipulate-time", "sha256": "4870f1aba2e7276f97eae86aae64192a1afbcfd0b21c96e4cccbf40ef4c4fbb1", "edit_sha256": "17e7c0d43dc13f7ceb512febf57f560ddfe1acdeb8c092c9df79ad551a4d5a2b"} -->
 ---
 title: "How Video Games Manipulate Time"
 description: "How simulation ticks, rendering, interpolation, time dilation and rollback networking give video games several different notions of time."
@@ -11553,11 +11551,11 @@ summary: "Why a game needs more than one clock, from slow-motion gunfights to co
 deck: "The time a player experiences is not necessarily the time the software is simulating."
 ---
 
-In *Max Payne*, a gunfight can unfold in slow motion. Bullets and opponents appear to move through the world at a fraction of their ordinary speed while the player retains an opportunity to decide where to aim. In *SUPERHOT*, the relationship between movement and the passage of time is part of the central puzzle. In *Braid*, the manipulation of time becomes a way of reconsidering earlier actions.
+Three games play with time in three different ways. *Max Payne* lets you aim while bullets and enemies move in slow motion. *SUPERHOT* makes the passage of time part of the puzzle of movement. *Braid* lets you reconsider the past. To the player, these are inventive rules. To the programmer, they're three different problems.
 
-All three games are concerned with time, but they do not ask the computer to do precisely the same thing. Slowing the progression of a simulation is different from restoring an earlier state. Neither operation necessarily changes the rate at which the display presents new images.
+Those differences matter when the programmer starts work. Slowing the progression of a simulation is different from restoring an earlier state. Neither operation necessarily changes the rate at which the display presents new images.
 
-There is another, less visible form of time manipulation in an online fighting game. Two players exchange inputs across a network, and the software may need to correct an earlier prediction when information arrives later than expected. A fighter can appear to have reacted before the computer has received all the information about the moment in question.
+An online fighting game performs a less visible kind of time travel. Two players exchange inputs across a network, and the software may need to correct an earlier prediction when information arrives later than expected. A fighter can appear to have reacted before the computer has received all the information about the moment in question.
 
 The engineering behind these experiences begins with the recognition that a game usually has several clocks. The relationship between those clocks determines whether an animation is smooth, an attack arrives at the expected moment and a saved or networked simulation can reproduce what happened.
 
@@ -11594,7 +11592,7 @@ The following is illustrative pseudocode, not an engine-specific implementation.
 
 The details of input assignment matter. If a button changes state between two simulation ticks, the game needs a consistent way of deciding which tick will receive that event. If several ticks occur during one rendered frame, a command intended to occur once must not be executed once for every catch-up tick.
 
-There is also a difficult case when the machine cannot complete the work quickly enough. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
+The loop has an unpleasant failure mode when the machine can't keep up. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
 
 Fiedler describes this condition as the spiral of death. [^1] Reserving enough performance headroom for ordinary spikes is one defence. Limiting the amount of catch-up work during a frame is another, although the developer must then decide whether to slow the simulation, discard excess elapsed time or adopt some other policy appropriate to the game.
 
@@ -11614,7 +11612,7 @@ Godot's documentation describes fixed-tick physics interpolation and its relatio
 
 ![A fixed-tick simulation timeline with intermediate rendered frames and an interpolation example](../../assets/images/ff-time-ticks.svg "Fourth Frame / original explanatory diagram")
 
-The distinction also affects camera movement. A camera that follows an un-interpolated simulation position can produce a visibly uneven result even when the objects in the scene are interpolated correctly. Moving the camera and the objects according to different timing conventions can create apparent motion that does not exist in either system individually.
+The same problem can make a camera judder. A camera that follows an un-interpolated simulation position can produce a visibly uneven result even when the objects in the scene are interpolated correctly. Moving the camera and the objects according to different timing conventions can create apparent motion that does not exist in either system individually.
 
 A developer can expose this problem by deliberately reducing the simulation tick rate in a test build and observing which elements move smoothly. The exaggerated circumstances make missing interpolation easier to see. Godot's documentation recommends such testing when investigating interpolation issues. [^3]
 
@@ -11626,7 +11624,7 @@ When a game slows down during a dramatic moment, it generally need not ask the m
 
 Instead, the game can reduce the rate at which selected systems advance in relation to real time. An interval of one second experienced by the player might correspond to a quarter of a second for particular activities in the simulated world.
 
-It is useful to distinguish several clocks. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
+A game can run on several clocks at once. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
 
 Imagine that slow motion begins while an enemy attack is in progress. The animation and the rules that determine when the attack can hit should remain consistent. If the animation slows but the collision window continues at its ordinary rate, the player could be struck before the displayed weapon arrives.
 
@@ -11640,7 +11638,7 @@ The design should specify which activities are affected by slow motion, which re
 
 Combat games often use brief pauses to communicate an impact. The preceding essay on combat examines hitstop as a means of presenting the result of an attack.
 
-It is useful to think of hitstop as another decision about clocks. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
+Hitstop is another choice about which clocks keep ticking. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
 
 Whether the combat simulation itself continues depends on the rules of the game. An attack's recovery period may be delayed by the pause. A buffer may continue to accept a player's command. Other characters in the scene may or may not be affected by the same event.
 
@@ -11660,7 +11658,7 @@ A game can retain snapshots of the state it intends to restore. A snapshot might
 
 Storing a full copy of the world on every tick can be expensive. Other possibilities include recording changes, retaining periodic snapshots with intervening commands or using a combination of approaches. Compression and limits on the history available to the player can help manage memory.
 
-There is an important difference between restoring the rules of the world and restoring its presentation. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
+Restoring the simulation and restoring what the player sees and hears are separate jobs. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
 
 The same distinction arises in games whose rules exempt particular objects or information from a rewind. If some things remain unchanged while the rest of the world is restored, the implementation has to represent those exceptions explicitly.
 
@@ -11694,7 +11692,7 @@ Fixed timesteps help by making the sequence of simulation intervals consistent, 
 
 An appropriate test can save a simulation at a particular tick, advance it through a known series of inputs, restore the saved state and advance it again. The resulting authoritative state should match according to the game's defined equivalence rules. A state hash can help identify a divergence, and a detailed comparison can reveal the first field that changed unexpectedly.
 
-This also has value outside multiplayer. Replays, automated tests and reproducible bug reports all benefit from being able to reconstruct the circumstances in which an event occurred.
+This also has value outside multiplayer. Replays, automated tests and reproducible bug reports all benefit from being able to reconstruct the situations in which an event occurred.
 
 The state included in a snapshot should cover the rules that determine future outcomes, not merely the values visible on the screen. An enemy's hidden decision timer may be just as important as its position.
 
@@ -11710,7 +11708,7 @@ For engineers, the corresponding discipline is to make the underlying clocks exp
 
 A computer can present several different accounts of the same instant and correct an earlier one when necessary. The achievement of a good game is to make those arrangements comprehensible through play.
 
-The player should have the freedom to think about the passage of time when that is the subject of the game, and very little reason to think about it when the software is merely doing its job.
+A few milliseconds can decide whether a punch lands, whether an online match needs to be corrected, or whether a moving camera looks smooth. A good game lets the player worry about time when it's part of the puzzle, and forget about it when it isn't.
 
 [^1]: Glenn Fiedler (2004), [Fix Your Timestep!](https://www.gafferongames.com/post/fix_your_timestep/), Gaffer on Games.
 
@@ -11722,7 +11720,7 @@ The player should have the freedom to think about the passage of time when that 
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-engineering-of-a-living-world", "sha256": "01b8d049b3c61c8c05019d11b750e59d33832c265791297983ac4a34989e10f5", "edit_sha256": "c964db7bc14702af9b2382ea1830ef696d8c6f7a99484df1c332ba6af8e34544"} -->
+<!-- fourth-frame:article {"slug": "the-engineering-of-a-living-world", "sha256": "4e0de493423027c3168db8b7ab33c60a0957ba640dc95bd28f64c3a9c5bf1631", "edit_sha256": "a4904736384fb8a7851389161e648e7c65e0a9bc22368fe10621ddd27c422a6b"} -->
 ---
 title: "The Engineering of a Living World"
 description: "How games simulate towns, characters and events through schedules, persistent state, AI level of detail and interconnected world systems."
@@ -11730,9 +11728,9 @@ summary: "What happens in a game world when the player is somewhere else?"
 deck: "The impression that a world has a life of its own depends on what its inhabitants remember, what they do and what the game can afford to simulate."
 ---
 
-A shopkeeper who is always standing behind the same counter can be a perfectly useful character. The player knows where to obtain supplies, and the game need not interrupt an adventure because the shopkeeper has gone somewhere else.
+The shopkeeper's gone home. This is a minor irritation if you wanted to buy a sword, but a rather good sign that the village has a life of its own. A shopkeeper permanently bolted to the counter is an efficient merchant; a shopkeeper who has somewhere else to be can become a convincing inhabitant.
 
-There is a different pleasure in arriving at a village and finding the shopkeeper walking home. Perhaps the inn is beginning to fill, the people who worked in the fields are returning and the person the player wanted to speak to has already retired for the evening. A familiar place has changed without waiting for the protagonist to give it permission.
+Arriving at closing time can tell us quite a lot about the place. Perhaps the inn is beginning to fill, the people who worked in the fields are returning and the person the player wanted to speak to has already retired for the evening. A familiar place has changed without waiting for the protagonist to give it permission.
 
 Games such as *Oblivion*, *Kingdom Come: Deliverance* and *RimWorld* approach this idea from different directions. Some emphasise the ordinary routines of individual inhabitants. Others allow a collection of rules and relationships to produce circumstances that the player did not expect.
 
@@ -11746,9 +11744,9 @@ A simple NPC schedule can be represented as a series of activities associated wi
 
 This can be enough to make a location feel less static. The player encounters familiar inhabitants in different circumstances and can sometimes infer where somebody is likely to be.
 
-The difficulty appears when events interrupt the schedule. A character cannot return to work if the relevant building has been destroyed. They may need to abandon a journey if the road is blocked. A sick character may have a reason to remain at home, and somebody with an urgent quest might need to alter their plans.
+Then something ruins the timetable. A character cannot return to work if the relevant building has been destroyed. They may need to abandon a journey if the road is blocked. A sick character may have a reason to remain at home, and somebody with an urgent quest might need to alter their plans.
 
-A useful schedule is therefore better regarded as a source of intentions than as an inflexible instruction to occupy a particular location. A character can have an ordinary routine while retaining the ability to respond to circumstances.
+Treat the schedule as a character's intentions rather than a command to stand at a particular coordinate. A character can have an ordinary routine while retaining the ability to respond to circumstances.
 
 An illustrative activity record might contain a destination, a preferred start and end time, conditions that must remain true and a description of what to do when the activity cannot proceed. A different system can establish whether the character has an urgent reason to depart from the routine.
 
@@ -11768,7 +11766,7 @@ The precise representation is less important than establishing which system is r
 
 A developer might instead define one authoritative record for the horse's custody and let the other systems read it. A quest can record that a particular event occurred without independently inventing another horse.
 
-This is the sort of problem that appears throughout large simulations. A merchant's inventory, the ownership of a building and the membership of a group may all be relevant to several features. Clear ownership of the underlying state makes those features easier to combine.
+Shared facts are a recurring headache in large simulations. A merchant's inventory, the ownership of a building and the membership of a group may all be relevant to several features. Clear ownership of the underlying state makes those features easier to combine.
 
 It is also important to distinguish persistent information from information that can be reconstructed. The current position of a character within an unloaded room might be less important than their current activity and destination. A temporary animation can often be discarded when an area is unloaded; the fact that the character has died probably cannot.
 
@@ -11802,7 +11800,7 @@ The solution can involve several representations of the same character. Nearby i
 
 Warhorse Studios has discussed this problem publicly. Petr Smrček's 2026 GDC presentation on *Kingdom Come: Deliverance* and its sequel describes techniques for managing AI simulation at different levels of detail while keeping the scripting interface reasonably independent of those levels. [^1]
 
-This is an especially interesting aspect of the engineering. If quest authors need to know which simulation representation a character presently occupies before they can refer to that character, the optimisation has spread into unrelated parts of the game. A shared interface can allow scripts to request meaningful information while the implementation chooses an appropriate level of detail.
+The engineering becomes especially interesting at the boundary between systems. If quest authors need to know which simulation representation a character presently occupies before they can refer to that character, the optimisation has spread into unrelated parts of the game. A shared interface can allow scripts to request meaningful information while the implementation chooses an appropriate level of detail.
 
 Unreal Engine's Mass framework likewise distinguishes simulation, representation and other forms of level-of-detail management. [^2] A character can require one level of visual fidelity and a different level of simulation fidelity. The two decisions need not be identical.
 
@@ -11860,11 +11858,11 @@ Not every quest needs to survive every possible world state. Some failures can b
 
 A quest system can help by making prerequisites explicit and allowing the writer to define what happens when those prerequisites cease to be true. Automated tests can construct unusual combinations of world state and check that the quest reaches a valid outcome rather than waiting forever.
 
-This is also a reason to place limits on simulation. A game that has relatively few ways to express the consequences of an unexpected event may be better served by a smaller collection of carefully supported interactions.
+The cost of explaining events is another reason to limit the simulation. A game that has relatively few ways to express the consequences of an unexpected event may be better served by a smaller collection of carefully supported interactions.
 
 ## Keeping the simulation comprehensible
 
-A useful debugging environment for a world simulation would show more than the current location of a character. It could display their active intention, their scheduled activity, the relevant persistent facts, the level of detail under which they are being simulated and the reason for a recent change.
+A debugging view needs to explain more than a character's coordinates. It could display their active intention, their scheduled activity, the relevant persistent facts, the level of detail under which they are being simulated and the reason for a recent change.
 
 An event trace might make it possible to reconstruct a sequence of causes. A character stopped working because their destination was unavailable. The destination was unavailable because a building changed state. The building changed state because another system processed an event. The developer can then investigate the earliest incorrect assumption.
 
@@ -11872,7 +11870,7 @@ Tests can examine some basic invariants. A unique item should not exist in two p
 
 A repeatable scenario with a fixed seed can help reproduce a problematic sequence. A developer can advance the simulation under controlled conditions, compare important state at different times and establish whether a change has corrected the issue.
 
-It is worth recording which changes are expected to be independent of the player's location. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. The important facts should remain consistent with the design's promises.
+Document which changes should happen regardless of where the player is. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. The important facts should remain consistent with the design's promises.
 
 Performance tests should include busy locations, mass transitions between simulation levels and unusually large numbers of simultaneous events. A village that works beautifully during an ordinary morning may behave differently when many characters change activities at once.
 
@@ -11880,17 +11878,17 @@ The objective is not to ensure that every possible event is pleasant. A game can
 
 ## How much world is enough?
 
-It is easy to describe an ambitious simulation and imagine that every additional system will make the world more convincing. In practice, the relationship between technical complexity and experiential value is rather less straightforward.
+A sprawling simulation sounds wonderful on paper. That doesn't make every proposed system worthwhile. In practice, the relationship between technical complexity and experiential value is rather less straightforward.
 
 A town with a dozen inhabitants may benefit from a well-designed daily routine and a small number of meaningful relationships. Adding an elaborate economy may be worthwhile if the player can participate in it and understand its consequences. It may be an unnecessary expense if the game has little interest in economic activity.
 
-There is a useful discipline in beginning with the experience that the world should offer. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
+Begin with the world the player is meant to experience. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
 
 A beautiful city whose inhabitants never change their behaviour can be sufficient for a game concerned with something other than city life. A more detailed simulation is valuable when it gives the player reasons to pay attention to the world.
 
 Some of the most convincing moments in such games are small. A character is absent because they have something else to do. A person remembers a recent event. An object remains where the player left it, and another character has a believable reason to move it.
 
-The technical achievement lies in making these details part of a coherent system. The artistic achievement lies in choosing details that give the impression of a place worth inhabiting.
+The details that stay with me in a convincing world are often wonderfully small. The shopkeeper had an evening to get on with. Somebody remembered what happened yesterday. Somewhere behind the scenes, the simulation kept its promises, and I was free to think about the village instead of the software.
 
 [^1]: Petr Smrček, Warhorse Studios (2026), [Supporting Thousands of NPCs in Kingdom Come: Deliverance & Kingdom Come: Deliverance II](https://gdcvault.com/play/1035718/), GDC Vault. The session abstract describes AI simulation level-of-detail trade-offs.
 
@@ -11902,7 +11900,7 @@ The technical achievement lies in making these details part of a coherent system
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-stubborn-problem-of-shader-stutter", "sha256": "8233c5c237edcf3cc7940bb0c8781fe8cced9bd42d2c82891e965cb0c859a149", "edit_sha256": "260b718beeb0c68dd46ae8bba7cdfd15cd3462d062283f2c1dfca5742782143c"} -->
+<!-- fourth-frame:article {"slug": "the-stubborn-problem-of-shader-stutter", "sha256": "827911daf97a2302004ba674439179412858679386a5b4ee136a1d02d5683b90", "edit_sha256": "274e0d0a5272f36d88dfe9ef8d4cd8953e1e81894b6177ac82537435a7f4d9e2"} -->
 ---
 title: "The Stubborn Problem of Shader Stutter"
 description: "Why games can stutter on fast PCs, how shaders and pipeline states are compiled, and what caching, precaching and Advanced Shader Delivery can change."
@@ -11910,7 +11908,7 @@ summary: "A technical explanation of why an expensive graphics card is not alway
 deck: "A game can be rendering sixty frames a second and still interrupt an otherwise excellent encounter with one particularly bad frame."
 ---
 
-A player rounds a corner in a beautifully rendered environment and encounters an enemy whose armour, weapon and attack effects have not appeared before. The image stops for a fraction of a second. The game then proceeds as though nothing happened. The interruption was brief enough to make no obvious difference to the average frame rate reported over an entire evening, but it arrived at precisely the moment the player wanted to make a decision.
+The corner of a building hides an enemy you've never seen before. You round it, spot the unfamiliar armour and prepare to react. For a fraction of a second the picture stops. The average frame-rate counter may barely notice. The player who was about to dodge certainly does.
 
 One possible explanation is shader or pipeline compilation. There are several other possibilities, and diagnosing an interruption from the finished image alone is unreliable. A resource may have been loaded from storage, a CPU task may have taken too long or the rendering workload may simply have become more expensive.
 
@@ -11948,7 +11946,7 @@ Some differences can be handled using parameters supplied to an existing program
 
 This presents a familiar software engineering trade-off. A single program that handles every possible feature through conditional logic may perform unnecessary work or be difficult to optimise. Specialised versions can perform better during execution, but increase the number of programs the engine needs to prepare and maintain.
 
-The distinction is important to the stutter problem. The work required to draw an object is not necessarily the same as the work required to prepare the program that will draw it.
+Here is where shader preparation becomes relevant to stutter. The work required to draw an object is not necessarily the same as the work required to prepare the program that will draw it.
 
 ## Why shipping compiled shaders is not always enough
 
@@ -11984,9 +11982,9 @@ The engineering challenge is to identify the combinations that matter, arrange f
 
 A pipeline cache can retain information that makes future pipeline creation less expensive. The Vulkan documentation includes an example in which cache data is preserved between application runs. [^2]
 
-The practical benefit is that a later request may be able to use work already performed. A game that is restarted on the same machine can therefore behave differently from the first session.
+A cache lets a later request reuse work the machine has already done. A game that is restarted on the same machine can therefore behave differently from the first session.
 
-This is not the same as guaranteeing that a player will never encounter a compilation delay. If the relevant pipeline has not previously been created, a cache obtained through previous play may contain no useful entry for it. A graphics driver update, game patch or incompatible device can also make previously cached data unsuitable for reuse.
+Caching is no guarantee of a hitch-free first encounter. If the relevant pipeline has not previously been created, a cache obtained through previous play may contain no useful entry for it. A graphics driver update, game patch or incompatible device can also make previously cached data unsuitable for reuse.
 
 A developer can collect information about the pipelines encountered during representative playthroughs. That information can be bundled into the game and used to prepare those pipelines earlier. The quality of the resulting collection depends on the activities covered by the playthroughs.
 
@@ -12012,7 +12010,7 @@ A practical system would associate preparation tasks with some account of their 
 
 The engine may not always know which route the player intends to take. It can still use information about nearby environments, scheduled events and resources that have begun loading to make better decisions than simply waiting for every request to arrive.
 
-This is one of the reasons that shader stutter is an architectural issue rather than merely a question of compiler speed.
+The scheduling and organisation of the work matter as much as compiler speed.
 
 ## Why the PC is a complicated target
 
@@ -12022,7 +12020,7 @@ A compilation process that appears inexpensive on a powerful development machine
 
 The game must also operate under circumstances that are difficult to reproduce in a development environment. Other applications can consume resources. A player may have a different display configuration, or may have changed settings that were rarely exercised during development.
 
-The important implication is that successful testing on one machine does not establish that a first playthrough will be smooth on every supported configuration.
+One smooth test machine tells us remarkably little about every other supported configuration.
 
 A sensible test programme should distinguish first launches from later launches. It should include representative lower-powered machines, more than one graphics vendor where the supported audience warrants it, and configurations that use different rendering features.
 
@@ -12038,7 +12036,7 @@ In November 2026, Microsoft announced support for Advanced Shader Delivery in Un
 
 Epic's documentation describes supported Windows Direct3D 12 configurations and notes that machines without the necessary support continue to use the ordinary compilation path. At the time of writing, Epic Games Store support is described as planned for early 2027. [^6]
 
-The distinction between available and planned support matters. A development team still needs a useful strategy for the machines and distribution routes that do not benefit from the new technology. A shader delivery system cannot account for every cause of stutter either.
+A planned capability is not one the team can rely on today. A development team still needs a useful strategy for the machines and distribution routes that do not benefit from the new technology. A shader delivery system cannot account for every cause of stutter either.
 
 Nevertheless, it is encouraging to see this particular problem being addressed at a level that includes distribution. Preparing suitable work before a player launches the game can be a much more attractive proposition than expecting every installation to repeat it at a sensitive moment.
 
@@ -12068,7 +12066,7 @@ There is no universal technique that guarantees the absence of stutter. It is wo
 
 The eventual measure of success is fairly ordinary. The player encounters an opponent they have not seen before. The material, lighting and effects appear as intended. They have enough time to react to the opponent, and the game continues to respond.
 
-The technical work has become invisible. That is exactly where it belongs.
+Nobody bought an action game because they were excited to watch a graphics pipeline compile. They bought it to play the encounter that happens after that corner. When the enemy appears and they can react as intended, the programmer's work has become wonderfully unobtrusive.
 
 [^1]: Microsoft, [Managing Graphics Pipeline State in Direct3D 12](https://learn.microsoft.com/windows/win32/direct3d12/managing-graphics-pipeline-state-in-direct3d-12).
 
@@ -12084,7 +12082,7 @@ The technical work has become invisible. That is exactly where it belongs.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-illusion-of-intelligence", "sha256": "bd9f1f5ecdc434e5b84fb97cf594ee3d954d44b3a796520193d470eb503a847c", "edit_sha256": "e32a17a641ceac0d7557d6a82eb8c64c735b051c532f7385d140e95d1a13cbb6"} -->
+<!-- fourth-frame:article {"slug": "the-illusion-of-intelligence", "sha256": "ffdd65806bf5b957da106187b0e0b0525578df6d61282dd9e85e670900d94f1e", "edit_sha256": "7ece6a5248bf905d65dd579897fb886f0c7424ca337dd5fce26b275081101203"} -->
 ---
 title: "The Illusion of Intelligence"
 description: "How game AI creates believable opponents through perception, state machines, behaviour trees, planning, navigation and the design of readable encounters."
@@ -12092,19 +12090,19 @@ summary: "Why enemies that appear clever are often the product of carefully chos
 deck: "An opponent does not need to think like a person to make us think about our next move."
 ---
 
-An enemy in *Halo: Combat Evolved* is surprisingly capable of changing the character of a fight simply by reacting to what has happened around it. A group of Grunts accompanied by an Elite presents a different problem from the same group once its leader is gone. The player has an immediate reason to pay attention to relationships between opponents rather than simply to the quantity of health remaining on the screen.
+Kill an Elite in *Halo: Combat Evolved* and the Grunts around it may scatter. That's one of the things I love about *Halo*: the enemies aren't simply a collection of targets with different quantities of health. The loss of their leader changes the fight, and it gives you a reason to think about which opponent matters most.
 
 In a different sort of game, an opponent might investigate a sound, search the wrong room and eventually abandon the search. The fact that it has failed to find the player may be a particularly convincing demonstration of its intelligence. It appears to have formed a reasonable belief about something it does not know.
 
 Neither example requires an opponent with a human understanding of its circumstances. The developer has to provide enough machinery for characters to receive information, decide what to do and perform an action. The level and encounter designers have to give those actions an interesting purpose. The presentation then has to allow the player to recognise enough of the process to respond.
 
-This is what makes traditional game AI such an interesting branch of software engineering. Its success is partly a property of the algorithm, partly a property of the world in which the algorithm operates and partly a property of the person watching the result.
+For an engineer, traditional game AI offers a delightful problem: the success of the code depends partly on how someone interprets it. Its success is partly a property of the algorithm, partly a property of the world in which the algorithm operates and partly a property of the person watching the result.
 
 [TOC]
 
 ## What does the enemy actually know?
 
-A useful place to begin is the distinction between the state of the game and the information available to an individual character.
+Start by separating the game's actual state from what an individual enemy knows about it.
 
 The game engine usually knows the position of every relevant object. A guard need not be given access to that information when deciding whether to search for a player. The perception system can provide a more limited account of the environment based on the guard's location, the direction it faces, obstructions and events such as a nearby sound.
 
@@ -12224,19 +12222,19 @@ The interval between decisions is also a design parameter. An opponent that inst
 
 Random selection among plausible alternatives can make encounters less predictable, but randomness is not a substitute for coherent behaviour. A character should not abandon an advantageous position merely because an arbitrary number changed. Repeated encounters benefit from variation when the alternatives make sense in their circumstances.
 
-A useful test is to provide a fixed set of circumstances and a reproducible random seed, record the character's observations and decisions, and compare the resulting behaviour when an AI rule is changed. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
+Fix the scenario and random seed, log the character's observations and decisions, then change one rule and compare the result. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
 
 The traces establish how the software behaved. They do not establish that a person found it convincing.
 
 ## An interesting opponent is the objective
 
-It is easy to make an opponent extremely effective by giving it information the player lacks, eliminating its response delays and allowing it to pursue the most advantageous action at every opportunity.
+Making a brutally effective opponent is relatively easy: give it information the player lacks, instant reactions and an unwavering preference for the best move.
 
 That may be appropriate for a narrow kind of simulation. Most entertainment games have a rather different objective. They need opponents whose actions provide opportunities to understand, anticipate and respond. The enemies must occasionally be allowed to make mistakes, and those mistakes should make sense within the rules of the game.
 
 A guard that investigates a misleading sound, a frightened Grunt and a fighter that commits to the wrong attack all give the player something interesting to do. They create a relationship between the intelligence represented by the software and the intelligence exercised by the person playing.
 
-The achievement of a well-designed opponent is not that it leaves us astonished by the complexity of the program behind it. It is that we spend the encounter thinking about the opponent instead of the program.
+A frightened Grunt isn't interesting because its source code is clever. It's interesting because you can understand why it ran, change your tactics accordingly and enjoy what happens next. When the enemy gets your attention and the algorithm doesn't, the programmer has done their job.
 
 [^1]: Epic Games, [AI Perception in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/ai-perception-in-unreal-engine).
 
@@ -12248,7 +12246,7 @@ The achievement of a well-designed opponent is not that it leaves us astonished 
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-art-of-wasting-the-players-time", "sha256": "5b81c170ed462981be307181f617832bc4e2c00bbaa55f09c3951f07a557c20c", "edit_sha256": "c431db49513a998578bf4173382aa92c565b9cbae7831fc5a5f34e5298b635a9"} -->
+<!-- fourth-frame:article {"slug": "the-art-of-wasting-the-players-time", "sha256": "500999e7a092ff1996f92eb46437c322b7f87f7bce400234c46bb67cc88516bf", "edit_sha256": "7f5b7e3f56a36ed1d6a6482c2c921fbb70b10bd60dd7d50e1902b95be8b6f133"} -->
 ---
 title: "The Art of Wasting the Player's Time"
 description: "When is repetition meaningful and when is it padding? Exploring practice, ritual, travel, grinding, pacing and the value of a player's time."
@@ -12256,7 +12254,7 @@ summary: "Why an hour of apparently unnecessary activity can be wonderful, while
 deck: "The time a game takes is not necessarily the time it wastes."
 ---
 
-A player spends half an hour in *Red Dead Redemption 2* riding through the countryside. They have passed several interesting places, experienced a change in the weather and decided to stop somewhere they had not intended to visit. Relatively little has happened in terms of the main story.
+Half an hour on horseback in *Red Dead Redemption 2* can pass without advancing the main story. The weather changes, a road leads somewhere unexpected, and what began as a straightforward ride becomes an afternoon of its own. You'd have trouble persuading me that the time was necessarily wasted.
 
 Another player spends five minutes travelling between menus and performing a succession of routine transactions before being allowed to continue an adventure. They have accomplished something that the game recognises as necessary progress, yet the experience may have felt much longer.
 
@@ -12264,7 +12262,7 @@ It would be difficult to evaluate those experiences from the amount of time they
 
 Games can make extraordinary use of apparently unnecessary activities. They can allow people to practise an unfamiliar skill, inhabit a place, develop a routine or slowly acquire something important to them. They can also ask for a great deal of time without providing much reason to regard the expenditure as worthwhile.
 
-The distinction is not simply between a short game and a long one. It concerns the relationship between the time a player chooses to devote to an activity and the experience that the game provides during that time.
+A long game can respect your time; a short one can squander it. What matters is the activity filling the hours.
 
 [TOC]
 
@@ -12294,9 +12292,9 @@ Repeating the encounter need not be identical to repeating a predetermined seque
 
 The importance of the material reward will vary over time. A player who has already learnt the encounter and wants only one remaining material might regard each subsequent attempt rather differently from someone who is still discovering how to fight the creature.
 
-This is one of the difficulties in designing a game around repeated activities. The same encounter can move from practice to familiar recreation and eventually to an obligation. Its rules need not have changed at all.
+Repetition is tricky to design because its meaning changes with familiarity. The same encounter can move from practice to familiar recreation and eventually to an obligation. Its rules need not have changed at all.
 
-A useful reward system can account for that possibility by offering appropriate alternatives, a more predictable route towards an essential objective or enough worthwhile activity that an unsuccessful attempt retains some value.
+Offer alternatives, a predictable route to an essential reward, or a hunt interesting enough to enjoy even when the desired item doesn't drop.
 
 The earlier Fourth Frame essay on loot examines why equipment can be interesting after it has been acquired. Here the question is how much of the time devoted to its acquisition remains interesting in its own right.
 
@@ -12314,7 +12312,7 @@ Research on gaming motivation has examined how experiences of autonomy, competen
 
 The fact that a task has become easy does not establish that it has become worthless. It might be the means by which the player maintains a place they care about, spends time with other people or expresses a particular preference.
 
-The important question is whether the routine remains something they want to undertake. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a rather different experience.
+The routine has to remain worth doing. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a rather different experience.
 
 Designers can allow routines to evolve as the game progresses. A player may acquire more efficient ways of performing familiar work, delegate certain activities or decide which parts of the routine they wish to retain. This can create opportunities for change without removing the things that made the activity attractive.
 
@@ -12326,7 +12324,7 @@ A good routine also needs a satisfactory point at which to stop. Completing a da
 
 In a 2019 interview with Game Informer, Hideo Kojima discussed the intention to make walking through the world enjoyable. [^3] The game's development team also described the relationship between cargo weight and the movement and balance of its protagonist. [^4]
 
-This is a useful example because it does not assume that travel is merely the interval between two worthwhile activities. Crossing a difficult landscape can itself provide the opportunity to exercise the game's systems.
+Here, travelling is one of the worthwhile activities. Crossing a difficult landscape can itself provide the opportunity to exercise the game's systems.
 
 An exact destination on a map does not remove the need to consider how to get there. A player can examine a route, recognise a possible problem and make a decision about the equipment worth carrying. The journey gives those preparations a purpose.
 
@@ -12334,7 +12332,7 @@ The same design might be entirely unsuitable for a game principally concerned wi
 
 Travel is therefore neither inherently valuable nor inherently wasteful. Its value depends on what happens during it and the relationship of that activity to the rest of the game.
 
-There is also room for journeys whose principal purpose is atmospheric. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
+Some journeys are worth keeping for their atmosphere alone. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
 
 It does not need to present a difficult tactical decision every few seconds. It does need to provide an experience appropriate to the time it asks for.
 
@@ -12346,7 +12344,7 @@ Consider the player of an RPG who wants to sell a collection of equipment they h
 
 An efficient interface can preserve the restrictions that matter while making the work of expressing a choice considerably less laborious.
 
-This is not an argument for eliminating every confirmation. An action that cannot easily be reversed may deserve one. A game should be particularly careful before allowing someone to dispose of an important item or erase a saved adventure.
+Don't abolish confirmations indiscriminately. An action that cannot easily be reversed may deserve one. A game should be particularly careful before allowing someone to dispose of an important item or erase a saved adventure.
 
 The problem arises when harmless and consequential actions are treated identically. Repeated confirmations can become so familiar that the player stops considering them. An interface intended to prevent mistakes can make an important confirmation less conspicuous through excessive use.
 
@@ -12366,7 +12364,7 @@ Nevertheless, recording the activities separately can help a developer understan
 
 ![A hypothetical forty-minute play session broken into preparation, expedition and administrative intervals](../../assets/images/ff-player-time.svg "Fourth Frame / original explanatory diagram; illustrative allocation, not measured playtime")
 
-A useful audit can distinguish active decisions, deliberate observation, execution, practice, routine work and involuntary waiting. Some categories can overlap. A player walking through an interesting landscape may be simultaneously observing the environment and deciding where to go.
+An audit of playtime should separate decisions, observation, execution, practice, routine work and forced waiting. Some categories can overlap. A player walking through an interesting landscape may be simultaneously observing the environment and deciding where to go.
 
 The point is not to maximise the percentage of time spent pressing buttons. A game may have excellent reasons to allow the player to listen, watch or consider something without immediately demanding an input.
 
@@ -12378,13 +12376,13 @@ This kind of audit should also account for the way an activity changes with repe
 
 An extraordinarily long game can be worthwhile. A strategy campaign can develop circumstances that would be impossible to establish in a much shorter experience. An RPG can give relationships, places and decisions time to acquire a history.
 
-The difficulty occurs when duration becomes an independent target rather than a consequence of the activities the game contains.
+Trouble begins when the team starts designing to a target number of hours.
 
 A campaign might be extended by increasing the amount of experience required to reach a particular level. This can make existing activities occupy more time without providing a different reason to undertake them. It might be extended by placing additional objectives along a route, even when those objectives require the same response as the ones the player has already completed.
 
 Such changes can be relatively inexpensive compared with creating a substantially different encounter. They may produce an impressive estimate of the amount of content available without necessarily producing an equally impressive experience.
 
-There is a useful test for an apparently lengthy section of a game. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
+Try a simple test on that long section. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
 
 If shortening the section would remove nothing except a portion of its completion time, its existing duration deserves reconsideration.
 
@@ -12414,7 +12412,7 @@ A game that respects time needs to consider more than the experiences it offers 
 
 A person may have forty minutes available and discover that the next activity cannot be completed within that interval. They may have to choose between beginning it and risking a loss of progress, or doing something else entirely.
 
-A useful save or suspension system can change this relationship. A player might be able to pause an expedition and resume it later. A well-organised journal can provide the information needed to remember what they were doing.
+Saving or suspending at a convenient moment gives the player more control. A player might be able to pause an expedition and resume it later. A well-organised journal can provide the information needed to remember what they were doing.
 
 Multiplayer activities have different constraints because the other participants have legitimate interests too. A game can still communicate the likely commitment involved, provide natural points of departure and consider what happens when somebody has to leave unexpectedly.
 
@@ -12422,11 +12420,11 @@ The objective is not to ensure that every activity can be completed in a few min
 
 Designers should examine how interruptions affect their intended audience. A game designed for a mobile device may be played under conditions that differ substantially from those of an uninterrupted evening at home. A strategy game might benefit from the ability to save during a long session even if its central activity is designed to occupy several hours.
 
-This is a distinct aspect of respecting the player's time: giving them some control over when they devote it to the game.
+Respecting someone's time also means letting them decide when to spend it.
 
 ## The time we choose to spend
 
-There is a danger in describing enjoyable leisure only in terms of productivity. A person may wish to spend an entire evening walking through a familiar world without making much recognisable progress. There is no reason the game must demonstrate that those hours were efficiently employed.
+Leisure needn't justify itself with a productivity metric. A person may wish to spend an entire evening walking through a familiar world without making much recognisable progress. There is no reason the game must demonstrate that those hours were efficiently employed.
 
 The more interesting distinction is between time the player has chosen to spend and time they feel obliged to spend to obtain an experience that the game keeps postponing.
 
@@ -12436,7 +12434,7 @@ Those observations can suggest where a game's duration has value and where it is
 
 A good game can provide a pleasant walk, an absorbing routine or a demanding encounter whose repetitions gradually become satisfying. None of these needs an elaborate justification in a progress bar.
 
-The most valuable hours we spend with a game are often the ones that would look least efficient on a record of completed objectives. The art is to give players reasons to want those hours, rather than simply finding ways to require them.
+When I look back on a good game, I'm rarely thinking about how efficiently I cleared the objectives. I remember the extraordinary fight, the walk I didn't have to take, the quiet bit between adventures. That's time I was glad to give the game. The designer shouldn't have to steal it from me.
 
 [^1]: [Leveling up fun: learning progress, expectations, and success influence enjoyment in video games](https://www.nature.com/articles/s41598-025-14628-2), Scientific Reports, 2025.
 
@@ -12450,7 +12448,7 @@ The most valuable hours we spend with a game are often the ones that would look 
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-illusion-of-choice", "sha256": "dd1d27cfef2a4ec9e0ba17061bae00d8517a13c99d82e5f23dbd78b613273d8b", "edit_sha256": "bfd250462c436193cc7b43fce1f862bb72fe861e6dfc67b409debd38e5657a27"} -->
+<!-- fourth-frame:article {"slug": "the-illusion-of-choice", "sha256": "d5b27f8e0815eac35bb2da273c6ffc1d940f1bfed960583e69b758013203c52a", "edit_sha256": "715ed90df8dbff7d78882e3f4fd40435bea490697aad73c71d7c4d77e6970258"} -->
 ---
 title: "The Illusion of Choice: The Paradox of Player Freedom"
 description: "Why player agency depends on meaningful action, understandable consequences and coherent constraints rather than a vast number of choices or endings."
@@ -12458,7 +12456,7 @@ summary: "How games can offer genuine freedom within an authored story, and when
 deck: "A choice does not need to change the ending to change the adventure."
 ---
 
-A player approaches a locked door. They could use a key, persuade the person on the other side to open it or find a way into the building through another entrance. All three actions might eventually lead to the same room.
+A locked door sounds like an obstacle until a game gives you a key, a person you can persuade and a window around the back. Each option might take you into the very same room. For the player who chose to talk their way in, the encounter has already become a different story.
 
 In another game, the player is given three dialogue responses. Each produces the same reply from the character they are speaking to, opens the same door and leaves no recognisable difference in the circumstances that follow.
 
@@ -12506,7 +12504,7 @@ This also illustrates why alternatives need to be designed in relation to their 
 
 The difference might be practical, expressive or narrative. It need not always be numerical. A player may prefer to negotiate because negotiation belongs to the personality they have established for their character, even when a more efficient approach is available.
 
-A useful design gives such a preference enough room to be expressed.
+A good role-playing game makes room for that preference.
 
 ## What does a choice need to change?
 
@@ -12518,13 +12516,13 @@ These are different scales of consequence, not necessarily different degrees of 
 
 A conversation with a companion in *Mass Effect* may matter because it establishes how the player understands that companion. A subsequent conversation can acquire a different significance because of the earlier exchange, even if the central mission remains the same.
 
-There is a useful distinction between changing the external circumstances of a story and changing the way a relationship is expressed. A player can value both.
+A decision can change what happens next, or it can change how two people relate to one another. Both matter.
 
 Imagine a game that allows a protagonist to respond to an accusation angrily or apologetically. If the other person recognises the difference and responds appropriately, the exchange can provide an opportunity to establish the protagonist's manner. It need not change which region the protagonist visits next.
 
 The problem would arise if the game repeatedly implies that important relationships depend on such decisions but never permits those relationships to behave differently. The choice is being presented at one scale and implemented at another.
 
-This is particularly significant for decisions that appear to involve a considerable sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
+The stakes are higher when an option appears to demand a sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
 
 Meaningful play does not require every consequence to be announced. Surprise and uncertainty have legitimate roles in stories. It does require some consistency between the actions the game offers and the kinds of differences those actions are supposed to produce.
 
@@ -12532,17 +12530,17 @@ Meaningful play does not require every consequence to be announced. Surprise and
 
 In a 2012 study, Matthew Fendt and colleagues compared a branching text-based story with a largely linear version that acknowledged decisions through immediate feedback. For most of the measures or choice situations examined, they did not find a significant difference in reported agency between the relevant conditions. [^2]
 
-This is an intriguing result. It suggests that recognition of an action can contribute to the experience of agency even when the larger structure of the story is constrained.
+Recognition may contribute to perceived agency even when the plot has little room to branch.
 
 It is also easy to draw too broad a conclusion from it. The experiment concerned a particular text-based story and forced-choice interactions. A failure to find a significant difference is not proof of equivalence under all conditions, nor does it establish that players of a lengthy commercial RPG will be equally satisfied by any form of apparent choice.
 
 A player who expects to determine the fate of a faction may have rather different expectations from someone who wants the protagonist to respond in a manner consistent with their personality.
 
-The useful lesson is that agency has a perceptual component. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
+Agency has a perceptual component: the player needs to be able to tell what changed. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
 
 It does not follow that acknowledging a decision is a satisfactory substitute for implementing the consequence that was promised.
 
-The distinction is important for designers working within limited budgets. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
+For a designer with a small budget, that is good news. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
 
 The game should be honest about the type of participation it offers. A tightly authored story can provide a rich opportunity for expression. It need not pretend to offer unlimited control over its plot.
 
@@ -12620,7 +12618,7 @@ For a designer, this is a useful distinction between restricting the range of po
 
 ## Testing the relationship between intention and outcome
 
-A useful test of agency is to ask a player what they thought they were doing when they selected an action.
+Ask players what they believed they were choosing when they selected an action.
 
 What difference did they expect it to make? Did the resulting circumstances provide a recognisable account of the decision? If the consequence was unexpected, did it make sense in retrospect?
 
@@ -12640,9 +12638,9 @@ It may be the opportunity to approach a familiar problem in an unfamiliar way, e
 
 A developer can support these experiences within a clearly authored adventure. They can allow several routes to the same destination without pretending those routes lead to entirely different worlds. They can also recognise when a decision deserves a substantial consequence and devote the necessary resources to it.
 
-There is an important difference between a game that has chosen the limits of its freedom carefully and one that repeatedly promises more freedom than it can support.
+A game can make a modest promise of freedom and fulfil it remarkably well.
 
-The player does not need to be the author of everything that happens. They need some worthwhile opportunity to participate in determining what the adventure means.
+I don't expect an RPG to contain an entirely separate campaign for every decision I make. I do expect it to acknowledge the character I've chosen to play. A few lines of honest recognition can matter more than three extravagant promises that lead nowhere.
 
 [^1]: [Playing stories? Narrative-dramatic agency in Disco Elysium (2019) and Astroneer (2019)](https://research.birmingham.ac.uk/en/publications/playing-stories-narrative-dramatic-agency-in-disco-elysium-2019-a/), Frontiers of Narrative Studies, 2020. Distinguishes dimensions of player agency.
 
@@ -12652,7 +12650,7 @@ The player does not need to be the author of everything that happens. They need 
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-beauty-of-being-lost", "sha256": "8bdf2ce390f474ff5573322efcaf9f2c778fe3b82b713df32d957411e2ab8a27", "edit_sha256": "a0657fee506911a1e7ba7236b8d5838731698768e342fc1f887224fba1d38d2c"} -->
+<!-- fourth-frame:article {"slug": "the-beauty-of-being-lost", "sha256": "91519dc605553fb0748f8d95ca089a10ef85a41cdc64583a7da97fa98ebc32ca", "edit_sha256": "87351d81104e1efa03baa4d2ad1adf67ae90b8441493c6e347c88a1acfd80c0c"} -->
 ---
 title: "The Beauty of Being Lost: The Death of Discovery"
 description: "How landmarks, curiosity, environmental clues and uncertainty make exploration in games meaningful, and how guidance can support rather than replace discovery."
@@ -12660,7 +12658,7 @@ summary: "Why finding our own way through a virtual world can matter more than a
 deck: "Being lost can be wonderful, provided the world gives us something interesting to look for."
 ---
 
-A player standing on a hill in an unfamiliar game world notices a tower beyond a forest. It does not appear to be part of the immediate objective. There is something about its shape, however, that suggests it might be worth visiting. The player decides to find a way across the valley.
+The tower is visible from the hilltop, just beyond the forest. There's no quest marker on it and nobody has offered you a reward for going there. But you've spotted it, and now you want to know whether you can cross the valley. The game has given you an objective without writing one down.
 
 The same journey could begin with a notification that identifies the tower, lists the reward available there and draws a line through the forest. Both versions might lead the player to the same place. The second has changed the nature of the journey rather substantially.
 
@@ -12678,13 +12676,13 @@ It is difficult to become curious about a subject of which we have absolutely no
 
 George Loewenstein's information-gap account of curiosity describes the importance of becoming aware of a gap in one's understanding. A familiar object behaving unexpectedly, a question whose answer seems within reach or a fragment of a story can draw attention towards something still unknown. [^1]
 
-This is a useful perspective on exploration because it distinguishes curiosity from the mere absence of information. A large landscape containing thousands of unidentified objects may be bewildering without providing a convincing reason to examine any particular one.
+Mystery requires a clue. An empty map isn't inherently intriguing. A large landscape containing thousands of unidentified objects may be bewildering without providing a convincing reason to examine any particular one.
 
 A player who discovers a damaged bridge, notices a road continuing on the other side and learns that a settlement once stood nearby has several possible questions. What happened to the bridge? Is there another way across? Does the settlement still exist? These questions arise from relationships between the things the player has observed.
 
 The game need not answer all of them. Some may be useful simply because they encourage the player to consider the history and geography of the place. Others may lead to something the developer deliberately placed there.
 
-There is a particular pleasure in discovering that a question one formulated was worth pursuing. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
+It is enormously satisfying to find out that something you noticed was worth investigating. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
 
 The information-gap account does not establish that every player will be drawn to the same object. Prior knowledge, preferences and the activities people expect from a particular genre all affect what they find interesting. A good world can contain several kinds of invitation.
 
@@ -12698,15 +12696,15 @@ A landmark need not be exceptionally large to perform this function. A distincti
 
 Consider two possible landscapes. One contains several valleys whose paths and vegetation are almost indistinguishable. The other contains a few distinctive formations, each visible from several places, with different routes connecting them. The second can be easier to learn without providing the player with any additional interface guidance.
 
-This is the distinction between withholding navigation instructions and providing an intelligible environment. A game that removes its minimap but offers very little useful information in the world may have made navigation unnecessarily difficult rather than interesting.
+Removing a compass is easy. Giving the world enough visual information to navigate without one is the harder design job. A game that removes its minimap but offers very little useful information in the world may have made navigation unnecessarily difficult rather than interesting.
 
-A useful landmark can also provide information about the kind of activity that might be available nearby. A settlement suggests inhabitants. A ruined structure suggests history. The presence of a previously encountered species may tell the player something about the conditions of a region.
+A landmark can tell us what we might find nearby. A settlement suggests inhabitants. A ruined structure suggests history. The presence of a previously encountered species may tell the player something about the conditions of a region.
 
 These are not necessarily promises about the precise reward available. They are invitations to form a reasonable expectation and examine whether it is correct.
 
 ## The map as a record of understanding
 
-There is a difference between a map that presents the player's acquired knowledge and a map that describes everything worth doing in advance.
+A map can be your record of a journey, or it can be an itinerary someone has drawn for you.
 
 The first can be a remarkably useful tool for exploration. It allows a player to establish relationships between places, plan a route and remember where they have already been. It can reduce the administrative difficulty of maintaining knowledge without resolving every interesting question about the world.
 
@@ -12716,7 +12714,7 @@ Neither map is necessarily inappropriate. A game about efficiently managing a la
 
 *Elden Ring* offers an interesting compromise. Its map fragments provide information about the geography of regions, and its map supports navigation and markers. The player can still notice unusual places in the landscape and establish their own reasons for visiting them.
 
-A useful map need not be a perfect representation of the player's memory. It can contain information supplied by people within the world or indicate opportunities the character has been told about. The distinction is between providing a means of interpreting evidence and presenting every interesting conclusion as an instruction.
+A map can contain more than what you've seen yourself. It can contain information supplied by people within the world or indicate opportunities the character has been told about. The distinction is between providing a means of interpreting evidence and presenting every interesting conclusion as an instruction.
 
 Personal markers can be particularly valuable because they allow the player to express an intention without requiring them to follow it immediately. Something seen in the distance can become a plan for a subsequent adventure rather than another mandatory entry in a list.
 
@@ -12728,7 +12726,7 @@ The player has had a small opportunity to author the structure of their own expl
 
 A GDC session by narrative designer Kelsey Beachum discusses how the game's narrative was arranged to encourage curiosity-driven exploration. [^3] The unusual structure of the adventure requires the player to find reasons for choosing destinations rather than simply follow a prescribed succession of objectives.
 
-This is an important distinction from a conventional progression system. A character can become more capable because their equipment has changed or because they have been granted permission to enter a previously inaccessible region. A player can also become more capable because they understand something they did not understand before.
+Here, progress works differently from the usual unlocks. A character can become more capable because their equipment has changed or because they have been granted permission to enter a previously inaccessible region. A player can also become more capable because they understand something they did not understand before.
 
 The latter form of progress can transform the significance of a familiar place. A detail that appeared unimportant on an earlier visit may provide the answer to a question that arose elsewhere. The player returns with a different understanding of what they are looking at.
 
@@ -12750,15 +12748,15 @@ Environmental storytelling works especially well when the evidence is consistent
 
 A collection of random decorative objects can create an attractive room without establishing a particularly meaningful history. A smaller collection arranged in relation to a specific event may provide more to discover.
 
-There is a risk in making every detail part of a puzzle. A believable place ought to contain ordinary objects that have no concealed significance. If the player learns that every unusual item is necessarily an objective, their curiosity can become another form of following instructions.
+If every detail is a clue, a world can start to look like a puzzle box. A believable place ought to contain ordinary objects that have no concealed significance. If the player learns that every unusual item is necessarily an objective, their curiosity can become another form of following instructions.
 
 Some observations can remain valuable because they establish atmosphere or provide a more convincing account of the people who inhabited the place. The world need not provide a reward every time someone pays attention to it.
 
-This is one of the advantages of combining environmental narrative with recognisable physical geography. A route can acquire significance through the history the player discovers along it. The same route may have been nothing more than a connection between objectives when they first encountered it.
+Recognisable geography gives the environmental narrative somewhere to belong. A route can acquire significance through the history the player discovers along it. The same route may have been nothing more than a connection between objectives when they first encountered it.
 
 ## Getting lost without becoming stranded
 
-There is a difference between losing one's bearings temporarily and having no reasonable means of continuing.
+A moment of disorientation is quite different from being stranded.
 
 Imagine a player searching for a village on the far side of a mountain. They have been told that a river leads towards it and that an old road crosses the mountain near a ruined watchtower. The description may leave room for uncertainty while providing several useful references.
 
@@ -12774,7 +12772,7 @@ A designer can provide several overlapping forms of guidance. A landmark may be 
 
 A route can also contain intermediate confirmation. The discovery of a bridge mentioned in the directions provides evidence that the player has understood the description correctly. It does not need to reveal everything awaiting them at the destination.
 
-This is especially important when the destination is necessary for progress. An optional mystery can remain unresolved without preventing the player from enjoying the rest of the game. A mandatory objective needs a more dependable means of obtaining help.
+A mandatory destination calls for particular care. An optional mystery can remain unresolved without preventing the player from enjoying the rest of the game. A mandatory objective needs a more dependable means of obtaining help.
 
 ## Guidance is not the enemy of discovery
 
@@ -12812,7 +12810,7 @@ The question is what the journey allows the player to learn and decide. Difficul
 
 A small development team can learn a great deal by observing people encountering a region for the first time. Give them a broad reason to explore without explaining every intended destination. Ask what they notice, what they think might be interesting and what they expect to encounter on the way.
 
-A useful observation is whether the player's decisions are informed by the world or principally by the interface. Another is whether they can describe the relationship between several places after visiting them.
+Watch whether the player reads the landscape or looks primarily at the interface. Another is whether they can describe the relationship between several places after visiting them.
 
 The team might compare two versions of an area. One contains a more distinctive landmark, a clearer route through the terrain or another piece of evidence connecting two locations. The goal is to establish whether the change creates more useful opportunities to form intentions independently.
 
@@ -12834,7 +12832,7 @@ These are opportunities for the adventure to acquire a structure that was not co
 
 Not every world needs this sort of freedom, and not every player wants to exercise it on every occasion. There is nevertheless something worth preserving in the ability to notice a place, decide to go there and discover something whose significance was not announced in advance.
 
-The player will probably remember the tower. They may also remember the rather unexpected reason they ended up somewhere else.
+The tower might turn out to be a ruin, an entrance to a dungeon or simply the beginning of a much longer walk. What I'd want to remember is that I went looking for it because I'd noticed something, not because somebody put a diamond on the compass.
 
 [^1]: Association for Psychological Science (2013), [How to Stimulate Curiosity](https://www.psychologicalscience.org/news/how-to-stimulate-curiosity.html), discussion of George Loewenstein's 1994 information-gap account.
 
@@ -12846,7 +12844,7 @@ The player will probably remember the tower. They may also remember the rather u
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-art-of-making-players-feel-powerful", "sha256": "6942ee52d8c7b7957b657c9b667fc03dcbddcde727d8ed049eab9ebb46fde446", "edit_sha256": "df9c17587ddccb08b15ec4b49d20c9803fac06ff6db7e89f97960abe6c98ab38"} -->
+<!-- fourth-frame:article {"slug": "the-art-of-making-players-feel-powerful", "sha256": "b1b48362f99b70c59c79fa4008cec81f622ce6200a5f2bc1f84a5282a0f02570", "edit_sha256": "57d5cf38e38fdf0e5c449be1b8a45d58ad80d99a383c3f672284aca971b90a39"} -->
 ---
 title: "The Art of Making Players Feel Powerful Without Making Them Powerful"
 description: "How animation, sound, enemy reactions, spatial design and combat feedback make players feel powerful without removing challenge or meaningful decisions."
@@ -12854,7 +12852,7 @@ summary: "Why the feeling of strength depends on considerably more than the amou
 deck: "A convincing power fantasy needs something worth exercising that power against."
 ---
 
-There is a surprisingly large difference between watching a health bar decline and feeling that a character has struck something with considerable force. The amount of damage can be identical. One attack may appear to have passed through the opponent without much consequence, while another makes the opponent stagger, changes the sound of the encounter and provides an opening for a subsequent action.
+Two attacks take twenty points off an enemy's health bar. One looks like a sword passing through a character made of cardboard. The other makes the opponent stagger, interrupts the sound of the fight and opens a chance to follow up. The numbers agree. My hands and ears are telling me two very different stories.
 
 Games have an unusual opportunity to explore this difference. They can decide how the world responds to an action, what information the player receives about that response and how the action is situated within a larger encounter.
 
@@ -12872,7 +12870,7 @@ In the first version, the attack produces an unremarkable visual effect and a sm
 
 The rules governing damage and the opponent's subsequent behaviour need not change. Its visual reaction might be an animation that does not interrupt its next gameplay action. Nevertheless, the second version can provide much more convincing evidence that the player has affected the world.
 
-The distinction between these two versions matters because increasing the damage would solve a different problem. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
+Increasing the damage solves the wrong problem. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
 
 ![Illustrative comparison of equal damage values with distinct visual, sound and reaction feedback](../../assets/images/ff-perceived-power.svg "Fourth Frame / original explanatory diagram; hypothetical values")
 
@@ -12894,7 +12892,7 @@ A designer attempting to achieve a similar effect need not reproduce that partic
 
 Weight is often communicated through acceleration, changes of direction, anticipation and recovery. A heavy object need not move slowly at every moment. Its movement can appear powerful when the player sees the effort involved in beginning it and the consequences of bringing it to an end.
 
-The difficulty is maintaining the player's ability to express an intention. Excessive delay can make a character feel incapable rather than strong. The movement needs to communicate weight without making the controls seem indifferent to the person operating them.
+The challenge is keeping the character under the player's control. Excessive delay can make a character feel incapable rather than strong. The movement needs to communicate weight without making the controls seem indifferent to the person operating them.
 
 ## What the opponent contributes
 
@@ -12902,13 +12900,13 @@ A great deal of perceived strength comes from the things a character acts upon. 
 
 Enemy reactions can provide a vocabulary for communicating outcomes. A small flinch can acknowledge a minor impact. A more substantial reaction can indicate an interruption, a failed defence or a loss of balance. The player can learn to recognise a useful difference between these results without constantly consulting an interface.
 
-It is important to distinguish presentation from changes to the rules. A stagger that prevents an opponent from attacking is a gameplay effect with implications for balance. An animation that merely conveys the impact may leave the opponent able to continue its intended action. Both can be useful, but they are not interchangeable.
+A dramatic reaction can be cosmetic or a genuine change to the rules; the distinction matters for balance. A stagger that prevents an opponent from attacking is a gameplay effect with implications for balance. An animation that merely conveys the impact may leave the opponent able to continue its intended action. Both can be useful, but they are not interchangeable.
 
 A misleading reaction can cause difficulties. If an enemy appears completely incapacitated but immediately produces a dangerous attack, the player has been given a poor account of the situation. The same applies when an opponent gives little indication that a successful strike has created an opening.
 
 In *Gears of War*, the relationship between the movement of a heavy character, the forceful presentation of weapons and the behaviour of opponents is an important part of its identity. The player does not need to be invulnerable for the encounter to convey considerable physical force. Cover, distance and the threats presented by enemies still matter.
 
-This is a useful design principle for games that want to establish a particularly strong protagonist. Give the character things whose behaviour changes in recognisable ways when they act. The environment can participate too. Objects might respond to movement, a piece of equipment can be displaced or a surface can retain evidence of an encounter.
+A powerful protagonist needs a world that looks and sounds affected by what they do. Give the character things whose behaviour changes in recognisable ways when they act. The environment can participate too. Objects might respond to movement, a piece of equipment can be displaced or a surface can retain evidence of an encounter.
 
 Those responses must be consistent with the kind of world the game is presenting. A small decorative reaction may establish more convincing physical continuity than an enormous effect that occurs indiscriminately whenever the player touches something.
 
@@ -12942,7 +12940,7 @@ The subsequent *DOOM Eternal* develops a related relationship between combat, mo
 
 These games demonstrate a distinction between being powerful and being free from consequences. An exceptionally capable protagonist can still need to make urgent decisions. Indeed, a threatening encounter may be one of the things that establishes the significance of those capabilities.
 
-This is not an argument that every game should reproduce the resource economy of *DOOM*. It is an example of a more general relationship between danger and agency. The game can give the player an effective means of responding to a problem without removing the problem itself.
+There's no need for every game to inherit *DOOM*'s resource economy. It is an example of a more general relationship between danger and agency. The game can give the player an effective means of responding to a problem without removing the problem itself.
 
 A character who has little to fear may appear powerful in a cutscene. A character who has several interesting ways to address a dangerous situation can allow the player to experience that power through their decisions.
 
@@ -12956,7 +12954,7 @@ A weapon that affects a group of opponents can be impressive when the game provi
 
 The architecture of an arena can establish a relationship between the player's abilities and the things they want to accomplish. A platform, a route around an obstacle or an object that can be used during a fight may give the same movement system additional purpose.
 
-This is particularly relevant to a game about a spacecraft. A ship that can move rapidly and fire powerful secondary weapons may still feel ineffective if every encounter consists of a few dispersed opponents that offer little opportunity for an offensive response.
+Consider a spacecraft. A ship that can move rapidly and fire powerful secondary weapons may still feel ineffective if every encounter consists of a few dispersed opponents that offer little opportunity for an offensive response.
 
 Fourth Frame's earlier EPOC design notes consider the physical presence of ships and the role of collisions. Those questions illustrate how a player's impression of a vehicle can depend on how other objects behave around it. A more convincing vessel need not acquire additional numerical advantages. It may benefit from a world that gives its existing properties meaningful consequences.
 
@@ -12968,7 +12966,7 @@ An unusually powerful character benefits from a world that provides a scale agai
 
 A game can establish that scale by allowing the player to encounter opponents of different capabilities. An ordinary opponent can provide a useful demonstration of something the character has learnt. A more demanding opponent can then require those same capabilities to be exercised with greater precision.
 
-There is a temptation to increase every opponent's health and damage whenever a player acquires new equipment. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
+Increasing every enemy's health and damage whenever the player upgrades their equipment is a tempting solution. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
 
 If the player acquires a considerably stronger weapon and every subsequent opponent requires exactly as many attacks as before, the improvement may have little practical meaning. The game needs another way of expressing the difference.
 
@@ -13002,7 +13000,7 @@ Construct two versions of a short encounter with identical damage values, collis
 
 If one version seems more powerful but also makes it more difficult to recognise the opponent's next action, the developer has discovered a trade-off. If players infer that the attack interrupts an enemy when it does not, the presentation needs to be reconsidered.
 
-The test can be extended to a group of encounters. Keep the player's abilities the same and change the circumstances in which they are used. A movement ability may become more interesting when there are several valuable positions to occupy. An area attack may acquire a useful purpose when opponents approach in different arrangements.
+The test can be extended to a group of encounters. Keep the player's abilities the same and change the situations in which they are used. A movement ability may become more interesting when there are several valuable positions to occupy. An area attack may acquire a useful purpose when opponents approach in different arrangements.
 
 It is also worth examining what happens after the initial novelty has diminished. An elaborate animation may be impressive on its first appearance and become frustrating after a dozen repetitions. A brief presentation that communicates an important event consistently may have greater value over the course of a campaign.
 
@@ -13010,7 +13008,7 @@ None of these observations requires the developer to invent a numerical measure 
 
 A game can of course make a character stronger if that is an intended part of its progression. The useful discipline is to understand whether the player needs a new capability, a more interesting opportunity to exercise an existing one or a clearer account of what it has achieved.
 
-The best power fantasies are not necessarily those in which the player has the fewest problems. They are the ones in which the player has good reasons to believe they can do something remarkable about the problems they face.
+The power fantasy I'd rather play is the one that puts something formidable in my way and gives me an equally formidable answer. An impressive weapon deserves an interesting fight.
 
 [^1]: [Designing Game Feel: A Survey](https://doi.org/10.1109/TG.2021.3072241), IEEE Transactions on Games; discussion of amplification, feedback and the execution of player intentions.
 
@@ -13020,7 +13018,7 @@ The best power fantasies are not necessarily those in which the player has the f
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "when-the-optimal-way-to-play-is-the-least-fun", "sha256": "6348c7c7f379020efcacef1af87cecf13ddd1ebd84b2a38cc9532d488da4b6f3", "edit_sha256": "12b40626e61b9cb7e584a2b9378830c58a00c3e1553243a432a550bc3dc020d1"} -->
+<!-- fourth-frame:article {"slug": "when-the-optimal-way-to-play-is-the-least-fun", "sha256": "a0d90e9d526d477b402ad3de71f7971a0c81339e66476e1f89a2f12ca45bed46", "edit_sha256": "2bf6933b76c6af999d80ccf7e9c0077f670a7b2f6361f50e03c04868d00b8860"} -->
 ---
 title: "When the Optimal Way to Play Is the Least Fun"
 description: "Why efficient strategies can undermine enjoyable games, and how designers can align rewards, meaningful decisions, experimentation and mastery."
@@ -13028,7 +13026,7 @@ summary: "The peculiar problem of a game whose rules encourage players to avoid 
 deck: "The player has found a better way to win. Unfortunately, it may be a worse way to play."
 ---
 
-A player begins a role-playing game intending to become an accomplished swordsman. Several hours later, they discover that the most reliable solution to almost every encounter is to crouch at a distance and shoot unsuspecting opponents. The sword becomes an expensive ornament.
+You arrive in *Skyrim* with plans to become a master swordsman. A few hours later you're crouching behind a rock, firing arrows at somebody who hasn't noticed you. The expensive sword is beginning to look like an ornament. Nobody has forced this career change on you; the rules have simply made it wonderfully sensible.
 
 There is nothing inherently wrong with discovering an effective tactic. The opportunity to learn how a system works and use that knowledge intelligently is one of the great attractions of games. Something has gone wrong, however, if the most interesting parts of the system cease to be useful as soon as the player understands it.
 
@@ -13044,11 +13042,11 @@ A strategy is optimal only in relation to a particular objective and a set of as
 
 A speedrunner may spend months learning how to avoid activities that another player regards as the point of the game. The activity of speedrunning has become a distinct game in its own right, built around precision, routing, discovery and execution. It would be peculiar to accuse such a player of missing the fun merely because they approach the original work differently.
 
-The difficulty arises when a player who wants to enjoy the ordinary experience is given strong incentives to abandon it. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
+Trouble starts when the game pays its players to skip the activity it was built around. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
 
-This is a problem of alignment between the player's objective, the game's incentives and the activity the designer intended to be rewarding.
+The incentives have drifted away from the experience the designer intended.
 
-The distinction matters when discussing dominant strategies. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
+Game theory uses 'dominant strategy' more precisely than players usually do. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
 
 The developer needs to understand which of these problems exists before changing the numbers. A strong weapon that is useful against a particular opponent can create interesting decisions. A strong weapon that makes almost every decision unnecessary is performing a different function.
 
@@ -13078,7 +13076,7 @@ The numerical example is invented, and the calculation ignores such things as tr
 
 Making every activity award the same number of tokens per minute is not necessarily the answer. The dangerous expedition may offer distinctive experiences, opportunities to obtain particular materials or reasons to play with other people. Its purpose need not be identical to that of a quick fight.
 
-A useful economy can provide different reasons to undertake different activities. The incentives need to be comprehensible, and the player should have some freedom to pursue an objective through activities they find interesting. It is especially important to examine mandatory progression. A person who would prefer to explore should not repeatedly be forced into an unrelated activity simply because it is the only reasonable source of a necessary resource.
+Let different activities offer different reasons to undertake them. The incentives need to be comprehensible, and the player should have some freedom to pursue an objective through activities they find interesting. It is especially important to examine mandatory progression. A person who would prefer to explore should not repeatedly be forced into an unrelated activity simply because it is the only reasonable source of a necessary resource.
 
 The preceding Fourth Frame essay on loot considers the experience of acquiring and using rewards. Here the issue is the effect of a reward on the selection of activities before the item is acquired. An item can be perfectly well designed while the route to obtaining it makes the rest of the game less attractive.
 
@@ -13094,9 +13092,9 @@ Competitive games are particularly exposed to this process. Players share inform
 
 A player of *Pokémon* who is constructing a competitive team is engaged in a substantially different activity from someone assembling a party for an ordinary campaign. Knowledge of interactions and likely opposition can make apparently simple decisions complicated again.
 
-This is one reason that variety in circumstances matters more than variety in nominal options. If the appropriate response depends on the opponent, the available information and what has already happened, knowing a great deal about the rules can make a game richer rather than resolve it completely.
+Changing the situation can matter more than expanding the menu of possible actions. If the appropriate response depends on the opponent, the available information and what has already happened, knowing a great deal about the rules can make a game richer rather than resolve it completely.
 
-It is also a reason to avoid deliberately concealing basic rules merely to prolong their discovery. A player should be able to understand what a skill does. The interesting uncertainty can arise from the circumstances in which it will be useful, rather than from misleading descriptions of its properties.
+It is also a reason to avoid deliberately concealing basic rules merely to prolong their discovery. A player should be able to understand what a skill does. The interesting uncertainty can arise from the situations in which it will be useful, rather than from misleading descriptions of its properties.
 
 ## Mastery should change the questions
 
@@ -13120,11 +13118,11 @@ A strategy that remains useful as skill develops is not necessarily a design fai
 
 A balance spreadsheet can be an extremely useful tool. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
 
-The results become misleading when the spreadsheet substitutes for an understanding of the circumstances in which those options will be used.
+The results become misleading when the spreadsheet substitutes for an understanding of the situations in which those options will be used.
 
 Two attacks that produce identical damage per second can have different practical value. One might apply its damage quickly and leave the character free to defend. The other might require a long period of uninterrupted commitment. The first may be much easier to use against an opponent whose behaviour is unpredictable.
 
-An upgrade that appears inexpensive may be difficult to obtain because the relevant resources are concentrated in an inconvenient part of the world. A defensive ability with excellent theoretical value may be neglected because players cannot recognise the circumstances in which it should be used.
+An upgrade that appears inexpensive may be difficult to obtain because the relevant resources are concentrated in an inconvenient part of the world. A defensive ability with excellent theoretical value may be neglected because players cannot recognise the situations in which it should be used.
 
 A developer can improve the analysis by recording actual opportunities. When can each attack be performed? What must be given up to use it? What kinds of encounters favour it? How easily can a player understand the result?
 
@@ -13164,19 +13162,19 @@ The appropriate question is not whether the player is following the designer's p
 
 When investigating an apparently dominant strategy, a small team can compare the activity it intended players to undertake with the one the rules actually reward.
 
-Observe people who understand the game well enough to make informed decisions. Ask what they are pursuing and why they have chosen their particular approach. Establish whether they enjoy the approach or merely regard it as necessary. Record the circumstances in which they use alternatives and the circumstances in which they do not.
+Observe people who understand the game well enough to make informed decisions. Ask what they are pursuing and why they have chosen their particular approach. Establish whether they enjoy the approach or merely regard it as necessary. Record the situations in which they use alternatives and the situations in which they do not.
 
-A useful experiment changes one important relationship. An alternative attack might become more effective against a particular enemy. A less frequently visited encounter might offer a distinctive resource. An interface might explain a useful property that players previously overlooked.
+For a first experiment, change one relationship at a time. An alternative attack might become more effective against a particular enemy. A less frequently visited encounter might offer a distinctive resource. An interface might explain a useful property that players previously overlooked.
 
 The developer can then examine whether the player acquired an interesting reason to do something different. An increase in the frequency of a previously neglected action is not necessarily evidence of success if the action has simply become another obligation.
 
-It is worth testing experienced players and newcomers separately. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
+Test newcomers and experienced players separately. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
 
 There should also be room to remove an unnecessary system. If a feature offers no worthwhile alternative and requires extensive support to make it relevant, the project may benefit more from improving its remaining activities.
 
 The purpose of balancing a game is not to keep players performing every conceivable action. It is to ensure that the interesting possibilities are available for reasons that make sense within the game.
 
-The best outcome is a rather pleasant one: the player becomes good at making decisions and discovers that those decisions remain worth making.
+A player who learns the rules should discover better decisions, not discover that the most interesting ones were a waste of time. Let the stealth archer have their fun. Give the swordsman a reason to draw the sword.
 
 [^1]: Soren Johnson (2011), [Water Finds a Crack, June 2011 archive](https://www.designer-notes.com/2011/06/), Designer Notes. Developer commentary on exploits and optimisation.
 
@@ -13186,7 +13184,7 @@ The best outcome is a rather pleasant one: the player becomes good at making dec
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-mobile-gaming-deserves-better", "sha256": "fff678c5f472bd46bbd4d9cd6bfd017e079952086dda3f0fa3e9d41ce5c8a730", "edit_sha256": "872810d8a893fb2edb2635a9ae1dc25e910001348fdf1fb56d5ec1b521949b12"} -->
+<!-- fourth-frame:article {"slug": "why-mobile-gaming-deserves-better", "sha256": "5ce79c2f6f73c867aef77877306456f24e7b8d44411c00a4877f9cc4b416de67", "edit_sha256": "48847b6faa7132f55805572ebc12a768f58c021256510732a0316aa11a872b8c"} -->
 ---
 title: "Why Mobile Gaming Deserves Better"
 description: "The creative potential of touchscreens, interruptible sessions and accessible design, and why mobile games need not be defined by intrusive monetisation or compromised ports."
@@ -13194,9 +13192,9 @@ summary: "Making games for phones means designing for a different relationship b
 deck: "A telephone is an extraordinary game machine. It deserves games that understand what makes it extraordinary."
 ---
 
-There is something wonderfully appropriate about the act of touching the architecture in *Monument Valley*. An apparently impossible structure changes its arrangement in response to a gesture. The player is not necessarily required to learn a collection of conventional game controls before discovering what is interesting about the world.
+You touch an impossible building in *Monument Valley*, turn part of it and discover a route that wasn't there before. There is no need to imagine where a shoulder button might be on a sheet of glass. The screen itself is the toy. I find that a far more exciting starting point for mobile games than the prospect of shrinking a console controller.
 
-A telephone is an unusually direct device on which to offer such an experience. The player can see a thing, place a finger on it and attempt to change it. The device fits into circumstances in which many other forms of gaming would be inconvenient.
+A phone has a natural advantage in this sort of interaction. The player can see a thing, place a finger on it and attempt to change it. The device fits into circumstances in which many other forms of gaming would be inconvenient.
 
 It is peculiar, then, that discussions of mobile gaming can become almost entirely concerned with advertisements, in-app purchases and the ways commercial products persuade their audiences to return. These are important subjects. They are not a complete description of what it means to make a game for a touchscreen.
 
@@ -13216,7 +13214,7 @@ It also helps explain some of the incentives that shape the products offered on 
 
 There is nothing inherently objectionable about a business attempting to understand whether its product can support its development. A studio needs revenue to employ people, maintain software and make further games.
 
-The difficulty appears when a measure of commercial activity takes the place of an assessment of the experience itself. A person may spend considerable time with an interface because it is difficult to complete a necessary task. They may return frequently because the game creates a substantial cost for being absent. Neither observation establishes that they are receiving an experience they particularly value.
+Trouble starts when a business measures its success at keeping the player occupied and forgets to ask whether they enjoyed it. A person may spend considerable time with an interface because it is difficult to complete a necessary task. They may return frequently because the game creates a substantial cost for being absent. Neither observation establishes that they are receiving an experience they particularly value.
 
 A successful commercial model and a worthwhile game are compatible ambitions. They are distinct ambitions, and a designer needs to understand the relationship between them.
 
@@ -13240,7 +13238,7 @@ Not every game can be expressed effectively through a small collection of gestur
 
 ## A small screen can contain a substantial game
 
-It is easy to assume that designing for a telephone requires removing complexity from a game. In some circumstances, the more useful approach is to change where the complexity resides.
+A touchscreen needn't make the game simpler. It might make the act of expressing a complicated decision simpler.
 
 *Slice & Dice* is an instructive example. Its decisions concern a party of characters, dice, resources and the relationships between the actions available to them. The game can present a substantial tactical problem without requiring the player to perform a large number of rapid physical inputs. [^3]
 
@@ -13262,13 +13260,13 @@ A portrait-oriented game can be especially appropriate when the intended activit
 
 ![Illustrative portrait interface separating the primary view, status information and a reachable control region](../../assets/images/ff-mobile-interface.svg "Fourth Frame / original explanatory diagram; conceptual interface, not a device-specific reach measurement")
 
-The useful arrangement depends on the game and the player. Important visual information may belong in an area that is unlikely to be covered by a finger. Frequently used controls may benefit from a position that can be reached comfortably. Less urgent interactions can occupy a different part of the interface.
+There isn't a universally comfortable place for every button. Important visual information may belong in an area that is unlikely to be covered by a finger. Frequently used controls may benefit from a position that can be reached comfortably. Less urgent interactions can occupy a different part of the interface.
 
 A design can also offer several appropriate arrangements. A left-handed player may prefer a different placement. Someone with limited reach may benefit from adjustable controls. A tablet may provide enough room for an interface that would be quite impractical on a smaller phone.
 
-Apple's guidance recommends appropriately sized touch targets and consideration of safe areas and accessibility. [^2] The dimensions of a particular interface still need to be examined in the circumstances in which it will actually be used.
+Apple's guidance recommends appropriately sized touch targets and consideration of safe areas and accessibility. [^2] The dimensions of a particular interface still need to be examined in the situations in which it will actually be used.
 
-This is a reason to test on physical devices rather than rely exclusively on a large desktop preview. Text that appears perfectly legible on a development monitor may become difficult to read on the intended screen. A tooltip may extend beyond the visible area, and a collection of individually reasonable buttons may leave very little room for the game itself.
+Put the game on a phone before declaring the interface finished. Text that appears perfectly legible on a development monitor may become difficult to read on the intended screen. A tooltip may extend beyond the visible area, and a collection of individually reasonable buttons may leave very little room for the game itself.
 
 The designer can also examine how the interface behaves when the player performs the ordinary actions associated with the device. System gestures, notifications, changes in orientation and the appearance of a software keyboard can affect the space available to the game.
 
@@ -13316,7 +13314,7 @@ A phone is a battery-powered computer whose temperature can affect its performan
 
 Android's game-development guidance discusses power efficiency, frame pacing and thermal throttling. Its Dynamic Performance Framework provides facilities for observing certain aspects of the device's performance and thermal circumstances. [^8]
 
-A useful performance target therefore needs to account for more than the highest frame rate a device can achieve during a short test.
+Measure the frame rate the device can sustain, not just the impressive figure it reaches in the opening minutes.
 
 A game might offer several rendering settings, adjust some nonessential effects or choose a frame-rate target that can be maintained more consistently on a particular device. These decisions should account for the demands of the game. A change to the presentation rate must not accidentally alter the rules governing movement and combat.
 
@@ -13358,7 +13356,7 @@ A smaller game can concentrate its resources on interactions that belong natural
 
 Mobile games deserve better than being treated as a lesser version of another medium or as a collection of opportunities to extract revenue from ordinary moments of leisure.
 
-They deserve to be designed as games in their own right.
+The phone is already in our pockets. It doesn't need a game that invents a reason to demand our attention every hour. It needs one worth opening when we have some time of our own. There's a lot of creative territory left for the developer who takes that proposition seriously.
 
 [^1]: Sensor Tower (26 February 2026), [State of Gaming 2026 press release](https://sensortower.com/press/press-release-sensor-tower-state-of-gaming-gaming-drove-52-billion-downloads-82b-iap-revenue-on-mobile-and-12b-premium-revenue-on-steam), reporting estimates for 2025.
 
@@ -13378,7 +13376,7 @@ They deserve to be designed as games in their own right.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-death-of-the-finished-game", "sha256": "ab0df40bf7c363e9151297c4a9b8a3dae51d0537fb6a56dc63f18b0a1446a68e", "edit_sha256": "972fd1445efca1c925951717e9e619ec82aeae170a2a586868b35d714a231a63"} -->
+<!-- fourth-frame:article {"slug": "the-death-of-the-finished-game", "sha256": "aaac345dbd96a874fdea646a1d6c82f72dc27b713053396d3c2448217d4e9730", "edit_sha256": "bdfa3d25222415850b4018d59ea4472d00cfb54f722945588d9c5453fdbb43ca"} -->
 ---
 title: "The Death of the Finished Game"
 description: "How early access, post-launch updates, technical debt, quality assurance and commercial pressure have changed what it means to finish a video game."
@@ -13386,7 +13384,7 @@ summary: "There is a difference between a game that can continue to develop and 
 deck: "A release date is not a technical definition of readiness."
 ---
 
-There was a particular kind of finality to completing a game that would be distributed on a cartridge. Once the relevant copies had been manufactured and delivered to shops, a problem in their software could be rather difficult to correct.
+A cartridge on a shop shelf used to impose a rather brutal deadline on a game's developers. Once it was manufactured and shipped, correcting a serious defect could mean producing another edition. A modern game can be repaired after release. That is a wonderful technological development, provided it doesn't become the reason the original version needn't work.
 
 That finality should not be confused with an absence of defects. Older games contained mistakes, sometimes rather serious ones, and publishers could produce revised editions. Computer games have also had a long history of patches. The important change is the extent to which updating software after release has become an ordinary part of distributing it.
 
@@ -13408,7 +13406,7 @@ The existence of a version 1.0 did not mean that there could never be another co
 
 Supergiant's description of Early Access made the nature of the earlier arrangement clear: players could experience the game while development was still in progress. [^2] The circumstances under which somebody bought that version were different from those under which somebody purchased the announced full release.
 
-This is useful because discussions of unfinished games sometimes treat every subsequent update as evidence that the original product was deficient. A game can provide a complete and satisfying experience while its creators still have ideas about how it might be expanded.
+The existence of an update tells us very little about whether the original release was complete. A game can provide a complete and satisfying experience while its creators still have ideas about how it might be expanded.
 
 A subsequent story can be valuable precisely because the preceding story had a satisfactory conclusion. An optional activity can be an attractive addition to a game that already offers worthwhile activities. A correction to a rare defect can be a responsible response to a problem that was not discovered during testing.
 
@@ -13428,11 +13426,11 @@ Imagine a quest that requires a player to obtain an object, survive an encounter
 
 The failure does not necessarily belong to any one feature considered in isolation. It belongs to the adventure that those features were supposed to create together.
 
-There is a similar distinction between functional completion and performance. An encounter may produce the correct outcome while running too poorly on one of the supported machines to provide a reasonable experience. An interface may perform every intended action while being difficult to read or operate.
+Correct behaviour on paper can be miserable in practice. An encounter may produce the correct outcome while running too poorly on one of the supported machines to provide a reasonable experience. An interface may perform every intended action while being difficult to read or operate.
 
 A project can also be technically ready while lacking adequate information about how its audience will understand it. A tutorial may describe its rules accurately without teaching them particularly well. A combat encounter may function reliably while offering little reason to use its more interesting abilities.
 
-It is useful to regard a release as a set of claims rather than a single percentage of completion. The game can be installed and launched under its supported conditions. Its important adventures can be completed. Its data can survive the circumstances in which the game permits it to be saved. Its controls and presentation allow the intended audience to participate. Its advertised content is available.
+Replace the comforting percentage on the project dashboard with a set of claims the team can actually test. The game can be installed and launched under its supported conditions. Its important adventures can be completed. Its data can survive the situations in which the game permits it to be saved. Its controls and presentation allow the intended audience to participate. Its advertised content is available.
 
 Different projects will require different additional claims. An online competitive game has responsibilities concerning networking, fairness and the availability of its service that do not belong to a self-contained puzzle game.
 
@@ -13476,7 +13474,7 @@ For example, suppose a small game has one procedure that writes progress at the 
 
 Continuing to add special cases can appear inexpensive on each individual occasion. Over time, the team may discover that every change to progression carries a substantial risk of affecting previously saved adventures.
 
-A useful response is to identify the particular debt that is obstructing valuable work, examine the cost of maintaining it and arrange an appropriate opportunity to address it. Refactoring should preserve important behaviour and be accompanied by tests that make regressions easier to detect.
+Identify the debt that is getting in the way, estimate the cost of carrying it and give somebody time to pay it down. Refactoring should preserve important behaviour and be accompanied by tests that make regressions easier to detect.
 
 The objective is not to achieve an abstract condition of architectural purity. It is to make the game sufficiently understandable and dependable for the work that remains.
 
@@ -13492,11 +13490,11 @@ A character should not become permanently unable to move because an animation wa
 
 These properties provide opportunities for automated checks, especially when the relevant rules are accessible without requiring the whole game to be operated through its interface.
 
-Automation has limits. A test can establish that a control receives an input and that the corresponding state changes. It may not establish that the control is comfortable to use on a small screen or that the player understands the circumstances in which it should be used.
+Automation has limits. A test can establish that a control receives an input and that the corresponding state changes. It may not establish that the control is comfortable to use on a small screen or that the player understands the situations in which it should be used.
 
 Human exploration is particularly valuable when investigating the spaces between expected actions. Testers can try an unusual route, change their intentions during an encounter and examine whether the resulting circumstances remain comprehensible.
 
-A useful defect report records the build, relevant configuration, observed result and circumstances needed to reproduce it. The team should distinguish an observation from a suggested explanation. A pause during traversal might involve loading, shader compilation or something quite different.
+Give a programmer a build, a configuration, an observed result and a way to reproduce it. That's a bug report somebody can work with. The team should distinguish an observation from a suggested explanation. A pause during traversal might involve loading, shader compilation or something quite different.
 
 The information needs to reach people who can make appropriate decisions. A serious problem recorded in a database is not thereby resolved.
 
@@ -13508,7 +13506,7 @@ A hypothetical team might require evidence that the build can be installed and l
 
 ![Illustrative release-readiness flow from implementation through integration, platform tests, acceptance and a release decision](../../assets/images/ff-release-gates.svg "Fourth Frame / original explanatory diagram")
 
-Such a policy does not require the absence of every defect. A graphical issue in an unusual location may reasonably be handled differently from a problem that destroys progress. The significance of a defect depends on its effects, its likelihood and the circumstances in which it occurs.
+Such a policy does not require the absence of every defect. A graphical issue in an unusual location may reasonably be handled differently from a problem that destroys progress. The significance of a defect depends on its effects, its likelihood and the situations in which it occurs.
 
 It is also worth distinguishing a workaround that is reasonable for the player from one that is convenient for the developer. Requiring somebody to restart a long adventure because a quest entered an invalid state imposes a much greater cost than the few seconds it might take a tester to reload a test fixture.
 
@@ -13516,7 +13514,7 @@ A release decision should account for the confidence of the available evidence. 
 
 The team can communicate which configurations have been tested, which important problems remain and which changes have recently been made. A last-minute correction to a serious issue may need regression testing rather than immediate inclusion on the assumption that its purpose was beneficial.
 
-A useful process also identifies who has responsibility for deciding whether the evidence is sufficient. If nobody can postpone an unsuitable release, the gate is a collection of observations rather than a meaningful decision.
+Somebody needs the authority to act on the evidence. If nobody can postpone an unsuitable release, the gate is a collection of observations rather than a meaningful decision.
 
 For a small studio, the process can be considerably less elaborate than the procedures associated with a major publisher. The essential distinction between a candidate build and an approved release remains valuable.
 
@@ -13526,7 +13524,7 @@ The ability to distribute a correction alongside the original release can be an 
 
 A game prepared for manufacturing or platform submission may need to be finalised before the public release date. Development can continue during part of the interval. A patch can incorporate corrections that would otherwise be unavailable to its initial audience.
 
-The difficulty is when the existence of the patch becomes an assumption that removes the need to establish whether the version offered to the customer will provide its advertised experience.
+A day-one patch becomes an excuse when nobody verifies that the game customers receive actually provides the advertised experience.
 
 A team needs to understand the actual build the player will receive. If an update is required, it needs to be available through the relevant distribution arrangements. Its installation and compatibility with data created by the original build deserve testing.
 
@@ -13546,7 +13544,7 @@ It would be a mistake to regard that history as evidence that an unsatisfactory 
 
 It would be equally mistaken to regard the continuing work as evidence that the current game is necessarily unfinished. A product can fulfil the experience it offers at a particular point while remaining capable of substantial evolution.
 
-The important questions concern the nature of the original promise, the experience available at the time of purchase and the commitments associated with subsequent development.
+Ask what was promised, what buyers received and what the developer committed to delivering later.
 
 An ongoing service needs a different production arrangement from a game whose intended campaign is complete. It needs a sustainable means of funding and maintaining its operation. Changes to progression, economies and available activities can affect people who have invested time in earlier versions.
 
@@ -13580,7 +13578,7 @@ None of those possibilities diminishes the value of having provided a coherent g
 
 The ability to update software gives developers more opportunities to respond to mistakes and continue worthwhile creative work. It should also give them more freedom to define a modest release they can fulfil, rather than more reasons to promise a larger one they cannot yet deliver.
 
-A finished game need not be the last version of a game. It should be a version whose important promises the people making it are prepared to stand behind.
+I'd like to see version 1.0 mean something again. It doesn't have to be the last version, or a version nobody can find fault with. It should be the version you can recommend to somebody without first explaining which promised parts of it they ought to wait for.
 
 [^1]: Supergiant Games (September 2020), [Hades: Now Out of Early Access!](https://www.supergiantgames.com/blog/hades-now-out-of-early-access/).
 
@@ -13596,7 +13594,7 @@ A finished game need not be the last version of a game. It should be a version w
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-aaa-production-trap", "sha256": "ffb14067e44f294c0667184e5b2facf64ac70e7309a14d2ae09e62c450afe294", "edit_sha256": "71f5f15f69cbb7ae83482fefa38d29022bf198045a02e3f162c3006f748e7171"} -->
+<!-- fourth-frame:article {"slug": "the-aaa-production-trap", "sha256": "e8dd00634b65de1f5b759dee7e29ba194a0c467738624c7b36c5329d30296ee0", "edit_sha256": "6544add1e0f07a6f99f3c92a1d361f6db439fb501f1729b9d5b8896491c86d73"} -->
 ---
 title: "The AAA Production Trap: The Case for Smaller Games"
 description: "How budgets, organisational dependencies, risk, scope and discoverability shape modern game development, and why smaller games deserve room to succeed."
@@ -13604,9 +13602,9 @@ summary: "The case for choosing the size of a game according to its creative amb
 deck: "The problem with a game becoming too expensive to fail is that it can also become too expensive to experiment."
 ---
 
-The first interesting thing about *Balatro* is not the size of the project that produced it. It is the discovery that a recognisable collection of playing cards can become the basis for an extraordinary variety of decisions. A relatively modest presentation conceals a game in which understanding the relationships between its parts can occupy a player for a great deal of time.
+*Balatro* takes a familiar deck of cards and makes you reconsider almost everything you thought you knew about playing them. A comparatively modest presentation conceals an absurdly generous supply of decisions. There's a lesson in that for an industry accustomed to measuring ambition in the size of the thing it intends to build.
 
-The first interesting thing about *Clair Obscur: Expedition 33* is rather different. It offers an ambitious role-playing adventure with distinctive visual direction, music, performances and a combat system that asks players to participate actively in turn-based encounters. Its existence is a useful reminder that a game can pursue substantial artistic ambitions without necessarily attempting to reproduce every convention of the largest productions.
+*Clair Obscur: Expedition 33* makes the case from the other end of the spectrum. It offers an ambitious role-playing adventure with distinctive visual direction, music, performances and a combat system that asks players to participate actively in turn-based encounters. Its existence is a useful reminder that a game can pursue substantial artistic ambitions without necessarily attempting to reproduce every convention of the largest productions.
 
 Both are frequently invoked in arguments about the future of the games industry. It would be a mistake to interpret their success as proof that small games are inherently better businesses or better works of art.
 
@@ -13622,7 +13620,7 @@ These were unusually visible productions, not a representative sample from which
 
 Such expenditure can purchase extraordinary work. Large teams can produce detailed environments, employ specialists in difficult areas and develop technology that would be beyond the means of a much smaller project.
 
-The difficulty is the relationship between that expenditure and the number of people who need to find the resulting product attractive.
+The bill has to be paid by a sufficiently large audience.
 
 Imagine two hypothetical games. One requires two million dollars to recover its relevant costs and the other requires one hundred million. Assume, purely for illustration, that each generates twenty-five dollars of retained revenue per copy after the deductions included in this simplified model. The first requires eighty thousand copies to recover its costs. The second requires four million.
 
@@ -13630,7 +13628,7 @@ Imagine two hypothetical games. One requires two million dollars to recover its 
 
 The assumptions are deliberately unrealistic as a description of any particular business. The projects might have different prices, revenue streams, distribution arrangements and obligations. The retained amount per copy might change as a game is discounted. Neither calculation describes cash flow or the timing of payments.
 
-The useful relationship remains. A larger financial commitment ordinarily creates a need for a larger expected return. If the organisation cannot tolerate an unsuccessful project of that size, the consequences of choosing an unpopular idea become more substantial.
+The arithmetic exposes the problem. A larger financial commitment ordinarily creates a need for a larger expected return. If the organisation cannot tolerate an unsuccessful project of that size, the consequences of choosing an unpopular idea become more substantial.
 
 This can affect decisions long before the game is released. A mechanic that might have been worth investigating in a modest project may be regarded as too uncertain to support a costly production. A familiar structure may be attractive partly because people already understand how to market it.
 
@@ -13650,13 +13648,13 @@ The problem is not simply the number of conversations required between members o
 
 Nevertheless, more content built upon an unsettled assumption increases the cost of discovering that the assumption was wrong.
 
-The useful distinction is between increasing production capacity and increasing the rate at which the project can make sound decisions. Hiring more artists can help produce environments. It cannot, by itself, establish whether the activity undertaken in those environments is enjoyable.
+Making a studio better at producing material isn't the same as making it quicker at finding the right material to produce. Hiring more artists can help produce environments. It cannot, by itself, establish whether the activity undertaken in those environments is enjoyable.
 
 A large studio can address this through smaller experimental teams, clear ownership of decisions and deliberate sequencing of production. The point is not that size makes coordination impossible. It is that coordination has to become a deliberate part of the architecture of the organisation.
 
 ## The feature that has become too expensive to remove
 
-There is a particularly uncomfortable moment when a team discovers that an important mechanic is not having the intended effect.
+Imagine finding out that the mechanic on which several departments have built their work is no fun.
 
 Perhaps a collection of locations was built around an exploration system that players find difficult to understand. Perhaps a narrative arrangement requires a succession of encounters that become tedious after the first few hours. A technically successful feature can still create an unsatisfactory experience.
 
@@ -13666,7 +13664,7 @@ The temptation is to retain the feature because of the investment already made i
 
 There may be a more expensive problem in retaining the feature. The rest of the project has to accommodate it, the team must continue to test it and future content may become more difficult to design.
 
-This is one reason a vertical slice can be valuable. An effective slice is not merely a particularly attractive section of a game. It should bring together enough of the important systems, content and production methods to establish whether the intended experience is achievable and what it will cost to reproduce.
+A vertical slice gives the team a chance to discover this while changes are still affordable. An effective slice is not merely a particularly attractive section of a game. It should bring together enough of the important systems, content and production methods to establish whether the intended experience is achievable and what it will cost to reproduce.
 
 A beautiful demonstration that avoids the difficult questions can provide an unreasonably favourable impression of progress. A smaller, less polished demonstration that exposes the central interaction may be more useful for deciding whether the project should proceed.
 
@@ -13684,7 +13682,7 @@ LocalThunk's 2024 interview with TouchArcade discusses the development of the ga
 
 The lesson is about the relationship between authored material and the activities that give that material value. A carefully constructed movement system can make several parts of a world interesting in different ways. An enemy whose behaviour interacts with that movement can create an encounter without requiring an entirely new set of rules.
 
-This is not an argument for reducing every game to a handful of mechanics. Some projects have excellent reasons to contain several kinds of activity. The more useful discipline is to identify which activities belong to the particular experience and which have been included largely because games of a similar commercial category tend to contain them.
+A sprawling adventure may have excellent reasons to contain several kinds of activity. Some projects have excellent reasons to contain several kinds of activity. The more useful discipline is to identify which activities belong to the particular experience and which have been included largely because games of a similar commercial category tend to contain them.
 
 A project can become quite ambitious without becoming ambitious in every direction simultaneously.
 
@@ -13694,7 +13692,7 @@ Sandfall Interactive's *Clair Obscur: Expedition 33* is often described as a dem
 
 In a 2026 interview, members of the studio discussed Unreal Engine's contribution to their work, including the usefulness of visual scripting and the ability of designers and technical artists to implement parts of the game's logic. The director also discussed the creative value of limitations and his reluctance to respond to success simply by making every aspect of the next project larger. [^4]
 
-This is a particularly useful account because it concerns choices about the work the team undertook, rather than simply the number of people employed.
+What interests me in this account is the work the team chose to undertake, not simply the headcount.
 
 A general-purpose engine can provide facilities that would have been enormously expensive for a modest studio to develop independently. An appropriate production pipeline can allow people to make changes without requiring constant intervention from another department.
 
@@ -13702,7 +13700,7 @@ The tools still require expertise. A complicated engine introduces its own perfo
 
 It would be especially misleading to treat the success of one unusually acclaimed project as a dependable prediction for a newly established studio. There are many less visible projects whose ambitions and resources did not produce a comparable result.
 
-What the example demonstrates is a possibility. A game can make a selective collection of ambitious commitments and use available technology to support them. It does not have to reproduce the production structure of the largest studios in order to offer an experience with a recognisable identity.
+What the example demonstrates is a possibility. A game can make a selective collection of ambitious commitments and use available technology to support them. It does not have to reproduce the production structure of the largest studios to offer an experience with a recognisable identity.
 
 ## The other risks of being small
 
@@ -13738,7 +13736,7 @@ The work of reaching an audience can also provide useful evidence about the prod
 
 The objective is not to reshape every game according to the most popular response to a marketing campaign. It is to discover whether there is an identifiable audience for the particular thing the team wants to make.
 
-This is a commercial responsibility as well as an artistic one. A sustainable independent studio needs to be able to continue making games after the one it is presently developing.
+Surviving the release is part of a studio's commercial responsibility. A sustainable independent studio needs to be able to continue making games after the one it is presently developing.
 
 ## A portfolio of experiments rather than promises
 
@@ -13746,7 +13744,7 @@ There is room for a different kind of ambition within established studios.
 
 A large publisher might reserve some capacity for projects whose objectives do not require the expenditure of a flagship production. Smaller releases can allow teams to investigate an unusual mechanic, work with a different audience or develop production methods that may become useful elsewhere.
 
-The important qualification is that such projects need appropriate expectations. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
+Judge such projects against their own budgets and expectations. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
 
 A development programme could establish several distinct points at which a project is evaluated. The first might examine whether the central activity is interesting. Another could assess whether the required content can be produced at a reasonable rate. Later decisions could concern the appropriate platforms, support commitments and audience.
 
@@ -13762,13 +13760,13 @@ The ability to choose where to concentrate limited resources is itself an import
 
 There is no reason to wish for the disappearance of expensive games. A large production can provide experiences that are difficult to produce in any other way, and the people who make those experiences deserve recognition for their work.
 
-There is also no reason to treat a smaller production as an inferior stage on the way to becoming a larger one.
+A small production needn't be an apprenticeship for a larger one.
 
 A game should be as large as the experience requires and as expensive as a responsible plan can support. If that experience depends on the relationship between a handful of beautifully considered systems, an enormous increase in content may make it no more interesting. If it depends on inhabiting an exceptionally detailed world, greater resources may be entirely appropriate.
 
 The business of making games becomes healthier when there is room for both possibilities. That means realistic expectations, appropriate funding, sustainable working conditions and a willingness to judge a project according to what it is trying to accomplish.
 
-A developer who discovers something wonderful in a small game should have the freedom to make that small game wonderful. Success need not require them to turn it into something else.
+I want big studios to make the magnificent games only they can afford. I also want the people inside them to have room to try an idea that doesn't need a hundred million dollars. Sometimes the most ambitious decision a studio can make is to leave the good little game alone and finish it.
 
 [^1]: Game Developer (2023), [The Last of Us Part II and Horizon Forbidden West cost over $200M each to make](https://www.gamedeveloper.com/business/-i-the-last-of-us-part-ii-i-and-i-horizon-forbidden-west-i-cost-200m-each-to-make), reporting on development costs revealed during the FTC litigation.
 
@@ -13784,7 +13782,7 @@ A developer who discovers something wonderful in a small game should have the fr
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-technology-behind-seamless-worlds", "sha256": "6f0f16db4fdf916e340c8a6f2b3e3523e33e4b242bae7e134c84cfbfba30e790", "edit_sha256": "1a7f132a4b4543fa911d091c21da36ad1c3d36547745703642f86cd16966c29b"} -->
+<!-- fourth-frame:article {"slug": "the-technology-behind-seamless-worlds", "sha256": "35b82a8bd163d3f4c715197502fb1ce80b884e69b05b881fea5aaaf51f998b64", "edit_sha256": "6d8456bff626a587bcfc30c801fb919f90a4b33192bdde982b537a9073ed0c92"} -->
 ---
 title: "The Technology Behind Seamless Worlds"
 description: "How games load enormous worlds through streaming, memory budgets, asynchronous work, levels of detail and the careful design of traversal."
@@ -13792,9 +13790,7 @@ summary: "The elaborate series of preparations that makes travelling through a g
 deck: "The world can appear continuous even when the computer can only afford to keep a small part of it ready."
 ---
 
-A player leaves a town and rides towards a mountain. There is no obvious point at which the town ends and the journey begins. Buildings become distant silhouettes, the shape of the landscape changes and eventually the player encounters a settlement they have never visited.
-
-The experience suggests that all of these places belong to one continuous environment. There is no reason for the player to consider which parts of that environment exist in memory at any particular moment.
+You leave town, ride towards the mountains and watch the rooftops recede. By the time you reach the next settlement, the machine may have quietly discarded much of the town you left behind. To the rider, this is a continuous landscape. To the computer, it is a constantly changing collection of jobs that have to finish before you get there.
 
 The computer has rather different concerns. It needs to retain enough information about the immediate surroundings to present them convincingly. It also needs to prepare things the player is likely to encounter before those things become important. When the player leaves a place, the computer must decide what it can safely discard.
 
@@ -13852,7 +13848,7 @@ The developer can use a combination of proximity, direction, known routes and th
 
 A carefully arranged level can help. A winding road can limit how quickly a new region becomes visible. A ridge can obscure distant objects until the player has reached an appropriate position. Such arrangements can serve a genuine artistic purpose while giving the software an opportunity to prepare the next part of the world.
 
-This does not mean that every corridor or turn in a game exists to hide loading. The technique is one of several means of coordinating the design of a space with the work required to present it.
+Of course, a winding path can simply be a design decision. The technique is one of several means of coordinating the design of a space with the work required to present it.
 
 ## Loading has several stages
 
@@ -13866,11 +13862,11 @@ Godot's background-loading documentation illustrates this distinction particular
 
 A game can therefore implement asynchronous loading and continue to stutter. It may request too much work at once, wait for an unfinished operation or introduce a large number of objects into the active scene during the same frame.
 
-A useful architecture separates requesting, preparing and activating a resource. It makes the readiness of each stage visible and gives the game a means of prioritising the work that remains.
+Keep requesting, preparing and activating resources as distinct operations. It makes the readiness of each stage visible and gives the game a means of prioritising the work that remains.
 
 Activation can also be distributed across several frames where the relevant rules allow it. A collection of decorative objects may be prepared progressively. A collision boundary that protects the player from leaving the playable world cannot necessarily be introduced with the same degree of flexibility.
 
-The important question is which parts of the new region must be ready before the player is allowed to interact with it.
+Which parts of the region have to be ready before the player arrives?
 
 ## A place needs more than its appearance
 
@@ -13878,7 +13874,7 @@ A region that can be displayed is not necessarily a region that can be played.
 
 It may contain collision geometry, navigation information, scripted activities and references to the state of the adventure. If the terrain appears before its collision is available, the player may be able to enter circumstances the game cannot handle. If characters become visible before their essential state is established, the world may behave inconsistently.
 
-A useful distinction can be made between different stages of readiness. A distant region might be ready for approximate visual representation. A closer region might be ready for full rendering. A playable region needs the additional information required by its gameplay.
+Readiness comes in stages. A distant region might be ready for approximate visual representation. A closer region might be ready for full rendering. A playable region needs the additional information required by its gameplay.
 
 These categories are an illustrative design, rather than a description of a particular commercial engine's internal state machine. Their value is that they encourage the developer to define what readiness means.
 
@@ -13886,7 +13882,7 @@ The transition between categories can itself be an important operation. When a p
 
 The earlier Fourth Frame essay on living worlds examines this relationship between persistent state and different simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
 
-It is useful to avoid making the existence of a fact depend on the existence of a rendered object. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
+Never make a persistent fact depend on whether its graphical object is loaded. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
 
 A continuous world becomes difficult to maintain when loading a region also silently resets the history of its contents.
 
@@ -13912,7 +13908,7 @@ A beautiful world is not necessarily one in which every distant object is expens
 
 ## Why memory budgets are uncomfortable
 
-It is easy to decide that the game should prepare more of the world in advance. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
+Loading a little further ahead seems like an obvious remedy. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
 
 A streaming system often needs to accommodate the overlap between outgoing and incoming regions. The resources belonging to the old place may still be needed while the resources for the new place are being prepared.
 
@@ -13940,11 +13936,11 @@ Insomniac's games provide useful examples of how these considerations can change
 
 These examples illustrate two distinct demands. A game about moving through a city needs to prepare for a comparatively continuous journey whose exact route may change. A dramatic transition between dimensions can present an abrupt change of destination, with an opportunity to anticipate the circumstances of a particular sequence. Both benefit from appropriate resource preparation; they need not use precisely the same prediction and activation policies.
 
-The distinction is important when testing apparent streaming problems. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
+Diagnose the bottleneck before blaming the drive. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
 
-A useful performance trace can record the stages of loading, the time spent waiting for dependencies, the work performed on the main thread and the relevant presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
+A performance trace can show loading stages, dependency waits, main-thread work and presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
 
-The practical goal is to arrange the work so that each stage has an appropriate opportunity to complete. Buying a faster component may improve one part of that arrangement. The architecture determines how much of the improvement will be apparent to the player.
+Give each stage enough time to complete before its results are needed. Buying a faster component may improve one part of that arrangement. The architecture determines how much of the improvement will be apparent to the player.
 
 ## Designing for the journey that was not expected
 
@@ -13958,7 +13954,7 @@ The game can request the new destination before allowing the transition to compl
 
 Testing should include repeated movement across boundaries, fast traversal, unusual routes and a variety of graphics configurations. Cold and warm runs can reveal differences associated with caching. Lower-performing supported devices can expose problems a development machine obscures.
 
-It is worth examining what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
+Examine what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
 
 There should also be clear diagnostics for incomplete regions. A developer investigating a missing object needs to know whether it was never requested, is awaiting a dependency, failed to load or has been prepared but not activated.
 
@@ -13976,7 +13972,7 @@ The achievement of streaming is that it gives designers more opportunities to ch
 
 When it works well, the player notices the mountain, the settlement beyond it and the route they have chosen. They do not need to consider the sequence of requests, allocations and state transitions that made the journey possible.
 
-The technology has preserved the continuity that matters.
+The loader can count completed requests; the engine can report its memory use. As a player, I want to see the mountain, decide to head towards it and get there without thinking about either. That is the continuity the engineering exists to protect.
 
 [^1]: Epic Games, [Level Streaming Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/level-streaming-overview-in-unreal-engine).
 
@@ -13992,7 +13988,7 @@ The technology has preserved the continuity that matters.
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "the-hidden-complexity-of-a-save-game", "sha256": "8345ad8096b8774edabaef5c4e5781c56a49c51b7bde8bbefb7f0f8ddb0b4d38", "edit_sha256": "2cb0691ccc03129414be1d0bab8057a6d34ecb0f8f4b28083f6d83d0512d6681"} -->
+<!-- fourth-frame:article {"slug": "the-hidden-complexity-of-a-save-game", "sha256": "20b2c970ec56229d2feea5db84af7ea5aee5ae05b576373245ee7f4b46e3ec90", "edit_sha256": "1f58aced0878b9cf6cfbe072d292ea1888007f665206bc574354ed8d57881c0f"} -->
 ---
 title: "The Hidden Complexity of a Save Game"
 description: "Why saving a game involves persistent identity, consistent snapshots, versioned data, crash recovery, cloud conflicts and compatibility across years of updates."
@@ -14000,9 +13996,9 @@ summary: "The engineering behind a button that promises to preserve hours of som
 deck: "A save is not simply a file containing the world. It is a promise that the world can be reconstructed."
 ---
 
-A player has spent an evening completing an expedition. They have acquired a piece of equipment, lost another, spoken to several characters and made a decision about the next part of the adventure. Before switching off the machine, they choose to save.
+It's been a good evening's expedition. You've picked up equipment, lost some of it, spoken to several characters and decided where to head next. Time to turn the machine off. A small confirmation appears when you save, and you trust it with the last few hours of your life.
 
-It is a reassuringly ordinary action. A small message appears, the player puts down the controller and the game becomes something they can return to another day. There is very little reason for them to consider what the software has undertaken to make that possible.
+Most of us don't give that confirmation much thought until the day it turns out to have been wrong.
 
 Several months later, the circumstances may be rather different. The game has been updated, an old item has been redesigned and the machine on which the adventure began has been replaced. The player still expects to find the same character in the same circumstances, with an intelligible account of everything that happened.
 
@@ -14018,7 +14014,7 @@ The computer may also contain thousands of other values associated with presenti
 
 A save game need not retain every one of these values. Some are meaningful facts about the adventure; others are temporary means of producing its current presentation.
 
-The distinction matters. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
+A sword you've given away shouldn't magically reappear in your inventory when a scene reloads. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
 
 The developer can define a persistent representation that describes the things the game promises to remember. An item record might contain an identifier, its type, its owner and any attributes that were deliberately altered during the adventure. Other systems can reconstruct the appropriate model, animation and interface when the item becomes relevant again.
 
@@ -14034,7 +14030,7 @@ To the player these are encounters with the same person. To the program they may
 
 Persistent identifiers help maintain that relationship. The merchant's record can be associated with an identifier that remains stable across scene loads. An item borrowed from the merchant, a promise made to them and an outstanding conversation can refer to that identifier rather than to a temporary object in memory.
 
-This is familiar territory for developers who have worked with databases. A persistent identity gives different records a way of referring to the same thing without requiring it to be present in memory at the time.
+As someone who has worked with business systems, I recognise the importance of this immediately: identity has to survive changes in representation. A persistent identity gives different records a way of referring to the same thing without requiring it to be present in memory at the time.
 
 There are pitfalls when identifiers are derived from circumstances that can change. A reference based on the position of a character in a list might point to a different person after the list is rearranged. A reference based on an editable file name may cease to work after an innocent change to the organisation of the project.
 
@@ -14052,13 +14048,13 @@ If the save records the inventory before the item is removed from the ground but
 
 Neither subsystem necessarily contains a defect when examined independently. The problem lies in the relationship between the moments at which their states were captured.
 
-A useful snapshot represents a consistent logical point in the simulation. The game can arrange for important changes to be completed before collecting the relevant state. It can then pass an immutable representation to a background task for serialisation and storage.
+A snapshot must capture the world at one consistent logical point. The game can arrange for important changes to be completed before collecting the relevant state. It can then pass an immutable representation to a background task for serialisation and storage.
 
 For a small game, taking a snapshot at an appropriate boundary in the game loop may be sufficient. A more complicated simulation could require a versioned state representation or a more explicit arrangement for coordinating transactions.
 
 Saving asynchronously does not remove the requirement for consistency. A background thread reading live mutable objects while the simulation continues might produce an equally inconsistent result. Unreal's documentation recommends asynchronous saving for larger amounts of data or saving during active play, but the game's responsibility for the data being saved remains. [^2]
 
-There is also an ordering problem when several autosaves are initiated close together. An older save operation might finish after a newer one. Without an appropriate policy, the older operation could replace more recent progress.
+Rapid autosaves create another trap: they can finish out of order. An older save operation might finish after a newer one. Without an appropriate policy, the older operation could replace more recent progress.
 
 A single ordered writer, explicit revision identifiers or a suitable transaction mechanism can address this problem. The principle is that a successful operation must not quietly move the player's adventure backwards.
 
@@ -14096,7 +14092,7 @@ The loader can examine the version, lengths and important relationships before r
 
 A good recovery policy distinguishes a damaged candidate from an older valid generation. It should give the player useful information about which progress can be recovered rather than automatically replacing everything with a new game.
 
-This is one of the reasons to test recovery separately from ordinary saving. A perfectly functioning save operation tells us relatively little about what happens when the next one fails.
+Test recovery independently of the happy path. A perfectly functioning save operation tells us relatively little about what happens when the next one fails.
 
 ## Updates change what the numbers mean
 
@@ -14108,7 +14104,7 @@ A save format can contain an explicit schema version. The loader recognises the 
 
 A series of relatively small migration functions may be easier to test than a collection of special conditions spread throughout the game. Each transformation can have a recognisable input and output. Older examples can be retained as fixtures, providing evidence that the migration still works after subsequent changes.
 
-It is useful to distinguish a migration that changes representation from one that changes gameplay. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
+Distinguish a migration that changes representation from one that changes gameplay. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
 
 The latter can be unavoidable. Balance changes and content updates are legitimate parts of development. Players should nevertheless be able to understand what has happened, particularly when an update affects an important part of a character they have spent considerable time developing.
 
@@ -14162,9 +14158,9 @@ Migration tests can retain representative files from previous releases. They sho
 
 Failure-injection tests can interrupt a save at several stages. The system should recover an appropriate valid generation after each simulated interruption. The tests can also examine disk exhaustion, invalid data and the failure of an optional cloud operation.
 
-The useful lesson of SQLite's crash-testing approach is that the behaviour under failure should be examined deliberately, rather than inferred from the behaviour under favourable conditions. [^3]
+SQLite's crash-testing approach offers a good example of testing failure deliberately instead of extrapolating from a successful save. [^3]
 
-There is also value in testing the circumstances in which the player is allowed to save. A game that permits saving during a complicated encounter needs to restore enough information to resume that encounter coherently. A game that only saves at recognised checkpoints can reduce some complexity, but should make the boundary clear.
+Test the places and moments at which the game permits a save. A game that permits saving during a complicated encounter needs to restore enough information to resume that encounter coherently. A game that only saves at recognised checkpoints can reduce some complexity, but should make the boundary clear.
 
 A mobile game deserves particular attention because the operating system can interrupt its activities without allowing the player to complete a conventional exit procedure. Persistent progress should not rely on an assumption that a particular final callback will always occur.
 
@@ -14180,7 +14176,7 @@ That is why the appearance of a confirmation saying that progress has been saved
 
 The engineering may involve stable identifiers, carefully defined state, versioned schemas, transactions, backups and deliberately unpleasant tests. The player need not know about any of these arrangements.
 
-They should simply be able to put the game down, attend to the rest of their life and return to an adventure that remembers them.
+A game can replace a texture from the installation files. It can't download the particular adventure you had last Tuesday. The modest little save confirmation ought to mean that when you come back, the world will remember.
 
 [^1]: Godot Engine, [Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html), introductory persistent-object serialisation example.
 
@@ -14192,7 +14188,7 @@ They should simply be able to put the game down, attend to the rest of their lif
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "game-development-books-every-aspiring-developer-should-read", "sha256": "6c36143424db3fea5363bcad35130117277a2606b869a604471e782c822ee143", "edit_sha256": "ce282c65f82b3ec63ac7451f5b0d9b3fef1659a7df03ebfcbca412dfd83a40e9"} -->
+<!-- fourth-frame:article {"slug": "game-development-books-every-aspiring-developer-should-read", "sha256": "41fd4e3597691293f8ff340e3af50fe43d1b609f02853d0813199bae80304930", "edit_sha256": "3526307b161ebc7f8004d6372b489169a17b98dc7591210e4f6cad185cb2b4bf"} -->
 ---
 title: "Game Development Books Every Aspiring Developer Should Read"
 description: "A practical reading path for aspiring game developers, covering game design, playtesting, game feel, programming patterns, engine architecture and production."
@@ -14200,7 +14196,7 @@ summary: "Which game development books to read first, what each teaches and how 
 deck: "A useful book about making games ought to change the next game you make."
 ---
 
-An aspiring game developer can acquire an impressive collection of books without finishing a single game. There is nothing wrong with enjoying the books. If the intention is to make something, however, it is worth choosing reading material according to the questions the project actually needs to answer.
+You can assemble a magnificent library on game development and still have no game to show for it. I like the idea of using books differently. Build something small enough to finish, find a problem you don't understand and pick a book that can help you investigate it.
 
 The following recommendations form a practical learning path. They are selected for their documented coverage rather than presented as newly completed personal reviews. The exercises accompanying them are original suggestions for putting the subjects into practice.
 
@@ -14214,7 +14210,7 @@ You do not need to read all of these before beginning. A small game and one usef
 
 Schell's book approaches the design of games through a collection of perspectives and questions. Its coverage extends beyond the arrangement of mechanics to the experience, presentation and circumstances of play. [^1]
 
-This is useful for somebody whose game has become a collection of features without a particularly clear identity. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
+I'd reach for this when a feature list has become more impressive than the prototype. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
 
 Try this: make a small game in which the player has to cross a dangerous room. Describe the experience you want, then examine the room from the perspective of the player's decisions, the information available to them and the activity they will repeat. Change one thing and see whether the experience becomes closer to the one you intended.
 
@@ -14224,7 +14220,7 @@ The book is a broad reference. You need not work through every perspective befor
 
 Fullerton's book takes a playcentric approach, with exercises that develop the ability to prototype, examine game systems and investigate the experience through playtesting. [^2]
 
-This is a particularly appropriate starting point for someone who can describe an ambitious game but has little experience of testing one. You can begin with cards, counters or an extremely simple digital prototype.
+I'd put this near the top of the pile for somebody with a grand design and nobody who's played it. You can begin with cards, counters or an extremely simple digital prototype.
 
 Try this: design a two-player game involving a limited resource and three possible actions. Ask somebody to play without receiving strategic advice. Observe whether the decisions they make correspond to the ones you expected. Change a rule and repeat the experiment.
 
@@ -14244,7 +14240,7 @@ Try this: take a mechanic you enjoy and write down what a newcomer learns in the
 
 Swink examines the qualities of interacting with a virtual object, including control, response, perception and the contribution of presentation. [^4]
 
-This is an especially useful book for an action-game developer who has implemented movement and combat but finds the resulting experience oddly lifeless.
+If your character can move and fight but feels like a shopping trolley with a sword, this is the book to reach for.
 
 Try this: create a small movement test with two versions of the same character. Alter acceleration, stopping behaviour or visual feedback while retaining the same objective. Ask players which version they prefer and why. Resist the temptation to change every variable simultaneously.
 
@@ -14300,7 +14296,7 @@ For a programmer, begin with a small playable project and *Game Programming Patt
 
 Read a production history alongside those activities. It can provide a useful reminder that technical competence is only one of the things a project needs. You should also be learning how to evaluate scope, take feedback and bring a small experience to a satisfactory conclusion.
 
-The best test of a development book is not the number of pages you have read. It is whether you can identify a better question to ask about the game you are making.
+Pick a book and an experiment small enough to finish this week. Let the book help you change something, then see what happens when somebody plays. You've done more useful reading than the person who bought the whole list and never opened an editor.
 
 [^1]: Jesse Schell, [The Art of Game Design, third edition](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), publisher record identified by ISBN.
 
@@ -14320,7 +14316,7 @@ The best test of a development book is not the number of pages you have read. It
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "what-independent-developers-can-learn-from-aaa-studios", "sha256": "1091398d375f810a501ff582493c0e874d30c6fee64909ba1a17a82342d45b94", "edit_sha256": "8d14af9f163bfb01baa0d2f8ccaa0894438a06dd6ae4e610b1884d3be3b561e8"} -->
+<!-- fourth-frame:article {"slug": "what-independent-developers-can-learn-from-aaa-studios", "sha256": "2a8bbb012715df3bc225fe03ebc388f5e7cbed3ead7f067d2d2cf23f1914d370", "edit_sha256": "b6a41e59e44049e68207ca2c8ec3670da8f1240d6d73c0ba8fd252f186778ca0"} -->
 ---
 title: "What Independent Developers Can Learn From AAA Studios"
 description: "Practical lessons for independent game developers from large-studio production: prototyping, asset pipelines, testing, performance budgets and release management."
@@ -14328,11 +14324,11 @@ summary: "Borrow the disciplines that make complex projects manageable without i
 deck: "A small studio can adopt professional production habits without pretending to be a large one."
 ---
 
-A developer working alone can change the rules of a fight without arranging a meeting. They can also spend an entire afternoon discovering why a new animation has broken an otherwise unremarkable enemy.
+A solo developer can change the rules of a fight before breakfast, without asking five departments for permission. By lunchtime, they might still be trying to understand why a new animation has broken the enemy's attack. Independence gives you unusual freedom to make a change. It doesn't excuse you from understanding its consequences.
 
-A large game studio has to accommodate these relationships at a different scale. Artists, programmers, designers, testers and producers need to make changes without repeatedly invalidating one another's work. Over the years, teams have developed tools and practices for understanding and managing those dependencies.
+In a large studio, changes like this can affect several departments at once. Artists, programmers, designers, testers and producers need to make changes without repeatedly invalidating one another's work. Over the years, teams have developed tools and practices for understanding and managing those dependencies.
 
-The useful question for independent developers is not how to reproduce an AAA studio's organisation. It is how to obtain the benefits of its production discipline at a cost appropriate to a smaller project.
+Borrow the production habits that solve your problems. Don't borrow the entire organisation that invented them.
 
 [TOC]
 
@@ -14342,11 +14338,11 @@ The most expensive uncertainty in a project is not necessarily its most technica
 
 An instructive account comes from Naughty Dog's 2008 postmortem of *Uncharted: Drake's Fortune*. The authors describe the challenges of simultaneously creating new technology and finding time to prototype gameplay, as well as the consequences of moving levels into final art production before sufficient iteration. [^1]
 
-This does not mean every small team needs a formal year-long preproduction phase. It suggests that expensive content should depend on assumptions the team has had an opportunity to examine.
+A small studio doesn't need a year of formal preproduction to benefit from the lesson. It suggests that expensive content should depend on assumptions the team has had an opportunity to examine.
 
 Build one representative encounter. Use provisional art where it allows the experiment to proceed. Ask whether the core activity is satisfying and whether the team understands how to produce more of it. A small vertical slice should demonstrate the experience and its production feasibility, rather than just the most attractive screenshot the project can produce.
 
-A useful distinction is between a prototype that answers a particular question and a representative slice that examines whether the parts work together. Either can be small. Neither has to promise every feature in the eventual product.
+A prototype answers one question; a vertical slice shows whether the answers work together. Either can be small. Neither has to promise every feature in the eventual product.
 
 ## Give assets an understandable route into the game
 
@@ -14358,7 +14354,7 @@ Imagine an action game whose characters all use the same coordinate convention f
 
 A project can maintain a small asset manifest containing filenames, dimensions, animation descriptions and source or licence information. A script can detect a missing file, an invalid frame rectangle or an unexpected size before the game is packaged. A reference image can help a new contributor understand the visual standard.
 
-This is especially valuable when the team includes external artists. A clearly described integration contract gives the contributor a practical account of what the game needs. It also gives the programmer a means of distinguishing an invalid asset from an error in the software.
+A clear asset contract can be a great relief to an artist working with you from outside the team. A clearly described integration contract gives the contributor a practical account of what the game needs. It also gives the programmer a means of distinguishing an invalid asset from an error in the software.
 
 Do not construct an elaborate asset-management application merely because a larger studio uses one. Begin with the repeated mistakes that consume time and automate the checks that would have caught them.
 
@@ -14386,15 +14382,15 @@ The more subjective experience still requires people. A perfectly functioning in
 
 Microsoft's Xbox Accessibility Guidelines provide a useful source of concrete questions for evaluating controls, readability and communication. [^3] Even a small team can examine selected relevant guidelines and test its interface on the devices it actually supports.
 
-A useful approach is to keep a short record of the most important player journeys: beginning a game, learning its rules, completing a representative encounter, saving and returning. Repeat these on release candidates, including unusual circumstances and interrupted actions.
+Write down the journeys the game has to support: starting, learning the rules, finishing a representative encounter, saving and returning. Repeat these on release candidates, including unusual circumstances and interrupted actions.
 
 ## Establish a budget for the experience
 
 Large productions need to consider how much memory, rendering work and processing time different parts of a game can consume. Independent games have the same responsibility, particularly when they target a range of phones or older computers.
 
-The practical starting point is to choose a supported device and a representative scene. Observe how the game behaves during a demanding encounter, not simply when the title screen is visible. Examine frame intervals, loading, memory and the behaviour of the game after a longer session.
+Choose a real target device and a scene that has a chance of making it struggle. Observe how the game behaves during a demanding encounter, not simply when the title screen is visible. Examine frame intervals, loading, memory and the behaviour of the game after a longer session.
 
-When a new feature exceeds the available resources, the team has information with which to make a decision. It might simplify an effect, change the circumstances in which the feature appears or reduce an unrelated cost.
+When a new feature exceeds the available resources, the team has information with which to make a decision. It might simplify an effect, change the situations in which the feature appears or reduce an unrelated cost.
 
 A small studio does not need a dashboard containing dozens of measurements. It needs a few meaningful targets and a dependable way of noticing when the project ceases to meet them.
 
@@ -14416,7 +14412,7 @@ The person responsible for the project should be able to determine which work ma
 
 There are practices worth borrowing from larger productions, and there are consequences of scale worth avoiding. Excessive dependencies, lengthy approvals and schedules that rely on extraordinary effort are not obligations of making games.
 
-The independent developer's opportunity is to retain the ability to change direction while making the resulting software and content dependable. That is a rather more useful ambition than trying to imitate the visible size of an AAA game.
+The small-team advantage is the ability to act on a good idea quickly. A sensible production process protects that advantage. Keep the builds reproducible, the rules understandable and the experiments cheap. Leave the impressive organisational chart to the studios that need it.
 
 [^1]: Naughty Dog (2008), [Postmortem: Uncharted: Drake's Fortune](https://www.gamedeveloper.com/design/postmortem-naughty-dog-s-i-uncharted-drake-s-fortune-i-), Game Developer.
 
@@ -14428,7 +14424,7 @@ The independent developer's opportunity is to retain the ability to change direc
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "why-making-a-video-game-is-so-difficult", "sha256": "0f296dd4c491dcda0510c9522da8e69de85637674a8f334c90d6a48bab68db85", "edit_sha256": "cb768ba7868a818b8a3655b473bca2e4f3f9fea984da8f77374ac5af7884dddc"} -->
+<!-- fourth-frame:article {"slug": "why-making-a-video-game-is-so-difficult", "sha256": "e6539c6d79dca240cc41956ee84f0b690ee57f4b80545ec0ec2fbbcd4fcc3067", "edit_sha256": "ee58e4680d970c3448a2c35d478ceb290ba274f407b232062e2c5e60f598e953"} -->
 ---
 title: "Why Making a Video Game Is So Difficult"
 description: "Why game development is difficult even with modern engines: uncertain design, interacting systems, asset pipelines, testing, performance and commercial constraints."
@@ -14436,15 +14432,13 @@ summary: "The surprising distance between a successful prototype and a game that
 deck: "Building the software is an enormous task. Finding out what software is worth building is another one."
 ---
 
-A programmer creates a character that can move around a room. They add an opponent, a means of attacking and a condition under which the opponent can be defeated. The encounter works.
-
-A surprisingly large proportion of the difficult questions remain unanswered.
+A character walks across a room. An enemy attacks. You hit it a few times, its health reaches zero and it falls over. Congratulations: you've built a functional fight. Unfortunately, you've also arrived at the point where the expensive questions begin.
 
 Is the opponent interesting to fight? Can the player understand what it is doing? Does the encounter remain interesting when it is repeated? Can the team create twenty variations of the room without making all of them feel identical? Will the software behave appropriately when the player performs an action the programmer did not anticipate?
 
 A video game is difficult to make because its success depends on more than the correctness of its individual parts. Those parts have to create an experience that somebody else has good reasons to enjoy.
 
-Modern engines and tools have made an impressive range of tasks available to small teams. They have not removed the need to discover which tasks are worth undertaking.
+Modern engines give small teams capabilities that once required a much larger production. They can't tell a team which of those capabilities its game needs.
 
 [TOC]
 
@@ -14466,7 +14460,7 @@ Consider a hypothetical character action game with a movement system, combat sys
 
 Now allow the player to change weapons while moving. They can be interrupted by an enemy. Their character may acquire an item at the same moment that they are defeated. The software might permit saving during the encounter.
 
-Each new permission changes the circumstances in which the existing systems have to operate. The difficulty is not simply adding another procedure to a collection of procedures. It is preserving the relationships between them.
+Each new permission changes the situations in which the existing systems have to operate. The difficulty is not simply adding another procedure to a collection of procedures. It is preserving the relationships between them.
 
 An animation can finish after the character has entered a different state. A delayed event can refer to an object that no longer exists. A resource can be recorded as having been spent by one system but not by another.
 
@@ -14522,7 +14516,7 @@ A small studio can benefit from defining the smallest complete experience it can
 
 Making a video game is difficult because software engineering, creative judgement and production decisions continually influence one another. Making a good one requires the team to recognise when an accomplishment in one area has failed to address a problem in another.
 
-The moment a stranger plays the game is still one of the most useful moments in development. It is when the things that have been built acquire a purpose beyond the work required to build them.
+The person who plays your game has no idea how much trouble the inventory gave you or how many evenings you spent on a save bug. They're going to care whether the adventure is worth having. That's a wonderfully unforgiving measure of the work, and one of the reasons I find game development so interesting.
 
 [^1]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site and overview.
 
@@ -14536,7 +14530,7 @@ The moment a stranger plays the game is still one of the most useful moments in 
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "understanding-the-human-cost-of-video-game-development", "sha256": "8c8135a56f43abaa301cf40c0b09fc74b05b4bb3e7f57a7aa9a06a209288c593", "edit_sha256": "bfb5d4379777b6de51bcb7d750f50bf634267674b50e015063ac5b3cd7c44332"} -->
+<!-- fourth-frame:article {"slug": "understanding-the-human-cost-of-video-game-development", "sha256": "d14873bca02a14cef9c4cae368fe3eb4c01744ee63a70d6ebfb567819a7c5607", "edit_sha256": "8d176f0326714b0f2ae4963a001a32daa978648f1f8586a5c2229dd660d6d5fe"} -->
 ---
 title: "Understanding the Human Cost of Video Game Development"
 description: "An examination of crunch, layoffs, employment uncertainty and sustainable production in the video game industry, informed by recent surveys and reporting."
@@ -14544,9 +14538,9 @@ summary: "What happens to the people behind a game when the organisation treats 
 deck: "A successful game and a healthy workplace are two distinct achievements. We should expect the industry to pursue both."
 ---
 
-The release of a much-anticipated video game can be a wonderful occasion. People take time away from their usual commitments to experience a world they have been looking forward to visiting. Somewhere else, the people who spent several years building that world may be trying to recover from the effort required to make it available.
+Launch day belongs to the players for a few glorious hours. We've cleared the evening, downloaded the game and started exploring. The people who spent years making it might be celebrating too. They might also be recovering from an exhausting finish, or wondering whether they'll still have a job when the next project begins.
 
-It is tempting to regard the latter circumstance as the unfortunate price of the former. The relationship deserves more scrutiny than that. Creative work can be demanding without requiring a production arrangement that repeatedly transfers its problems to the health, livelihoods and personal lives of the people doing it.
+None of that uncertainty ought to be treated as an automatic condition of making something wonderful. Creative work is demanding enough without repeatedly making employees pay for a bad schedule with their health and their personal lives.
 
 Jason Schreier's *Press Reset* is especially relevant because it follows people beyond the apparent conclusion of a game's development. The studio closures and career disruptions that form the subject of his reporting provide a perspective rarely available to the player examining the finished product. [^1]
 
@@ -14576,7 +14570,7 @@ The November GDC preview reported mandatory overtime among 8 per cent of respond
 
 The World Health Organization and International Labour Organization have also examined the health risks associated with long working weeks across occupations. Their 2021 joint assessment linked working at least 55 hours per week with increased risks of stroke and ischaemic heart disease compared with standard working hours. [^3] This evidence concerns work generally, not a study specifically of game developers.
 
-The distinction is important. We do not need to invent a game-industry-specific medical statistic to take prolonged overwork seriously.
+The evidence concerns workers generally. That is already ample reason to take prolonged overwork seriously.
 
 ## When overtime conceals the production problem
 
@@ -14588,7 +14582,7 @@ If instead the team works additional hours until four encounters are complete, t
 
 This creates a feedback problem. A schedule based on the team's exceptional effort can become the basis for the next schedule. The cost of preserving the apparent rate of progress is transferred to the people whose work made it possible.
 
-A useful estimate of capacity should account for ordinary working hours, planned leave, maintenance, communication and the time needed to investigate unexpected problems. It is not a promise that every person will remain continuously occupied with visibly new features.
+Estimate ordinary capacity: working hours, leave, maintenance, meetings and the problems nobody has discovered yet. It is not a promise that every person will remain continuously occupied with visibly new features.
 
 The ability to finish a project sustainably is itself a production capability.
 
@@ -14620,7 +14614,7 @@ These practices are useful for protecting creative freedom as well as personal c
 
 ## What can a player reasonably do?
 
-It is worth becoming curious about how games are made without assuming that a player can solve the industry's labour problems through individual purchasing decisions.
+Learning how games are made doesn't make players personally responsible for solving labour problems through their shopping baskets.
 
 A delay may be inconvenient, but it is not in itself evidence that a studio has treated its audience badly. Criticism of a game's performance, design or advertised functionality remains legitimate. It need not become an attack on an individual artist or programmer whose responsibilities are unknown.
 
@@ -14628,7 +14622,7 @@ Readers can also support careful reporting, pay attention to the contributions o
 
 The more substantial responsibilities belong to the organisations and people making production decisions. A publisher or studio can reduce unnecessary scope, preserve time for testing, communicate uncertainty accurately, provide appropriate employment protections and establish a meaningful ability to postpone an unsuitable release.
 
-The achievement is not simply a better schedule. It is a working environment that gives people an opportunity to make another worthwhile game after this one.
+The industry's victories deserve to be celebrated. So does a developer being able to go home at an ordinary hour, take a holiday and come back to a job that still exists. A studio that can make a wonderful game and give its people a chance to make another one has accomplished something worth preserving.
 
 [^1]: Hachette, [Press Reset by Jason Schreier](https://www.hachettebookgroup.com/titles/jason-schreier/press-reset/9781538735497/).
 
@@ -14640,7 +14634,7 @@ The achievement is not simply a better schedule. It is a working environment tha
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games", "sha256": "d989c2b41e9b9ecb320b82cbc505f4e96a85911ef873cfe28bc907b2fa13e8bd", "edit_sha256": "7a5f23eb9ad46d02756e4a58ae01b6a017c25adcd2730a4f7c91437c81847cdc"} -->
+<!-- fourth-frame:article {"slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games", "sha256": "68208a8ff2f810ee3d251a7d97a3a4d1bd4bffeb5b6b0589d185c3993d54c25c", "edit_sha256": "2c298636b16813652de4cf5c28ca613fbb1ebdea20a6bbfcf647f6c7a67847e7"} -->
 ---
 title: "What Blood, Sweat, and Pixels Teaches Us About Making Games"
 description: "Practical lessons from Jason Schreier's Blood, Sweat, and Pixels on game development, scope, iteration, funding and the danger of relying on crunch."
@@ -14648,9 +14642,9 @@ summary: "Ten very different projects offer a useful starting point for understa
 deck: "The most interesting lesson of a production history may be the decision a developer makes before the next project begins."
 ---
 
-There is a comforting assumption in the early stages of a software project: the difficult part will be implementing the things we have decided to make. Once the systems exist, the project will gradually acquire the character of the product we imagined.
+A familiar temptation in software development is to imagine that the difficult part will be implementing the plan. Draw the architecture, estimate the work, finish the tickets. Then you hand a build to somebody and discover that the software you've been steadily making is not quite the game they want to play.
 
-Games have a rather inconvenient way of exposing the weakness of that assumption. The systems may all exist and the intended experience may remain elusive.
+A progress report can tell us the systems exist. It can't tell us whether they're worth playing.
 
 Jason Schreier's 2017 book *Blood, Sweat, and Pixels* offers ten production histories through which to consider this problem. This article is not a substitute for the book or a chapter-by-chapter reconstruction of its reporting. It uses the publicly documented subjects and premise as a starting point for an independent examination of practical development decisions. [^1]
 
@@ -14662,7 +14656,7 @@ The book covers *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Diablo 
 
 That variety prevents us from treating the problems of game development as a single phenomenon. A solo developer can have an enormous degree of creative control but very little capacity to undertake simultaneous tasks. A large organisation can employ specialists for those tasks while acquiring dependencies that make changes difficult.
 
-The useful question is what each project is capable of learning before its remaining commitments become too expensive to reconsider.
+How much can a studio learn while it can still afford to change direction?
 
 ## 1. A vision is not a production plan
 
@@ -14680,7 +14674,7 @@ The development of *Stardew Valley* is frequently cited as evidence of what an i
 
 A solo developer who undertakes the roles of artist, programmer, designer and producer has fewer organisational dependencies than a large studio. They also have fewer colleagues who can continue one part of the work when they need to concentrate on another.
 
-The important lesson is not to attempt to reproduce the hours or circumstances of another person's success. It is to identify the parts of the project that genuinely benefit from a single creative direction and the parts that can be simplified, purchased, delegated or removed.
+Don't copy another developer's punishing schedule. Decide which decisions need your attention and which parts of the work you can simplify, buy, delegate or cut.
 
 A production plan should include the creator's living expenses and the possibility of a disappointing release. Their time is not free merely because nobody else is paying their salary.
 
@@ -14736,7 +14730,7 @@ The value of a production history is that it permits us to examine decisions und
 
 A developer can take something practical from the ten projects without imagining that they have discovered a universal recipe. Investigate the risky assumptions before building extensive content. Protect the people doing the work. Give a release an intelligible definition. Preserve enough flexibility to change an unhelpful decision.
 
-And occasionally stop to play the thing being made. A list of completed features is a remarkably poor substitute for discovering whether the game is enjoyable.
+The next time I look at a project plan, I'd rather ask what the team has learned than how many tickets it has closed. A finished inventory system is a useful milestone. A game that makes somebody want to use it is the much more interesting one.
 
 [^1]: Smithsonian Libraries, [catalogue and contents of Blood, Sweat, and Pixels](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850), 2017.
 
@@ -14748,7 +14742,7 @@ And occasionally stop to play the thing being made. A list of completed features
 
 <!-- fourth-frame:end -->
 
-<!-- fourth-frame:article {"slug": "best-nonfiction-books-about-video-games", "sha256": "247499c42259c141cd7f97a69e2a9d5701db499acd016df39ab937b8f8a3055c", "edit_sha256": "aea38219adc78131b3a0d70f9df55f619b86bc8f32739a42a7fb927f4cd0e0c8"} -->
+<!-- fourth-frame:article {"slug": "best-nonfiction-books-about-video-games", "sha256": "1ca4f49872f5ec91a7e841c5651fda6c9ec1deabf14b9a5e3846dfc506f768f3", "edit_sha256": "89edd1e02cc01a40b478d6d8d9e7969e202982faad20060a55dd75c803535062"} -->
 ---
 title: "The Best Nonfiction Books About Video Games"
 description: "Discover nonfiction books about video game history, game development and the industry, from Jason Schreier to David Kushner and Jordan Mechner."
@@ -14756,9 +14750,9 @@ summary: "A reading guide for anyone who wants to understand the people, studios
 deck: "There is another adventure waiting on the other side of the credits."
 ---
 
-The credits of a video game are an extraordinary document. They contain the names of people whose work we have experienced for dozens of hours, frequently without knowing anything about the circumstances in which that work was undertaken. A favourite character may have survived several changes of direction. A memorable level may have been constructed when the rest of the project was in considerable difficulty.
+The names that roll past at the end of a game rarely tell you what happened before the game reached you. A favourite character might have survived three competing versions of the story. A wonderful level might have been built during the worst month of a production. I enjoy reading about the games industry for much the same reason I enjoy understanding the software: the apparently finished thing conceals a history of decisions.
 
-There is a literature about these things, and it is worth exploring even if you have no intention of making a game.
+I don't think you need to be a developer to enjoy that history.
 
 The books below are selected for the different perspectives they offer, not ranked according to sales or an imaginary score. This reading guide draws on their documented contents, author and publisher descriptions rather than claiming a fresh cover-to-cover review of every edition.
 
@@ -14768,7 +14762,7 @@ The books below are selected for the different perspectives they offer, not rank
 
 ### Blood, Sweat, and Pixels — Jason Schreier (2017)
 
-A useful first book for someone who has wondered why a seemingly straightforward game can take years to complete. Schreier's reporting covers ten projects, including *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Dragon Age: Inquisition* and the cancelled *Star Wars 1313*. [^1]
+I'd start here if you've ever looked at a game and wondered what on earth took so long to make. Schreier's reporting covers ten projects, including *Pillars of Eternity*, *Uncharted 4*, *Stardew Valley*, *Dragon Age: Inquisition* and the cancelled *Star Wars 1313*. [^1]
 
 The range is important. The difficulties of a solitary developer are not identical to those of a large organisation, and the completion of a game is not an inevitable consequence of the talent working on it. The book gives a reader several different circumstances in which to consider those observations.
 
@@ -14780,7 +14774,7 @@ Schreier's second book changes the emphasis from the completion of particular ga
 
 A studio is more than a logo and a collection of intellectual properties. It is an arrangement of professional relationships, specialist knowledge and livelihoods. The dissolution of that arrangement can affect people whose work was excellent.
 
-This is the book to choose if you want to understand why commercial success, critical recognition and a stable career do not necessarily accompany one another. It makes a natural companion to *Blood, Sweat, and Pixels*: one concerns the struggle to deliver a product, the other the uncertainty of what comes afterwards.
+Read this to understand why making a critically acclaimed game doesn't guarantee that you'll have a studio to go back to. It makes a natural companion to *Blood, Sweat, and Pixels*: one concerns the struggle to deliver a product, the other the uncertainty of what comes afterwards.
 
 ### Play Nice — Jason Schreier (2024)
 
@@ -14816,7 +14810,7 @@ Mechner's published journals record the circumstances of developing the original
 
 There is value in seeing development as a collection of ordinary decisions, experiments and competing commitments. A famous game does not begin its life with the advantage of being famous. Somebody has to decide what to do with it on an ordinary afternoon.
 
-This is a particularly attractive choice for readers interested in independent creation, animation and the history of game-making as a personal craft.
+If you're curious about what goes on in one creator's working day, Mechner's journals are a lovely place to look.
 
 ### Significant Zero — Walt Williams (2017)
 
@@ -14838,7 +14832,7 @@ Someone who wants to learn to build games should follow a slightly different rou
 
 Fourth Frame is also developing *The Science of Play*, a separate nonfiction book about game design, psychology, engineering and production. It approaches the subject through analytical essays, public research and independent-development experience rather than claiming the firsthand investigative reporting of Schreier's books. The book is not included in the recommendations above; this is a disclosure of our own related project.
 
-There is considerable pleasure in discovering the work behind a favourite game. It can make an old encounter seem newly interesting, and it can make the name of somebody in the credits a little more significant. These books are a good place to begin.
+If you're new to this kind of nonfiction, pick a game or studio that fascinates you and start there. The next time you reach the credits, you might find that a name you once skipped has become part of a story you want to follow.
 
 [^1]: Smithsonian Libraries, [Blood, Sweat, and Pixels catalogue and contents](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850).
 

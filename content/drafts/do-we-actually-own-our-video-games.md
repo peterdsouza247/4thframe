@@ -1,6 +1,6 @@
 ---
 title: "Do We Actually Own Our Video Games?"
-slug: do-we-actually-own-our-video-games
+slug: "do-we-actually-own-our-video-games"
 type: "Long read"
 description: "Digital game ownership, server shutdowns and DRM examined through The Crew, offline installers and the engineering of an end-of-life plan."
 summary: "Why the right to use a game and the ability to keep playing it are two different things."
@@ -9,12 +9,12 @@ category: "Games / Industry"
 tags: ["Digital ownership", "Game preservation", "Software architecture", "Consumer rights", "DRM"]
 related: ["j2me-mobile-gaming-history", "retro-game-collections-worth-playing", "the-games-we-never-got-to-play", "consoles-deserved-better"]
 cover_label: "PRESERVATION"
-art: mass
+art: "mass"
 ---
 
-On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had announced its withdrawal from sale and explained that server infrastructure and licensing constraints were behind the decision to shut down the service. Owners were told that they would be able to play until that date. [^1]
+On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had withdrawn it from sale and cited server infrastructure and licensing constraints in announcing the shutdown. Players could race until that date. After it, even a perfectly functioning copy of the software could no longer offer the official game. [^1]
 
-This is a peculiar fate for a racing game. An old console may break and a disc may be scratched. Both are familiar risks when keeping a collection of games. In this case, even a functioning machine with a copy of the software could no longer provide the official experience after the publisher stopped operating the necessary service.
+A damaged disc and a broken console are familiar hazards of keeping a game collection. In this case the failure was outside the player's machine: the necessary service had stopped.
 
 Less than two years later, on 16 October 2025, Ubisoft introduced Hybrid Mode for *The Crew 2*, offering an offline alternative alongside the existing online game. [^2] That did not restore the first game, but it demonstrated a different possible outcome for a closely related product.
 
@@ -30,7 +30,7 @@ There is ownership of copyright and other intellectual property. Purchasing an o
 
 There is possession of a copy. Someone might have a cartridge on a shelf, a disc in a case or an installer stored on a drive. Digital media can be possessed in this practical sense, although the terms governing its use may be different from those associated with a physical copy.
 
-There is an entitlement to access and use the product under a licence. Steam's Subscriber Agreement, for example, distinguishes licensed software and services from an ordinary sale of goods. [^3] The precise terms vary across storefronts and games, and applicable consumer law may limit what a contract can validly do.
+A licence can confer an entitlement to access and use a product. Steam's Subscriber Agreement, for example, distinguishes licensed software and services from an ordinary sale of goods. [^3] The precise terms vary across storefronts and games, and applicable consumer law may limit what a contract can validly do.
 
 Finally, there is the actual ability to run the game. This is a technical question. A player may have a valid entitlement, a working computer and all the data they were offered for download, yet be unable to get beyond an authentication screen because the system that answers it is gone.
 
@@ -40,7 +40,7 @@ For the ordinary customer, the last distinction can be particularly important. A
 
 ## A physical copy is not a complete answer
 
-It is tempting to treat physical media as the solution to all of these problems. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
+A disc or cartridge looks like the obvious answer. Sometimes it is. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
 
 More recent physical games do not always have that property. A disc might contain only part of the required data, rely on a download for a playable version or require the same authentication service as the digital edition. A box with a disc in it does not guarantee an offline game.
 
@@ -48,7 +48,7 @@ Conversely, a complete digital installer for a DRM-free game can provide a consi
 
 GOG's Preservation Program is interesting in this respect because the company explicitly offers offline installers and describes ongoing compatibility work for selected older games. [^4] The installers address one part of preservation; the compatibility work addresses another. An executable that survives a company's closure may still fail to run on a future operating system.
 
-The useful comparison is therefore not simply between a disc and a download. It is between a game that retains enough of its dependencies to function independently and one whose crucial dependencies remain outside the customer's control.
+The question is whether the game contains what it needs to run or depends on something the customer can't control. A download can be self-contained; a disc can be anything but.
 
 ## The server is sometimes part of the game
 
@@ -62,7 +62,7 @@ The third is a genuinely server-dependent game. Its important rules may run remo
 
 Turning the first game into an offline product may be straightforward. The second may need changes to several integrations, along with migration of data the player was previously obtaining from the server. The third may require a substantial redesign or distribution of some form of server software. None of those tasks is accomplished merely by removing a login screen.
 
-This is why demands to make every online game work offline deserve careful interpretation. A local version of a massively multiplayer world without other players would not reproduce its social experience. A small self-hosted server might preserve an important part of the experience without reproducing the original scale or economy.
+Preservation doesn't always mean turning an online game into a single-player one. A local version of a massively multiplayer world without other players would not reproduce its social experience. A small self-hosted server might preserve an important part of the experience without reproducing the original scale or economy.
 
 Preservation can have degrees. The goal may be continued access to a reasonable version of the product rather than a guarantee that its original population and every commercial service will remain forever.
 
@@ -84,7 +84,7 @@ There is no need to publish private production credentials, customer information
 
 Software engineers routinely consider what happens when an external service fails. A payment system should not charge somebody twice because a response timed out. A local application should not corrupt its files because its cloud synchronisation service is unavailable. A game ought to consider a longer-lived version of the same problem: what happens when the external service never returns?
 
-A useful end-of-life plan begins by identifying which features are required for the ordinary use of the game. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
+Begin an end-of-life plan by listing what the game needs to remain playable. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
 
 An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. The important work is ensuring that those boundaries remain real as new features are added.
 
@@ -114,7 +114,7 @@ California's AB 2426, effective from 1 January 2025, regulates the use of purcha
 
 In Europe, the Stop Destroying Videogames citizens' initiative requested measures to prevent games from being rendered unplayable when commercial support ends. It gathered 1,294,188 verified statements of support according to the European Commission. On 16 June 2026 the Commission adopted its response, declining to propose the requested legislative obligation and instead committing to initiate exchanges with industry and consumer representatives by the end of 2026, with the possibility of an industry code of conduct concerning end-of-life management. [^7]
 
-This is a significant official response, but it is not a law requiring all games to provide an offline patch. The proposal, the existing consumer-law framework and any eventual industry standards are distinct. The position described here concerns the Commission's June 2026 communication; readers should consult the relevant authorities for subsequent developments.
+The official response is significant, but it isn't a law requiring an offline patch for every game. The proposal, the existing consumer-law framework and any eventual industry standards are distinct. The position described here concerns the Commission's June 2026 communication; readers should consult the relevant authorities for subsequent developments.
 
 The examples also illustrate two different policy questions. One concerns whether the purchaser was given adequate information about what they were acquiring. The other concerns what should happen to the product when the services needed to use it cease.
 
@@ -124,11 +124,11 @@ Consumer rights depend on jurisdiction, the contract and the circumstances of a 
 
 ## Why preserve something that nobody is buying?
 
-There is a reasonable commercial argument against operating every old game indefinitely. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
+Keeping every old service running forever would be a substantial commercial burden. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
 
 Preservation does not necessarily require an indefinite commitment to that infrastructure. It asks whether there is a way to retain a meaningful experience without it.
 
-There is also a cultural cost to losing games. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
+Losing games comes at a cultural cost. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
 
 Games are difficult cultural artefacts to preserve because so much of their significance lies in what happens when people interact with them. Keeping a trailer and a collection of screenshots can preserve some history. They do not reproduce the experience of driving across a country, working out a route or sharing a world with somebody else.
 
@@ -140,16 +140,22 @@ A storefront could make a game easier to understand by answering a few straightf
 
 The answers will differ between games, and a customer may happily pay for a clearly described online-only experience. A person who wants to revisit a game in fifteen years might make a different choice. Both should have enough information to make that decision.
 
-There is a similar opportunity for developers. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
+Developers can plan for the same question. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
 
 The question of whether we own a video game is complicated by contracts, copyright and technical design. The question of whether a game will still start when we return to it is often much simpler to test.
 
-Perhaps that is where a better relationship between publishers and players can begin. If someone pays to explore a world, it should be clear whether they are receiving a world they can keep visiting or a ticket to a place whose doors may eventually close.
+I can accept that some games depend on services that won't operate forever. What I'd like to know, before buying one, is which parts of the experience I'll be able to keep. A racing game whose finish line is the day its publisher turns off a server ought to say so.
 
 [^1]: Ubisoft, [An Update on The Crew](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/3u0la29yUBGBzYlwKp5QMZ), announcing the planned closure on 31 March 2024.
+
 [^2]: Ubisoft, [The Crew 2 Hybrid Mode is now available](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/zs6ZFyLEQvKbFskEJZolR), 16 October 2025.
+
 [^3]: Valve, [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/), section 2.
+
 [^4]: GOG, [The GOG Preservation Program Makes Games Live Forever](https://www.gog.com/blog/the-gog-preservation-program/), and its [October 2026 description of preservation work](https://www.gog.com/pressroom/gog-preservation-program-wins-at-the-digital-preservation-awards-2026/).
+
 [^5]: Ubisoft, [The Crew 2 Offline Mode Patchnote](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/4kuseh7DXQ6fuf4tFoHix0/the-crew-2-offline-mode-patchnote), 20 October 2025.
+
 [^6]: California Business and Professions Code, [section 17500.6](https://law.justia.com/codes/california/code-bpc/division-7/part-3/chapter-1/article-1/section-17500-6/); Assemblymember Jacqui Irwin, [announcement of AB 2426 being signed](https://irwin.asmdc.org/press-releases/20240925-governor-newsom-signs-ab-2426-law-increases-transparency-surrounding).
+
 [^7]: European Commission, [Stop Destroying Videogames: Commission's reply](https://citizens-initiative.europa.eu/stop-destroying-videogames-commissions-reply-european-citizens-initiative_en), 16 June 2026; [official communication](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC03601).

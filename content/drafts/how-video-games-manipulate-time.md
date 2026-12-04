@@ -1,6 +1,6 @@
 ---
 title: "How Video Games Manipulate Time"
-slug: how-video-games-manipulate-time
+slug: "how-video-games-manipulate-time"
 type: "Long read"
 description: "How simulation ticks, rendering, interpolation, time dilation and rollback networking give video games several different notions of time."
 summary: "Why a game needs more than one clock, from slow-motion gunfights to competitive multiplayer."
@@ -9,14 +9,14 @@ category: "Games / Technology"
 tags: ["Game design", "Software engineering", "Physics", "Game loops", "Netcode"]
 related: ["stancebreaker-making-turn-based-combat-feel-real-time", "stancebreaker-combat-as-a-conversation", "the-anatomy-of-perfect-combat", "halo-starting-over"]
 cover_label: "TIME"
-art: campaigns
+art: "campaigns"
 ---
 
-In *Max Payne*, a gunfight can unfold in slow motion. Bullets and opponents appear to move through the world at a fraction of their ordinary speed while the player retains an opportunity to decide where to aim. In *SUPERHOT*, the relationship between movement and the passage of time is part of the central puzzle. In *Braid*, the manipulation of time becomes a way of reconsidering earlier actions.
+Three games play with time in three different ways. *Max Payne* lets you aim while bullets and enemies move in slow motion. *SUPERHOT* makes the passage of time part of the puzzle of movement. *Braid* lets you reconsider the past. To the player, these are inventive rules. To the programmer, they're three different problems.
 
-All three games are concerned with time, but they do not ask the computer to do precisely the same thing. Slowing the progression of a simulation is different from restoring an earlier state. Neither operation necessarily changes the rate at which the display presents new images.
+Those differences matter when the programmer starts work. Slowing the progression of a simulation is different from restoring an earlier state. Neither operation necessarily changes the rate at which the display presents new images.
 
-There is another, less visible form of time manipulation in an online fighting game. Two players exchange inputs across a network, and the software may need to correct an earlier prediction when information arrives later than expected. A fighter can appear to have reacted before the computer has received all the information about the moment in question.
+An online fighting game performs a less visible kind of time travel. Two players exchange inputs across a network, and the software may need to correct an earlier prediction when information arrives later than expected. A fighter can appear to have reacted before the computer has received all the information about the moment in question.
 
 The engineering behind these experiences begins with the recognition that a game usually has several clocks. The relationship between those clocks determines whether an animation is smooth, an attack arrives at the expected moment and a saved or networked simulation can reproduce what happened.
 
@@ -53,7 +53,7 @@ The following is illustrative pseudocode, not an engine-specific implementation.
 
 The details of input assignment matter. If a button changes state between two simulation ticks, the game needs a consistent way of deciding which tick will receive that event. If several ticks occur during one rendered frame, a command intended to occur once must not be executed once for every catch-up tick.
 
-There is also a difficult case when the machine cannot complete the work quickly enough. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
+The loop has an unpleasant failure mode when the machine can't keep up. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
 
 Fiedler describes this condition as the spiral of death. [^1] Reserving enough performance headroom for ordinary spikes is one defence. Limiting the amount of catch-up work during a frame is another, although the developer must then decide whether to slow the simulation, discard excess elapsed time or adopt some other policy appropriate to the game.
 
@@ -73,7 +73,7 @@ Godot's documentation describes fixed-tick physics interpolation and its relatio
 
 ![A fixed-tick simulation timeline with intermediate rendered frames and an interpolation example](../../assets/images/ff-time-ticks.svg "Fourth Frame / original explanatory diagram")
 
-The distinction also affects camera movement. A camera that follows an un-interpolated simulation position can produce a visibly uneven result even when the objects in the scene are interpolated correctly. Moving the camera and the objects according to different timing conventions can create apparent motion that does not exist in either system individually.
+The same problem can make a camera judder. A camera that follows an un-interpolated simulation position can produce a visibly uneven result even when the objects in the scene are interpolated correctly. Moving the camera and the objects according to different timing conventions can create apparent motion that does not exist in either system individually.
 
 A developer can expose this problem by deliberately reducing the simulation tick rate in a test build and observing which elements move smoothly. The exaggerated circumstances make missing interpolation easier to see. Godot's documentation recommends such testing when investigating interpolation issues. [^3]
 
@@ -85,7 +85,7 @@ When a game slows down during a dramatic moment, it generally need not ask the m
 
 Instead, the game can reduce the rate at which selected systems advance in relation to real time. An interval of one second experienced by the player might correspond to a quarter of a second for particular activities in the simulated world.
 
-It is useful to distinguish several clocks. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
+A game can run on several clocks at once. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
 
 Imagine that slow motion begins while an enemy attack is in progress. The animation and the rules that determine when the attack can hit should remain consistent. If the animation slows but the collision window continues at its ordinary rate, the player could be struck before the displayed weapon arrives.
 
@@ -99,7 +99,7 @@ The design should specify which activities are affected by slow motion, which re
 
 Combat games often use brief pauses to communicate an impact. The preceding essay on combat examines hitstop as a means of presenting the result of an attack.
 
-It is useful to think of hitstop as another decision about clocks. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
+Hitstop is another choice about which clocks keep ticking. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
 
 Whether the combat simulation itself continues depends on the rules of the game. An attack's recovery period may be delayed by the pause. A buffer may continue to accept a player's command. Other characters in the scene may or may not be affected by the same event.
 
@@ -119,7 +119,7 @@ A game can retain snapshots of the state it intends to restore. A snapshot might
 
 Storing a full copy of the world on every tick can be expensive. Other possibilities include recording changes, retaining periodic snapshots with intervening commands or using a combination of approaches. Compression and limits on the history available to the player can help manage memory.
 
-There is an important difference between restoring the rules of the world and restoring its presentation. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
+Restoring the simulation and restoring what the player sees and hears are separate jobs. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
 
 The same distinction arises in games whose rules exempt particular objects or information from a rewind. If some things remain unchanged while the rest of the world is restored, the implementation has to represent those exceptions explicitly.
 
@@ -153,7 +153,7 @@ Fixed timesteps help by making the sequence of simulation intervals consistent, 
 
 An appropriate test can save a simulation at a particular tick, advance it through a known series of inputs, restore the saved state and advance it again. The resulting authoritative state should match according to the game's defined equivalence rules. A state hash can help identify a divergence, and a detailed comparison can reveal the first field that changed unexpectedly.
 
-This also has value outside multiplayer. Replays, automated tests and reproducible bug reports all benefit from being able to reconstruct the circumstances in which an event occurred.
+This also has value outside multiplayer. Replays, automated tests and reproducible bug reports all benefit from being able to reconstruct the situations in which an event occurred.
 
 The state included in a snapshot should cover the rules that determine future outcomes, not merely the values visible on the screen. An enemy's hidden decision timer may be just as important as its position.
 
@@ -169,9 +169,12 @@ For engineers, the corresponding discipline is to make the underlying clocks exp
 
 A computer can present several different accounts of the same instant and correct an earlier one when necessary. The achievement of a good game is to make those arrangements comprehensible through play.
 
-The player should have the freedom to think about the passage of time when that is the subject of the game, and very little reason to think about it when the software is merely doing its job.
+A few milliseconds can decide whether a punch lands, whether an online match needs to be corrected, or whether a moving camera looks smooth. A good game lets the player worry about time when it's part of the puzzle, and forget about it when it isn't.
 
 [^1]: Glenn Fiedler (2004), [Fix Your Timestep!](https://www.gafferongames.com/post/fix_your_timestep/), Gaffer on Games.
+
 [^2]: Godot Engine, [Physics interpolation introduction](https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/physics_interpolation_introduction.html).
+
 [^3]: Godot Engine, [Using physics interpolation](https://docs.godotengine.org/en/latest/tutorials/physics/interpolation/using_physics_interpolation.html).
+
 [^4]: GGPO, [Rollback Networking SDK](https://www.ggpo.net/) and [Developer Guide](https://github.com/pond3r/ggpo/blob/master/doc/DeveloperGuide.md?plain=1).

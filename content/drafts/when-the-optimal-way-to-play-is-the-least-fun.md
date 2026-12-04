@@ -1,6 +1,6 @@
 ---
 title: "When the Optimal Way to Play Is the Least Fun"
-slug: when-the-optimal-way-to-play-is-the-least-fun
+slug: "when-the-optimal-way-to-play-is-the-least-fun"
 type: "Long read"
 description: "Why efficient strategies can undermine enjoyable games, and how designers can align rewards, meaningful decisions, experimentation and mastery."
 summary: "The peculiar problem of a game whose rules encourage players to avoid its most interesting activities."
@@ -9,10 +9,10 @@ category: "Games / Design"
 tags: ["Game design", "Player motivation", "Strategy", "Game balance", "Optimisation"]
 related: ["the-psychology-of-loot", "the-anatomy-of-perfect-combat", "the-architecture-of-a-roguelike", "technically-sound-but-not-fun"]
 cover_label: "STRATEGY"
-art: elden
+art: "elden"
 ---
 
-A player begins a role-playing game intending to become an accomplished swordsman. Several hours later, they discover that the most reliable solution to almost every encounter is to crouch at a distance and shoot unsuspecting opponents. The sword becomes an expensive ornament.
+You arrive in *Skyrim* with plans to become a master swordsman. A few hours later you're crouching behind a rock, firing arrows at somebody who hasn't noticed you. The expensive sword is beginning to look like an ornament. Nobody has forced this career change on you; the rules have simply made it wonderfully sensible.
 
 There is nothing inherently wrong with discovering an effective tactic. The opportunity to learn how a system works and use that knowledge intelligently is one of the great attractions of games. Something has gone wrong, however, if the most interesting parts of the system cease to be useful as soon as the player understands it.
 
@@ -28,11 +28,11 @@ A strategy is optimal only in relation to a particular objective and a set of as
 
 A speedrunner may spend months learning how to avoid activities that another player regards as the point of the game. The activity of speedrunning has become a distinct game in its own right, built around precision, routing, discovery and execution. It would be peculiar to accuse such a player of missing the fun merely because they approach the original work differently.
 
-The difficulty arises when a player who wants to enjoy the ordinary experience is given strong incentives to abandon it. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
+Trouble starts when the game pays its players to skip the activity it was built around. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
 
-This is a problem of alignment between the player's objective, the game's incentives and the activity the designer intended to be rewarding.
+The incentives have drifted away from the experience the designer intended.
 
-The distinction matters when discussing dominant strategies. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
+Game theory uses 'dominant strategy' more precisely than players usually do. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
 
 The developer needs to understand which of these problems exists before changing the numbers. A strong weapon that is useful against a particular opponent can create interesting decisions. A strong weapon that makes almost every decision unnecessary is performing a different function.
 
@@ -62,7 +62,7 @@ The numerical example is invented, and the calculation ignores such things as tr
 
 Making every activity award the same number of tokens per minute is not necessarily the answer. The dangerous expedition may offer distinctive experiences, opportunities to obtain particular materials or reasons to play with other people. Its purpose need not be identical to that of a quick fight.
 
-A useful economy can provide different reasons to undertake different activities. The incentives need to be comprehensible, and the player should have some freedom to pursue an objective through activities they find interesting. It is especially important to examine mandatory progression. A person who would prefer to explore should not repeatedly be forced into an unrelated activity simply because it is the only reasonable source of a necessary resource.
+Let different activities offer different reasons to undertake them. The incentives need to be comprehensible, and the player should have some freedom to pursue an objective through activities they find interesting. It is especially important to examine mandatory progression. A person who would prefer to explore should not repeatedly be forced into an unrelated activity simply because it is the only reasonable source of a necessary resource.
 
 The preceding Fourth Frame essay on loot considers the experience of acquiring and using rewards. Here the issue is the effect of a reward on the selection of activities before the item is acquired. An item can be perfectly well designed while the route to obtaining it makes the rest of the game less attractive.
 
@@ -78,9 +78,9 @@ Competitive games are particularly exposed to this process. Players share inform
 
 A player of *Pokémon* who is constructing a competitive team is engaged in a substantially different activity from someone assembling a party for an ordinary campaign. Knowledge of interactions and likely opposition can make apparently simple decisions complicated again.
 
-This is one reason that variety in circumstances matters more than variety in nominal options. If the appropriate response depends on the opponent, the available information and what has already happened, knowing a great deal about the rules can make a game richer rather than resolve it completely.
+Changing the situation can matter more than expanding the menu of possible actions. If the appropriate response depends on the opponent, the available information and what has already happened, knowing a great deal about the rules can make a game richer rather than resolve it completely.
 
-It is also a reason to avoid deliberately concealing basic rules merely to prolong their discovery. A player should be able to understand what a skill does. The interesting uncertainty can arise from the circumstances in which it will be useful, rather than from misleading descriptions of its properties.
+It is also a reason to avoid deliberately concealing basic rules merely to prolong their discovery. A player should be able to understand what a skill does. The interesting uncertainty can arise from the situations in which it will be useful, rather than from misleading descriptions of its properties.
 
 ## Mastery should change the questions
 
@@ -104,11 +104,11 @@ A strategy that remains useful as skill develops is not necessarily a design fai
 
 A balance spreadsheet can be an extremely useful tool. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
 
-The results become misleading when the spreadsheet substitutes for an understanding of the circumstances in which those options will be used.
+The results become misleading when the spreadsheet substitutes for an understanding of the situations in which those options will be used.
 
 Two attacks that produce identical damage per second can have different practical value. One might apply its damage quickly and leave the character free to defend. The other might require a long period of uninterrupted commitment. The first may be much easier to use against an opponent whose behaviour is unpredictable.
 
-An upgrade that appears inexpensive may be difficult to obtain because the relevant resources are concentrated in an inconvenient part of the world. A defensive ability with excellent theoretical value may be neglected because players cannot recognise the circumstances in which it should be used.
+An upgrade that appears inexpensive may be difficult to obtain because the relevant resources are concentrated in an inconvenient part of the world. A defensive ability with excellent theoretical value may be neglected because players cannot recognise the situations in which it should be used.
 
 A developer can improve the analysis by recording actual opportunities. When can each attack be performed? What must be given up to use it? What kinds of encounters favour it? How easily can a player understand the result?
 
@@ -148,20 +148,22 @@ The appropriate question is not whether the player is following the designer's p
 
 When investigating an apparently dominant strategy, a small team can compare the activity it intended players to undertake with the one the rules actually reward.
 
-Observe people who understand the game well enough to make informed decisions. Ask what they are pursuing and why they have chosen their particular approach. Establish whether they enjoy the approach or merely regard it as necessary. Record the circumstances in which they use alternatives and the circumstances in which they do not.
+Observe people who understand the game well enough to make informed decisions. Ask what they are pursuing and why they have chosen their particular approach. Establish whether they enjoy the approach or merely regard it as necessary. Record the situations in which they use alternatives and the situations in which they do not.
 
-A useful experiment changes one important relationship. An alternative attack might become more effective against a particular enemy. A less frequently visited encounter might offer a distinctive resource. An interface might explain a useful property that players previously overlooked.
+For a first experiment, change one relationship at a time. An alternative attack might become more effective against a particular enemy. A less frequently visited encounter might offer a distinctive resource. An interface might explain a useful property that players previously overlooked.
 
 The developer can then examine whether the player acquired an interesting reason to do something different. An increase in the frequency of a previously neglected action is not necessarily evidence of success if the action has simply become another obligation.
 
-It is worth testing experienced players and newcomers separately. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
+Test newcomers and experienced players separately. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
 
 There should also be room to remove an unnecessary system. If a feature offers no worthwhile alternative and requires extensive support to make it relevant, the project may benefit more from improving its remaining activities.
 
 The purpose of balancing a game is not to keep players performing every conceivable action. It is to ensure that the interesting possibilities are available for reasons that make sense within the game.
 
-The best outcome is a rather pleasant one: the player becomes good at making decisions and discovers that those decisions remain worth making.
+A player who learns the rules should discover better decisions, not discover that the most interesting ones were a waste of time. Let the stealth archer have their fun. Give the swordsman a reason to draw the sword.
 
 [^1]: Soren Johnson (2011), [Water Finds a Crack, June 2011 archive](https://www.designer-notes.com/2011/06/), Designer Notes. Developer commentary on exploits and optimisation.
+
 [^2]: [Leveling up fun: learning progress, expectations, and success influence enjoyment in video games](https://www.nature.com/articles/s41598-025-14628-2), Scientific Reports, 2025.
+
 [^3]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.

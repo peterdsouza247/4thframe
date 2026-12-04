@@ -1,6 +1,6 @@
 ---
 title: "The Technology Behind Seamless Worlds"
-slug: the-technology-behind-seamless-worlds
+slug: "the-technology-behind-seamless-worlds"
 type: "Long read"
 description: "How games load enormous worlds through streaming, memory budgets, asynchronous work, levels of detail and the careful design of traversal."
 summary: "The elaborate series of preparations that makes travelling through a game feel like one uninterrupted journey."
@@ -9,12 +9,10 @@ category: "Games / Technology"
 tags: ["Software engineering", "Open worlds", "Streaming", "Graphics", "Performance"]
 related: ["the-engineering-of-a-living-world", "the-stubborn-problem-of-shader-stutter", "the-beauty-of-being-lost", "jedi-survivor-review"]
 cover_label: "STREAMING"
-art: azeroth
+art: "azeroth"
 ---
 
-A player leaves a town and rides towards a mountain. There is no obvious point at which the town ends and the journey begins. Buildings become distant silhouettes, the shape of the landscape changes and eventually the player encounters a settlement they have never visited.
-
-The experience suggests that all of these places belong to one continuous environment. There is no reason for the player to consider which parts of that environment exist in memory at any particular moment.
+You leave town, ride towards the mountains and watch the rooftops recede. By the time you reach the next settlement, the machine may have quietly discarded much of the town you left behind. To the rider, this is a continuous landscape. To the computer, it is a constantly changing collection of jobs that have to finish before you get there.
 
 The computer has rather different concerns. It needs to retain enough information about the immediate surroundings to present them convincingly. It also needs to prepare things the player is likely to encounter before those things become important. When the player leaves a place, the computer must decide what it can safely discard.
 
@@ -72,7 +70,7 @@ The developer can use a combination of proximity, direction, known routes and th
 
 A carefully arranged level can help. A winding road can limit how quickly a new region becomes visible. A ridge can obscure distant objects until the player has reached an appropriate position. Such arrangements can serve a genuine artistic purpose while giving the software an opportunity to prepare the next part of the world.
 
-This does not mean that every corridor or turn in a game exists to hide loading. The technique is one of several means of coordinating the design of a space with the work required to present it.
+Of course, a winding path can simply be a design decision. The technique is one of several means of coordinating the design of a space with the work required to present it.
 
 ## Loading has several stages
 
@@ -86,11 +84,11 @@ Godot's background-loading documentation illustrates this distinction particular
 
 A game can therefore implement asynchronous loading and continue to stutter. It may request too much work at once, wait for an unfinished operation or introduce a large number of objects into the active scene during the same frame.
 
-A useful architecture separates requesting, preparing and activating a resource. It makes the readiness of each stage visible and gives the game a means of prioritising the work that remains.
+Keep requesting, preparing and activating resources as distinct operations. It makes the readiness of each stage visible and gives the game a means of prioritising the work that remains.
 
 Activation can also be distributed across several frames where the relevant rules allow it. A collection of decorative objects may be prepared progressively. A collision boundary that protects the player from leaving the playable world cannot necessarily be introduced with the same degree of flexibility.
 
-The important question is which parts of the new region must be ready before the player is allowed to interact with it.
+Which parts of the region have to be ready before the player arrives?
 
 ## A place needs more than its appearance
 
@@ -98,7 +96,7 @@ A region that can be displayed is not necessarily a region that can be played.
 
 It may contain collision geometry, navigation information, scripted activities and references to the state of the adventure. If the terrain appears before its collision is available, the player may be able to enter circumstances the game cannot handle. If characters become visible before their essential state is established, the world may behave inconsistently.
 
-A useful distinction can be made between different stages of readiness. A distant region might be ready for approximate visual representation. A closer region might be ready for full rendering. A playable region needs the additional information required by its gameplay.
+Readiness comes in stages. A distant region might be ready for approximate visual representation. A closer region might be ready for full rendering. A playable region needs the additional information required by its gameplay.
 
 These categories are an illustrative design, rather than a description of a particular commercial engine's internal state machine. Their value is that they encourage the developer to define what readiness means.
 
@@ -106,7 +104,7 @@ The transition between categories can itself be an important operation. When a p
 
 The earlier Fourth Frame essay on living worlds examines this relationship between persistent state and different simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
 
-It is useful to avoid making the existence of a fact depend on the existence of a rendered object. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
+Never make a persistent fact depend on whether its graphical object is loaded. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
 
 A continuous world becomes difficult to maintain when loading a region also silently resets the history of its contents.
 
@@ -132,7 +130,7 @@ A beautiful world is not necessarily one in which every distant object is expens
 
 ## Why memory budgets are uncomfortable
 
-It is easy to decide that the game should prepare more of the world in advance. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
+Loading a little further ahead seems like an obvious remedy. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
 
 A streaming system often needs to accommodate the overlap between outgoing and incoming regions. The resources belonging to the old place may still be needed while the resources for the new place are being prepared.
 
@@ -160,11 +158,11 @@ Insomniac's games provide useful examples of how these considerations can change
 
 These examples illustrate two distinct demands. A game about moving through a city needs to prepare for a comparatively continuous journey whose exact route may change. A dramatic transition between dimensions can present an abrupt change of destination, with an opportunity to anticipate the circumstances of a particular sequence. Both benefit from appropriate resource preparation; they need not use precisely the same prediction and activation policies.
 
-The distinction is important when testing apparent streaming problems. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
+Diagnose the bottleneck before blaming the drive. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
 
-A useful performance trace can record the stages of loading, the time spent waiting for dependencies, the work performed on the main thread and the relevant presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
+A performance trace can show loading stages, dependency waits, main-thread work and presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
 
-The practical goal is to arrange the work so that each stage has an appropriate opportunity to complete. Buying a faster component may improve one part of that arrangement. The architecture determines how much of the improvement will be apparent to the player.
+Give each stage enough time to complete before its results are needed. Buying a faster component may improve one part of that arrangement. The architecture determines how much of the improvement will be apparent to the player.
 
 ## Designing for the journey that was not expected
 
@@ -178,7 +176,7 @@ The game can request the new destination before allowing the transition to compl
 
 Testing should include repeated movement across boundaries, fast traversal, unusual routes and a variety of graphics configurations. Cold and warm runs can reveal differences associated with caching. Lower-performing supported devices can expose problems a development machine obscures.
 
-It is worth examining what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
+Examine what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
 
 There should also be clear diagnostics for incomplete regions. A developer investigating a missing object needs to know whether it was never requested, is awaiting a dependency, failed to load or has been prepared but not activated.
 
@@ -196,11 +194,16 @@ The achievement of streaming is that it gives designers more opportunities to ch
 
 When it works well, the player notices the mountain, the settlement beyond it and the route they have chosen. They do not need to consider the sequence of requests, allocations and state transitions that made the journey possible.
 
-The technology has preserved the continuity that matters.
+The loader can count completed requests; the engine can report its memory use. As a player, I want to see the mountain, decide to head towards it and get there without thinking about either. That is the continuity the engineering exists to protect.
 
 [^1]: Epic Games, [Level Streaming Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/level-streaming-overview-in-unreal-engine).
+
 [^2]: Epic Games, [World Partition in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-in-unreal-engine), including streaming sources.
+
 [^3]: Godot Engine, [Background loading](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) and [Thread-safe APIs](https://docs.godotengine.org/en/stable/tutorials/performance/thread_safe_apis.html).
+
 [^4]: Epic Games, [World Partition - Hierarchical Level of Detail](https://dev.epicgames.com/documentation/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine).
+
 [^5]: Insomniac Games, [Streaming in Sunset Overdrive's Open World](https://www.gdcvault.com/play/1022268/Streaming-in-Sunset-Overdrive-s) (2015) and [Marvel's Spider-Man: A Technical Postmortem](https://www.gdcvault.com/play/1026496/-Marvel-s-Spider-Man) (2019), GDC session summaries.
+
 [^6]: Insomniac Games, [Shifts and Rifts: Dimensional Tech in Ratchet and Clank: Rift Apart](https://www.gdcvault.com/play/1027872/Shifts-and-Rifts-Dimensional-Tech), GDC session summary; Nixxes Software (18 July 2023), [Ratchet & Clank: Rift Apart PC specs and new features revealed](https://blog.playstation.com/2023/07/18/ratchet-clank-rift-apart-pc-specs-and-new-features-revealed/).

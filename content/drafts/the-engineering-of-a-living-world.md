@@ -1,6 +1,6 @@
 ---
 title: "The Engineering of a Living World"
-slug: the-engineering-of-a-living-world
+slug: "the-engineering-of-a-living-world"
 type: "Long read"
 description: "How games simulate towns, characters and events through schedules, persistent state, AI level of detail and interconnected world systems."
 summary: "What happens in a game world when the player is somewhere else?"
@@ -9,12 +9,12 @@ category: "Games / Technology"
 tags: ["Game design", "Simulation", "Software engineering", "Open worlds", "NPCs"]
 related: ["when-the-world-stopped-being-the-point", "mmos-that-transported-us", "socialite-the-importance-of-meaningless-content", "epoc-designing-a-spacecraft-players-care-about"]
 cover_label: "SIMULATION"
-art: azeroth
+art: "azeroth"
 ---
 
-A shopkeeper who is always standing behind the same counter can be a perfectly useful character. The player knows where to obtain supplies, and the game need not interrupt an adventure because the shopkeeper has gone somewhere else.
+The shopkeeper's gone home. This is a minor irritation if you wanted to buy a sword, but a rather good sign that the village has a life of its own. A shopkeeper permanently bolted to the counter is an efficient merchant; a shopkeeper who has somewhere else to be can become a convincing inhabitant.
 
-There is a different pleasure in arriving at a village and finding the shopkeeper walking home. Perhaps the inn is beginning to fill, the people who worked in the fields are returning and the person the player wanted to speak to has already retired for the evening. A familiar place has changed without waiting for the protagonist to give it permission.
+Arriving at closing time can tell us quite a lot about the place. Perhaps the inn is beginning to fill, the people who worked in the fields are returning and the person the player wanted to speak to has already retired for the evening. A familiar place has changed without waiting for the protagonist to give it permission.
 
 Games such as *Oblivion*, *Kingdom Come: Deliverance* and *RimWorld* approach this idea from different directions. Some emphasise the ordinary routines of individual inhabitants. Others allow a collection of rules and relationships to produce circumstances that the player did not expect.
 
@@ -28,9 +28,9 @@ A simple NPC schedule can be represented as a series of activities associated wi
 
 This can be enough to make a location feel less static. The player encounters familiar inhabitants in different circumstances and can sometimes infer where somebody is likely to be.
 
-The difficulty appears when events interrupt the schedule. A character cannot return to work if the relevant building has been destroyed. They may need to abandon a journey if the road is blocked. A sick character may have a reason to remain at home, and somebody with an urgent quest might need to alter their plans.
+Then something ruins the timetable. A character cannot return to work if the relevant building has been destroyed. They may need to abandon a journey if the road is blocked. A sick character may have a reason to remain at home, and somebody with an urgent quest might need to alter their plans.
 
-A useful schedule is therefore better regarded as a source of intentions than as an inflexible instruction to occupy a particular location. A character can have an ordinary routine while retaining the ability to respond to circumstances.
+Treat the schedule as a character's intentions rather than a command to stand at a particular coordinate. A character can have an ordinary routine while retaining the ability to respond to circumstances.
 
 An illustrative activity record might contain a destination, a preferred start and end time, conditions that must remain true and a description of what to do when the activity cannot proceed. A different system can establish whether the character has an urgent reason to depart from the routine.
 
@@ -50,7 +50,7 @@ The precise representation is less important than establishing which system is r
 
 A developer might instead define one authoritative record for the horse's custody and let the other systems read it. A quest can record that a particular event occurred without independently inventing another horse.
 
-This is the sort of problem that appears throughout large simulations. A merchant's inventory, the ownership of a building and the membership of a group may all be relevant to several features. Clear ownership of the underlying state makes those features easier to combine.
+Shared facts are a recurring headache in large simulations. A merchant's inventory, the ownership of a building and the membership of a group may all be relevant to several features. Clear ownership of the underlying state makes those features easier to combine.
 
 It is also important to distinguish persistent information from information that can be reconstructed. The current position of a character within an unloaded room might be less important than their current activity and destination. A temporary animation can often be discarded when an area is unloaded; the fact that the character has died probably cannot.
 
@@ -84,7 +84,7 @@ The solution can involve several representations of the same character. Nearby i
 
 Warhorse Studios has discussed this problem publicly. Petr Smrček's 2026 GDC presentation on *Kingdom Come: Deliverance* and its sequel describes techniques for managing AI simulation at different levels of detail while keeping the scripting interface reasonably independent of those levels. [^1]
 
-This is an especially interesting aspect of the engineering. If quest authors need to know which simulation representation a character presently occupies before they can refer to that character, the optimisation has spread into unrelated parts of the game. A shared interface can allow scripts to request meaningful information while the implementation chooses an appropriate level of detail.
+The engineering becomes especially interesting at the boundary between systems. If quest authors need to know which simulation representation a character presently occupies before they can refer to that character, the optimisation has spread into unrelated parts of the game. A shared interface can allow scripts to request meaningful information while the implementation chooses an appropriate level of detail.
 
 Unreal Engine's Mass framework likewise distinguishes simulation, representation and other forms of level-of-detail management. [^2] A character can require one level of visual fidelity and a different level of simulation fidelity. The two decisions need not be identical.
 
@@ -142,11 +142,11 @@ Not every quest needs to survive every possible world state. Some failures can b
 
 A quest system can help by making prerequisites explicit and allowing the writer to define what happens when those prerequisites cease to be true. Automated tests can construct unusual combinations of world state and check that the quest reaches a valid outcome rather than waiting forever.
 
-This is also a reason to place limits on simulation. A game that has relatively few ways to express the consequences of an unexpected event may be better served by a smaller collection of carefully supported interactions.
+The cost of explaining events is another reason to limit the simulation. A game that has relatively few ways to express the consequences of an unexpected event may be better served by a smaller collection of carefully supported interactions.
 
 ## Keeping the simulation comprehensible
 
-A useful debugging environment for a world simulation would show more than the current location of a character. It could display their active intention, their scheduled activity, the relevant persistent facts, the level of detail under which they are being simulated and the reason for a recent change.
+A debugging view needs to explain more than a character's coordinates. It could display their active intention, their scheduled activity, the relevant persistent facts, the level of detail under which they are being simulated and the reason for a recent change.
 
 An event trace might make it possible to reconstruct a sequence of causes. A character stopped working because their destination was unavailable. The destination was unavailable because a building changed state. The building changed state because another system processed an event. The developer can then investigate the earliest incorrect assumption.
 
@@ -154,7 +154,7 @@ Tests can examine some basic invariants. A unique item should not exist in two p
 
 A repeatable scenario with a fixed seed can help reproduce a problematic sequence. A developer can advance the simulation under controlled conditions, compare important state at different times and establish whether a change has corrected the issue.
 
-It is worth recording which changes are expected to be independent of the player's location. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. The important facts should remain consistent with the design's promises.
+Document which changes should happen regardless of where the player is. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. The important facts should remain consistent with the design's promises.
 
 Performance tests should include busy locations, mass transitions between simulation levels and unusually large numbers of simultaneous events. A village that works beautifully during an ordinary morning may behave differently when many characters change activities at once.
 
@@ -162,19 +162,22 @@ The objective is not to ensure that every possible event is pleasant. A game can
 
 ## How much world is enough?
 
-It is easy to describe an ambitious simulation and imagine that every additional system will make the world more convincing. In practice, the relationship between technical complexity and experiential value is rather less straightforward.
+A sprawling simulation sounds wonderful on paper. That doesn't make every proposed system worthwhile. In practice, the relationship between technical complexity and experiential value is rather less straightforward.
 
 A town with a dozen inhabitants may benefit from a well-designed daily routine and a small number of meaningful relationships. Adding an elaborate economy may be worthwhile if the player can participate in it and understand its consequences. It may be an unnecessary expense if the game has little interest in economic activity.
 
-There is a useful discipline in beginning with the experience that the world should offer. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
+Begin with the world the player is meant to experience. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
 
 A beautiful city whose inhabitants never change their behaviour can be sufficient for a game concerned with something other than city life. A more detailed simulation is valuable when it gives the player reasons to pay attention to the world.
 
 Some of the most convincing moments in such games are small. A character is absent because they have something else to do. A person remembers a recent event. An object remains where the player left it, and another character has a believable reason to move it.
 
-The technical achievement lies in making these details part of a coherent system. The artistic achievement lies in choosing details that give the impression of a place worth inhabiting.
+The details that stay with me in a convincing world are often wonderfully small. The shopkeeper had an evening to get on with. Somebody remembered what happened yesterday. Somewhere behind the scenes, the simulation kept its promises, and I was free to think about the village instead of the software.
 
 [^1]: Petr Smrček, Warhorse Studios (2026), [Supporting Thousands of NPCs in Kingdom Come: Deliverance & Kingdom Come: Deliverance II](https://gdcvault.com/play/1035718/), GDC Vault. The session abstract describes AI simulation level-of-detail trade-offs.
+
 [^2]: Epic Games, [Overview of Mass Gameplay in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/overview-of-mass-gameplay-in-unreal-engine).
+
 [^3]: Ludeon Studios, [RimWorld](https://rimworldgame.com/), official overview of colony simulation and story generation.
+
 [^4]: Bay 12 Games, [Dwarf Fortress](https://www.bay12games.com/dwarves/), official project website.

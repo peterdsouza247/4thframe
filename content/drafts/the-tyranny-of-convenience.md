@@ -1,6 +1,6 @@
 ---
 title: "The Tyranny of Convenience"
-slug: the-tyranny-of-convenience
+slug: "the-tyranny-of-convenience"
 type: "Long read"
 description: "Fast travel, checkpoints, quest markers and quality-of-life features can change what games ask of us. When does convenience improve play, and when does it diminish it?"
 summary: "Distinguishing meaningful friction from the avoidable chores and barriers that get in the way of play."
@@ -9,14 +9,14 @@ category: "Games / Design"
 tags: ["Game design", "Player agency", "Accessibility", "Open worlds", "Quality of life"]
 related: ["when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "small-defects-that-make-games-feel-cheap", "harrowick-when-more-gameplay-makes-a-game-worse"]
 cover_label: "DESIGN"
-art: elden
+art: "elden"
 ---
 
-A player in an open-world role-playing game reaches a mountain village after a long journey. They have had to find a way across a river, avoid some creatures and work out which fork in the road leads towards the mountains. They may be delighted to discover that they can now travel back to the village almost instantly.
+You've crossed a river, avoided several unpleasant creatures and taken a gamble at a fork in the road. At last, there's a mountain village. Finding out that you can fast-travel back here is a lovely reward for learning the route.
 
 The same player might find the journey considerably less interesting if the game had offered to transport them there at the beginning.
 
-Fast travel is a rather good illustration of why convenience is difficult to discuss in games. The same feature can remove a tedious repetition or remove the adventure itself. Its value depends on what the player would otherwise have been doing and whether that activity was important to the experience.
+Fast travel exposes the problem with a blanket defence or condemnation of convenience. The same feature can remove a tedious repetition or remove the adventure itself. Its value depends on what the player would otherwise have been doing and whether that activity was important to the experience.
 
 Fourth Frame previously examined this question through *World of Warcraft*, where faster travel and easier grouping solved real problems while changing the importance of the places players inhabited. [^1] The issue extends well beyond MMOs. It affects combat, exploration, resource management, the use of menus and even the way a player returns to a game after putting it down for several months.
 
@@ -26,7 +26,7 @@ Some inconveniences make games better. A surprising number simply make them inco
 
 ## What sort of friction are we removing?
 
-A useful way to examine a proposed quality-of-life feature is to distinguish four kinds of friction.
+Before removing a nuisance, work out which kind of friction it belongs to.
 
 The first is friction that creates a decision. A player who must choose between spending a scarce healing item now and preserving it for an uncertain encounter is engaged in resource management. Removing that scarcity could change the meaning of the encounter.
 
@@ -38,7 +38,7 @@ Finally, there are access barriers. Small text, essential information conveyed t
 
 These categories are a proposed editorial framework rather than a scientific taxonomy. A single action can belong to more than one, and its function can change over the course of a game. Walking through a dangerous valley the first time may create meaningful decisions and establish a sense of place. Walking through the same empty valley for the twentieth time may be administration.
 
-The difficulty is that all four categories consume time. Measuring time saved alone tells the developer very little about which category a new feature has affected.
+All four consume time, which makes a stopwatch a misleading judge of their value. Measuring time saved alone tells the developer very little about which category a new feature has affected.
 
 ## First journeys and familiar routes
 
@@ -56,7 +56,7 @@ There is no need to impose such restrictions on every game. A game built around 
 
 ## A map that gives information rather than instructions
 
-It is tempting to explain the appeal of older games through the absence of quest markers. That does not account for how effectively some newer games use them.
+The absence of quest markers isn't, on its own, what made older games appealing. That does not account for how effectively some newer games use them.
 
 *The Legend of Zelda: Breath of the Wild* gives players a map and ways of placing markers. Its visible terrain, towers and landmarks can also suggest destinations before the player has any instructions to visit them. The map is useful partly because the player has reasons to consult it.
 
@@ -76,7 +76,7 @@ Inventory systems are a good example because people often discuss their convenie
 
 A similar argument applies to crafting. If assembling a weapon requires the player to decide which scarce ingredients to spend, the choice may be interesting. Requiring the player to open several menus and watch an identical animation every time they assemble it is an additional cost that may add nothing to that decision.
 
-A useful design question is what the player would still need to decide if the interface were excellent. If nothing remains, the apparent complexity of the activity may have been almost entirely administrative. If a difficult choice remains, the interface probably need not be difficult as well.
+Here's the question I'd ask of a difficult interface: if we fixed it, what decisions would remain? If nothing remains, the apparent complexity of the activity may have been almost entirely administrative. If a difficult choice remains, the interface probably need not be difficult as well.
 
 The best quality-of-life features tend to make the underlying game easier to perceive. They remove the work involved in expressing a decision, leaving the decision itself intact.
 
@@ -86,7 +86,7 @@ In an action game, failure can be an opportunity to learn. A player discovers th
 
 A long journey back to the encounter may serve a purpose if managing the journey and the resources it consumes is part of the challenge. It may become tedious if the player has already mastered the route and is trying to learn the boss at the end of it.
 
-The important variable here is the cost of practising the skill the game is testing. *Celeste* generally allows rapid retries of its short platforming challenges. That makes it possible to practise a demanding movement sequence repeatedly without making the sequence itself easy. The convenient checkpoint supports the difficulty rather than undermining it.
+Ask how much it costs the player to practise the skill. *Celeste* generally allows rapid retries of its short platforming challenges. That makes it possible to practise a demanding movement sequence repeatedly without making the sequence itself easy. The convenient checkpoint supports the difficulty rather than undermining it.
 
 Other games use scarcity and persistence to make failure carry more substantial consequences. A survival game may ask whether an expedition is worth risking because returning unsuccessfully consumes resources that are difficult to replace. The cost of failure is one of the things the player is choosing to accept.
 
@@ -102,7 +102,7 @@ That does not mean every slow animation is worth preserving. Its effect changes 
 
 It is possible to respect a game's atmosphere while finding particular interactions tiresome. An animation might be interruptible after its essential information has been conveyed. The first journey through a region might remain substantial while later journeys are abbreviated. A familiar routine might become easier to perform as the player becomes proficient.
 
-This is also an argument for distinguishing atmosphere from an arbitrary delay. A walk through a camp can be valuable because of the conversations and small changes the player encounters. A forced waiting period in which nothing can be done provides a less convincing experience of inhabiting that world.
+Atmosphere can justify a little time; an arbitrary delay has no such defence. A walk through a camp can be valuable because of the conversations and small changes the player encounters. A forced waiting period in which nothing can be done provides a less convincing experience of inhabiting that world.
 
 Some players will prefer a slower rhythm even on repeated journeys. Others will be satisfied after the first experience. Giving them a choice need not be a betrayal of the original design, particularly in a single-player game.
 
@@ -118,7 +118,7 @@ Microsoft's Xbox Accessibility Guidelines separately address difficulty, input, 
 
 Some competitive games have constraints around fairness, standardised information and matchmaking. Those deserve specific solutions. They do not excuse unnecessary barriers in menus or single-player content.
 
-It is worth remembering that the default control scheme, the default camera and the default difficulty were already choices made by designers. Providing an alternative does not inherently make an experience less authentic.
+The default control scheme, the default camera and the default difficulty were already choices made by designers. Providing an alternative does not inherently make an experience less authentic.
 
 ## The psychological value of doing it yourself
 
@@ -130,13 +130,13 @@ Neither consequence is guaranteed. Somebody who chooses to use an optional short
 
 The design goal matters. There is a difference between providing assistance to reach an intended experience and designing an experience in which the player has nothing of consequence left to do.
 
-A useful development test is to compare two versions of an interaction and observe what changes. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
+Try two versions of the interaction and watch what changes. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
 
 ## Convenience has a technical cost as well
 
 A quality-of-life feature can sound like a simple change to a menu when its consequences extend into several other parts of the game. Consider a button that sells all unwanted equipment. The developer has to decide what qualifies as unwanted, what happens to equipment currently in use and how to handle items that are needed for a quest. The interface should make the consequences clear before any irreversible action takes place.
 
-This is a case where adding an extra confirmation for an unusual or destructive operation may be entirely appropriate. Requiring an identical confirmation for every ordinary sale is a different matter. A thoughtful interface distinguishes consequential actions from routine ones.
+An unusual or destructive operation can justify an extra confirmation. Requiring an identical confirmation for every ordinary sale is a different matter. A thoughtful interface distinguishes consequential actions from routine ones.
 
 The same is true of fast travel. A game may need to deal with active quests, companions, encounter state and resource consumption when the player moves between two distant places. If a shortcut can leave an important character behind or silently bypass a critical trigger, the convenience has introduced a software defect rather than improved the experience.
 
@@ -154,9 +154,12 @@ A developer considering a shortcut should identify the activity it replaces, dec
 
 The answer might be an optional marker, a quicker interface, an unlocked shortcut or a redesigned encounter. It might also be to remove an entire system that exists mainly to occupy time.
 
-Good convenience leaves more room for the parts of a game worth playing. The rest is simply a decision about how many minutes the game wants to take from us.
+Once I've found the village, I'm quite happy to use a shortcut to get back. I still want that first crossing of the river to belong to me. That's the convenience worth designing for.
 
 [^1]: Fourth Frame, [When the World Stopped Being the Point](../../stories/when-the-world-stopped-being-the-point/).
+
 [^2]: Naughty Dog, [The Last of Us Part II: Accessibility features detailed](https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed/), PlayStation Blog, 9 June 2020.
+
 [^3]: Microsoft, [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), including [UI navigation](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/112) and [Game difficulty options](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/108).
+
 [^4]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8).

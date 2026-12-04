@@ -1,6 +1,6 @@
 ---
 title: "Why Some Games Feel Like Coming Home"
-slug: why-some-games-feel-like-coming-home
+slug: "why-some-games-feel-like-coming-home"
 type: "Long read"
 description: "Why do familiar video game worlds feel like home? Exploring nostalgia, place attachment, memory, music and the pleasure of returning."
 summary: "How places that exist only in software become part of our personal histories."
@@ -9,10 +9,10 @@ category: "Games / Psychology"
 tags: ["Psychology", "Nostalgia", "Place attachment", "Game design", "Retro gaming"]
 related: ["mass-effect-revisited", "halo-starting-over", "mmos-that-transported-us", "retro-game-collections-worth-playing", "when-the-world-stopped-being-the-point"]
 cover_label: "HOME"
-art: azeroth
+art: "azeroth"
 ---
 
-The first few minutes of a familiar game can be surprisingly uneventful. The player loads a save, walks through a town, checks a cupboard or takes a ship somewhere they have visited dozens of times. There is no immediate prospect of a new discovery. In fact, knowing precisely what awaits them is part of the appeal.
+Sometimes a favourite game asks very little of us. Load an old save, walk into town, open a familiar cupboard, take the road you've taken a dozen times. If you were visiting the place for the first time, none of that would sound especially exciting. Knowing exactly where you're going is the pleasure.
 
 The Normandy in *Mass Effect 2* has this quality. Its corridors are modest compared with the scale of the galaxy the player is supposed to be saving. The ship's significance comes partly from the regularity of life aboard it. There are familiar people in familiar rooms, and a return to the ship offers a recognisable interval between unfamiliar adventures.
 
@@ -32,7 +32,7 @@ This helps explain why a faithful remake can produce such contradictory response
 
 Nostalgia can also be bittersweet. Revisiting a game may be a pleasant reminder of an earlier friendship and an uncomfortable reminder that the two people have not spoken for years. The renewed ability to visit a familiar world does not provide the renewed ability to live at the time in which it was first experienced.
 
-There is no need to claim that older games were generally better in order to take this seriously. The fact that a particular game matters to someone is not a verdict on the relative quality of the industry in two different decades.
+There is no need to claim that older games were generally better to take this seriously. The fact that a particular game matters to someone is not a verdict on the relative quality of the industry in two different decades.
 
 ## A place is more than a collection of coordinates
 
@@ -56,9 +56,9 @@ This can make it possible to notice things that were less apparent when survival
 
 It also makes some activities easier to enjoy in short intervals. A player returning to a familiar campaign does not necessarily need to spend twenty minutes remembering an inventory system or reading a series of tutorials. The controls and the structure of the game may already be understood.
 
-This is one reason a familiar game may appeal on an evening when a new one seems unnecessarily demanding. The player may have enough energy for a difficult encounter but little enthusiasm for learning an entirely new interface. The difference is between effort directed towards an activity one understands and effort directed towards working out what the activity is.
+That's part of the appeal of an old favourite when the thought of learning another game feels like work. The player may have enough energy for a difficult encounter but little enthusiasm for learning an entirely new interface. The difference is between effort directed towards an activity one understands and effort directed towards working out what the activity is.
 
-There is another aspect of this familiarity that does not depend on nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
+A sense of home can develop without childhood nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
 
 For designers, the lesson is that the environment needs some continuity. If a place is rebuilt or replaced so frequently that the player cannot learn its layout, it loses one means of becoming familiar. There are good reasons to use procedural maps in games that emphasise uncertainty, but a persistent hub can provide something different: a place whose increasing familiarity records the player's progress.
 
@@ -84,9 +84,9 @@ Sound is particularly well suited to distinguishing a place of rest from the act
 
 *Animal Crossing* gives familiar spaces another kind of rhythm by allowing the time of day and the calendar to affect aspects of village life. The experience of arriving in the morning can be different from arriving at night, even though the player knows the layout. Familiarity does not have to mean that everything remains unchanged.
 
-A useful hub needs some balance between continuity and variation. If nothing in it changes, a player may eventually stop paying attention. If everything changes, the act of returning can lose its meaning. A few differences in a largely familiar environment can be more noticeable than an entirely new environment because the player knows what to expect.
+The trick is to make a hub familiar without making it inert. If nothing in it changes, a player may eventually stop paying attention. If everything changes, the act of returning can lose its meaning. A few differences in a largely familiar environment can be more noticeable than an entirely new environment because the player knows what to expect.
 
-This is one reason companion conversations after a mission can be effective. The ship is familiar, but a recent event may have given someone aboard it something worth discussing. The pleasure of returning to the ship is supported by the possibility that the ordinary routine will produce something unexpected.
+A post-mission conversation can turn a familiar journey into a small discovery. The ship is familiar, but a recent event may have given someone aboard it something worth discussing. The pleasure of returning to the ship is supported by the possibility that the ordinary routine will produce something unexpected.
 
 ## What happens when the people are gone?
 
@@ -120,14 +120,16 @@ These are qualitative questions. They do not prove that attachment has formed, n
 
 Nostalgia may be valuable when it provides a connection between different periods of a person's life. The review literature on gaming nostalgia describes possible contributions to well-being while treating the field as one that still requires further research. [^1] A familiar game may offer comfort or a chance to reconnect with a former interest. It should not be expected to perform the work of repairing every difficulty outside it.
 
-This is where the difference between remembering and trying to recover the past matters. A game can still be enjoyable when a familiar playthrough feels different from the remembered one. The difference might reflect a change in the player rather than a defect in the game.
+Remembering an old game and trying to recreate the evening you first played it are different ambitions. A game can still be enjoyable when a familiar playthrough feels different from the remembered one. The difference might reflect a change in the player rather than a defect in the game.
 
 It is possible to appreciate a remake while preferring some of the original's presentation. It is possible to revisit an old campaign and discover that the opening remains wonderful but the later levels are less interesting than remembered. Neither discovery invalidates the significance the game once had.
 
 A favourite world does not have to be the place in which a person spends all their time. Its appeal might be that it remains available when they want to visit. Some games will become familiar precisely because they leave sufficient room for a player to live the rest of their life and return when they choose.
 
-The particularly lovely achievement of a well-designed virtual home is that it can preserve a little history without requiring the player to stand still. There may be a new adventure waiting outside the door. There is also a place the player knows how to find again.
+I like the idea of a game that can surprise me on the road and still give me somewhere familiar to sleep. It doesn't need to keep me there every evening. It just needs to be a place I can find again when I want to go back.
 
 [^1]: Nicholas David Bowman and Tim Wulf (2023), [Nostalgia in video games](https://pubmed.ncbi.nlm.nih.gov/36623440/), Current Opinion in Psychology.
+
 [^2]: Tim Wulf, Nicholas David Bowman and colleagues (2018), [Video Games as Time Machines: Video Game Nostalgia and the Success of Retro Gaming](https://www.cogitatiopress.com/mediaandcommunication/article/view/1317), Media and Communication.
+
 [^3]: Mark Coulson, Andrea Oskis, Robert Spencer and Rebecca L. Gould, [Tourism, migration and the exodus to virtual worlds: Place attachment in massively multiplayer online gamers](https://discovery.ucl.ac.uk/id/eprint/10072707/), accepted manuscript (2019), DOI 10.1037/ppm0000244.
