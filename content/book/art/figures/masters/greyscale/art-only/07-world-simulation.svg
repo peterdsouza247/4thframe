@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="4.611111in" viewBox="0 0 324 332" role="img" aria-labelledby="title desc"><title id="title">Figure 7. One world, several levels of simulation</title><desc id="desc">One persistent record connects bidirectionally to three labelled, differently patterned representations: near detailed simulation, distant activity model, and far compact schedule. A note explains that an entity changes representation as attention changes.</desc>
+<rect x="0" y="0" width="324" height="332" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#4e4e4e">FIGURE 7</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#232323">One world, several levels of simulation</text>
+<polyline points="0,56 324,56" fill="none" stroke="#4e4e4e" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="73" width="289" height="55" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="116.1382" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">One persistent record</text>
+<text x="120.0717" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Identity, location, history</text>
+<text x="35.0000" y="151.3800" font-family="DejaVu Sans" font-size="9" font-weight="700" fill="#565656">READ AND RECONCILE THE SAME RECORD</text>
+<polyline points="35,100 15,100 15,293" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="169" width="31" height="36" fill="#ffffff" stroke="#4e4e4e" stroke-width="0.9"/>
+<circle cx="39" cy="173" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="39" cy="180" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="39" cy="187" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="39" cy="194" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="39" cy="201" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="46" cy="173" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="46" cy="180" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="46" cy="187" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="46" cy="194" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="46" cy="201" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="53" cy="173" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="53" cy="180" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="53" cy="187" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="53" cy="194" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="53" cy="201" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="60" cy="173" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="60" cy="180" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="60" cy="187" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="60" cy="194" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<circle cx="60" cy="201" r="0.7" fill="#4e4e4e" stroke="none" stroke-width="0.9"/>
+<rect x="66" y="169" width="258" height="36" fill="#ffffff" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="77.0000" y="181.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#232323">NEAR</text>
+<text x="77.0000" y="196.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Detailed movement and physics</text>
+<polyline points="15,183 35,183" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="35,183 29.8,180.6 29.8,185.4" fill="#4e4e4e"/>
+<polyline points="35,192 15,192" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="15,192 20.2,194.4 20.2,189.6" fill="#4e4e4e"/>
+<rect x="35" y="222" width="31" height="36" fill="#ffffff" stroke="#525252" stroke-width="0.9"/>
+<polyline points="35,228 41,222" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35,234 47,222" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35,240 53,222" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35,246 59,222" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35,252 65,222" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35,258 66,227" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="41,258 66,233" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="47,258 66,239" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="53,258 66,245" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="59,258 66,251" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="65,258 66,257" fill="none" stroke="#525252" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="66" y="222" width="258" height="36" fill="#ffffff" stroke="#525252" stroke-width="0.9"/>
+<text x="77.0000" y="234.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#232323">DISTANT</text>
+<text x="77.0000" y="249.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Activities and travel progress</text>
+<polyline points="15,236 35,236" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="35,236 29.8,233.6 29.8,238.4" fill="#525252"/>
+<polyline points="35,245 15,245" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="15,245 20.2,247.4 20.2,242.6" fill="#525252"/>
+<rect x="35" y="275" width="31" height="36" fill="#ffffff" stroke="#5c5c5c" stroke-width="0.9"/>
+<polyline points="38.6,280 41.4,280" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,278.6 40,281.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="38.6,289 41.4,289" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,287.6 40,290.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="38.6,298 41.4,298" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,296.6 40,299.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="38.6,307 41.4,307" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,305.6 40,308.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="47.6,280 50.4,280" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="49,278.6 49,281.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="47.6,289 50.4,289" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="49,287.6 49,290.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="47.6,298 50.4,298" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="49,296.6 49,299.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="47.6,307 50.4,307" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="49,305.6 49,308.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="56.6,280 59.4,280" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58,278.6 58,281.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="56.6,289 59.4,289" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58,287.6 58,290.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="56.6,298 59.4,298" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58,296.6 58,299.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="56.6,307 59.4,307" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58,305.6 58,308.4" fill="none" stroke="#5c5c5c" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="66" y="275" width="258" height="36" fill="#ffffff" stroke="#5c5c5c" stroke-width="0.9"/>
+<text x="77.0000" y="287.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#232323">FAR</text>
+<text x="77.0000" y="302.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Compact scheduled records</text>
+<polyline points="15,289 35,289" fill="none" stroke="#5c5c5c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="35,289 29.8,286.6 29.8,291.4" fill="#5c5c5c"/>
+<polyline points="35,298 15,298" fill="none" stroke="#5c5c5c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="15,298 20.2,300.4 20.2,295.6" fill="#5c5c5c"/>
+</svg>

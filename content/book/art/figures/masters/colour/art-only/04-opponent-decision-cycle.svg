@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="4.611111in" viewBox="0 0 324 332" role="img" aria-labelledby="title desc"><title id="title">Figure 4. An opponent&#x27;s decision cycle</title><desc id="desc">Five numbered boxes form a loop: observe, remember, decide, act, and world changes. World changes feed back into observation.</desc>
+<rect x="0" y="0" width="324" height="332" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#1557a0">FIGURE 4</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#142536">An opponent&#x27;s decision cycle</text>
+<polyline points="0,56 324,56" fill="none" stroke="#1557a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="76" width="133" height="56" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="49.4697" y="93.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">1  Observe</text>
+<text x="31.8171" y="108.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Sight, sound, events</text>
+<rect x="177" y="76" width="147" height="56" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="212.1151" y="93.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">2  Remember</text>
+<text x="200.4882" y="108.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Last known evidence</text>
+<polyline points="147,104 177,104" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="177,104 171.8,101.6 171.8,106.4" fill="#1557a0"/>
+<polyline points="250.5,132 250.5,158" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="250.5,158 252.9,152.8 248.1,152.8" fill="#1557a0"/>
+<rect x="177" y="158" width="147" height="56" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="223.6964" y="175.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">3  Decide</text>
+<text x="202.7982" y="190.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Choose an intention</text>
+<polyline points="177,186 147,186" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="147,186 152.2,188.4 152.2,183.6" fill="#1557a0"/>
+<rect x="14" y="158" width="133" height="56" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="63.9113" y="175.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">4  Act</text>
+<text x="34.7743" y="190.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">Move, act, animate</text>
+<polyline points="80.5,214 80.5,241" fill="none" stroke="#1557a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="80.5,241 82.9,235.8 78.1,235.8" fill="#1557a0"/>
+<rect x="14" y="241" width="133" height="56" fill="#eef4fa" stroke="#1557a0" stroke-width="0.9"/>
+<text x="30.4662" y="258.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#142536">5  World changes</text>
+<text x="28.3173" y="273.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#142536">New positions, events</text>
+<polyline points="14,269 4,269 4,65 80.5,65 80.5,76" fill="none" stroke="#12645f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="80.5,76 82.9,70.8 78.1,70.8" fill="#12645f"/>
+<text x="178.0000" y="253.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#12645f">New events become</text>
+<text x="178.0000" y="266.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#12645f">observations.</text>
+</svg>

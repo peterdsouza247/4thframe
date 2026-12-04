@@ -1,5 +1,16 @@
 # Engineering the Impossible — book production
 
+## Economical paper review copy
+
+`build_review_copy.py` creates an A4, two-column, black-text proof credited to **Peter Brendan**. It uses 10-point body text and 8.5-point source notes, continuous chapters, and no cover image or forced blank pages. The full main text, 42 chapters, seven parts, six interludes, three tables and all 152 source-note definitions are retained. It omits the redundant front contents list and replaces the front matter with a compact review-copy heading. This is a reading proof, not the retail book layout.
+
+Install Pandoc and Liberation Serif fonts, then:
+
+    python -m pip install -r book-production/engineering-the-impossible/requirements-review.txt
+    python book-production/engineering-the-impossible/build_review_copy.py
+
+The current manuscript produces **48 A4 pages**, compared with the 219-page paperback proof. Print one PDF page per A4 side at 100%/actual size, black and white. Duplex uses 24 sheets; per-side print charges may still apply. The builder also writes a validation/count report and sample page renders beside its output.
+
 This directory is intentionally excluded from the website-only Pages artifact. The public website has a 42-essay collection and a series landing page, not a book download link.
 
 **Important:** the GitHub repository itself is public; this directory is not confidential or access-controlled. Switch Settings → Pages → Build and deployment → Source to GitHub Actions, verify the website-only deployment and absence of book-production URLs, then merge this PR. Do not rely on robots.txt, noindex or an unlinked directory for access control.

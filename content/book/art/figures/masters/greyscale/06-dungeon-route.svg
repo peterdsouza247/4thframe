@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="6.111111in" viewBox="0 0 324 440" role="img" aria-labelledby="title desc"><title id="title">Figure 6. Build a route before adding variety</title><desc id="desc">An undirected room graph has a solid route Entrance to A to B to Exit. A dashed detour goes from A through Loot to B; another dashed connection leads from B to Risk.</desc>
+<rect x="0" y="0" width="324" height="440" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#4e4e4e">FIGURE 6</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#232323">Build a route before adding variety</text>
+<polyline points="0,56 324,56" fill="none" stroke="#4e4e4e" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,190 88,190" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148,190 176,190" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,190 264,190" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="118,166 118,128 162,128 162,119" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="192,94 206,94 206,166" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="206,214 206,246" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<rect x="0" y="166" width="60" height="48" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="15.4233" y="183.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Start</text>
+<text x="8.7178" y="198.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Entrance</text>
+<rect x="88" y="166" width="60" height="48" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="114.0336" y="183.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">A</text>
+<text x="99.5010" y="198.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Room A</text>
+<rect x="176" y="166" width="60" height="48" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="202.0937" y="183.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">B</text>
+<text x="187.4917" y="198.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Room B</text>
+<rect x="264" y="166" width="60" height="48" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="282.9868" y="183.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Exit</text>
+<text x="283.1826" y="198.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Goal</text>
+<rect x="132" y="73" width="60" height="46" fill="#f3f3f3" stroke="#525252" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="149.2426" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Loot</text>
+<text x="141.9169" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Optional</text>
+<rect x="170" y="246" width="72" height="46" fill="#f3f3f3" stroke="#525252" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="193.8381" y="263.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Risk</text>
+<text x="185.9169" y="278.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Optional</text>
+<polyline points="0,313 25,313" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="33.0000" y="314.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Required route</text>
+<polyline points="166,313 191,313" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="199.0000" y="314.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Optional route</text>
+<polyline points="0,342 324,342" fill="none" stroke="#232323" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0.0000" y="359.5850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">Figure 6. The solid connections guarantee a route from the entrance</text>
+<text x="0.0000" y="371.6850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">through rooms A and B to the exit. Dashed connections add a detour</text>
+<text x="0.0000" y="383.7850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">through a loot room that rejoins the route, plus an optional risk room.</text>
+<text x="0.0000" y="395.8850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">These are connectivity relationships, not a floor plan: generated</text>
+<text x="0.0000" y="407.9850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">geometry, door placement and traversal still require validation.</text>
+</svg>

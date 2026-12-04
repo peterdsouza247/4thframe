@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4.5in" height="6.111111in" viewBox="0 0 324 440" role="img" aria-labelledby="title desc"><title id="title">Figure 3. A shared scene can retain distinct histories</title><desc id="desc">A branching diagram splits from enter the building into route A, negotiate, and route B, find another entrance. Both converge on the same interior while their route-specific facts are retained.</desc>
+<rect x="0" y="0" width="324" height="440" fill="#ffffff" stroke="none" stroke-width="0.9"/>
+<text x="0.0000" y="7.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="700" fill="#4e4e4e">FIGURE 3</text>
+<text x="0.0000" y="29.0450" font-family="DejaVu Sans" font-size="12.25" font-weight="700" fill="#232323">A shared scene can retain distinct histories</text>
+<polyline points="0,56 324,56" fill="none" stroke="#4e4e4e" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="82" y="73" width="160" height="43" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="115.7874" y="90.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Shared problem</text>
+<text x="119.4100" y="105.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Enter the building</text>
+<polyline points="162,116 162,131 75,131 75,148" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="75,148 77.4,142.8 72.6,142.8" fill="#4e4e4e"/>
+<polyline points="162,131 249,131 249,148" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="249,148 251.4,142.8 246.6,142.8" fill="#525252"/>
+<rect x="0" y="148" width="150" height="66" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="38.9198" y="165.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">A  Negotiate</text>
+<text x="31.5333" y="180.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">The guard agrees.</text>
+<text x="22.0519" y="192.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Record: guard helped.</text>
+<rect x="174" y="148" width="150" height="66" fill="#f3f3f3" stroke="#525252" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="206.3008" y="165.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">B  Find a route</text>
+<text x="195.8176" y="180.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Use another entrance.</text>
+<text x="199.8927" y="192.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Record: route found.</text>
+<polyline points="75,214 75,236 144,236 144,252" fill="none" stroke="#4e4e4e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="144,252 146.4,246.8 141.6,246.8" fill="#4e4e4e"/>
+<polyline points="249,214 249,236 180,236 180,252" fill="none" stroke="#525252" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="180,252 182.4,246.8 177.6,246.8" fill="#525252"/>
+<rect x="51" y="252" width="222" height="66" fill="#f3f3f3" stroke="#4e4e4e" stroke-width="0.9"/>
+<text x="104.1135" y="269.4050" font-family="DejaVu Sans" font-size="10.25" font-weight="700" fill="#232323">Same interior scene</text>
+<text x="84.9354" y="284.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Retain A or B in the saved state.</text>
+<text x="98.4247" y="296.7900" font-family="DejaVu Sans" font-size="9.5" font-weight="400" fill="#232323">Later responses can differ.</text>
+<polyline points="0,342 324,342" fill="none" stroke="#232323" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0.0000" y="359.5850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">Figure 3. Two routes solve the same problem: negotiate with a</text>
+<text x="0.0000" y="371.6850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">guard, or discover another entrance. Both reach the same interior</text>
+<text x="0.0000" y="383.7850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">scene, but the game retains which route was taken. Later dialogue or</text>
+<text x="0.0000" y="395.8850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">access can depend on that saved fact. Reusing a scene therefore</text>
+<text x="0.0000" y="407.9850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">need not erase the consequences of a decision; the example is</text>
+<text x="0.0000" y="420.0850" font-family="DejaVu Sans" font-size="9.25" font-weight="400" fill="#232323">illustrative.</text>
+</svg>
