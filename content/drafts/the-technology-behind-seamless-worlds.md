@@ -1,6 +1,6 @@
 ---
 title: "The Technology Behind Seamless Worlds"
-slug: the-technology-behind-seamless-worlds
+slug: "the-technology-behind-seamless-worlds"
 type: "Long read"
 description: "How games load enormous worlds through streaming, memory budgets, asynchronous work, levels of detail and the careful design of traversal."
 summary: "The elaborate series of preparations that makes travelling through a game feel like one uninterrupted journey."
@@ -9,36 +9,36 @@ category: "Games / Technology"
 tags: ["Software engineering", "Open worlds", "Streaming", "Graphics", "Performance"]
 related: ["the-engineering-of-a-living-world", "the-stubborn-problem-of-shader-stutter", "the-beauty-of-being-lost", "jedi-survivor-review"]
 cover_label: "STREAMING"
-art: azeroth
+art: "azeroth"
 ---
 
-A player leaves a town and rides towards a mountain. There is no obvious point at which the town ends and the journey begins. Buildings become distant silhouettes, the shape of the landscape changes and eventually the player encounters a settlement they have never visited.
+The town recedes behind you as you ride towards a mountain. The buildings become silhouettes, the road winds into unfamiliar territory and, eventually, you reach a settlement you've never visited. There is no obvious point at which one level ended and another began.
 
-The experience suggests that all of these places belong to one continuous environment. There is no reason for the player to consider which parts of that environment exist in memory at any particular moment.
+The machine sees a somewhat different journey. It has to discard the town's resources without throwing away anything you still need, prepare the next region before you reach it, and somehow continue presenting convincing images while all of that is happening.
 
-The computer has rather different concerns. It needs to retain enough information about the immediate surroundings to present them convincingly. It also needs to prepare things the player is likely to encounter before those things become important. When the player leaves a place, the computer must decide what it can safely discard.
+I find that a fascinating example of engineering serving an artistic ambition. When a game gives you an enormous landscape to explore, you're free to think about where you'd like to go. The software has to think about memory, deadlines and what happens if you change your mind.
 
-A seamless world is therefore not necessarily a world that has been loaded in its entirety. It is a world whose preparation and replacement can occur without interfering unnecessarily with the experience of inhabiting it.
+A seamless world isn't necessarily a world the computer has loaded in full. Its trick is to make a succession of preparations feel like one uninterrupted place.
 
 [TOC]
 
 ## The difference between storage and memory
 
-A large game can contain considerably more material than the machine running it can keep in memory at once. The collection may include detailed models, textures, audio recordings, animation data, collision geometry and information describing the activities that occur in particular regions.
+A game can occupy far more storage than its machine has available memory. The collection may include detailed models, textures, audio recordings, animation data, collision geometry and information describing the activities that occur in particular regions.
 
 Storage is where the game can retain this material over a longer period. Memory is where the relevant data becomes available for use by the CPU and graphics hardware. The relationship is more complicated on machines with shared memory than on a PC with separate graphics memory, but the distinction between stored and actively usable resources remains important.
 
 Reading a resource from storage is also not necessarily the end of its preparation. The data may be compressed. It may need to be interpreted, copied or transformed into a representation suitable for the graphics hardware. A collection of objects may need to be created before the corresponding area becomes playable.
 
-An enormous file containing an environment is therefore not a particularly useful representation if the game needs to obtain small portions of it independently. A streaming system benefits from arrangements that permit relevant resources to be identified and loaded without undertaking unnecessary work.
+An enormous file containing an environment is therefore not a useful representation if the game needs to obtain small portions of it independently. A streaming system benefits from arrangements that permit relevant resources to be identified and loaded without undertaking unnecessary work.
 
 The game's asset build process can play an important role here. Resources that are frequently used together may benefit from being packaged appropriately. Data that is needed very early in a loading operation can be organised so that the loader can discover further requirements without searching through the entire installation.
 
-There is no single packaging arrangement that will suit every project. The useful objective is to make the work required to prepare a place reasonably predictable.
+Different projects need different packaging arrangements. The loader should know what a journey will require before it becomes urgent.
 
 ## Dividing a continuous place
 
-A game can divide its world into regions that are relatively convenient to load and unload. These divisions need not correspond to any boundary the player recognises.
+Divide the world into pieces the software can manage. These divisions need not correspond to any boundary the player recognises.
 
 Unreal Engine's level streaming documentation describes loading and unloading portions of a level while a game is operating. Its World Partition system provides an approach in which a large world is organised into cells and streamed in relation to designated sources. [^1] [^2]
 
@@ -58,7 +58,7 @@ The aim is not simply to load fewer cells. It is to manage the resources that th
 
 ## The horizon is a deadline
 
-A streaming system has to make decisions before the player reaches the place for which the corresponding resources are required.
+For the streaming system, the horizon is a deadline.
 
 Consider a deliberately simplified example. A character is travelling at twenty metres per second, and the necessary preparation of a region takes two seconds under a particular set of test conditions. The character will cover forty metres during that interval. Starting preparation only when they are ten metres from the region would not provide much opportunity to finish.
 
@@ -76,7 +76,7 @@ This does not mean that every corridor or turn in a game exists to hide loading.
 
 ## Loading has several stages
 
-An asynchronous loader allows some preparation to occur while the game continues with other work. It is an important technique, but the word asynchronous can conceal a fairly complicated arrangement of responsibilities.
+Asynchronous loading lets some of the preparation happen while you continue playing. It is an important technique, but the word asynchronous can conceal a fairly complicated arrangement of responsibilities.
 
 A request begins with some account of what is needed and when. The loader identifies dependencies and obtains the relevant data. The data may need decompression or interpretation. Resources then need to be made available to the systems that use them.
 
@@ -90,11 +90,11 @@ A useful architecture separates requesting, preparing and activating a resource.
 
 Activation can also be distributed across several frames where the relevant rules allow it. A collection of decorative objects may be prepared progressively. A collision boundary that protects the player from leaving the playable world cannot necessarily be introduced with the same degree of flexibility.
 
-The important question is which parts of the new region must be ready before the player is allowed to interact with it.
+Decide which resources must exist before the player can safely enter the region.
 
 ## A place needs more than its appearance
 
-A region that can be displayed is not necessarily a region that can be played.
+A hillside that looks ready may not yet be safe to walk on.
 
 It may contain collision geometry, navigation information, scripted activities and references to the state of the adventure. If the terrain appears before its collision is available, the player may be able to enter circumstances the game cannot handle. If characters become visible before their essential state is established, the world may behave inconsistently.
 
@@ -104,15 +104,15 @@ These categories are an illustrative design, rather than a description of a part
 
 The transition between categories can itself be an important operation. When a previously distant region becomes playable, the software should reconstruct the relevant state of its inhabitants and objects. A character who travelled elsewhere while the region was absent should not necessarily be returned to their original location.
 
-The earlier Fourth Frame essay on living worlds examines this relationship between persistent state and different simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
+My essay on living worlds examines the relationship between persistent state and its various simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
 
-It is useful to avoid making the existence of a fact depend on the existence of a rendered object. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
+Don't make a fact about the world depend on whether its graphical object is loaded. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
 
 A continuous world becomes difficult to maintain when loading a region also silently resets the history of its contents.
 
 ## The things we can see in the distance
 
-A convincing horizon need not consist of the same detailed objects the player would encounter while standing beside them.
+Nobody needs to see the bricks on a house three mountains away.
 
 A level-of-detail system can choose a less expensive representation of an object when the differences between that representation and the original are unlikely to matter. A distant building might be drawn using less geometry and lower-resolution textures.
 
@@ -132,7 +132,7 @@ A beautiful world is not necessarily one in which every distant object is expens
 
 ## Why memory budgets are uncomfortable
 
-It is easy to decide that the game should prepare more of the world in advance. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
+Loading a little more in advance sounds like an easy solution until you start looking at the memory budget. Doing so can make the appearance of new areas more dependable, but it can also require resources that are needed elsewhere.
 
 A streaming system often needs to accommodate the overlap between outgoing and incoming regions. The resources belonging to the old place may still be needed while the resources for the new place are being prepared.
 
@@ -142,13 +142,13 @@ Developers can allocate budgets to important categories of resources and observe
 
 Eviction policies also need care. If a resource is discarded the moment it ceases to be essential, a player travelling repeatedly across a boundary might force it to be loaded and discarded many times. A modest retention period or another form of hysteresis can reduce the resulting work.
 
-Retaining everything indefinitely has an obvious cost. The useful policy depends on the likelihood that a resource will be needed again, the cost of obtaining it and the other claims on the available memory.
+Retaining everything indefinitely has an obvious cost. Choose a retention policy according to how soon a resource might be needed, how expensive it is to retrieve and what else needs that memory.
 
 These are familiar considerations in cache design, but a game has the additional difficulty that the consequence of a poor decision may be visible immediately. The player notices the interruption without seeing the calculations responsible for it.
 
 ## A fast drive helps, but does not solve everything
 
-A faster storage device can reduce the amount of time spent obtaining data. This is especially valuable in a game that regularly requests new resources during movement.
+A fast drive can get the bytes to the machine sooner. This is especially valuable in a game that regularly requests new resources during movement.
 
 The improvement does not remove the other stages of preparation. The CPU may still need to decompress data and construct objects. The graphics system may still need to prepare pipelines and upload resources. The main thread may still have to perform work that cannot be delegated safely.
 
@@ -156,11 +156,11 @@ A game that runs well on a fast development computer might conceal a problem in 
 
 Insomniac's games provide useful examples of how these considerations can change the design of a journey. Its technical postmortems on *Sunset Overdrive* and *Marvel's Spider-Man* identify streaming as an important part of moving from level-based productions to large continuous environments and managing the assets required for a recognisable city. [^5] The sessions are evidence of the importance of the problem, not a basis for assuming that either title uses the illustrative grid described above.
 
-*Ratchet & Clank: Rift Apart* makes a rather different use of rapid preparation. Its dimensional transitions can change the environment as part of an authored sequence. Insomniac's GDC presentation describes rendering and input/output technology associated with those transitions. For the PC port, Nixxes also reported using DirectStorage 1.2 with GPU decompression, while recommending solid-state storage for the intended experience. [^6]
+*Ratchet & Clank: Rift Apart* makes a different use of rapid preparation. Its dimensional transitions can change the environment as part of an authored sequence. Insomniac's GDC presentation describes rendering and input/output technology associated with those transitions. For the PC port, Nixxes also reported using DirectStorage 1.2 with GPU decompression, while recommending solid-state storage for the intended experience. [^6]
 
 These examples illustrate two distinct demands. A game about moving through a city needs to prepare for a comparatively continuous journey whose exact route may change. A dramatic transition between dimensions can present an abrupt change of destination, with an opportunity to anticipate the circumstances of a particular sequence. Both benefit from appropriate resource preparation; they need not use precisely the same prediction and activation policies.
 
-The distinction is important when testing apparent streaming problems. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
+This matters when investigating a hitch that appears to be related to streaming. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The essay on shader stutter examines another possible cause of the same symptom.
 
 A useful performance trace can record the stages of loading, the time spent waiting for dependencies, the work performed on the main thread and the relevant presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
 
@@ -168,7 +168,7 @@ The practical goal is to arrange the work so that each stage has an appropriate 
 
 ## Designing for the journey that was not expected
 
-A streaming system can appear exceptionally capable when the player follows the route used during its development.
+The best-looking streaming demonstration may be the one whose route the developers already know.
 
 The interesting cases often arise when the player behaves differently. They travel at the maximum possible speed, turn around several times near a boundary or move rapidly between places using an ability that was added late in production.
 
@@ -178,7 +178,7 @@ The game can request the new destination before allowing the transition to compl
 
 Testing should include repeated movement across boundaries, fast traversal, unusual routes and a variety of graphics configurations. Cold and warm runs can reveal differences associated with caching. Lower-performing supported devices can expose problems a development machine obscures.
 
-It is worth examining what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
+Test what happens when the player changes direction before the request finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
 
 There should also be clear diagnostics for incomplete regions. A developer investigating a missing object needs to know whether it was never requested, is awaiting a dependency, failed to load or has been prepared but not activated.
 
@@ -186,7 +186,7 @@ An effective testing programme exercises the things the game permits, not merely
 
 ## Seamlessness is a means, not an obligation
 
-Some games benefit enormously from uninterrupted traversal. The ability to observe a destination, approach it and see the relationship between it and the surrounding landscape can be central to their identity.
+For some games, uninterrupted travel is a big part of the attraction. The ability to observe a destination, approach it and see the relationship between it and the surrounding landscape can be central to their identity.
 
 Other games have good reasons to divide their worlds into distinct places. A deliberate transition can establish a change in atmosphere, provide a moment of rest or allow the software to prepare an ambitious encounter without trying to conceal the work.
 
@@ -196,7 +196,7 @@ The achievement of streaming is that it gives designers more opportunities to ch
 
 When it works well, the player notices the mountain, the settlement beyond it and the route they have chosen. They do not need to consider the sequence of requests, allocations and state transitions that made the journey possible.
 
-The technology has preserved the continuity that matters.
+If I remember the road, the mountain and the settlement rather than the loading system, the technology has succeeded. It has given me a journey instead of a succession of resources.
 
 [^1]: Epic Games, [Level Streaming Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/level-streaming-overview-in-unreal-engine).
 [^2]: Epic Games, [World Partition in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-in-unreal-engine), including streaming sources.

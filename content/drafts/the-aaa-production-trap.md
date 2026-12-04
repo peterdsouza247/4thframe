@@ -1,6 +1,6 @@
 ---
 title: "The AAA Production Trap: The Case for Smaller Games"
-slug: the-aaa-production-trap
+slug: "the-aaa-production-trap"
 type: "Long read"
 description: "How budgets, organisational dependencies, risk, scope and discoverability shape modern game development, and why smaller games deserve room to succeed."
 summary: "The case for choosing the size of a game according to its creative ambitions rather than treating scale as an ambition in itself."
@@ -9,16 +9,16 @@ category: "Games / Industry"
 tags: ["Game industry", "Independent games", "Production", "Project management", "Game development"]
 related: ["ai-can-build-a-game-can-it-make-one-fun", "why-indian-game-studios-struggle", "dragon-age-trilogy-experimentation-industry", "greatest-game-developers-and-teams"]
 cover_label: "PRODUCTION"
-art: heroes
+art: "heroes"
 ---
 
-The first interesting thing about *Balatro* is not the size of the project that produced it. It is the discovery that a recognisable collection of playing cards can become the basis for an extraordinary variety of decisions. A relatively modest presentation conceals a game in which understanding the relationships between its parts can occupy a player for a great deal of time.
+*Balatro* can turn an ordinary deck of cards into an extraordinarily absorbing problem. *Clair Obscur: Expedition 33* offers something very different: striking art direction, a substantial RPG and turn-based encounters that demand your attention in between decisions.
 
-The first interesting thing about *Clair Obscur: Expedition 33* is rather different. It offers an ambitious role-playing adventure with distinctive visual direction, music, performances and a combat system that asks players to participate actively in turn-based encounters. Its existence is a useful reminder that a game can pursue substantial artistic ambitions without necessarily attempting to reproduce every convention of the largest productions.
+Neither game's most interesting quality is the size of the team that made it.
 
-Both are frequently invoked in arguments about the future of the games industry. It would be a mistake to interpret their success as proof that small games are inherently better businesses or better works of art.
+I enjoy ambitious games, and some of my favourites are enormous productions. I'm also interested in what a modest studio can accomplish when it concentrates on the particular experience it wants to offer. The success of *Balatro* or *Expedition 33* doesn't make the next small game a safe investment. Plenty of less visible projects never find a comparable audience.
 
-What they do offer is a reason to examine a particularly expensive assumption: that becoming a more successful developer should invariably involve making larger games.
+But their existence invites an uncomfortable question. Why do we so often assume that a successful game developer ought to make a bigger game next time?
 
 [TOC]
 
@@ -30,7 +30,7 @@ These were unusually visible productions, not a representative sample from which
 
 Such expenditure can purchase extraordinary work. Large teams can produce detailed environments, employ specialists in difficult areas and develop technology that would be beyond the means of a much smaller project.
 
-The difficulty is the relationship between that expenditure and the number of people who need to find the resulting product attractive.
+That expenditure changes how many people must find the game attractive before the project can recover its costs.
 
 Imagine two hypothetical games. One requires two million dollars to recover its relevant costs and the other requires one hundred million. Assume, purely for illustration, that each generates twenty-five dollars of retained revenue per copy after the deductions included in this simplified model. The first requires eighty thousand copies to recover its costs. The second requires four million.
 
@@ -38,7 +38,7 @@ Imagine two hypothetical games. One requires two million dollars to recover its 
 
 The assumptions are deliberately unrealistic as a description of any particular business. The projects might have different prices, revenue streams, distribution arrangements and obligations. The retained amount per copy might change as a game is discounted. Neither calculation describes cash flow or the timing of payments.
 
-The useful relationship remains. A larger financial commitment ordinarily creates a need for a larger expected return. If the organisation cannot tolerate an unsuccessful project of that size, the consequences of choosing an unpopular idea become more substantial.
+The arithmetic still tells us something important. A larger financial commitment ordinarily creates a need for a larger expected return. If the organisation cannot tolerate an unsuccessful project of that size, the consequences of choosing an unpopular idea become more substantial.
 
 This can affect decisions long before the game is released. A mechanic that might have been worth investigating in a modest project may be regarded as too uncertain to support a costly production. A familiar structure may be attractive partly because people already understand how to market it.
 
@@ -46,7 +46,7 @@ That is the production trap: the resources available to make something unusual i
 
 ## More people create more possibilities and more dependencies
 
-A game is the product of people whose work has to operate together. A character artist, an animator, a gameplay programmer and a level designer can each complete an excellent piece of work that is inappropriate to the result the other people are producing.
+A game can be full of excellent work that doesn't fit together. A character artist, an animator, a gameplay programmer and a level designer can each complete an excellent piece of work that is inappropriate to the result the other people are producing.
 
 A large team makes it possible to undertake many activities concurrently. That is an essential advantage when a project contains thousands of assets or a substantial collection of complicated systems. It also increases the importance of deciding how those activities depend on one another.
 
@@ -58,13 +58,13 @@ The problem is not simply the number of conversations required between members o
 
 Nevertheless, more content built upon an unsettled assumption increases the cost of discovering that the assumption was wrong.
 
-The useful distinction is between increasing production capacity and increasing the rate at which the project can make sound decisions. Hiring more artists can help produce environments. It cannot, by itself, establish whether the activity undertaken in those environments is enjoyable.
+Hiring people can increase production capacity without improving the rate at which a project makes sound decisions. Hiring more artists can help produce environments. It cannot, by itself, establish whether the activity undertaken in those environments is enjoyable.
 
 A large studio can address this through smaller experimental teams, clear ownership of decisions and deliberate sequencing of production. The point is not that size makes coordination impossible. It is that coordination has to become a deliberate part of the architecture of the organisation.
 
 ## The feature that has become too expensive to remove
 
-There is a particularly uncomfortable moment when a team discovers that an important mechanic is not having the intended effect.
+Imagine telling a team that the mechanic on which three departments have spent a year simply isn't fun.
 
 Perhaps a collection of locations was built around an exploration system that players find difficult to understand. Perhaps a narrative arrangement requires a succession of encounters that become tedious after the first few hours. A technically successful feature can still create an unsatisfactory experience.
 
@@ -82,7 +82,7 @@ The developer can ask what would have to be true for the rest of the proposed ga
 
 ## Focus is a production advantage
 
-A smaller game can have a particularly clear relationship between the work it contains and the experience it intends to offer.
+A focused game can make much more of every piece of authored material.
 
 *Balatro* concentrates much of its complexity in the interaction between cards, scoring rules and the choices made during a run. It does not need to construct a large collection of realistic environments to give those choices significance.
 
@@ -98,23 +98,23 @@ A project can become quite ambitious without becoming ambitious in every directi
 
 ## What Expedition 33 actually demonstrates
 
-Sandfall Interactive's *Clair Obscur: Expedition 33* is often described as a demonstration of the possibilities available to a relatively small team using contemporary tools.
+*Expedition 33* has become a prominent example of what a focused studio can accomplish with contemporary tools.
 
 In a 2026 interview, members of the studio discussed Unreal Engine's contribution to their work, including the usefulness of visual scripting and the ability of designers and technical artists to implement parts of the game's logic. The director also discussed the creative value of limitations and his reluctance to respond to success simply by making every aspect of the next project larger. [^4]
 
-This is a particularly useful account because it concerns choices about the work the team undertook, rather than simply the number of people employed.
+This is a useful account because it concerns choices about the work the team undertook, rather than simply the number of people employed.
 
 A general-purpose engine can provide facilities that would have been enormously expensive for a modest studio to develop independently. An appropriate production pipeline can allow people to make changes without requiring constant intervention from another department.
 
 The tools still require expertise. A complicated engine introduces its own performance, compatibility and maintenance problems. A studio can also depend on contractors, publishers, performers and other contributors outside its permanent staff. Its internal headcount should not be mistaken for a complete description of everyone who helped make the game.
 
-It would be especially misleading to treat the success of one unusually acclaimed project as a dependable prediction for a newly established studio. There are many less visible projects whose ambitions and resources did not produce a comparable result.
+One acclaimed project is a poor forecast for the finances of another studio. Many less visible projects didn't produce a comparable result despite considerable ambition and effort.
 
 What the example demonstrates is a possibility. A game can make a selective collection of ambitious commitments and use available technology to support them. It does not have to reproduce the production structure of the largest studios in order to offer an experience with a recognisable identity.
 
 ## The other risks of being small
 
-Reducing the financial scale of an individual project does not eliminate commercial risk.
+Smaller budgets don't make the business safe.
 
 A studio with a modest budget may have little opportunity to survive a disappointing launch. Its founders may be financing development from savings, undertaking contract work or postponing income while attempting to complete the project.
 
@@ -126,13 +126,13 @@ These are results from an industry survey, not a census of all game workers or b
 
 They do illustrate why it is important to consider the conditions under which the work takes place. A business can reduce its apparent expenditure by transferring a substantial portion of the risk to the people making the game. Unpaid labour, extended periods without income and unsustainable workloads are real costs, even when they are absent from a published development budget.
 
-The case for a more modest game should not become a case for expecting fewer people to perform the same amount of work.
+A smaller game shouldn't mean asking fewer people to do the same amount of work.
 
 It should be a case for deciding which work is necessary, funding it appropriately and providing a realistic opportunity to finish it.
 
 ## An excellent game still has to be found
 
-One of the difficulties in comparing famous independent games with famous blockbusters is that we are already looking at products that have attracted considerable attention.
+We tend to compare the independent games we've heard of with the blockbusters we've heard of. The projects nobody found are absent from the comparison.
 
 The projects that were completed without finding an audience are less likely to appear in such comparisons. The ones that never secured sufficient funding to reach release may be almost entirely invisible.
 
@@ -144,17 +144,17 @@ The importance of this work should be reflected in the project plan. A developer
 
 The work of reaching an audience can also provide useful evidence about the product. A demo may reveal whether people understand the central activity and whether it provides a reason to return. Feedback about a storefront description may expose a difference between the experience a team intends to offer and the one its prospective audience expects.
 
-The objective is not to reshape every game according to the most popular response to a marketing campaign. It is to discover whether there is an identifiable audience for the particular thing the team wants to make.
+Market research shouldn't turn every project into the most popular response to a survey. It is to discover whether there is an identifiable audience for the particular thing the team wants to make.
 
 This is a commercial responsibility as well as an artistic one. A sustainable independent studio needs to be able to continue making games after the one it is presently developing.
 
 ## A portfolio of experiments rather than promises
 
-There is room for a different kind of ambition within established studios.
+Established studios can choose a different kind of ambition too.
 
 A large publisher might reserve some capacity for projects whose objectives do not require the expenditure of a flagship production. Smaller releases can allow teams to investigate an unusual mechanic, work with a different audience or develop production methods that may become useful elsewhere.
 
-The important qualification is that such projects need appropriate expectations. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
+Such projects need expectations appropriate to their scale. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
 
 A development programme could establish several distinct points at which a project is evaluated. The first might examine whether the central activity is interesting. Another could assess whether the required content can be produced at a reasonable rate. Later decisions could concern the appropriate platforms, support commitments and audience.
 
@@ -168,15 +168,15 @@ The ability to choose where to concentrate limited resources is itself an import
 
 ## A more useful measure of ambition
 
-There is no reason to wish for the disappearance of expensive games. A large production can provide experiences that are difficult to produce in any other way, and the people who make those experiences deserve recognition for their work.
+I don't want expensive games to disappear. A large production can provide experiences that are difficult to produce in any other way, and the people who make those experiences deserve recognition for their work.
 
-There is also no reason to treat a smaller production as an inferior stage on the way to becoming a larger one.
+Nor should a smaller production be treated as an apprenticeship for a larger one.
 
 A game should be as large as the experience requires and as expensive as a responsible plan can support. If that experience depends on the relationship between a handful of beautifully considered systems, an enormous increase in content may make it no more interesting. If it depends on inhabiting an exceptionally detailed world, greater resources may be entirely appropriate.
 
-The business of making games becomes healthier when there is room for both possibilities. That means realistic expectations, appropriate funding, sustainable working conditions and a willingness to judge a project according to what it is trying to accomplish.
+The industry benefits when both possibilities have room to exist. That means realistic expectations, appropriate funding, sustainable working conditions and a willingness to judge a project according to what it is trying to accomplish.
 
-A developer who discovers something wonderful in a small game should have the freedom to make that small game wonderful. Success need not require them to turn it into something else.
+If a small game discovers a wonderful mechanic, I want its developers to have the opportunity to make the most of it. They shouldn't feel obliged to put an enormous open world around it simply because the last game sold well.
 
 [^1]: Game Developer (2023), [The Last of Us Part II and Horizon Forbidden West cost over $200M each to make](https://www.gamedeveloper.com/business/-i-the-last-of-us-part-ii-i-and-i-horizon-forbidden-west-i-cost-200m-each-to-make), reporting on development costs revealed during the FTC litigation.
 [^2]: TouchArcade (18 March 2024), [Balatro interview with LocalThunk](https://toucharcade.com/2024/03/18/balatro-interview-mobile-port-localthunk-dlc-plans-updates-new-jokers-demo-feedback/), on the game's development and demo.

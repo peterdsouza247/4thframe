@@ -1,6 +1,6 @@
 ---
 title: "Do We Actually Own Our Video Games?"
-slug: do-we-actually-own-our-video-games
+slug: "do-we-actually-own-our-video-games"
 type: "Long read"
 description: "Digital game ownership, server shutdowns and DRM examined through The Crew, offline installers and the engineering of an end-of-life plan."
 summary: "Why the right to use a game and the ability to keep playing it are two different things."
@@ -9,22 +9,22 @@ category: "Games / Industry"
 tags: ["Digital ownership", "Game preservation", "Software architecture", "Consumer rights", "DRM"]
 related: ["j2me-mobile-gaming-history", "retro-game-collections-worth-playing", "the-games-we-never-got-to-play", "consoles-deserved-better"]
 cover_label: "PRESERVATION"
-art: mass
+art: "mass"
 ---
 
-On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had announced its withdrawal from sale and explained that server infrastructure and licensing constraints were behind the decision to shut down the service. Owners were told that they would be able to play until that date. [^1]
+On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had announced its withdrawal from sale and attributed the shutdown to server infrastructure and licensing constraints. Owners were told they could play until that date. [^1]
 
-This is a peculiar fate for a racing game. An old console may break and a disc may be scratched. Both are familiar risks when keeping a collection of games. In this case, even a functioning machine with a copy of the software could no longer provide the official experience after the publisher stopped operating the necessary service.
+Imagine coming back to a racing game you bought years ago. The machine works; the copy is there. The missing component is somewhere else entirely, and somebody has decided to switch it off.
 
-Less than two years later, on 16 October 2025, Ubisoft introduced Hybrid Mode for *The Crew 2*, offering an offline alternative alongside the existing online game. [^2] That did not restore the first game, but it demonstrated a different possible outcome for a closely related product.
+On 16 October 2025, Ubisoft introduced Hybrid Mode for *The Crew 2*, allowing offline play alongside the online game. [^2] It didn't restore the first game, but it illustrated another possible future for a similar product.
 
-The contrast raises two questions. What does a customer actually acquire when paying for a digital game? And what could a developer do to give that purchase a useful life beyond the publisher's commercial interest in the game?
+I have a great fondness for returning to older games. The engineering of those two outcomes interests me as much as their commercial implications. What do we get when we buy a game, and which parts of the purchase can we reasonably expect to keep using?
 
 [TOC]
 
 ## What is being bought?
 
-The word ownership is doing a great deal of work in this argument. There are several different rights and capabilities that people often mean when they say they own a game.
+Ownership covers several different rights and practical capabilities.
 
 There is ownership of copyright and other intellectual property. Purchasing an ordinary copy of a game does not give the player a right to manufacture and sell copies of it or to use its characters commercially. A physical disc never provided that right either.
 
@@ -36,11 +36,11 @@ Finally, there is the actual ability to run the game. This is a technical questi
 
 The reverse is also possible: someone may have the technical ability to run a program without having the relevant legal permission to do so. The two matters should not be confused.
 
-For the ordinary customer, the last distinction can be particularly important. A consumer who says they own a game often means something modest: they expect to be able to return to the thing they paid for. They are not asking to acquire the rights to publish a sequel.
+For the person who bought the game, the final point may be the one that matters most. A consumer who says they own a game often means something modest: they expect to be able to return to the thing they paid for. They are not asking to acquire the rights to publish a sequel.
 
 ## A physical copy is not a complete answer
 
-It is tempting to treat physical media as the solution to all of these problems. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
+A shelf of cartridges looks like an attractive solution to this problem. A cartridge containing an entire self-contained game is indeed a useful means of keeping it. It can be played without asking a remote computer for permission, provided the necessary hardware remains functional.
 
 More recent physical games do not always have that property. A disc might contain only part of the required data, rely on a download for a playable version or require the same authentication service as the digital edition. A box with a disc in it does not guarantee an offline game.
 
@@ -48,11 +48,11 @@ Conversely, a complete digital installer for a DRM-free game can provide a consi
 
 GOG's Preservation Program is interesting in this respect because the company explicitly offers offline installers and describes ongoing compatibility work for selected older games. [^4] The installers address one part of preservation; the compatibility work addresses another. An executable that survives a company's closure may still fail to run on a future operating system.
 
-The useful comparison is therefore not simply between a disc and a download. It is between a game that retains enough of its dependencies to function independently and one whose crucial dependencies remain outside the customer's control.
+The meaningful comparison isn't the disc against the download. It is between a game that retains enough of its dependencies to function independently and one whose crucial dependencies remain outside the customer's control.
 
 ## The server is sometimes part of the game
 
-To understand why this is difficult, consider three hypothetical architectures. These are examples of common design possibilities rather than claims about the private implementation of any particular commercial title.
+Three hypothetical architectures illustrate why continued access can be such a difficult problem. These are examples of common design possibilities rather than claims about the private implementation of any particular commercial title.
 
 The first is a self-contained single-player game. Its executable contains the rules, its files contain the environments and other assets, and its save data resides on the player's computer. The developer may offer optional cloud storage, achievement synchronisation or updates. Provided those integrations are optional in practice, the game can remain playable when they are unavailable.
 
@@ -68,7 +68,7 @@ Preservation can have degrees. The goal may be continued access to a reasonable 
 
 ## Why not simply release the server?
 
-There are good reasons to consider a dedicated server that customers or communities can operate. It makes multiplayer less dependent on a single company and allows people to maintain the communities that make older games valuable.
+A server that players can operate themselves is one possible route to continued multiplayer. It makes multiplayer less dependent on a single company and allows people to maintain the communities that make older games valuable.
 
 However, commercial server systems are not always packaged as a single program that somebody can download and start. An online game might depend on managed databases, internal account services, external licences, proprietary middleware and moderation tools. Some components may contain confidential information or be shared with other products that remain in operation.
 
@@ -78,15 +78,15 @@ An older game whose architecture grew around internal company services can there
 
 A developer who knows a particular multiplayer mode will ultimately need to operate independently can define a narrow server interface and avoid unnecessary dependencies on internal systems. A publisher can negotiate the rights required for a future distribution of the relevant components. These decisions are considerably easier to make when the system is being designed than when its team is being reassigned.
 
-There is no need to publish private production credentials, customer information or every component of a commercial backend to give an older multiplayer game a future. The useful objective is to distribute a supported, lawful subset that allows meaningful play.
+Giving a game a future needn't involve releasing private credentials, customer records or the entire commercial backend. Distribute the supported, lawful subset needed for meaningful play.
 
 ## An end-of-life plan belongs in the design document
 
-Software engineers routinely consider what happens when an external service fails. A payment system should not charge somebody twice because a response timed out. A local application should not corrupt its files because its cloud synchronisation service is unavailable. A game ought to consider a longer-lived version of the same problem: what happens when the external service never returns?
+Software engineers spend a lot of time thinking about what happens when something else stops working. A payment system should not charge somebody twice because a response timed out. A local application should not corrupt its files because its cloud synchronisation service is unavailable. A game ought to consider a longer-lived version of the same problem: what happens when the external service never returns?
 
 A useful end-of-life plan begins by identifying which features are required for the ordinary use of the game. Authentication, save data, progression, matchmaking, content delivery, purchases and remote configuration deserve particular attention.
 
-An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. The important work is ensuring that those boundaries remain real as new features are added.
+An offline-capable single-player game could keep its core simulation separate from its account services, provide a local save format and make online integrations optional. Keep those boundaries intact when adding features.
 
 For a hybrid game, the developer could define how an offline profile is created and what progress can safely be transferred. If online and offline progression can diverge, the game must communicate that. There may be good reasons not to allow an arbitrary local save into a competitive online economy.
 
@@ -104,7 +104,7 @@ This does not tell us precisely what the original development team would have ha
 
 What it demonstrates is that an online-oriented racing game can, in suitable circumstances, be adapted into a product with an official offline mode. That is a useful distinction in a debate where the technical difficulty of preservation is sometimes treated as proof of its impossibility.
 
-It also shows why the design of progression matters. A game that previously expected a remote system to provide its authoritative profile needs a considered alternative for local play. An offline mode is not simply a new menu option. It changes which component is responsible for the player's experience.
+It also shows why the design of progression matters. A game that previously expected a remote system to provide its authoritative profile needs a considered alternative for local play. That offline button changes who owns the authoritative state of the game.
 
 ## What the law can and cannot fix
 
@@ -124,27 +124,27 @@ Consumer rights depend on jurisdiction, the contract and the circumstances of a 
 
 ## Why preserve something that nobody is buying?
 
-There is a reasonable commercial argument against operating every old game indefinitely. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
+No company can reasonably be expected to operate every server forever. Servers cost money, dependencies become insecure and developers move to other work. A small community might not justify maintaining a large commercial infrastructure.
 
 Preservation does not necessarily require an indefinite commitment to that infrastructure. It asks whether there is a way to retain a meaningful experience without it.
 
-There is also a cultural cost to losing games. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
+Losing games has a cultural cost too. A racing game may preserve a particular approach to world design, a multiplayer title may document an important community and a small experimental game may contain a mechanic that is worth examining long after it stopped being commercially viable.
 
 Games are difficult cultural artefacts to preserve because so much of their significance lies in what happens when people interact with them. Keeping a trailer and a collection of screenshots can preserve some history. They do not reproduce the experience of driving across a country, working out a route or sharing a world with somebody else.
 
-A company cannot reasonably promise that every game will remain compatible with every future machine. It can make a more limited and useful commitment about the avoidable dependencies that are within its control. It can also tell customers which portions of the game depend on continued commercial operation before they spend their money.
+Future hardware compatibility isn't something a company can guarantee indefinitely. It can make a more limited and useful commitment about the avoidable dependencies that are within its control. It can also tell customers which portions of the game depend on continued commercial operation before they spend their money.
 
 ## What the customer should be able to ask
 
-A storefront could make a game easier to understand by answering a few straightforward questions. Can the core game be played without an account or internet connection? Can an installer or complete copy be retained? Where is progress stored? Which advertised features require external services? Has the publisher disclosed an end-of-life policy?
+I'd like a storefront to answer a few fairly straightforward questions before I buy the game. Can the core game be played without an account or internet connection? Can an installer or complete copy be retained? Where is progress stored? Which advertised features require external services? Has the publisher disclosed an end-of-life policy?
 
 The answers will differ between games, and a customer may happily pay for a clearly described online-only experience. A person who wants to revisit a game in fifteen years might make a different choice. Both should have enough information to make that decision.
 
-There is a similar opportunity for developers. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
+Developers have a similar opportunity. A preservation-conscious architecture can be a useful part of a game's identity, rather than a regrettable obligation considered only when revenue has disappeared.
 
 The question of whether we own a video game is complicated by contracts, copyright and technical design. The question of whether a game will still start when we return to it is often much simpler to test.
 
-Perhaps that is where a better relationship between publishers and players can begin. If someone pays to explore a world, it should be clear whether they are receiving a world they can keep visiting or a ticket to a place whose doors may eventually close.
+I know that a purchase cannot guarantee every future version of a machine, every online community or every licence. I would simply like to know, before I pay, whether I'm buying an adventure I can revisit or a ticket to one that may eventually close.
 
 [^1]: Ubisoft, [An Update on The Crew](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/3u0la29yUBGBzYlwKp5QMZ), announcing the planned closure on 31 March 2024.
 [^2]: Ubisoft, [The Crew 2 Hybrid Mode is now available](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/zs6ZFyLEQvKbFskEJZolR), 16 October 2025.

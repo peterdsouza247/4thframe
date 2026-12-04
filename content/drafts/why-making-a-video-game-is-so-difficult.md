@@ -6,27 +6,25 @@ description: "Why game development is difficult even with modern engines: uncert
 summary: "The surprising distance between a successful prototype and a game that a stranger can enjoy from beginning to end."
 deck: "Building the software is an enormous task. Finding out what software is worth building is another one."
 category: "Games / Industry"
-tags: ["Game development","Software engineering","Game design","Game production","Testing"]
-related: ["ai-can-build-a-game-can-it-make-one-fun","the-hidden-complexity-of-a-save-game","the-technology-behind-seamless-worlds"]
+tags: ["Game development", "Software engineering", "Game design", "Game production", "Testing"]
+related: ["ai-can-build-a-game-can-it-make-one-fun", "the-hidden-complexity-of-a-save-game", "the-technology-behind-seamless-worlds"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-A programmer creates a character that can move around a room. They add an opponent, a means of attacking and a condition under which the opponent can be defeated. The encounter works.
+The first victory in a game project can be a wonderfully misleading thing. Your character moves. An opponent attacks. Press the right button and the opponent falls over. All of a sudden, you can play something that wasn't there yesterday.
 
-A surprisingly large proportion of the difficult questions remain unanswered.
+Then you realise how much is still unknown.
 
-Is the opponent interesting to fight? Can the player understand what it is doing? Does the encounter remain interesting when it is repeated? Can the team create twenty variations of the room without making all of them feel identical? Will the software behave appropriately when the player performs an action the programmer did not anticipate?
+I've encountered this in my own projects. In *Harrowick*, the existence of a working escort system didn't settle whether leaving the lantern and returning to it would make for an interesting adventure. In *Stancebreaker*, legal card plays didn't automatically produce the rhythm I wanted from a duel. The software could be doing precisely what I'd asked it to do.
 
-A video game is difficult to make because its success depends on more than the correctness of its individual parts. Those parts have to create an experience that somebody else has good reasons to enjoy.
-
-Modern engines and tools have made an impressive range of tasks available to small teams. They have not removed the need to discover which tasks are worth undertaking.
+As a programmer, I'm fascinated by the fact that games bring together so many familiar engineering problems and then add a rather elusive requirement: someone needs to enjoy the result. Modern engines help us enormously with the first part. They cannot settle the second on our behalf.
 
 [TOC]
 
 ## A specification cannot settle whether the game is fun
 
-A conventional software requirement may establish that a user should be able to transfer an amount between two accounts. The implementation has a recognisable set of obligations. It needs to calculate the correct values, protect the relevant data and provide a useful account of the result.
+Think of a conventional software requirement: transfer an amount between two accounts. The implementation has a recognisable set of obligations. It needs to calculate the correct values, protect the relevant data and provide a useful account of the result.
 
 A game may have similarly precise requirements concerning inventory, saving or movement. Its most important creative objectives are often less readily expressed.
 
@@ -34,37 +32,37 @@ Suppose a game is intended to make the player feel responsible for a group of tr
 
 Tracy Fullerton's playcentric approach to game design emphasises practical experimentation and playtesting. [^1] The relevant lesson is that the experience needs to be investigated while the team is still capable of changing the rules that produce it.
 
-A prototype is therefore not merely a rudimentary version of a known product. It can be a means of discovering what the product should become.
+A prototype isn't necessarily the first crude version of a settled design. Sometimes it is how we discover the design.
 
 ## The difficulty multiplies between features
 
-Consider a hypothetical character action game with a movement system, combat system and inventory. Each can function correctly in a deliberately constructed test.
+Imagine a character action game with movement, combat and inventory systems. Each can function correctly in a deliberately constructed test.
 
 Now allow the player to change weapons while moving. They can be interrupted by an enemy. Their character may acquire an item at the same moment that they are defeated. The software might permit saving during the encounter.
 
-Each new permission changes the circumstances in which the existing systems have to operate. The difficulty is not simply adding another procedure to a collection of procedures. It is preserving the relationships between them.
+Every additional permission changes the situations the older systems have to handle. Adding the new feature may be the easy part. It is preserving the relationships between them.
 
 An animation can finish after the character has entered a different state. A delayed event can refer to an object that no longer exists. A resource can be recorded as having been spent by one system but not by another.
 
 Robert Nystrom's *Game Programming Patterns* examines ways of organising recurring problems in game software, including game loops, state and communication between systems. [^2] Such patterns are useful when they make responsibilities and relationships comprehensible. They do not remove the need to define which relationships should exist.
 
-A small game benefits from a clear account of the important rules. Which system owns a character's health? When is an action permitted to change it? What needs to remain true after an interrupted action? These decisions make later testing and modification considerably easier.
+Small games need clear ownership of their important rules too. Which system owns a character's health? When is an action permitted to change it? What needs to remain true after an interrupted action? These decisions make later testing and modification considerably easier.
 
 ## A game is also a large collection of authored material
 
-An enemy is not simply an algorithm capable of selecting an attack. It may require a visual identity, animations, audio, collision geometry, data describing its attacks and appropriate circumstances in which to appear.
+The enemy's decision-making algorithm is only one of its many ingredients. It may require a visual identity, animations, audio, collision geometry, data describing its attacks and appropriate circumstances in which to appear.
 
-The materials need to agree. An attack whose collision becomes active considerably earlier than its animation suggests can be difficult to interpret. An enemy whose appearance implies enormous strength but behaves like a fragile ordinary opponent may undermine the intended experience.
+Those assets have to tell the same story as the rules. An attack whose collision becomes active considerably earlier than its animation suggests can be difficult to interpret. An enemy whose appearance implies enormous strength but behaves like a fragile ordinary opponent may undermine the intended experience.
 
 An appropriate asset pipeline gives the team a means of producing, validating and updating these materials. Naughty Dog's public presentation on *Uncharted 2* art direction describes the process of taking environmental concepts into interactive three-dimensional spaces. [^3] It illustrates the amount of coordination associated with making an attractive image into a place where meaningful gameplay can occur.
 
-A small studio does not need to reproduce a large studio's tools. It does need to understand the work required to turn a concept into an asset that can be used reliably.
+You needn't recreate a large studio's toolset. It does need to understand the work required to turn a concept into an asset that can be used reliably.
 
-Consistent names, documented sprite dimensions and automatic checks for missing resources are inexpensive starting points. They can prevent a surprisingly large amount of repeated investigation when new content is introduced.
+As someone who has had to integrate sprites and other assets, I appreciate simple conventions: consistent names, known dimensions and checks that catch a missing file. They can prevent a surprisingly large amount of repeated investigation when new content is introduced.
 
 ## The game has to operate in real time
 
-An ordinary application can occasionally take a moment to perform an expensive calculation without substantially affecting the user's ability to complete its intended task. In a game, a similar delay can change the result of an action.
+In many ordinary applications, waiting a moment for an expensive calculation is a minor inconvenience. In a game, a similar delay can change the result of an action.
 
 At sixty presented frames per second, the interval between frames averages approximately 16.7 milliseconds. Not every game requires that particular presentation rate, and different systems may execute at different frequencies. The example nevertheless illustrates how little time is available to prepare a continuously responsive experience.
 
@@ -72,11 +70,11 @@ The work can include simulation, collision, animation, resource loading and rend
 
 The technical articles in Fourth Frame's earlier collection examine several of these problems separately. Streaming manages the preparation of a world whose resources cannot all be available at once. Save systems preserve the relevant history of an adventure. Rendering preparation can interrupt the display of an otherwise correctly functioning simulation.
 
-Together they demonstrate a useful principle: a correct result that arrives too late may not be a satisfactory result.
+The lesson is one worth remembering in real-time software: a correct result can arrive too late.
 
 ## The player is an excellent source of unusual circumstances
 
-A developer becomes familiar with the route through a game that demonstrates its intended features. A newcomer has no such obligation.
+I know how I'm supposed to play the game I've built. A newcomer has the lovely freedom of ignoring that intention.
 
 They might try to interact with a decorative door, leave a conversation halfway through it or use an ability in a place that seemed too unimportant to test. Their choices can reveal a flaw in the software. They can also reveal that the interface has communicated an intention the designer did not mean to express.
 
@@ -84,21 +82,21 @@ An effective testing programme distinguishes those problems. Automated checks ca
 
 Accessibility adds further considerations. Microsoft's Xbox Accessibility Guidelines offer a useful collection of design and testing questions concerning how people perceive information and operate games. [^4] A game that works on the developer's machine with the developer's preferred input arrangement has not necessarily established that its intended audience can use it.
 
-The work continues across supported hardware, storage conditions, display sizes and input methods. Every additional platform is a commitment to establish some degree of readiness on that platform, not merely another destination to which a build can be exported.
+Testing has to continue across the supported hardware, storage conditions, screen sizes and controls. Every new platform adds a responsibility. A successful export doesn't establish that the game is ready for somebody to play there.
 
 ## A small game still has to be finished
 
-A prototype can demonstrate the interesting part of an idea while leaving out most of the circumstances associated with a complete product.
+The prototype may demonstrate the lovely part of your idea while omitting almost everything a stranger needs to enjoy it.
 
 A release needs a useful beginning, some appropriate means of explaining its rules, a coherent collection of activities and a way to preserve the progress it promises to preserve. It needs distribution arrangements, support information and a comprehensible description of what somebody will receive.
 
 Supergiant's account of developing *Hades* in Early Access describes the importance of evolving the game with community feedback. [^5] That is an example of a production arrangement intended to preserve opportunities for learning while work continues. It is not evidence that every prototype should be sold before it is finished.
 
-A small studio can benefit from defining the smallest complete experience it can provide. That experience might be considerably less elaborate than the first concept. If it is coherent, enjoyable and supportable, the reduction in scope may represent a substantial improvement in the project.
+A small studio can benefit from defining the smallest complete experience it can provide. That experience might be much less elaborate than the first concept. If it is coherent, enjoyable and supportable, the reduction in scope may represent a substantial improvement in the project.
 
 Making a video game is difficult because software engineering, creative judgement and production decisions continually influence one another. Making a good one requires the team to recognise when an accomplishment in one area has failed to address a problem in another.
 
-The moment a stranger plays the game is still one of the most useful moments in development. It is when the things that have been built acquire a purpose beyond the work required to build them.
+The moment somebody plays a build without needing the developer beside them is an especially interesting one. They may miss the feature you've spent weeks on and find a little delight you hadn't considered. That is when making the game begins to teach you what the game ought to be.
 
 [^1]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site and overview.
 [^2]: Robert Nystrom, [Game Programming Patterns](https://gameprogrammingpatterns.com/), online book.

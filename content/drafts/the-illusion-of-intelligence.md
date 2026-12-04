@@ -1,6 +1,6 @@
 ---
 title: "The Illusion of Intelligence"
-slug: the-illusion-of-intelligence
+slug: "the-illusion-of-intelligence"
 type: "Long read"
 description: "How game AI creates believable opponents through perception, state machines, behaviour trees, planning, navigation and the design of readable encounters."
 summary: "Why enemies that appear clever are often the product of carefully chosen rules and surprisingly modest algorithms."
@@ -9,22 +9,22 @@ category: "Games / Technology"
 tags: ["Artificial intelligence", "Game design", "Software engineering", "Enemy design"]
 related: ["halo-starting-over", "harrowick-when-enemy-telegraphs-become-visual-noise", "the-anatomy-of-perfect-combat", "ai-can-build-a-game-can-it-make-one-fun"]
 cover_label: "GAME AI"
-art: halo
+art: "halo"
 ---
 
-An enemy in *Halo: Combat Evolved* is surprisingly capable of changing the character of a fight simply by reacting to what has happened around it. A group of Grunts accompanied by an Elite presents a different problem from the same group once its leader is gone. The player has an immediate reason to pay attention to relationships between opponents rather than simply to the quantity of health remaining on the screen.
+Take away the Elite in *Halo: Combat Evolved* and the Grunts suddenly become a different problem. The same opponents are still on the battlefield, but their behaviour has changed. That's one of the reasons I still find the original *Halo* fascinating as a shooter.
 
-In a different sort of game, an opponent might investigate a sound, search the wrong room and eventually abandon the search. The fact that it has failed to find the player may be a particularly convincing demonstration of its intelligence. It appears to have formed a reasonable belief about something it does not know.
+A guard in a stealth game offers another excellent example. You make a noise in the next room. He investigates, searches in the wrong place and eventually gives up. His failure to find you can be the most convincing thing about him.
 
-Neither example requires an opponent with a human understanding of its circumstances. The developer has to provide enough machinery for characters to receive information, decide what to do and perform an action. The level and encounter designers have to give those actions an interesting purpose. The presentation then has to allow the player to recognise enough of the process to respond.
+Neither character needs human intelligence. Each needs enough information to make a decision, somewhere interesting to carry it out and behaviour the player can understand.
 
-This is what makes traditional game AI such an interesting branch of software engineering. Its success is partly a property of the algorithm, partly a property of the world in which the algorithm operates and partly a property of the person watching the result.
+As a programmer, I like the distinction between a sophisticated decision-making system and an opponent who is enjoyable to outwit. Traditional game AI is a wonderful subject because the second can be achieved with a surprisingly modest version of the first.
 
 [TOC]
 
 ## What does the enemy actually know?
 
-A useful place to begin is the distinction between the state of the game and the information available to an individual character.
+Start with what the guard actually knows, rather than everything the program knows.
 
 The game engine usually knows the position of every relevant object. A guard need not be given access to that information when deciding whether to search for a player. The perception system can provide a more limited account of the environment based on the guard's location, the direction it faces, obstructions and events such as a nearby sound.
 
@@ -36,11 +36,11 @@ This lets the character behave differently when it has direct evidence and when 
 
 Epic's AI Perception documentation describes a system that collects sensory events and exposes them to other parts of the AI framework. [^1] The principle is useful regardless of engine. Perception is a source of evidence; the decision about what that evidence means belongs elsewhere.
 
-If a guard is allowed to read the actual position of a hidden player, it can find them with impressive efficiency. The resulting encounter may be considerably less interesting. The ability to form an inaccurate belief is often essential to the experience of outwitting an opponent.
+Give a guard access to the player's true position and you've created an impressively efficient, thoroughly miserable game of hide-and-seek. The resulting encounter may be much less interesting. The ability to form an inaccurate belief is often essential to the experience of outwitting an opponent.
 
 ## A state machine is a good beginning
 
-For an enemy with a modest set of behaviours, a finite-state machine can be an effective design. At any particular moment it is patrolling, investigating, pursuing, attacking or recovering. Conditions determine when it changes from one state to another.
+A finite-state machine is a practical solution for an enemy with a handful of behaviours. At any particular moment it is patrolling, investigating, pursuing, attacking or recovering. Conditions determine when it changes from one state to another.
 
 Imagine a guard whose patrol is interrupted when a sound is heard. The guard investigates the reported position. If it sees the player, it pursues. Once within attack range it attacks, subject to the rules of the combat system. If it loses sight of the player it can search the last known location before returning to patrol.
 
@@ -54,11 +54,11 @@ One approach is to divide the state machine into smaller responsibilities. A hig
 
 These systems still need clear boundaries. A high-level intention to run away should not silently bypass the recovery rules of an attack unless the game deliberately allows it. An intention is a request to another part of the game, not permission to ignore every other rule.
 
-A small state machine is often preferable to a more fashionable architecture when the character's requirements are simple. The important question is whether the implementation remains comprehensible as those requirements change.
+A small state machine is often preferable to a more fashionable architecture when the character's requirements are simple. Choose the architecture you can still understand when another behaviour is added.
 
 ## Behaviour trees and priorities
 
-A behaviour tree organises decisions as a hierarchy of tasks and conditions. A selector can examine alternatives in order of priority, while a sequence requires a series of steps to succeed. Individual tasks may complete immediately, fail or remain active over several updates.
+A behaviour tree arranges decisions into a hierarchy of tasks and conditions. A selector can examine alternatives in order of priority, while a sequence requires a series of steps to succeed. Individual tasks may complete immediately, fail or remain active over several updates.
 
 A possible guard tree might first consider an urgent need to escape danger. If that does not apply, it can consider whether there is an appropriate target to fight. If there is no visible target, it can investigate recent evidence. Finally it can resume its ordinary routine.
 
@@ -72,11 +72,11 @@ The separation helps with debugging. A developer can inspect whether the charact
 
 Behaviour trees are not a guarantee of good structure. A large tree with numerous exceptions and conditions can become as difficult to understand as a poorly maintained state machine. A task that remains active must be able to respond appropriately when a higher-priority branch interrupts it. Reservations, movement requests and animations may need to be cancelled.
 
-It is particularly important that a task should report failure when it cannot proceed. A character that waits indefinitely for a destination it can never reach is not demonstrating admirable determination. It is waiting for a software event that will not occur.
+A task needs a way to fail when it cannot proceed. A character that waits indefinitely for a destination it can never reach is not demonstrating admirable determination. It is waiting for a software event that will not occur.
 
 ## Utility systems and competing intentions
 
-A priority order can be too rigid when several reasonable actions compete with one another. A wounded opponent might prefer to retreat when far from an ally but decide to remain if it is already in an exceptionally strong position.
+A fixed priority can make a perfectly reasonable enemy behave quite unreasonably when circumstances change. A wounded opponent might prefer to retreat when far from an ally but decide to remain if it is already in an exceptionally strong position.
 
 A utility system assigns scores to candidate actions according to the current circumstances. The scores describe how appropriate the actions are according to rules chosen by the designers. The highest eligible score, or a controlled choice among sufficiently promising scores, can determine what the character does.
 
@@ -92,7 +92,7 @@ Utility systems are useful when designers need to express preferences instead of
 
 ## Planning a sequence of actions
 
-Some decisions require more than selecting an immediately available action. A character might need to reach a safe position, obtain a useful object or change the circumstances before its preferred action is possible.
+Sometimes the character needs to prepare for an action before it can perform it. A character might need to reach a safe position, obtain a useful object or change the circumstances before its preferred action is possible.
 
 Goal-oriented action planning represents actions in terms of their conditions, effects and costs. A planner attempts to construct a sequence that produces a desired state. It can compare different routes through the possible actions rather than requiring the developer to explicitly prescribe every sequence.
 
@@ -108,7 +108,7 @@ The visible impression of tactics in a game such as *F.E.A.R.* also owes much to
 
 ## Getting there is another problem
 
-An AI that has chosen to investigate a location still needs to reach it. Navigation is closely related to decision-making but has a different responsibility.
+Deciding to visit a room is no guarantee that the character knows how to get there. Navigation is closely related to decision-making but has a different responsibility.
 
 A navigation mesh represents regions through which a character can move. A pathfinding system can search connections between regions to identify a route. A* uses accumulated cost and an estimate of the remaining cost to prioritise the search. With appropriate assumptions about the graph and heuristic, it can find a lowest-cost path.
 
@@ -122,7 +122,7 @@ A good debugging display can show the intended destination, the current route, t
 
 ## The appearance of teamwork
 
-Several enemies do not necessarily need a sophisticated model of one another's intentions to create a convincing group encounter. Sometimes relatively simple shared rules can produce the desired effect.
+Convincing teamwork needn't require every enemy to understand every other enemy's plan. Sometimes relatively simple shared rules can produce the desired effect.
 
 A group system might limit how many characters are permitted to approach within striking distance simultaneously. Other characters can seek useful positions, threaten the player or protect their companions. A reservation system can prevent several enemies selecting the same destination.
 
@@ -132,11 +132,11 @@ Communication is useful here for both the characters and the player. An enemy ca
 
 This also illustrates why an enemy can appear more intelligent after a change to its animation or sound design, even when the decision algorithm has not changed. The information about what it intends to do has become clearer.
 
-Conversely, adding complicated decisions that have no discernible effect on the player's choices may consume substantial resources without improving the encounter. An excellent internal representation of tactical preferences is less valuable than one that produces interesting and recognisable behaviour.
+Complicated decisions that never change how a player fights can cost the game resources without improving the encounter. An excellent internal representation of tactical preferences is less valuable than one that produces interesting and recognisable behaviour.
 
 ## Performance and the problem of repetition
 
-AI does not have an unlimited share of a game's processing time. Perception queries, navigation searches and planning can be expensive when many characters perform them together. A game that spends too long choosing enemy actions can make the entire encounter unpleasant by disrupting the timing of player input and rendering.
+The enemy doesn't get an unlimited allowance of the game's processing time. Perception queries, navigation searches and planning can be expensive when many characters perform them together. A game that spends too long choosing enemy actions can make the entire encounter unpleasant by disrupting the timing of player input and rendering.
 
 A developer can distribute work over several updates, respond to changes in relevant information and reserve the most expensive computations for circumstances in which they are useful. A character following a clear route need not request a new route every frame. A search may be cancelled if its original purpose has disappeared.
 
@@ -146,17 +146,17 @@ Random selection among plausible alternatives can make encounters less predictab
 
 A useful test is to provide a fixed set of circumstances and a reproducible random seed, record the character's observations and decisions, and compare the resulting behaviour when an AI rule is changed. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
 
-The traces establish how the software behaved. They do not establish that a person found it convincing.
+A trace explains the enemy's behaviour. Ask a player whether it was convincing.
 
 ## An interesting opponent is the objective
 
-It is easy to make an opponent extremely effective by giving it information the player lacks, eliminating its response delays and allowing it to pursue the most advantageous action at every opportunity.
+An omniscient opponent with instant reactions is relatively easy to make. It's much harder to make one worth fighting.
 
-That may be appropriate for a narrow kind of simulation. Most entertainment games have a rather different objective. They need opponents whose actions provide opportunities to understand, anticipate and respond. The enemies must occasionally be allowed to make mistakes, and those mistakes should make sense within the rules of the game.
+That may be appropriate for a narrow kind of simulation. Most entertainment games have a different objective. They need opponents whose actions provide opportunities to understand, anticipate and respond. The enemies must occasionally be allowed to make mistakes, and those mistakes should make sense within the rules of the game.
 
 A guard that investigates a misleading sound, a frightened Grunt and a fighter that commits to the wrong attack all give the player something interesting to do. They create a relationship between the intelligence represented by the software and the intelligence exercised by the person playing.
 
-The achievement of a well-designed opponent is not that it leaves us astonished by the complexity of the program behind it. It is that we spend the encounter thinking about the opponent instead of the program.
+The Grunt runs, the guard searches the wrong room, the fighter commits to a bad attack. Suddenly the player has a reason to think. The algorithm has done its job when you're thinking about the enemy rather than the algorithm.
 
 [^1]: Epic Games, [AI Perception in Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/ai-perception-in-unreal-engine).
 [^2]: Epic Games, [Behavior Tree Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview), including blackboards and event-driven execution.
