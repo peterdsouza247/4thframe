@@ -209,5 +209,31 @@
       "Player psychology",
       "Software engineering"
     ]
-  }
+  },
+  "further_reading": [
+    {
+      "slug": "best-nonfiction-books-about-video-games",
+      "focus": "Video game history, journalism and developer memoirs"
+    },
+    {
+      "slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games",
+      "focus": "Production lessons from ten reported game projects"
+    },
+    {
+      "slug": "understanding-the-human-cost-of-video-game-development",
+      "focus": "Crunch, layoffs and sustainable careers"
+    },
+    {
+      "slug": "why-making-a-video-game-is-so-difficult",
+      "focus": "Creative uncertainty and the engineering of games"
+    },
+    {
+      "slug": "what-independent-developers-can-learn-from-aaa-studios",
+      "focus": "Practical production methods for small studios"
+    },
+    {
+      "slug": "game-development-books-every-aspiring-developer-should-read",
+      "focus": "A practical reading and learning path"
+    }
+  ]
 }

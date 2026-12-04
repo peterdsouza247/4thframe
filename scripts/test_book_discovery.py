@@ -66,6 +66,35 @@ class BookDiscovery(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing companion essays"):
             discovery.main()
 
+    def test_optional_further_reading_is_linked_only_when_live(self):
+        config = self.root / "content/book/book.json"
+        book = json.loads(config.read_text())
+        book["further_reading"] = [
+            dict(slug="optional", focus="Production"),
+            dict(slug="unpublished", focus="History"),
+        ]
+        self.write_json("content/book/book.json", book)
+        self.write_json("content/articles.json", [dict(slug="example")])
+        template = ('<h1>Article</h1><!-- topics:start -->'
+                    '<aside class="related-stories" aria-label="Related stories"><ul></ul></aside>'
+                    '<!-- topics:end -->')
+        for slug in ("example", "optional"):
+            page = self.root / "stories" / slug / "index.html"
+            page.parent.mkdir(parents=True)
+            page.write_text(template, encoding="utf-8")
+        discovery.main()
+        hub = self.root / self.relative / "index.html"
+        self.assertNotIn("Behind the Games", hub.read_text())
+        self.write_json("content/articles.json", [dict(slug="example"), dict(slug="optional")])
+        discovery.main()
+        self.assertIn('href="../../stories/optional/"', hub.read_text())
+        self.assertNotIn('href="../../stories/unpublished/"', hub.read_text())
+        optional = self.root / "stories/optional/index.html"
+        self.assertEqual(optional.read_text().count("Explore The Science of Play"), 1)
+        before = hub.read_bytes(), optional.read_bytes()
+        discovery.main()
+        self.assertEqual(before, (hub.read_bytes(), optional.read_bytes()))
+
 
 if __name__ == "__main__":
     unittest.main()

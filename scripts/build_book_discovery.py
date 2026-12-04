@@ -32,8 +32,12 @@ def main():
             raise ValueError("Existing book page has missing companion essays; review before rebuilding.")
         print("Book discovery page deferred until all 25 companion essays are published.")
         return
+    # Further reading is optional and may be published incrementally.
+    further = [ch for ch in book.get("further_reading", [])
+               if ch["slug"] in live and (ROOT / "stories" / ch["slug"] / "index.html").is_file()]
+    linked = planned + further
     titles = {}
-    for ch in planned:
+    for ch in linked:
         page = (ROOT / "stories" / ch["slug"] / "index.html").read_text(encoding="utf-8")
         match = re.search(r"<h1[^>]*>(.*?)</h1>", page, flags=re.S)
         if not match:
@@ -46,6 +50,10 @@ def main():
         links = "".join(f'<li><a href="../../stories/{h(ch["slug"])}/">{h(titles[ch["slug"]])}</a>'
                         f' — {h(ch["focus"])}</li>' for ch in part["chapters"])
         sections.append(f'<section><h2>{h(part["title"])}</h2><ol>{links}</ol></section>')
+    if further:
+        links = "".join(f'<li><a href="../../stories/{h(ch["slug"])}/">{h(titles[ch["slug"]])}</a>'
+                        f' — {h(ch["focus"])}</li>' for ch in further)
+        sections.append('<section><h2>Behind the Games: further reading</h2><p>Independent reading guides and articles on the people and practice of game development.</p><ul>' + links + '</ul></section>')
     schema = {"@context": "https://schema.org", "@type": "WebPage", "name": web["title"],
               "url": canonical, "description": web["description"], "inLanguage": "en",
               "mainEntity": {"@type": "Book", "name": book["title"],
@@ -104,7 +112,7 @@ def main():
     homepage.write_text(home, encoding="utf-8")
     # Reciprocal crawlable link in the builder-owned related-stories section.
     link = f'<li><a href="../../{h(relative)}">Explore The Science of Play</a></li>'
-    for ch in planned:
+    for ch in linked:
         page = ROOT / "stories" / ch["slug"] / "index.html"
         markup = page.read_text(encoding="utf-8")
         marker = r'(<!-- topics:start -->.*?<aside class="related-stories" aria-label="Related stories">.*?</ul>)(</aside>.*?<!-- topics:end -->)'
@@ -121,7 +129,7 @@ def main():
     rows = [row for row in rows if row["url"] != relative]
     rows.append(dict(title=book["title"] + ": " + book["subtitle"], url=relative,
                      type="Long read", description=web["description"], tags=web["tags"],
-                     body=book["description"] + " " + " ".join(ch["focus"] for ch in planned)))
+                     body=book["description"] + " " + " ".join(ch["focus"] for ch in linked)))
     search_path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     ET.register_namespace("", NS)
     sitemap_path = ROOT / "sitemap.xml"
