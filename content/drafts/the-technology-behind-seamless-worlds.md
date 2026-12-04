@@ -34,7 +34,7 @@ An enormous file containing an environment is therefore not a useful representat
 
 The game's asset build process can play an important role here. Resources that are frequently used together may benefit from being packaged appropriately. Data that is needed very early in a loading operation can be organised so that the loader can discover further requirements without searching through the entire installation.
 
-Different projects need different packaging arrangements. The objective is to know what work a journey will require before it becomes urgent.
+Different projects need different packaging arrangements. The loader should know what a journey will require before it becomes urgent.
 
 ## Dividing a continuous place
 
@@ -104,7 +104,7 @@ These categories are an illustrative design, rather than a description of a part
 
 The transition between categories can itself be an important operation. When a previously distant region becomes playable, the software should reconstruct the relevant state of its inhabitants and objects. A character who travelled elsewhere while the region was absent should not necessarily be returned to their original location.
 
-The earlier Fourth Frame essay on living worlds examines this relationship between persistent state and different simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
+My essay on living worlds examines the relationship between persistent state and its various simulation representations. Streaming adds the physical question of when the resources needed by each representation become available.
 
 Don't make a fact about the world depend on whether its graphical object is loaded. The fact that a bridge was damaged should survive the removal of its graphical representation. When the appropriate region is loaded, the game can use that fact to determine which representation is needed.
 
@@ -142,7 +142,7 @@ Developers can allocate budgets to important categories of resources and observe
 
 Eviction policies also need care. If a resource is discarded the moment it ceases to be essential, a player travelling repeatedly across a boundary might force it to be loaded and discarded many times. A modest retention period or another form of hysteresis can reduce the resulting work.
 
-Retaining everything indefinitely has an obvious cost. The useful policy depends on the likelihood that a resource will be needed again, the cost of obtaining it and the other claims on the available memory.
+Retaining everything indefinitely has an obvious cost. Choose a retention policy according to how soon a resource might be needed, how expensive it is to retrieve and what else needs that memory.
 
 These are familiar considerations in cache design, but a game has the additional difficulty that the consequence of a poor decision may be visible immediately. The player notices the interruption without seeing the calculations responsible for it.
 
@@ -160,7 +160,7 @@ Insomniac's games provide useful examples of how these considerations can change
 
 These examples illustrate two distinct demands. A game about moving through a city needs to prepare for a comparatively continuous journey whose exact route may change. A dramatic transition between dimensions can present an abrupt change of destination, with an opportunity to anticipate the circumstances of a particular sequence. Both benefit from appropriate resource preparation; they need not use precisely the same prediction and activation policies.
 
-This matters when investigating a hitch that appears to be related to streaming. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The previous essay on shader stutter describes another possible cause of the same visible symptom.
+This matters when investigating a hitch that appears to be related to streaming. A hitch at the entrance to a new area could be caused by waiting for storage. It could be caused by a burst of object creation, memory allocation or graphics pipeline compilation. The essay on shader stutter examines another possible cause of the same symptom.
 
 A useful performance trace can record the stages of loading, the time spent waiting for dependencies, the work performed on the main thread and the relevant presentation intervals. It should allow the developer to distinguish a resource that arrived late from a resource that arrived in time but was expensive to activate.
 
@@ -178,7 +178,7 @@ The game can request the new destination before allowing the transition to compl
 
 Testing should include repeated movement across boundaries, fast traversal, unusual routes and a variety of graphics configurations. Cold and warm runs can reveal differences associated with caching. Lower-performing supported devices can expose problems a development machine obscures.
 
-It is worth examining what happens when a request becomes unnecessary before it finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
+Test what happens when the player changes direction before the request finishes. A player who changes direction should not indefinitely force the system to complete expensive preparations for places they no longer intend to visit. Cancellation and prioritisation are important parts of managing uncertainty.
 
 There should also be clear diagnostics for incomplete regions. A developer investigating a missing object needs to know whether it was never requested, is awaiting a dependency, failed to load or has been prepared but not activated.
 

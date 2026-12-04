@@ -30,7 +30,7 @@ If the same algorithm starts in the same state and receives the same sequence of
 
 For a developer, this provides a useful means of reproducing a particular adventure. A bug report can identify a seed that produced an inaccessible staircase or an unfortunate arrangement of obstacles. The developer can start a test from the same circumstances instead of waiting for the problem to appear again.
 
-There are important qualifications. The seed does not, on its own, preserve the map. If the algorithm changes, if the collection of room templates changes or if an extra random number is consumed before the map is constructed, the same seed may produce a different result.
+The seed comes with qualifications. The seed does not, on its own, preserve the map. If the algorithm changes, if the collection of room templates changes or if an extra random number is consumed before the map is constructed, the same seed may produce a different result.
 
 The version of the generator and its relevant content are consequently part of the description of a reproducible adventure. A run record can include the build, generator version, difficulty configuration and initial seed, alongside the state and inputs needed to reproduce later events.
 
@@ -82,7 +82,7 @@ A room template can include explicit information about its entrances, exits and 
 
 If rooms are assembled by searching for a valid combination of templates, the search needs a sensible limit. It is not useful to wait indefinitely for a combination that cannot exist. The generator can reject an impossible placement, reconsider an earlier choice or use a known valid arrangement when its permitted number of attempts has been exhausted.
 
-There is a distinction between choosing from valid possibilities and generating arbitrary possibilities before checking them. Both approaches can be useful.
+We can choose from possibilities known to be valid, or generate candidates and reject invalid ones. Both approaches can be useful.
 
 Constructing a valid result by design can reduce the number of failures that need to be considered. Generating candidates and evaluating them can be attractive when the requirements are more complex or when a developer wants to compare several interesting possibilities.
 
@@ -90,7 +90,7 @@ The evaluation must be sufficiently close to the actual game. A movement constra
 
 Testing the layout with a simplified model of the player can help. The model should incorporate the movement capabilities and restrictions relevant to the task. If a character can change the terrain, use a particular object or move in an unusual way, the model may need to account for that too.
 
-The more a generated level depends on sophisticated movement, the more important it becomes to establish the relationship between generation and gameplay rather than treating them as separate activities.
+The generator needs to understand what the character can actually do, especially when movement is complicated.
 
 ## A reachable exit is only the beginning
 
@@ -136,7 +136,7 @@ Random rewards and random geography don't have to serve the same purpose. A map 
 
 An equipment or upgrade generator can support this by ensuring that options are recognisably different and by providing enough information to evaluate them. A player who understands why an unfamiliar option may be useful has a reason to experiment.
 
-There are also reasons to restrict certain possibilities. An item that requires a feature entirely absent from the player's current adventure may be a disappointing reward unless the game provides a reasonable opportunity to obtain the missing feature later.
+Some combinations need to be ruled out altogether. An item that requires a feature entirely absent from the player's current adventure may be a disappointing reward unless the game provides a reasonable opportunity to obtain the missing feature later.
 
 The distribution of rewards should be considered over the course of the run. A collection of upgrades that all improve an already powerful ability can produce a different experience from one that encourages several approaches. The designer must decide whether either result belongs within the intended variety.
 
@@ -148,13 +148,13 @@ This balance matters because the player needs to distinguish the consequences of
 
 A traditional roguelike may ask the player to begin a new character after a failed attempt. Many roguelites retain some form of progress between runs. The player can acquire knowledge in either case, while the software may also preserve unlocked content, resources or improvements.
 
-It is useful to separate the state of the run from the state of the player profile. The run contains the current adventure, its generated map, resources, characters and the state needed to resume it. The profile contains the information intended to survive its conclusion.
+Keep the run's state separate from the player's persistent profile. The run contains the current adventure, its generated map, resources, characters and the state needed to resume it. The profile contains the information intended to survive its conclusion.
 
 The system that transfers progress from one to the other needs particular care. If a player completes an adventure and the application closes during the transfer, the game should not accidentally discard the promised reward or grant it repeatedly when the saved state is reopened.
 
 An implementation might record a unique completed-run identifier and ensure that its associated profile update is applied only once. The details depend on the persistence mechanism, but the underlying requirement is clear.
 
-The distinction also affects balancing. A player with a large collection of permanent upgrades may experience a different game from a newcomer. The generator and encounter systems should be evaluated against both circumstances when the differences are important to the design.
+This separation matters when balancing the game. A player with a large collection of permanent upgrades may experience a different game from a newcomer. The generator and encounter systems should be evaluated against both circumstances when the differences are important to the design.
 
 Persistent statistical upgrades are a design choice, not a genre requirement. A game may prefer to unlock alternative approaches or rely on what the player learns. Permanent progress is one way of giving a failed run some continuing significance. It is not the only one.
 
@@ -170,7 +170,7 @@ Testing a large collection of seeds does not prove the correctness of every poss
 
 Reproducibility is particularly valuable when a player reports an unfortunate adventure. A bug report can record the seed, generator version, difficulty and relevant progress. The developer can retain that combination as a regression test after correcting the cause.
 
-There is also a useful performance measure. Record how long generation takes, how often a candidate is rejected and which constraints are responsible for repeated failures. A system that generally produces a map quickly but occasionally spends a very long time searching for a valid arrangement may cause problems at the beginning of a run.
+Measure the cost of generation as well. Record how long generation takes, how often a candidate is rejected and which constraints are responsible for repeated failures. A system that generally produces a map quickly but occasionally spends a very long time searching for a valid arrangement may cause problems at the beginning of a run.
 
 The tests can provide considerable confidence about the structural quality of the generated content. Put people in the resulting dungeons to find out whether they're actually worth exploring. A designer should examine the alternatives players encounter, the decisions they make and whether different runs feel meaningfully different.
 

@@ -102,7 +102,7 @@ Continuing to add special cases can appear inexpensive on each individual occasi
 
 A useful response is to identify the particular debt that is obstructing valuable work, examine the cost of maintaining it and arrange an appropriate opportunity to address it. Refactoring should preserve important behaviour and be accompanied by tests that make regressions easier to detect.
 
-The objective is not to achieve an abstract condition of architectural purity. It is to make the game sufficiently understandable and dependable for the work that remains.
+Refactor to make the remaining work safer and easier, not to pursue architectural purity. It is to make the game sufficiently understandable and dependable for the work that remains.
 
 ## Quality assurance is an information system
 
@@ -150,13 +150,13 @@ A day-one patch can be an entirely sensible arrangement.
 
 A game prepared for manufacturing or platform submission may need to be finalised before the public release date. Development can continue during part of the interval. A patch can incorporate corrections that would otherwise be unavailable to its initial audience.
 
-The difficulty is when the existence of the patch becomes an assumption that removes the need to establish whether the version offered to the customer will provide its advertised experience.
+The patch becomes a problem when its existence excuses an unsuitable release.
 
 A team needs to understand the actual build the player will receive. If an update is required, it needs to be available through the relevant distribution arrangements. Its installation and compatibility with data created by the original build deserve testing.
 
 The patch can itself introduce a failure. Changes made after a version was extensively tested should not inherit all the confidence established for that version merely because their purpose was to improve it.
 
-There are also consequences for preservation. A physical copy that depends on a later download for important parts of its ordinary functionality may not retain the same value if the necessary distribution service becomes unavailable. The Fourth Frame essay on ownership considers those circumstances in more detail.
+Preservation is at stake too. A physical copy that depends on a later download for important parts of its ordinary functionality may not retain the same value if the necessary distribution service becomes unavailable. I explore those preservation problems in the essay on ownership.
 
 A patch improves a version of the product. Test the version people will actually receive.
 
@@ -170,7 +170,7 @@ It would be a mistake to regard that history as evidence that an unsatisfactory 
 
 It would be equally mistaken to regard the continuing work as evidence that the current game is necessarily unfinished. A product can fulfil the experience it offers at a particular point while remaining capable of substantial evolution.
 
-The important questions concern the nature of the original promise, the experience available at the time of purchase and the commitments associated with subsequent development.
+Examine what the studio originally promised, what the customer received and what further commitments the evolving game entails.
 
 An ongoing service needs a different production arrangement from a game whose intended campaign is complete. It needs a sustainable means of funding and maintaining its operation. Changes to progression, economies and available activities can affect people who have invested time in earlier versions.
 

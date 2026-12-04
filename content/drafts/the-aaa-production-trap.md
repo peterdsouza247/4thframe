@@ -108,7 +108,7 @@ A general-purpose engine can provide facilities that would have been enormously 
 
 The tools still require expertise. A complicated engine introduces its own performance, compatibility and maintenance problems. A studio can also depend on contractors, publishers, performers and other contributors outside its permanent staff. Its internal headcount should not be mistaken for a complete description of everyone who helped make the game.
 
-One acclaimed project is a poor forecast for the finances of another studio. There are many less visible projects whose ambitions and resources did not produce a comparable result.
+One acclaimed project is a poor forecast for the finances of another studio. Many less visible projects didn't produce a comparable result despite considerable ambition and effort.
 
 What the example demonstrates is a possibility. A game can make a selective collection of ambitious commitments and use available technology to support them. It does not have to reproduce the production structure of the largest studios in order to offer an experience with a recognisable identity.
 
@@ -144,7 +144,7 @@ The importance of this work should be reflected in the project plan. A developer
 
 The work of reaching an audience can also provide useful evidence about the product. A demo may reveal whether people understand the central activity and whether it provides a reason to return. Feedback about a storefront description may expose a difference between the experience a team intends to offer and the one its prospective audience expects.
 
-The objective is not to reshape every game according to the most popular response to a marketing campaign. It is to discover whether there is an identifiable audience for the particular thing the team wants to make.
+Market research shouldn't turn every project into the most popular response to a survey. It is to discover whether there is an identifiable audience for the particular thing the team wants to make.
 
 This is a commercial responsibility as well as an artistic one. A sustainable independent studio needs to be able to continue making games after the one it is presently developing.
 
@@ -154,7 +154,7 @@ Established studios can choose a different kind of ambition too.
 
 A large publisher might reserve some capacity for projects whose objectives do not require the expenditure of a flagship production. Smaller releases can allow teams to investigate an unusual mechanic, work with a different audience or develop production methods that may become useful elsewhere.
 
-The important qualification is that such projects need appropriate expectations. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
+Such projects need expectations appropriate to their scale. A modestly priced experimental game should not be regarded as a failure simply because its sales do not resemble those of the publisher's largest franchise.
 
 A development programme could establish several distinct points at which a project is evaluated. The first might examine whether the central activity is interesting. Another could assess whether the required content can be produced at a reasonable rate. Later decisions could concern the appropriate platforms, support commitments and audience.
 
@@ -170,11 +170,11 @@ The ability to choose where to concentrate limited resources is itself an import
 
 I don't want expensive games to disappear. A large production can provide experiences that are difficult to produce in any other way, and the people who make those experiences deserve recognition for their work.
 
-There is also no reason to treat a smaller production as an inferior stage on the way to becoming a larger one.
+Nor should a smaller production be treated as an apprenticeship for a larger one.
 
 A game should be as large as the experience requires and as expensive as a responsible plan can support. If that experience depends on the relationship between a handful of beautifully considered systems, an enormous increase in content may make it no more interesting. If it depends on inhabiting an exceptionally detailed world, greater resources may be entirely appropriate.
 
-The business of making games becomes healthier when there is room for both possibilities. That means realistic expectations, appropriate funding, sustainable working conditions and a willingness to judge a project according to what it is trying to accomplish.
+The industry benefits when both possibilities have room to exist. That means realistic expectations, appropriate funding, sustainable working conditions and a willingness to judge a project according to what it is trying to accomplish.
 
 If a small game discovers a wonderful mechanic, I want its developers to have the opportunity to make the most of it. They shouldn't feel obliged to put an enormous open world around it simply because the last game sold well.
 

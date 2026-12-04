@@ -18,7 +18,7 @@ That's a wonderfully natural use of a phone.
 
 My own interest in mobile development comes partly from the opportunities a touchscreen offers. In *Harrowick*, I've been thinking about how to give a player interesting decisions with one hand. *Socialite* puts a fictional social network at the centre of a mystery. Those ideas have to make sense on the device, rather than trying to reproduce a controller on glass.
 
-Discussions about mobile games often begin and end with advertisements and purchases. There are good reasons for concern about those arrangements. But a phone is also a remarkable game machine, and I think the design possibilities deserve a great deal more attention.
+Discussions about mobile games often begin and end with advertisements and purchases. Those arrangements deserve scrutiny. But a phone is also a remarkable game machine, and I think the design possibilities deserve a great deal more attention.
 
 [TOC]
 
@@ -104,9 +104,9 @@ The Android documentation on activity and process lifetimes is useful here becau
 
 The technical implication is that progress should be made durable at appropriate moments. Relying entirely on the user to select a conventional exit command may be unsuitable. Relying on one final lifecycle callback may also leave important circumstances unprotected.
 
-The designer has to decide what progress means. A turn-based game might preserve the state after each completed action. An action game might need a suitable checkpoint or a consistent representation of an interrupted encounter. The distinction between a temporary interface state and the persistent history of the adventure matters.
+The designer has to decide what progress means. A turn-based game might preserve the state after each completed action. An action game might need a suitable checkpoint or a consistent representation of an interrupted encounter. Separate the temporary interface state from the history the player expects the game to remember.
 
-There are legitimate reasons for some activities to require an uninterrupted commitment. A shared multiplayer encounter cannot always be suspended whenever one participant receives a message. The game can still provide useful information about the likely duration of the activity and appropriate ways of dealing with an unexpected departure.
+Some activities legitimately require uninterrupted play. A shared multiplayer encounter cannot always be suspended whenever one participant receives a message. The game can still provide useful information about the likely duration of the activity and appropriate ways of dealing with an unexpected departure.
 
 Interruptions are part of playing on a device that serves so many other purposes.
 
@@ -124,7 +124,7 @@ Such an approach needs more than an imitation of the appearance of an ordinary a
 
 The advantage is that the interface and the fiction can support one another. A familiar form of interaction can provide a means of participating in unfamiliar circumstances.
 
-There are opportunities in other genres too. A strategy game could use the direct arrangement of pieces to establish its principal activity. An adventure could present a map that invites observation and annotation. A puzzle could depend on the physical relationship between objects the player moves with a finger.
+Other genres can make good use of the device. A strategy game could use the direct arrangement of pieces to establish its principal activity. An adventure could present a map that invites observation and annotation. A puzzle could depend on the physical relationship between objects the player moves with a finger.
 
 These possibilities are worth investigating because they belong to the medium rather than representing compromises imposed on an experience designed entirely for another one.
 
@@ -144,7 +144,7 @@ The development team should examine a representative longer session as well as t
 
 Battery consumption, thermal comfort and loading behaviour belong to the quality of the experience. They are not merely concerns to be considered after the game has been made attractive on the developer's preferred machine.
 
-There is room for visually ambitious games on phones. There is also considerable value in art direction that produces a recognisable and expressive world without demanding more resources than its intended devices can reasonably provide.
+There is room for visually ambitious games on phones. Expressive art direction that works within a modest device budget is an achievement in its own right.
 
 ## The difficulty of asking for money
 
@@ -154,11 +154,11 @@ Each arrangement has legitimate possibilities and potential difficulties. A paid
 
 The mobile version of *Vampire Survivors* illustrates one possible arrangement in which a game is available without an initial purchase and offers optional advertising-related choices; its mobile FAQ describes the approach used at launch. [^4] Other games may make a different choice and offer a demo followed by a payment for the full experience.
 
-There is no single model that is appropriate for every project. The useful distinction is between a transaction whose terms the player can understand and an arrangement that repeatedly attempts to make refusal difficult.
+There is no single model that is appropriate for every project. A transparent purchase gives the player a comprehensible choice. Designing the interface to make refusal difficult is another matter.
 
 An advertisement placed at a natural stopping point with appropriate disclosure is different from an unexpected interruption during a demanding encounter. A direct purchase of known content is different from paying for an uncertain result. An optional expansion is different from an essential feature that was not clearly identified as requiring another payment.
 
-The earlier Fourth Frame essay on loot examines why paid random rewards deserve particular scrutiny. Mobile games are not the only products that use them, and not every free game depends on such an arrangement.
+My essay on loot examines why paid random rewards deserve particular scrutiny. Mobile games are not the only products that use them, and not every free game depends on such an arrangement.
 
 A developer should consider the audience, including the possibility that children will encounter the game. Prices, consent, purchase controls and the treatment of personal information deserve careful attention. The design should allow people to understand what they are being offered and decline it without unnecessary pressure.
 

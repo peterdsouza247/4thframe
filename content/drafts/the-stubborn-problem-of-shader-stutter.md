@@ -64,7 +64,7 @@ The driver also needs information about how the shaders will be used together. M
 
 A graphics pipeline state object, commonly called a PSO, includes more than shader bytecode. It can describe how vertex data is arranged, which rendering operations are enabled, how colour values are combined, how depth and stencil tests behave and what sorts of output targets will receive the result.
 
-The precise combination depends on the rendering API and the type of pipeline. The useful point for a general reader is that preparing a vertex shader and a pixel shader independently does not necessarily prepare every combination in which a game will use them.
+The precise combination depends on the rendering API and the type of pipeline. Preparing a vertex shader and a pixel shader separately doesn't necessarily prepare the combinations in which the game will use them.
 
 Older graphics APIs allowed applications to configure various aspects of this state separately and left more of the work of combining them to the driver. Modern explicit APIs provide greater control over preparation and submission, but the engine has to use that control effectively.
 
@@ -126,7 +126,7 @@ A compilation process that appears inexpensive on a powerful development machine
 
 The game must also operate under circumstances that are difficult to reproduce in a development environment. Other applications can consume resources. A player may have a different display configuration, or may have changed settings that were rarely exercised during development.
 
-The important implication is that successful testing on one machine does not establish that a first playthrough will be smooth on every supported configuration.
+A smooth first playthrough on one machine doesn't guarantee another machine will behave the same way.
 
 A sensible test programme should distinguish first launches from later launches. It should include representative lower-powered machines, more than one graphics vendor where the supported audience warrants it, and configurations that use different rendering features.
 
@@ -168,9 +168,9 @@ Beautiful graphics may be what persuaded you to buy the game. An occasional inte
 
 The challenge has less to do with increasing the theoretical capabilities of the GPU than with arranging the necessary preparation at sensible moments. Better diagnostics, better coverage of rendering configurations, disciplined management of material variants and sensible cooperation between engines, drivers and distribution platforms all have a part to play.
 
-There is no universal technique that guarantees the absence of stutter. It is worth being suspicious of an explanation that attributes every visible interruption to shaders, just as it is worth being suspicious of a performance report that presents average frame rate as the entire experience.
+There is no universal technique that guarantees the absence of stutter. Be sceptical of explanations that blame every hitch on shaders, and of performance reports that treat average frame rate as the whole story.
 
-The eventual measure of success is fairly ordinary. The player encounters an opponent they have not seen before. The material, lighting and effects appear as intended. They have enough time to react to the opponent, and the game continues to respond.
+Success looks quite ordinary. The player encounters an opponent they have not seen before. The material, lighting and effects appear as intended. They have enough time to react to the opponent, and the game continues to respond.
 
 When that new enemy comes round the corner, I'd like the interesting thing to be its armour, its attack and the problem of fighting it. Not a fraction of a second spent watching the computer think.
 

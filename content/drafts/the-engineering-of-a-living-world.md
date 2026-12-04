@@ -36,7 +36,7 @@ An illustrative activity record might contain a destination, a preferred start a
 
 This separation becomes important in development. A designer can change the opening hours of a shop without having to alter the code responsible for escaping danger. Conversely, the danger system can interrupt an ordinary activity without having to understand every possible schedule.
 
-The preceding essay on individual game AI discusses ways to select and execute actions. A living world adds a different problem: the consequences of those actions may be relevant to other characters and may remain relevant after the actor has left the player's immediate surroundings.
+My essay on game AI examines how a character chooses and executes an action. A living world adds a different problem: the consequences of those actions may be relevant to other characters and may remain relevant after the actor has left the player's immediate surroundings.
 
 ## The world needs a memory
 
@@ -44,7 +44,7 @@ Suppose you borrow a horse from the village stable. The horse leaves with them a
 
 If the village is loaded again, the stable should not necessarily contain another copy of the same horse simply because its original scene described one. The game needs an account of what happened that is independent of whether the relevant building is currently visible.
 
-There are several ways to represent this. The stable could hold a reference to a particular horse with a persistent identifier. The horse could have a record of its current owner and location. The borrowing transaction could be represented as a change to the ownership or custody relationship.
+The software can represent the same fact in several ways. The stable could hold a reference to a particular horse with a persistent identifier. The horse could have a record of its current owner and location. The borrowing transaction could be represented as a change to the ownership or custody relationship.
 
 The precise representation is less important than establishing which system is responsible for the facts. If the stable, horse, player inventory and quest all retain separate, authoritative accounts of where the horse is, a later change can leave those accounts inconsistent.
 
@@ -100,7 +100,7 @@ The cheaper simulation might record the chosen route, the departure time and the
 
 If the player later catches up with the character, the engine needs to reconstruct a plausible position from that information. The transition should not visibly move the character several hundred metres or give them an opportunity to pass through a closed gate.
 
-There are several complications. The route may have changed while the character was away from the detailed simulation. Another event might have interrupted the journey. A quest might require the character to arrive at a specific place under particular conditions.
+The apparently simple arrangement has complications. The route may have changed while the character was away from the detailed simulation. Another event might have interrupted the journey. A quest might require the character to arrive at a specific place under particular conditions.
 
 A lower-detail simulation should preserve the consequences that matter to the design. If a bridge becomes unusable, distant journeys dependent on the bridge may need to be reconsidered. If a character is scheduled to deliver an object, the transfer of ownership should happen only when the appropriate condition is satisfied.
 
@@ -154,11 +154,11 @@ Tests can examine some basic invariants. A unique item should not exist in two p
 
 A repeatable scenario with a fixed seed can help reproduce a problematic sequence. A developer can advance the simulation under controlled conditions, compare important state at different times and establish whether a change has corrected the issue.
 
-It is worth recording which changes are expected to be independent of the player's location. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. The important facts should remain consistent with the design's promises.
+Record which events must occur regardless of the player's location. A simulation that deliberately simplifies distant events may produce slightly different details when the player observes them. Keep the facts that matter consistent with the game's promises.
 
 Performance tests should include busy locations, mass transitions between simulation levels and unusually large numbers of simultaneous events. A village that works beautifully during an ordinary morning may behave differently when many characters change activities at once.
 
-The objective is not to ensure that every possible event is pleasant. A game can produce an inconvenient or unfortunate circumstance without containing a defect. It needs to do so for reasons that belong to the simulation rather than reasons that arise from inconsistent software state.
+An inconvenient event isn't necessarily a defect. A game can produce an inconvenient or unfortunate circumstance without containing a defect. It needs to do so for reasons that belong to the simulation rather than reasons that arise from inconsistent software state.
 
 ## How much world is enough?
 
@@ -166,7 +166,7 @@ It's remarkably easy to imagine another system for a simulated world. Giving it 
 
 A town with a dozen inhabitants may benefit from a well-designed daily routine and a small number of meaningful relationships. Adding an elaborate economy may be worthwhile if the player can participate in it and understand its consequences. It may be an unnecessary expense if the game has little interest in economic activity.
 
-There is a useful discipline in beginning with the experience that the world should offer. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
+Start with the experience the world ought to offer. Should the player be able to learn the routines of a few people? Should they be able to change the prosperity of a settlement? Should distant events produce new opportunities when they return? Each ambition suggests different persistent information and different simulation costs.
 
 A beautiful city whose inhabitants never change their behaviour can be sufficient for a game concerned with something other than city life. A more detailed simulation is valuable when it gives the player reasons to pay attention to the world.
 

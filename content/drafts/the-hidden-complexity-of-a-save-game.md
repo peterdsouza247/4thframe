@@ -30,7 +30,7 @@ The computer may also contain thousands of other values associated with presenti
 
 A save game need not retain every one of these values. Some are meaningful facts about the adventure; others are temporary means of producing its current presentation.
 
-The distinction has consequences for the player. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
+Imagine what happens when those distinctions disappear. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
 
 The developer can define a persistent representation that describes the things the game promises to remember. An item record might contain an identifier, its type, its owner and any attributes that were deliberately altered during the adventure. Other systems can reconstruct the appropriate model, animation and interface when the item becomes relevant again.
 
@@ -54,7 +54,7 @@ Stable identifiers also help with missing content. Suppose an update removes an 
 
 Silently creating an unrelated object because its identifier happens to match an old number is a much less attractive outcome.
 
-The earlier essay on living worlds examines the responsibilities of authoritative state. Save games extend those responsibilities across time. A fact that belongs to one part of the game at present should still have a recognisable owner when the adventure is restored.
+In the essay on living worlds, I examined the responsibilities of authoritative state. Save games extend those responsibilities across time. A fact that belongs to one part of the game at present should still have a recognisable owner when the adventure is restored.
 
 ## A world captured at the right instant
 
@@ -174,7 +174,7 @@ Migration tests can retain representative files from previous releases. They sho
 
 Failure-injection tests can interrupt a save at several stages. The system should recover an appropriate valid generation after each simulated interruption. The tests can also examine disk exhaustion, invalid data and the failure of an optional cloud operation.
 
-The useful lesson of SQLite's crash-testing approach is that the behaviour under failure should be examined deliberately, rather than inferred from the behaviour under favourable conditions. [^3]
+SQLite's crash tests offer a lesson for game developers: provoke a failure and observe the recovery instead of trusting the results of a successful save. [^3]
 
 There is also value in testing the circumstances in which the player is allowed to save. A game that permits saving during a complicated encounter needs to restore enough information to resume that encounter coherently. A game that only saves at recognised checkpoints can reduce some complexity, but should make the boundary clear.
 
@@ -184,7 +184,7 @@ These tests may seem less exciting than constructing another enemy or writing an
 
 ## The most important file in the game
 
-Reinstalling a game can replace a missing texture. It cannot replace your adventure. A damaged texture, a missing sound or an outdated executable may be inconvenient, but the original material can often be obtained again.
+Reinstalling a game can replace a damaged texture, a missing sound or an outdated executable. Recovering your adventure is another matter.
 
 A save can contain something that cannot be acquired from the developer. It contains the particular history the player has created through their use of the game.
 

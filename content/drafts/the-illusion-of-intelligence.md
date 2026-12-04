@@ -132,7 +132,7 @@ Communication is useful here for both the characters and the player. An enemy ca
 
 This also illustrates why an enemy can appear more intelligent after a change to its animation or sound design, even when the decision algorithm has not changed. The information about what it intends to do has become clearer.
 
-Conversely, adding complicated decisions that have no discernible effect on the player's choices may consume substantial resources without improving the encounter. An excellent internal representation of tactical preferences is less valuable than one that produces interesting and recognisable behaviour.
+Complicated decisions that never change how a player fights can cost the game resources without improving the encounter. An excellent internal representation of tactical preferences is less valuable than one that produces interesting and recognisable behaviour.
 
 ## Performance and the problem of repetition
 
@@ -146,7 +146,7 @@ Random selection among plausible alternatives can make encounters less predictab
 
 A useful test is to provide a fixed set of circumstances and a reproducible random seed, record the character's observations and decisions, and compare the resulting behaviour when an AI rule is changed. Additional playtests can examine whether people understood the enemy's intentions and found the encounter enjoyable.
 
-The traces establish how the software behaved. They do not establish that a person found it convincing.
+A trace explains the enemy's behaviour. Ask a player whether it was convincing.
 
 ## An interesting opponent is the objective
 

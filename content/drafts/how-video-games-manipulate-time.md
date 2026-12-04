@@ -16,7 +16,7 @@ In *Max Payne*, a gunfight can slow to a wonderfully dramatic crawl without depr
 
 All three play with time. From the point of view of a programmer, they pose rather different problems.
 
-There is an even stranger example in online fighting games. The computer may predict an opponent's input, calculate a result, then revise that result when the actual information arrives. The player has been given a version of the present before the software knows everything about it.
+Online fighting games offer an even stranger example. The computer may predict an opponent's input, calculate a result, then revise that result when the actual information arrives. The player has been given a version of the present before the software knows everything about it.
 
 The trick behind these experiences is that a game rarely has only one clock. Simulation, rendering, input and networking need to agree just enough to give us a convincing world. Once we separate them, slow motion, rewind and rollback begin to make a great deal more sense.
 
@@ -77,7 +77,7 @@ The distinction also affects camera movement. A camera that follows an un-interp
 
 A developer can expose this problem by deliberately reducing the simulation tick rate in a test build and observing which elements move smoothly. The exaggerated circumstances make missing interpolation easier to see. Godot's documentation recommends such testing when investigating interpolation issues. [^3]
 
-The intended production rate can then be restored. The purpose of the test is to examine the relationship between systems, not to suggest that a deliberately low simulation rate would be suitable for every game.
+The intended production rate can then be restored. This test exposes the relationship between systems; it isn't a recommendation to ship a game with a slow simulation.
 
 ## Slow motion does not require a slow display
 
@@ -97,7 +97,7 @@ The design should specify which activities are affected by slow motion, which re
 
 ## Freezing a moment
 
-A brief pause can make a punch feel as though it really landed. The preceding essay on combat examines hitstop as a means of presenting the result of an attack.
+A brief pause can make a punch feel as though it really landed. In the combat essay, I examined hitstop as a way to communicate an impact.
 
 Hitstop is another decision about which clocks should advance. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
 
@@ -107,7 +107,7 @@ These choices can substantially alter a game. A pause that feels satisfying in a
 
 A developer should record the intended semantics rather than leave the result to whichever timer happened to be easiest to access. In a multiplayer game, the relevant gameplay consequences also need to be consistent across participants.
 
-The general lesson is that a small presentation effect can have surprisingly broad consequences if it changes a clock that other systems depend upon.
+Change a shared clock for a tiny presentation effect and you may inadvertently change much more than the effect itself.
 
 ## Rewinding means remembering
 
