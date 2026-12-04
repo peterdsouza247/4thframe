@@ -28,6 +28,8 @@ def main():
     # exist; the publishing action calls build_content after each new article.
     if not all(ch["slug"] in live and (ROOT / "stories" / ch["slug"] / "index.html").is_file()
                for ch in planned):
+        if (ROOT / relative / "index.html").exists():
+            raise ValueError("Existing book page has missing companion essays; review before rebuilding.")
         print("Book discovery page deferred until all 25 companion essays are published.")
         return
     titles = {}
@@ -100,6 +102,20 @@ def main():
         raise ValueError("Homepage search navigation marker missing")
     home = home.replace(marker, START + f'<a href="{h(relative)}">Book</a>' + END + marker, 1)
     homepage.write_text(home, encoding="utf-8")
+    # Reciprocal crawlable link in the builder-owned related-stories section.
+    link = f'<li><a href="../../{h(relative)}">Explore The Science of Play</a></li>'
+    for ch in planned:
+        page = ROOT / "stories" / ch["slug"] / "index.html"
+        markup = page.read_text(encoding="utf-8")
+        marker = r'(<!-- topics:start -->.*?<aside class="related-stories" aria-label="Related stories">.*?</ul>)(</aside>.*?<!-- topics:end -->)'
+        def add_link(match):
+            return match[1].replace(link, "").removesuffix("</ul>") + link + "</ul>" + match[2]
+        updated, count = re.subn(marker, add_link, markup, count=1, flags=re.S)
+        if count != 1:
+            raise ValueError("Missing owned related-story block: " + ch["slug"])
+        if updated != markup:
+            page.write_text(updated, encoding="utf-8")
+
     search_path = ROOT / "search-index.json"
     rows = json.loads(search_path.read_text(encoding="utf-8"))
     rows = [row for row in rows if row["url"] != relative]
