@@ -198,6 +198,12 @@ Article files (updated by `scripts/add_article.py`):
 - the-aaa-production-trap: `stories/the-aaa-production-trap/index.html`
 - the-technology-behind-seamless-worlds: `stories/the-technology-behind-seamless-worlds/index.html`
 - the-hidden-complexity-of-a-save-game: `stories/the-hidden-complexity-of-a-save-game/index.html`
+- game-development-books-every-aspiring-developer-should-read: `stories/game-development-books-every-aspiring-developer-should-read/index.html`
+- what-independent-developers-can-learn-from-aaa-studios: `stories/what-independent-developers-can-learn-from-aaa-studios/index.html`
+- why-making-a-video-game-is-so-difficult: `stories/why-making-a-video-game-is-so-difficult/index.html`
+- understanding-the-human-cost-of-video-game-development: `stories/understanding-the-human-cost-of-video-game-development/index.html`
+- what-blood-sweat-and-pixels-teaches-us-about-making-games: `stories/what-blood-sweat-and-pixels-teaches-us-about-making-games/index.html`
+- best-nonfiction-books-about-video-games: `stories/best-nonfiction-books-about-video-games/index.html`
 <!-- article-files:end -->
 - Homepage cards and order: `index.html`
 - Shared layout and colors: `assets/style.css`

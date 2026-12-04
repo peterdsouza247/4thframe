@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>What Independent Developers Can Learn From AAA Studios | Fourth Frame</title>
+  <meta name="description" content="Practical lessons for independent game developers from large-studio production: prototyping, asset pipelines, testing, performance budgets and release management.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/what-independent-developers-can-learn-from-aaa-studios/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Independent Developers Can Learn From AAA Studios">
+  <meta property="og:description" content="Practical lessons for independent game developers from large-studio production: prototyping, asset pipelines, testing, performance budgets and release management.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/what-independent-developers-can-learn-from-aaa-studios/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Independent Developers Can Learn From AAA Studios", "description": "Practical lessons for independent game developers from large-studio production: prototyping, asset pipelines, testing, performance budgets and release management.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["Independent games", "AAA games", "Game production", "Software engineering", "Quality assurance"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/what-independent-developers-can-learn-from-aaa-studios/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="What Independent Developers Can Learn From AAA Studios">
+  <meta name="twitter:description" content="Practical lessons for independent game developers from large-studio production: prototyping, asset pipelines, testing, performance budgets and release management.">
+  <meta property="article:tag" content="Independent games">
+  <meta property="article:tag" content="AAA games">
+  <meta property="article:tag" content="Game production">
+  <meta property="article:tag" content="Software engineering">
+  <meta property="article:tag" content="Quality assurance">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Industry</span><h1>What Independent Developers Can Learn From AAA Studios</h1><p class="article-deck">A small studio can adopt professional production habits without pretending to be a large one.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>BEHIND THE GAMES</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 6 min</aside><article class="article-body">
+<p>A developer working alone can change the rules of a fight without arranging a meeting. They can also spend an entire afternoon discovering why a new animation has broken an otherwise unremarkable enemy.</p>
+<p>A large game studio has to accommodate these relationships at a different scale. Artists, programmers, designers, testers and producers need to make changes without repeatedly invalidating one another&#x27;s work. Over the years, teams have developed tools and practices for understanding and managing those dependencies.</p>
+<p>The useful question for independent developers is not how to reproduce an AAA studio&#x27;s organisation. It is how to obtain the benefits of its production discipline at a cost appropriate to a smaller project.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#prototype-the-dangerous-assumptions-first">Prototype the dangerous assumptions first</a></li><li><a href="#give-assets-an-understandable-route-into-the-game">Give assets an understandable route into the game</a></li><li><a href="#build-something-that-somebody-else-can-run">Build something that somebody else can run</a></li><li><a href="#separate-rule-tests-from-experience-tests">Separate rule tests from experience tests</a></li><li><a href="#establish-a-budget-for-the-experience">Establish a budget for the experience</a></li><li><a href="#let-actual-play-change-the-plan">Let actual play change the plan</a></li><li><a href="#adopt-the-discipline-not-the-bureaucracy">Adopt the discipline, not the bureaucracy</a></li></ol></details></nav>
+<h2 id="prototype-the-dangerous-assumptions-first" tabindex="-1">Prototype the dangerous assumptions first</h2>
+<p>The most expensive uncertainty in a project is not necessarily its most technically difficult feature. A developer may know exactly how to implement an inventory while remaining unsure whether collecting objects is an enjoyable part of the intended experience.</p>
+<p>An instructive account comes from Naughty Dog&#x27;s 2008 postmortem of <em>Uncharted: Drake&#x27;s Fortune</em>. The authors describe the challenges of simultaneously creating new technology and finding time to prototype gameplay, as well as the consequences of moving levels into final art production before sufficient iteration. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup></p>
+<p>This does not mean every small team needs a formal year-long preproduction phase. It suggests that expensive content should depend on assumptions the team has had an opportunity to examine.</p>
+<p>Build one representative encounter. Use provisional art where it allows the experiment to proceed. Ask whether the core activity is satisfying and whether the team understands how to produce more of it. A small vertical slice should demonstrate the experience and its production feasibility, rather than just the most attractive screenshot the project can produce.</p>
+<p>A useful distinction is between a prototype that answers a particular question and a representative slice that examines whether the parts work together. Either can be small. Neither has to promise every feature in the eventual product.</p>
+<h2 id="give-assets-an-understandable-route-into-the-game" tabindex="-1">Give assets an understandable route into the game</h2>
+<p>Naughty Dog&#x27;s public <em>Uncharted 2</em> art-direction presentation describes the process of turning visual concepts into interactive environments. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> The work involves a relationship between artistic intention, level design, tools and the requirements of the engine.</p>
+<p>An independent project may consist of a few dozen sprite sheets rather than thousands of environmental assets. It can still benefit from a dependable process.</p>
+<p>Imagine an action game whose characters all use the same coordinate convention for their feet, collision origins and animation frames. A new animation can be tested against that convention without somebody having to rediscover the appropriate values each time it is imported.</p>
+<p>A project can maintain a small asset manifest containing filenames, dimensions, animation descriptions and source or licence information. A script can detect a missing file, an invalid frame rectangle or an unexpected size before the game is packaged. A reference image can help a new contributor understand the visual standard.</p>
+<p>This is especially valuable when the team includes external artists. A clearly described integration contract gives the contributor a practical account of what the game needs. It also gives the programmer a means of distinguishing an invalid asset from an error in the software.</p>
+<p>Do not construct an elaborate asset-management application merely because a larger studio uses one. Begin with the repeated mistakes that consume time and automate the checks that would have caught them.</p>
+<h2 id="build-something-that-somebody-else-can-run" tabindex="-1">Build something that somebody else can run</h2>
+<p>A game that operates only on the developer&#x27;s machine is a difficult product to test. A reliable build process can make it considerably easier to establish what is being distributed.</p>
+<p>Keep the source, dependency versions and build instructions under version control. A clean checkout should have a reasonably dependable route to producing an installable package. Where possible, automate that route and associate the resulting build with a specific commit.</p>
+<p>A tester&#x27;s report that an enemy occasionally becomes stuck has greater value when the development team knows which version of the enemy was being tested.</p>
+<p>A small studio can begin with one automated build for its primary platform and add other configurations only when it has a reason to support them. Distribution credentials need appropriate protection; the ability to create a test package should not require unrestricted access to every production account.</p>
+<p>Treat the build itself as evidence, not proof of readiness. A successful compilation establishes that particular source can be packaged. It does not establish that a player can complete an adventure.</p>
+<h2 id="separate-rule-tests-from-experience-tests" tabindex="-1">Separate rule tests from experience tests</h2>
+<p>A good production process makes it relatively inexpensive to discover that yesterday&#x27;s correction has broken something else.</p>
+<p>For a card-driven combat game, a test might establish that a technique cannot spend more stamina than the fighter possesses. Another could verify that a cancelled action does not leave an opponent in an invalid state. For a procedurally generated map, tests might examine connectivity and the existence of required objectives.</p>
+<p>These checks can run much more frequently than a person could play through all the relevant circumstances. They protect explicit rules, including cases a developer might overlook during ordinary play.</p>
+<p>The more subjective experience still requires people. A perfectly functioning interrupt mechanic may be poorly explained or provide little opportunity for meaningful decisions. A test that confirms its effect is not a measure of whether it improves the fight.</p>
+<p>Microsoft&#x27;s Xbox Accessibility Guidelines provide a useful source of concrete questions for evaluating controls, readability and communication. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> Even a small team can examine selected relevant guidelines and test its interface on the devices it actually supports.</p>
+<p>A useful approach is to keep a short record of the most important player journeys: beginning a game, learning its rules, completing a representative encounter, saving and returning. Repeat these on release candidates, including unusual circumstances and interrupted actions.</p>
+<h2 id="establish-a-budget-for-the-experience" tabindex="-1">Establish a budget for the experience</h2>
+<p>Large productions need to consider how much memory, rendering work and processing time different parts of a game can consume. Independent games have the same responsibility, particularly when they target a range of phones or older computers.</p>
+<p>The practical starting point is to choose a supported device and a representative scene. Observe how the game behaves during a demanding encounter, not simply when the title screen is visible. Examine frame intervals, loading, memory and the behaviour of the game after a longer session.</p>
+<p>When a new feature exceeds the available resources, the team has information with which to make a decision. It might simplify an effect, change the circumstances in which the feature appears or reduce an unrelated cost.</p>
+<p>A small studio does not need a dashboard containing dozens of measurements. It needs a few meaningful targets and a dependable way of noticing when the project ceases to meet them.</p>
+<h2 id="let-actual-play-change-the-plan" tabindex="-1">Let actual play change the plan</h2>
+<p>A studio can make effective use of formal milestones while remaining capable of learning. Supergiant&#x27;s account of <em>Hades</em> describes its use of Early Access to develop the game alongside community feedback. <sup class="source-ref"><a id="source-ref-4-1" href="#source-note-4" role="doc-noteref" aria-label="Source note 4">4</a></sup></p>
+<p>A developer without the audience or resources for a commercial Early Access campaign can still offer carefully selected test builds. Give testers specific questions without telling them which answers are desirable. Observe what they attempt before providing explanations. Keep track of what has changed between versions.</p>
+<p>The most useful evidence may be that an intended feature is unnecessary. A small team has a particular advantage here: it can often reconsider a decision without negotiating the consequences across several departments.</p>
+<p>Protect that advantage. Do not make an experimental feature into a public promise before there is good reason to retain it.</p>
+<h2 id="adopt-the-discipline-not-the-bureaucracy" tabindex="-1">Adopt the discipline, not the bureaucracy</h2>
+<p>A modest production process might consist of a short description of the intended experience, a handful of current experiments, automated builds and tests, a record of important risks and an explicit definition of release readiness.</p>
+<p>The person responsible for the project should be able to determine which work matters and why. That information needs to remain useful as decisions change. A collection of documents that nobody consults is not a professional advantage.</p>
+<p>There are practices worth borrowing from larger productions, and there are consequences of scale worth avoiding. Excessive dependencies, lengthy approvals and schedules that rely on extraordinary effort are not obligations of making games.</p>
+<p>The independent developer&#x27;s opportunity is to retain the ability to change direction while making the resulting software and content dependable. That is a rather more useful ambition than trying to imitate the visible size of an AAA game.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Naughty Dog (2008), <a href="https://www.gamedeveloper.com/design/postmortem-naughty-dog-s-i-uncharted-drake-s-fortune-i-">Postmortem: Uncharted: Drake&#x27;s Fortune</a>, Game Developer. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>Naughty Dog, <a href="https://www.gdcvault.com/play/1012449/">Uncharted 2 Art Direction</a>, GDC session description. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Microsoft, <a href="https://learn.microsoft.com/en-us/xbox/accessibility/guidelines">Xbox Accessibility Guidelines</a>. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li><li id="source-note-4" value="4" tabindex="-1"><p>Supergiant Games, <a href="https://www.supergiantgames.com/blog/hades-faq/">Hades FAQ</a>. <span class="source-returns"><a href="#source-ref-4-1" role="doc-backlink" aria-label="Return to reference 1 for source note 4">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=Independent%20games">Independent games</a> <a href="../../search/?tag=AAA%20games">AAA games</a> <a href="../../search/?tag=Game%20production">Game production</a> <a href="../../search/?tag=Software%20engineering">Software engineering</a> <a href="../../search/?tag=Quality%20assurance">Quality assurance</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/the-aaa-production-trap/">The AAA Production Trap: The Case for Smaller Games</a></li><li><a href="../../stories/the-death-of-the-finished-game/">The Death of the Finished Game</a></li><li><a href="../../stories/the-architecture-of-a-roguelike/">The Architecture of a Roguelike</a></li><li><a href="../../books/the-science-of-play/">Explore The Science of Play</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

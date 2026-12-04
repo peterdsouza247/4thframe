@@ -1943,5 +1943,101 @@
       "do-we-actually-own-our-video-games",
       "why-we-keep-starting-games-we-never-finish"
     ]
+  },
+  {
+    "slug": "game-development-books-every-aspiring-developer-should-read",
+    "type": "Long read",
+    "tags": [
+      "Game development books",
+      "Game design",
+      "Game programming",
+      "Learning",
+      "Independent games"
+    ],
+    "related": [
+      "the-anatomy-of-perfect-combat",
+      "how-video-games-manipulate-time",
+      "ai-can-build-a-game-can-it-make-one-fun"
+    ]
+  },
+  {
+    "slug": "what-independent-developers-can-learn-from-aaa-studios",
+    "type": "Long read",
+    "tags": [
+      "Independent games",
+      "AAA games",
+      "Game production",
+      "Software engineering",
+      "Quality assurance"
+    ],
+    "related": [
+      "the-aaa-production-trap",
+      "the-death-of-the-finished-game",
+      "the-architecture-of-a-roguelike"
+    ]
+  },
+  {
+    "slug": "why-making-a-video-game-is-so-difficult",
+    "type": "Long read",
+    "tags": [
+      "Game development",
+      "Software engineering",
+      "Game design",
+      "Game production",
+      "Testing"
+    ],
+    "related": [
+      "ai-can-build-a-game-can-it-make-one-fun",
+      "the-hidden-complexity-of-a-save-game",
+      "the-technology-behind-seamless-worlds"
+    ]
+  },
+  {
+    "slug": "understanding-the-human-cost-of-video-game-development",
+    "type": "Long read",
+    "tags": [
+      "Game industry",
+      "Crunch",
+      "Layoffs",
+      "Game development",
+      "Working conditions"
+    ],
+    "related": [
+      "the-death-of-the-finished-game",
+      "the-aaa-production-trap",
+      "escapism-when-is-it-healthy"
+    ]
+  },
+  {
+    "slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games",
+    "type": "Long read",
+    "tags": [
+      "Jason Schreier",
+      "Blood Sweat and Pixels",
+      "Game production",
+      "Game development",
+      "Independent games"
+    ],
+    "related": [
+      "ai-can-build-a-game-can-it-make-one-fun",
+      "the-aaa-production-trap",
+      "the-death-of-the-finished-game"
+    ]
+  },
+  {
+    "slug": "best-nonfiction-books-about-video-games",
+    "type": "Long read",
+    "tags": [
+      "Video game books",
+      "Jason Schreier",
+      "Game history",
+      "Game industry",
+      "Nonfiction"
+    ],
+    "related": [
+      "the-aaa-production-trap",
+      "the-death-of-the-finished-game",
+      "greatest-game-developers-and-teams"
+    ]
   }
 ]
