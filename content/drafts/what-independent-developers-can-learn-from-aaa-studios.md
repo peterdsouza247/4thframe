@@ -6,8 +6,8 @@ description: "Practical lessons for independent game developers from large-studi
 summary: "Borrow the disciplines that make complex projects manageable without importing the overhead of a much larger organisation."
 deck: "A small studio can adopt professional production habits without pretending to be a large one."
 category: "Games / Industry"
-tags: ["Independent games","AAA games","Game production","Software engineering","Quality assurance"]
-related: ["the-aaa-production-trap","the-death-of-the-finished-game","the-architecture-of-a-roguelike"]
+tags: ["Independent games", "AAA games", "Game production", "Software engineering", "Quality assurance"]
+related: ["the-aaa-production-trap", "the-death-of-the-finished-game", "the-architecture-of-a-roguelike"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Why We Care About People Who Don't Exist"
-slug: why-we-care-about-people-who-dont-exist
+slug: "why-we-care-about-people-who-dont-exist"
 type: "Long read"
 description: "Why do fictional video game companions inspire affection, loyalty and grief? Exploring character attachment, player agency and the craft of relationships."
 summary: "The psychology and narrative design behind the companions we remember long after the game ends."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Narrative design", "Companions", "Mass Effect", "RPGs"]
 related: ["mass-effect-revisited", "mass-effect-n7-day-galaxy-worth-caring-about", "why-dragon-age-original-trilogy-mattered", "telltales-batman-reinvention"]
 cover_label: "PSYCHOLOGY"
-art: mass
+art: "mass"
 ---
 
 Between missions in *Mass Effect 2*, the Normandy offers a welcome change of pace. Shepard can check in with the crew, walk through the ship and perhaps discover that Garrus is still occupied with calibrations. The galaxy will have to wait.

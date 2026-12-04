@@ -6,8 +6,8 @@ description: "An examination of crunch, layoffs, employment uncertainty and sust
 summary: "What happens to the people behind a game when the organisation treats exceptional effort as ordinary capacity?"
 deck: "A successful game and a healthy workplace are two distinct achievements. We should expect the industry to pursue both."
 category: "Games / Industry"
-tags: ["Game industry","Crunch","Layoffs","Game development","Working conditions"]
-related: ["the-death-of-the-finished-game","the-aaa-production-trap","escapism-when-is-it-healthy"]
+tags: ["Game industry", "Crunch", "Layoffs", "Game development", "Working conditions"]
+related: ["the-death-of-the-finished-game", "the-aaa-production-trap", "escapism-when-is-it-healthy"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

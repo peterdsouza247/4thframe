@@ -1,6 +1,6 @@
 ---
 title: "The Illusion of Intelligence"
-slug: the-illusion-of-intelligence
+slug: "the-illusion-of-intelligence"
 type: "Long read"
 description: "How game AI creates believable opponents through perception, state machines, behaviour trees, planning, navigation and the design of readable encounters."
 summary: "Why enemies that appear clever are often the product of carefully chosen rules and surprisingly modest algorithms."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Artificial intelligence", "Game design", "Software engineering", "Enemy design"]
 related: ["halo-starting-over", "harrowick-when-enemy-telegraphs-become-visual-noise", "the-anatomy-of-perfect-combat", "ai-can-build-a-game-can-it-make-one-fun"]
 cover_label: "GAME AI"
-art: halo
+art: "halo"
 ---
 
 Take away the Elite in *Halo: Combat Evolved* and the Grunts suddenly become a different problem. The same opponents are still on the battlefield, but their behaviour has changed. That's one of the reasons I still find the original *Halo* fascinating as a shooter.

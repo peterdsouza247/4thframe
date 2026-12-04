@@ -1,6 +1,6 @@
 ---
 title: "The Architecture of a Roguelike"
-slug: the-architecture-of-a-roguelike
+slug: "the-architecture-of-a-roguelike"
 type: "Long read"
 description: "How roguelikes and roguelites use seeded randomness, level generation, constraints, progression and reproducible tests to create playable variation."
 summary: "The engineering behind dungeons that can surprise the player without surprising their developer in quite the wrong way."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Roguelikes", "Procedural generation", "Software engineering", "Randomness", "Game design"]
 related: ["harrowick-making-darkness-a-game-mechanic", "harrowick-when-more-gameplay-makes-a-game-worse", "technically-sound-but-not-fun", "the-psychology-of-loot"]
 cover_label: "GENERATION"
-art: elden
+art: "elden"
 ---
 
 A dungeon generator can produce a thousand different maps before you've finished your cup of tea. Unfortunately, it can produce a thousand bad maps just as quickly.

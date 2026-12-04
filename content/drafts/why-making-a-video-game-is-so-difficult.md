@@ -6,8 +6,8 @@ description: "Why game development is difficult even with modern engines: uncert
 summary: "The surprising distance between a successful prototype and a game that a stranger can enjoy from beginning to end."
 deck: "Building the software is an enormous task. Finding out what software is worth building is another one."
 category: "Games / Industry"
-tags: ["Game development","Software engineering","Game design","Game production","Testing"]
-related: ["ai-can-build-a-game-can-it-make-one-fun","the-hidden-complexity-of-a-save-game","the-technology-behind-seamless-worlds"]
+tags: ["Game development", "Software engineering", "Game design", "Game production", "Testing"]
+related: ["ai-can-build-a-game-can-it-make-one-fun", "the-hidden-complexity-of-a-save-game", "the-technology-behind-seamless-worlds"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

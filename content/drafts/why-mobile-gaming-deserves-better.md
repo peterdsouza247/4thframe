@@ -1,6 +1,6 @@
 ---
 title: "Why Mobile Gaming Deserves Better"
-slug: why-mobile-gaming-deserves-better
+slug: "why-mobile-gaming-deserves-better"
 type: "Long read"
 description: "The creative potential of touchscreens, interruptible sessions and accessible design, and why mobile games need not be defined by intrusive monetisation or compromised ports."
 summary: "Making games for phones means designing for a different relationship between the player, the device and everyday life."
@@ -9,7 +9,7 @@ category: "Games / Industry"
 tags: ["Mobile gaming", "Game design", "Accessibility", "Monetisation", "Independent games"]
 related: ["j2me-mobile-gaming-history", "harrowick-three-heroes-one-thumb", "socialite-a-game-inside-a-social-network", "the-psychology-of-loot"]
 cover_label: "MOBILE DESIGN"
-art: campaigns
+art: "campaigns"
 ---
 
 In *Monument Valley*, you put a finger on an impossible piece of architecture and move it. The world changes shape. You don't need to work out which of seventeen virtual controller buttons rotates a staircase.

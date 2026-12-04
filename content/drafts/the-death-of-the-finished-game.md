@@ -1,6 +1,6 @@
 ---
 title: "The Death of the Finished Game"
-slug: the-death-of-the-finished-game
+slug: "the-death-of-the-finished-game"
 type: "Long read"
 description: "How early access, post-launch updates, technical debt, quality assurance and commercial pressure have changed what it means to finish a video game."
 summary: "There is a difference between a game that can continue to develop and a game that has not yet fulfilled its promises."
@@ -9,7 +9,7 @@ category: "Games / Industry"
 tags: ["Game industry", "Software engineering", "Quality assurance", "Production", "Live service"]
 related: ["do-we-actually-own-our-video-games", "ai-can-build-a-game-can-it-make-one-fun", "small-defects-that-make-games-feel-cheap", "the-stubborn-problem-of-shader-stutter"]
 cover_label: "RELEASE CULTURE"
-art: pantheon
+art: "pantheon"
 ---
 
 Once a cartridge was manufactured, the software inside it was largely beyond its maker's reach. A serious mistake could stay with the customer for the life of that copy. Older games weren't necessarily less buggy; their developers simply had fewer opportunities to correct them.

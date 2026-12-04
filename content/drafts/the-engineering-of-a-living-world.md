@@ -1,6 +1,6 @@
 ---
 title: "The Engineering of a Living World"
-slug: the-engineering-of-a-living-world
+slug: "the-engineering-of-a-living-world"
 type: "Long read"
 description: "How games simulate towns, characters and events through schedules, persistent state, AI level of detail and interconnected world systems."
 summary: "What happens in a game world when the player is somewhere else?"
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Game design", "Simulation", "Software engineering", "Open worlds", "NPCs"]
 related: ["when-the-world-stopped-being-the-point", "mmos-that-transported-us", "socialite-the-importance-of-meaningless-content", "epoc-designing-a-spacecraft-players-care-about"]
 cover_label: "SIMULATION"
-art: azeroth
+art: "azeroth"
 ---
 
 You arrive at a village expecting to buy supplies. The shopkeeper has gone home.

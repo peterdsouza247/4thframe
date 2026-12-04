@@ -1,6 +1,6 @@
 ---
 title: "The Technology Behind Seamless Worlds"
-slug: the-technology-behind-seamless-worlds
+slug: "the-technology-behind-seamless-worlds"
 type: "Long read"
 description: "How games load enormous worlds through streaming, memory budgets, asynchronous work, levels of detail and the careful design of traversal."
 summary: "The elaborate series of preparations that makes travelling through a game feel like one uninterrupted journey."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Software engineering", "Open worlds", "Streaming", "Graphics", "Performance"]
 related: ["the-engineering-of-a-living-world", "the-stubborn-problem-of-shader-stutter", "the-beauty-of-being-lost", "jedi-survivor-review"]
 cover_label: "STREAMING"
-art: azeroth
+art: "azeroth"
 ---
 
 The town recedes behind you as you ride towards a mountain. The buildings become silhouettes, the road winds into unfamiliar territory and, eventually, you reach a settlement you've never visited. There is no obvious point at which one level ended and another began.

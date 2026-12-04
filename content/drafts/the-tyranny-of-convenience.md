@@ -1,6 +1,6 @@
 ---
 title: "The Tyranny of Convenience"
-slug: the-tyranny-of-convenience
+slug: "the-tyranny-of-convenience"
 type: "Long read"
 description: "Fast travel, checkpoints, quest markers and quality-of-life features can change what games ask of us. When does convenience improve play, and when does it diminish it?"
 summary: "Distinguishing meaningful friction from the avoidable chores and barriers that get in the way of play."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Game design", "Player agency", "Accessibility", "Open worlds", "Quality of life"]
 related: ["when-the-world-stopped-being-the-point", "what-made-elden-ring-great", "small-defects-that-make-games-feel-cheap", "harrowick-when-more-gameplay-makes-a-game-worse"]
 cover_label: "DESIGN"
-art: elden
+art: "elden"
 ---
 
 Imagine arriving at a mountain village after finding a bridge, escaping a dangerous encounter and taking the correct turning in an unfamiliar valley. Discovering that you can now fast-travel back there is wonderful. Being offered the shortcut before you've made the journey is rather less exciting.

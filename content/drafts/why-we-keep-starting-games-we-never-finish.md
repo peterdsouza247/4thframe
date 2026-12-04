@@ -1,6 +1,6 @@
 ---
 title: "Why We Keep Starting Games We Never Finish"
-slug: why-we-keep-starting-games-we-never-finish
+slug: "why-we-keep-starting-games-we-never-finish"
 type: "Long read"
 description: "From the appeal of character creation to overwhelming libraries and forgotten saves, why starting a game can be more attractive than finishing one."
 summary: "The pleasures of unrealised potential, the problems of returning to a game and the peculiar guilt of a gaming backlog."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Motivation", "Backlogs", "RPGs", "Game design"]
 related: ["short-satisfying-games-between-gta-vi-sessions", "mass-effect-revisited", "what-made-elden-ring-great", "harrowick-when-more-gameplay-makes-a-game-worse"]
 cover_label: "POSSIBILITY"
-art: campaigns
+art: "campaigns"
 ---
 
 The character creator is dangerous territory for anyone who enjoys RPGs. A warrior, a ranger, a mage: each seems to promise a different adventure. Several evenings later, the magnificently planned hero is standing in a town with fourteen outstanding quests, an incomprehensible inventory and a nagging feeling that perhaps a different build would be more interesting.

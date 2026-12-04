@@ -1,6 +1,6 @@
 ---
 title: "Escapism: When Is It Healthy?"
-slug: escapism-when-is-it-healthy
+slug: "escapism-when-is-it-healthy"
 type: "Long read"
 description: "Gaming can offer rest, connection and relief from stress. An examination of when escape helps us recover and when it becomes a costly form of avoidance."
 summary: "Why the purpose and consequences of play tell us more than an arbitrary number of hours."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Escapism", "Well-being", "Gaming disorder", "Game design"]
 related: ["mmos-that-transported-us", "mass-effect-revisited", "short-satisfying-games-between-gta-vi-sessions", "technically-sound-but-not-fun"]
 cover_label: "WELL-BEING"
-art: azeroth
+art: "azeroth"
 ---
 
 After a difficult day, the farm in *Stardew Valley* has a rather appealing set of problems. Water the crops, visit a neighbour, decide what to plant tomorrow. For an hour, the rest of the day can recede.

@@ -1,6 +1,6 @@
 ---
 title: "Do We Actually Own Our Video Games?"
-slug: do-we-actually-own-our-video-games
+slug: "do-we-actually-own-our-video-games"
 type: "Long read"
 description: "Digital game ownership, server shutdowns and DRM examined through The Crew, offline installers and the engineering of an end-of-life plan."
 summary: "Why the right to use a game and the ability to keep playing it are two different things."
@@ -9,7 +9,7 @@ category: "Games / Industry"
 tags: ["Digital ownership", "Game preservation", "Software architecture", "Consumer rights", "DRM"]
 related: ["j2me-mobile-gaming-history", "retro-game-collections-worth-playing", "the-games-we-never-got-to-play", "consoles-deserved-better"]
 cover_label: "PRESERVATION"
-art: mass
+art: "mass"
 ---
 
 On 31 March 2024, the original *The Crew* reached the end of its official playable life. Ubisoft had announced its withdrawal from sale and attributed the shutdown to server infrastructure and licensing constraints. Owners were told they could play until that date. [^1]

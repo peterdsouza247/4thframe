@@ -6,8 +6,8 @@ description: "Practical lessons from Jason Schreier's Blood, Sweat, and Pixels o
 summary: "Ten very different projects offer a useful starting point for understanding the uncertainty of making games."
 deck: "The most interesting lesson of a production history may be the decision a developer makes before the next project begins."
 category: "Games / Industry"
-tags: ["Jason Schreier","Blood Sweat and Pixels","Game production","Game development","Independent games"]
-related: ["ai-can-build-a-game-can-it-make-one-fun","the-aaa-production-trap","the-death-of-the-finished-game"]
+tags: ["Jason Schreier", "Blood Sweat and Pixels", "Game production", "Game development", "Independent games"]
+related: ["ai-can-build-a-game-can-it-make-one-fun", "the-aaa-production-trap", "the-death-of-the-finished-game"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

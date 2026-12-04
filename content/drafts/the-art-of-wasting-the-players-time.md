@@ -1,6 +1,6 @@
 ---
 title: "The Art of Wasting the Player's Time"
-slug: the-art-of-wasting-the-players-time
+slug: "the-art-of-wasting-the-players-time"
 type: "Long read"
 description: "When is repetition meaningful and when is it padding? Exploring practice, ritual, travel, grinding, pacing and the value of a player's time."
 summary: "Why an hour of apparently unnecessary activity can be wonderful, while a five-minute obligation can feel intolerable."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Game design", "Pacing", "Repetition", "Grinding", "Player experience"]
 related: ["the-tyranny-of-convenience", "why-we-keep-starting-games-we-never-finish", "escapism-when-is-it-healthy", "short-satisfying-games-between-gta-vi-sessions"]
 cover_label: "PACING"
-art: campaigns
+art: "campaigns"
 ---
 
 Half an hour on horseback in *Red Dead Redemption 2* can produce very little progress in the main story. You've watched the weather change, passed an interesting building and perhaps taken a detour you hadn't planned.

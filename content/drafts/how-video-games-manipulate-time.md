@@ -1,6 +1,6 @@
 ---
 title: "How Video Games Manipulate Time"
-slug: how-video-games-manipulate-time
+slug: "how-video-games-manipulate-time"
 type: "Long read"
 description: "How simulation ticks, rendering, interpolation, time dilation and rollback networking give video games several different notions of time."
 summary: "Why a game needs more than one clock, from slow-motion gunfights to competitive multiplayer."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Game design", "Software engineering", "Physics", "Game loops", "Netcode"]
 related: ["stancebreaker-making-turn-based-combat-feel-real-time", "stancebreaker-combat-as-a-conversation", "the-anatomy-of-perfect-combat", "halo-starting-over"]
 cover_label: "TIME"
-art: campaigns
+art: "campaigns"
 ---
 
 In *Max Payne*, a gunfight can slow to a wonderfully dramatic crawl without depriving you of the chance to aim. In *SUPERHOT*, time is part of the puzzle. *Braid* lets you reconsider actions by revisiting an earlier state.

@@ -1,6 +1,6 @@
 ---
 title: "The Psychology of Loot: The Science of Wanting More"
-slug: the-psychology-of-loot
+slug: "the-psychology-of-loot"
 type: "Long read"
 description: "What makes a rare item worth searching for? Reward learning, uncertain outcomes, equipment choices and the risks of paid random rewards."
 summary: "Why finding an item can change how we play, and why some reward systems deserve greater scrutiny."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Loot", "Reward systems", "RPGs", "Game design"]
 related: ["best-bioware-games-ranked", "what-made-elden-ring-great", "elden-ring-personal-review", "technically-sound-but-not-fun"]
 cover_label: "REWARD"
-art: elden
+art: "elden"
 ---
 
 You defeat a difficult opponent and a sword drops. It doesn't have an impressive name. It isn't the rarest thing you've found all evening. It might, however, be precisely the weapon you need for the next fight.

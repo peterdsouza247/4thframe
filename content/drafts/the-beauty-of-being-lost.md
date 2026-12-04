@@ -1,6 +1,6 @@
 ---
 title: "The Beauty of Being Lost: The Death of Discovery"
-slug: the-beauty-of-being-lost
+slug: "the-beauty-of-being-lost"
 type: "Long read"
 description: "How landmarks, curiosity, environmental clues and uncertainty make exploration in games meaningful, and how guidance can support rather than replace discovery."
 summary: "Why finding our own way through a virtual world can matter more than arriving at the next objective."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Exploration", "Game design", "Curiosity", "Open worlds", "Environmental storytelling"]
 related: ["the-tyranny-of-convenience", "why-some-games-feel-like-coming-home", "what-made-elden-ring-great", "when-the-world-stopped-being-the-point"]
 cover_label: "DISCOVERY"
-art: azeroth
+art: "azeroth"
 ---
 
 There's a tower on the other side of the valley. You don't know who built it, whether the door is open or what you'll find when you get there. More importantly, no quest marker is insisting that you investigate it.

@@ -1,6 +1,6 @@
 ---
 title: "The AAA Production Trap: The Case for Smaller Games"
-slug: the-aaa-production-trap
+slug: "the-aaa-production-trap"
 type: "Long read"
 description: "How budgets, organisational dependencies, risk, scope and discoverability shape modern game development, and why smaller games deserve room to succeed."
 summary: "The case for choosing the size of a game according to its creative ambitions rather than treating scale as an ambition in itself."
@@ -9,7 +9,7 @@ category: "Games / Industry"
 tags: ["Game industry", "Independent games", "Production", "Project management", "Game development"]
 related: ["ai-can-build-a-game-can-it-make-one-fun", "why-indian-game-studios-struggle", "dragon-age-trilogy-experimentation-industry", "greatest-game-developers-and-teams"]
 cover_label: "PRODUCTION"
-art: heroes
+art: "heroes"
 ---
 
 *Balatro* can turn an ordinary deck of cards into an extraordinarily absorbing problem. *Clair Obscur: Expedition 33* offers something very different: striking art direction, a substantial RPG and turn-based encounters that demand your attention in between decisions.

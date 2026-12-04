@@ -1,6 +1,6 @@
 ---
 title: "Can a Video Game Make Us Better People?"
-slug: can-a-video-game-make-us-better-people
+slug: "can-a-video-game-make-us-better-people"
 type: "Long read"
 description: "Can games teach empathy or moral judgement? Exploring ethical choices, perspective-taking, the evidence for prosocial behaviour and the limits of simulation."
 summary: "What moral choices and simulated experiences can teach us, and what they cannot prove about our conduct outside games."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Empathy", "Ethics", "Narrative design", "Game design"]
 related: ["telltales-batman-reinvention", "why-dragon-age-original-trilogy-mattered", "mass-effect-revisited", "socialite-designing-a-detective-game-without-a-detective-button"]
 cover_label: "ETHICS"
-art: mass
+art: "mass"
 ---
 
 In *Papers, Please*, the computer gives you a job at a border checkpoint. Check the documents. Apply the rules. Stamp the passport.

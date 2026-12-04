@@ -1,6 +1,6 @@
 ---
 title: "Why Some Games Feel Like Coming Home"
-slug: why-some-games-feel-like-coming-home
+slug: "why-some-games-feel-like-coming-home"
 type: "Long read"
 description: "Why do familiar video game worlds feel like home? Exploring nostalgia, place attachment, memory, music and the pleasure of returning."
 summary: "How places that exist only in software become part of our personal histories."
@@ -9,7 +9,7 @@ category: "Games / Psychology"
 tags: ["Psychology", "Nostalgia", "Place attachment", "Game design", "Retro gaming"]
 related: ["mass-effect-revisited", "halo-starting-over", "mmos-that-transported-us", "retro-game-collections-worth-playing", "when-the-world-stopped-being-the-point"]
 cover_label: "HOME"
-art: azeroth
+art: "azeroth"
 ---
 
 You load an old save. Before you've even read the objective, you know which door to take, where the shop is and what music you're likely to hear. For a few minutes, the great attraction of the world is that you know it.

@@ -1,6 +1,6 @@
 ---
 title: "When the Optimal Way to Play Is the Least Fun"
-slug: when-the-optimal-way-to-play-is-the-least-fun
+slug: "when-the-optimal-way-to-play-is-the-least-fun"
 type: "Long read"
 description: "Why efficient strategies can undermine enjoyable games, and how designers can align rewards, meaningful decisions, experimentation and mastery."
 summary: "The peculiar problem of a game whose rules encourage players to avoid its most interesting activities."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Game design", "Player motivation", "Strategy", "Game balance", "Optimisation"]
 related: ["the-psychology-of-loot", "the-anatomy-of-perfect-combat", "the-architecture-of-a-roguelike", "technically-sound-but-not-fun"]
 cover_label: "STRATEGY"
-art: elden
+art: "elden"
 ---
 
 You start *Skyrim* with every intention of becoming a swordsman. Somewhere along the way, you acquire a bow. Crouch, shoot, repeat. The sword, for which you had such ambitious plans, becomes an expensive ornament.

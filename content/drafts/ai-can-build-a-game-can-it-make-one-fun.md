@@ -1,6 +1,6 @@
 ---
 title: "AI Can Build a Game. Can It Make One Fun?"
-slug: ai-can-build-a-game-can-it-make-one-fun
+slug: "ai-can-build-a-game-can-it-make-one-fun"
 type: "Long read"
 description: "AI can accelerate game production, but can it improve play? A developer's look at prototypes, feedback, creative judgement and the evidence of fun."
 summary: "What AI-assisted development reveals about the difference between working software and enjoyable games."
@@ -9,7 +9,7 @@ category: "Games / Development"
 tags: ["Game development", "Artificial intelligence", "Game design", "Playtesting"]
 related: ["the-death-of-the-finished-game", "the-anatomy-of-perfect-combat", "when-the-optimal-way-to-play-is-the-least-fun", "the-aaa-production-trap"]
 cover_label: "DEVELOPMENT"
-art: mass
+art: "mass"
 ---
 
 The save file works. The enemies take damage. Every button opens the right menu. Congratulations: the software passes its tests. Now somebody has to play it.

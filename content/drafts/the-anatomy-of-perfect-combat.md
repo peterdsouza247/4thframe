@@ -1,6 +1,6 @@
 ---
 title: "The Anatomy of Perfect Combat"
-slug: the-anatomy-of-perfect-combat
+slug: "the-anatomy-of-perfect-combat"
 type: "Long read"
 description: "From input buffers and hitboxes to anticipation and enemy design, an explanation of the technology and psychology behind satisfying video game combat."
 summary: "What happens between pressing a button and feeling that a fight was won through skill?"
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Game design", "Combat", "Software engineering", "Fighting games", "Game feel"]
 related: ["stancebreaker-combat-as-a-conversation", "stancebreaker-making-turn-based-combat-feel-real-time", "harrowick-when-enemy-telegraphs-become-visual-noise", "mortal-kombat-11-review", "elden-ring-personal-review"]
 cover_label: "ENGINEERING"
-art: elden
+art: "elden"
 ---
 
 In *Sifu*, the good exchanges are the ones that make you feel as though you've learnt something. An opponent begins a swing. You recognise it, defend and find an opening. A few moments earlier you might have been on the floor.

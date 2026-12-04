@@ -6,8 +6,8 @@ description: "Discover nonfiction books about video game history, game developme
 summary: "A reading guide for anyone who wants to understand the people, studios and extraordinary decisions behind video games."
 deck: "There is another adventure waiting on the other side of the credits."
 category: "Games / Industry"
-tags: ["Video game books","Jason Schreier","Game history","Game industry","Nonfiction"]
-related: ["the-aaa-production-trap","the-death-of-the-finished-game","greatest-game-developers-and-teams"]
+tags: ["Video game books", "Jason Schreier", "Game history", "Game industry", "Nonfiction"]
+related: ["the-aaa-production-trap", "the-death-of-the-finished-game", "greatest-game-developers-and-teams"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

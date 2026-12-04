@@ -1,6 +1,6 @@
 ---
 title: "The Stubborn Problem of Shader Stutter"
-slug: the-stubborn-problem-of-shader-stutter
+slug: "the-stubborn-problem-of-shader-stutter"
 type: "Long read"
 description: "Why games can stutter on fast PCs, how shaders and pipeline states are compiled, and what caching, precaching and Advanced Shader Delivery can change."
 summary: "A technical explanation of why an expensive graphics card is not always the answer to an unpleasantly timed frame."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Graphics", "Software engineering", "Performance", "PC gaming", "Shaders"]
 related: ["jedi-survivor-review", "small-defects-that-make-games-feel-cheap", "the-anatomy-of-perfect-combat", "technically-sound-but-not-fun"]
 cover_label: "GRAPHICS"
-art: pantheon
+art: "pantheon"
 ---
 
 You've rounded a corner. An enemy appears, sporting a wonderful new set of armour. For a fraction of a second, the entire picture freezes.

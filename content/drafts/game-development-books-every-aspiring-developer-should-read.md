@@ -6,8 +6,8 @@ description: "A practical reading path for aspiring game developers, covering ga
 summary: "Which game development books to read first, what each teaches and how to put the ideas into practice."
 deck: "A useful book about making games ought to change the next game you make."
 category: "Games / Industry"
-tags: ["Game development books","Game design","Game programming","Learning","Independent games"]
-related: ["the-anatomy-of-perfect-combat","how-video-games-manipulate-time","ai-can-build-a-game-can-it-make-one-fun"]
+tags: ["Game development books", "Game design", "Game programming", "Learning", "Independent games"]
+related: ["the-anatomy-of-perfect-combat", "how-video-games-manipulate-time", "ai-can-build-a-game-can-it-make-one-fun"]
 cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---

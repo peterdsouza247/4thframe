@@ -1,6 +1,6 @@
 ---
 title: "The Illusion of Choice: The Paradox of Player Freedom"
-slug: the-illusion-of-choice
+slug: "the-illusion-of-choice"
 type: "Long read"
 description: "Why player agency depends on meaningful action, understandable consequences and coherent constraints rather than a vast number of choices or endings."
 summary: "How games can offer genuine freedom within an authored story, and when their promises of choice become misleading."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Player agency", "Narrative design", "Game design", "RPGs", "Interactive storytelling"]
 related: ["why-we-care-about-people-who-dont-exist", "can-a-video-game-make-us-better-people", "mass-effect-revisited", "telltales-batman-reinvention"]
 cover_label: "AGENCY"
-art: mass
+art: "mass"
 ---
 
 A locked door. You can find a key, persuade the person on the other side or slip in through another entrance. Three routes, one room.

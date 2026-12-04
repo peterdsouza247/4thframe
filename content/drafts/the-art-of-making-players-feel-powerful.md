@@ -1,6 +1,6 @@
 ---
 title: "The Art of Making Players Feel Powerful Without Making Them Powerful"
-slug: the-art-of-making-players-feel-powerful
+slug: "the-art-of-making-players-feel-powerful"
 type: "Long read"
 description: "How animation, sound, enemy reactions, spatial design and combat feedback make players feel powerful without removing challenge or meaningful decisions."
 summary: "Why the feeling of strength depends on considerably more than the amount of damage a character inflicts."
@@ -9,7 +9,7 @@ category: "Games / Design"
 tags: ["Game design", "Game feel", "Combat", "Animation", "Player experience"]
 related: ["the-anatomy-of-perfect-combat", "the-illusion-of-intelligence", "epoc-why-spacecraft-should-have-physical-presence", "god-of-war-2018-review"]
 cover_label: "POWER"
-art: heroes
+art: "heroes"
 ---
 
 Give an opponent a hundred hit points. Take twenty away. Repeat four times. You have a perfectly functional combat system and no guarantee that the first hit will feel like anything at all.

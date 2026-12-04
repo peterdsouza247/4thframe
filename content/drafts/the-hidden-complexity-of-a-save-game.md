@@ -1,6 +1,6 @@
 ---
 title: "The Hidden Complexity of a Save Game"
-slug: the-hidden-complexity-of-a-save-game
+slug: "the-hidden-complexity-of-a-save-game"
 type: "Long read"
 description: "Why saving a game involves persistent identity, consistent snapshots, versioned data, crash recovery, cloud conflicts and compatibility across years of updates."
 summary: "The engineering behind a button that promises to preserve hours of somebody's life."
@@ -9,7 +9,7 @@ category: "Games / Technology"
 tags: ["Software engineering", "Save games", "Persistence", "Game development", "Testing"]
 related: ["the-engineering-of-a-living-world", "the-architecture-of-a-roguelike", "do-we-actually-own-our-video-games", "why-we-keep-starting-games-we-never-finish"]
 cover_label: "PERSISTENCE"
-art: mass
+art: "mass"
 ---
 
 You've survived an expedition, picked up some equipment, lost something else and made a decision you'll have to live with tomorrow. You choose Save. A small message appears and you put the controller down.
