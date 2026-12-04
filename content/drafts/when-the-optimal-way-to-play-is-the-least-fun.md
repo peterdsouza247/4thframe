@@ -12,19 +12,19 @@ cover_label: "STRATEGY"
 art: elden
 ---
 
-A player begins a role-playing game intending to become an accomplished swordsman. Several hours later, they discover that the most reliable solution to almost every encounter is to crouch at a distance and shoot unsuspecting opponents. The sword becomes an expensive ornament.
+You start *Skyrim* with every intention of becoming a swordsman. Somewhere along the way, you acquire a bow. Crouch, shoot, repeat. The sword, for which you had such ambitious plans, becomes an expensive ornament.
 
-There is nothing inherently wrong with discovering an effective tactic. The opportunity to learn how a system works and use that knowledge intelligently is one of the great attractions of games. Something has gone wrong, however, if the most interesting parts of the system cease to be useful as soon as the player understands it.
+The stealth archer is funny because the underlying problem is so familiar. We learn what a game rewards and adjust our behaviour accordingly. Sometimes we discover a tactic so effective that it makes much of the rest of the game pointless.
 
-The problem is familiar in strategy games, action games and role-playing games. An efficient route through a campaign can leave much of its content untouched. A particularly reliable combat technique can displace a large collection of carefully designed alternatives. A lucrative activity can make the rest of a game's economy appear pointless.
+I enjoy finding a better way to beat an enemy. I also enjoy being given reasons to change weapons, rethink my approach and try something else. A game that makes the first pleasure destroy the second has a design problem.
 
-In his 2011 essay on exploits, game designer Soren Johnson describes the tendency for players to optimise their way out of enjoyable experiences. [^1] It is a valuable observation, provided we remember that optimisation is itself an enjoyable activity for many people. The challenge for designers is not to prevent players from becoming good at their games. It is to give that competence somewhere interesting to go.
+In a 2011 essay, designer Soren Johnson discussed players optimising their way out of enjoyable experiences. [^1] Optimisation itself can be great fun. The challenge is to build a game in which becoming good at it gives you more interesting things to do, rather than fewer.
 
 [TOC]
 
 ## What are we actually optimising?
 
-A strategy is optimal only in relation to a particular objective and a set of assumptions. Finishing a campaign quickly, completing it without taking damage and experiencing as much of its narrative as possible are different objectives. The most effective strategy for one may be remarkably unsuitable for another.
+Optimal for what? A strategy only deserves the word in relation to a specific objective and assumptions. Finishing a campaign quickly, completing it without taking damage and experiencing as much of its narrative as possible are different objectives. The most effective strategy for one may be remarkably unsuitable for another.
 
 A speedrunner may spend months learning how to avoid activities that another player regards as the point of the game. The activity of speedrunning has become a distinct game in its own right, built around precision, routing, discovery and execution. It would be peculiar to accuse such a player of missing the fun merely because they approach the original work differently.
 
@@ -34,15 +34,15 @@ This is a problem of alignment between the player's objective, the game's incent
 
 The distinction matters when discussing dominant strategies. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
 
-The developer needs to understand which of these problems exists before changing the numbers. A strong weapon that is useful against a particular opponent can create interesting decisions. A strong weapon that makes almost every decision unnecessary is performing a different function.
+Before adjusting damage, understand which problem actually exists. A strong weapon that is useful against a particular opponent can create interesting decisions. A strong weapon that makes almost every decision unnecessary is performing a different function.
 
 ## The stealth archer and the path of least resistance
 
-*Skyrim* is a useful example because its systems permit a wide range of character fantasies. A player can imagine themselves as a warrior, a magician or someone whose principal occupation is escaping from situations they should not have entered.
+Part of *Skyrim*'s appeal is the freedom to imagine a whole range of characters. A player can imagine themselves as a warrior, a magician or someone whose principal occupation is escaping from situations they should not have entered.
 
 Ranged attacks from concealment can be an attractive approach in its open-ended encounters. They allow the player to exploit distance, avoid some immediate danger and benefit from the game's stealth-related progression. These properties can make the approach useful even for a character originally conceived with a very different purpose.
 
-The attraction is understandable. A person who chooses a relatively safe and effective tactic is responding to the circumstances the game presents. It would be rather unfair to blame the player for failing to use a more complicated alternative merely because the developer devoted more animation work to it.
+The attraction is understandable. A person who chooses a relatively safe and effective tactic is responding to the circumstances the game presents. Nobody owes a complicated weapon an appearance in combat because somebody spent a fortnight animating it.
 
 One response is to ensure that different circumstances create different opportunities. An opponent whose behaviour makes concealment difficult can give close-range combat a purpose. A confined environment can make distance less useful. A character with access to several useful forms of magic may find an alternative particularly attractive under the right conditions.
 
@@ -68,7 +68,7 @@ The preceding Fourth Frame essay on loot considers the experience of acquiring a
 
 ## Information changes the game
 
-A player learning a complex game makes decisions under considerable uncertainty. They may not know which attributes matter, how a particular enemy responds or whether an investment will be useful later. Part of the experience lies in finding out.
+While learning a complicated game, you make decisions without knowing which information matters. They may not know which attributes matter, how a particular enemy responds or whether an investment will be useful later. Part of the experience lies in finding out.
 
 A comprehensive guide can remove some of that uncertainty. It can also help a person avoid an unpleasant mistake or make a demanding game accessible within the limited time available to them. There is nothing wrong with using one.
 
@@ -80,11 +80,11 @@ A player of *Pokémon* who is constructing a competitive team is engaged in a su
 
 This is one reason that variety in circumstances matters more than variety in nominal options. If the appropriate response depends on the opponent, the available information and what has already happened, knowing a great deal about the rules can make a game richer rather than resolve it completely.
 
-It is also a reason to avoid deliberately concealing basic rules merely to prolong their discovery. A player should be able to understand what a skill does. The interesting uncertainty can arise from the circumstances in which it will be useful, rather than from misleading descriptions of its properties.
+Concealing basic rules to delay discovery solves the wrong problem. A player should be able to understand what a skill does. The interesting uncertainty can arise from the circumstances in which it will be useful, rather than from misleading descriptions of its properties.
 
 ## Mastery should change the questions
 
-A well-designed encounter can offer several stages of learning. The newcomer is trying to survive. A more experienced player is trying to recognise opportunities. An expert may be investigating how quickly or elegantly the encounter can be completed.
+A good encounter can change its character as you learn it. The newcomer is trying to survive. A more experienced player is trying to recognise opportunities. An expert may be investigating how quickly or elegantly the encounter can be completed.
 
 The same rules can support these experiences when they leave room for meaningful improvements in execution and judgement. A game does not have to provide a new weapon or a new level every time a player becomes more proficient.
 
@@ -98,11 +98,11 @@ The player has not merely acquired a new statistic. They have acquired a better 
 
 In *Sifu*, the relationship between attacks, defensive responses and enemy structure offers a useful basis for this sort of learning. A player may become more capable without needing an entirely different set of controls. They can use familiar actions at more appropriate moments.
 
-A strategy that remains useful as skill develops is not necessarily a design failure. The difficulty is when understanding it eliminates the need to exercise further judgement.
+A favourite tactic can remain useful throughout a game. Trouble starts when it removes the need for judgement.
 
 ## The dangers of balancing a game with a spreadsheet
 
-A balance spreadsheet can be an extremely useful tool. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
+I have a soft spot for a good spreadsheet. It can reveal a balancing problem before the first playtest. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
 
 The results become misleading when the spreadsheet substitutes for an understanding of the circumstances in which those options will be used.
 
@@ -114,11 +114,11 @@ A developer can improve the analysis by recording actual opportunities. When can
 
 Balance also changes with the audience. An attack that requires considerable execution skill might be ineffective for most newcomers and exceptionally powerful in experienced hands. Competitive balance may need to account for both experiences without treating them as identical problems.
 
-The goal is not to make every option equally effective on average. If every weapon produces the same experience, the difference between them can become primarily cosmetic. The aim is to create a sufficiently varied collection of useful possibilities, with understandable reasons to prefer one under particular conditions.
+Equal averages won't necessarily produce interesting choices. If every weapon produces the same experience, the difference between them can become primarily cosmetic. The aim is to create a sufficiently varied collection of useful possibilities, with understandable reasons to prefer one under particular conditions.
 
 ## Restrictions can create interesting strategies
 
-One of the pleasures of a roguelike or roguelite is the opportunity to respond to circumstances that are not entirely under the player's control. A player may know the broad outline of a useful build but have to make decisions about the options available in this particular adventure.
+Roguelikes are especially good at making you reconsider your excellent plan. A player may know the broad outline of a useful build but have to make decisions about the options available in this particular adventure.
 
 *Hades* uses changing choices of boons to provide this sort of uncertainty. A familiar weapon can acquire different properties through the course of a run, encouraging changes to the way the player approaches combat.
 
@@ -146,7 +146,7 @@ The appropriate question is not whether the player is following the designer's p
 
 ## A practical audit of incentives
 
-When investigating an apparently dominant strategy, a small team can compare the activity it intended players to undertake with the one the rules actually reward.
+To investigate a dominant tactic, compare what the game asks players to do with what it actually rewards.
 
 Observe people who understand the game well enough to make informed decisions. Ask what they are pursuing and why they have chosen their particular approach. Establish whether they enjoy the approach or merely regard it as necessary. Record the circumstances in which they use alternatives and the circumstances in which they do not.
 
@@ -154,13 +154,13 @@ A useful experiment changes one important relationship. An alternative attack mi
 
 The developer can then examine whether the player acquired an interesting reason to do something different. An increase in the frequency of a previously neglected action is not necessarily evidence of success if the action has simply become another obligation.
 
-It is worth testing experienced players and newcomers separately. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
+Test experienced players separately from newcomers. The behaviour of somebody encountering a mechanic for the first time may reveal a problem of communication, while the behaviour of somebody who has mastered it may reveal a problem of incentives.
 
 There should also be room to remove an unnecessary system. If a feature offers no worthwhile alternative and requires extensive support to make it relevant, the project may benefit more from improving its remaining activities.
 
 The purpose of balancing a game is not to keep players performing every conceivable action. It is to ensure that the interesting possibilities are available for reasons that make sense within the game.
 
-The best outcome is a rather pleasant one: the player becomes good at making decisions and discovers that those decisions remain worth making.
+I'd like to finish that *Skyrim* adventure with the sword I chose at the beginning. Not because the bow has been made useless, but because the game has given both weapons a reason to exist.
 
 [^1]: Soren Johnson (2011), [Water Finds a Crack, June 2011 archive](https://www.designer-notes.com/2011/06/), Designer Notes. Developer commentary on exploits and optimisation.
 [^2]: [Leveling up fun: learning progress, expectations, and success influence enjoyment in video games](https://www.nature.com/articles/s41598-025-14628-2), Scientific Reports, 2025.

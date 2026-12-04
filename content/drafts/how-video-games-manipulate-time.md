@@ -12,19 +12,19 @@ cover_label: "TIME"
 art: campaigns
 ---
 
-In *Max Payne*, a gunfight can unfold in slow motion. Bullets and opponents appear to move through the world at a fraction of their ordinary speed while the player retains an opportunity to decide where to aim. In *SUPERHOT*, the relationship between movement and the passage of time is part of the central puzzle. In *Braid*, the manipulation of time becomes a way of reconsidering earlier actions.
+In *Max Payne*, a gunfight can slow to a wonderfully dramatic crawl without depriving you of the chance to aim. In *SUPERHOT*, time is part of the puzzle. *Braid* lets you reconsider actions by revisiting an earlier state.
 
-All three games are concerned with time, but they do not ask the computer to do precisely the same thing. Slowing the progression of a simulation is different from restoring an earlier state. Neither operation necessarily changes the rate at which the display presents new images.
+All three play with time. From the point of view of a programmer, they pose rather different problems.
 
-There is another, less visible form of time manipulation in an online fighting game. Two players exchange inputs across a network, and the software may need to correct an earlier prediction when information arrives later than expected. A fighter can appear to have reacted before the computer has received all the information about the moment in question.
+There is an even stranger example in online fighting games. The computer may predict an opponent's input, calculate a result, then revise that result when the actual information arrives. The player has been given a version of the present before the software knows everything about it.
 
-The engineering behind these experiences begins with the recognition that a game usually has several clocks. The relationship between those clocks determines whether an animation is smooth, an attack arrives at the expected moment and a saved or networked simulation can reproduce what happened.
+The trick behind these experiences is that a game rarely has only one clock. Simulation, rendering, input and networking need to agree just enough to give us a convincing world. Once we separate them, slow motion, rewind and rollback begin to make a great deal more sense.
 
 [TOC]
 
 ## The loop behind the illusion of movement
 
-A computer does not continuously update a virtual world in the way we experience movement in ordinary life. It performs a succession of discrete operations.
+The computer creates an illusion of continuous movement through a succession of separate calculations.
 
 A simple game loop reads the available input, advances the state of the game and asks the rendering system to produce an image of the result. The process repeats while the game is running.
 
@@ -36,11 +36,11 @@ For simple continuous movement, this can be sufficient. More complicated physica
 
 Glenn Fiedler's influential article on fixed timesteps discusses precisely this problem: varying the interval supplied to a physics simulation can change its behaviour. [^1] It is possible for an encounter that appeared correct on a development machine to behave quite differently when a customer's machine has difficulty maintaining the same update rate.
 
-The game needs a deliberate policy for deciding how much simulated time passes during each calculation.
+The simulation must decide how much time each calculation represents.
 
 ## A fixed timestep is a contract
 
-A common solution is to advance important simulation rules by a fixed interval. If the simulation runs at sixty ticks per second, each tick represents one sixtieth of a second in the game clock. The renderer is free to produce images at another rate.
+One solution is to give the important rules a fixed interval, or tick. If the simulation runs at sixty ticks per second, each tick represents one sixtieth of a second in the game clock. The renderer is free to produce images at another rate.
 
 A small accumulator can record real time that has elapsed but has not yet been consumed by the simulation. When the accumulator contains at least one complete simulation interval, the game advances one tick and subtracts the interval. It can perform additional ticks before rendering when necessary.
 
@@ -53,7 +53,7 @@ The following is illustrative pseudocode, not an engine-specific implementation.
 
 The details of input assignment matter. If a button changes state between two simulation ticks, the game needs a consistent way of deciding which tick will receive that event. If several ticks occur during one rendered frame, a command intended to occur once must not be executed once for every catch-up tick.
 
-There is also a difficult case when the machine cannot complete the work quickly enough. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
+An overloaded machine complicates the contract. If a game takes longer to calculate a tick than the duration represented by that tick, the simulation gradually falls behind. Attempting to catch up can demand still more work, making the problem worse.
 
 Fiedler describes this condition as the spiral of death. [^1] Reserving enough performance headroom for ordinary spikes is one defence. Limiting the amount of catch-up work during a frame is another, although the developer must then decide whether to slow the simulation, discard excess elapsed time or adopt some other policy appropriate to the game.
 
@@ -61,7 +61,7 @@ For an offline game, briefly slowing simulation may be an acceptable response to
 
 ## Why the renderer has a different clock
 
-Consider a game that performs sixty physics updates each second but presents images at a higher refresh rate. The renderer may occasionally need to draw a frame before another simulation tick has occurred.
+Suppose physics runs sixty times a second and the display refreshes faster. The renderer may occasionally need to draw a frame before another simulation tick has occurred.
 
 If it simply presents the most recent position, the object remains in the same place for some displayed frames and jumps to its new position when the next tick becomes available. The underlying simulation can be operating correctly while the rendered movement appears uneven.
 
@@ -81,11 +81,11 @@ The intended production rate can then be restored. The purpose of the test is to
 
 ## Slow motion does not require a slow display
 
-When a game slows down during a dramatic moment, it generally need not ask the monitor to present fewer images. A lower presentation rate would often make the motion less pleasant precisely when the game wants the player to pay close attention to it.
+Slow motion doesn't require a sluggish monitor. A lower presentation rate would often make the motion less pleasant precisely when the game wants the player to pay close attention to it.
 
 Instead, the game can reduce the rate at which selected systems advance in relation to real time. An interval of one second experienced by the player might correspond to a quarter of a second for particular activities in the simulated world.
 
-It is useful to distinguish several clocks. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
+Keep track of which clock each system follows. Real time continues regardless of whether the game is paused. Gameplay time may advance at a modified rate. A user interface might remain responsive using an unscaled clock. Individual subsystems may have their own timing rules.
 
 Imagine that slow motion begins while an enemy attack is in progress. The animation and the rules that determine when the attack can hit should remain consistent. If the animation slows but the collision window continues at its ordinary rate, the player could be struck before the displayed weapon arrives.
 
@@ -97,9 +97,9 @@ The design should specify which activities are affected by slow motion, which re
 
 ## Freezing a moment
 
-Combat games often use brief pauses to communicate an impact. The preceding essay on combat examines hitstop as a means of presenting the result of an attack.
+A brief pause can make a punch feel as though it really landed. The preceding essay on combat examines hitstop as a means of presenting the result of an attack.
 
-It is useful to think of hitstop as another decision about clocks. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
+Hitstop is another decision about which clocks should advance. The game might suspend certain animation and movement updates for a few ticks while allowing some presentation effects and input handling to continue.
 
 Whether the combat simulation itself continues depends on the rules of the game. An attack's recovery period may be delayed by the pause. A buffer may continue to accept a player's command. Other characters in the scene may or may not be affected by the same event.
 
@@ -111,7 +111,7 @@ The general lesson is that a small presentation effect can have surprisingly bro
 
 ## Rewinding means remembering
 
-A game such as *Braid* asks a different question about time. Instead of advancing the world more slowly, it allows the player to revisit an earlier arrangement of events.
+*Braid* poses a different engineering problem. Instead of advancing the world more slowly, it allows the player to revisit an earlier arrangement of events.
 
 Simply running the ordinary simulation backwards is rarely a sufficient implementation. An object may have been destroyed, a random value may have been generated and several distinct previous states may have produced the same current state. The information needed to reconstruct the past is not necessarily present in the result.
 
@@ -119,7 +119,7 @@ A game can retain snapshots of the state it intends to restore. A snapshot might
 
 Storing a full copy of the world on every tick can be expensive. Other possibilities include recording changes, retaining periodic snapshots with intervening commands or using a combination of approaches. Compression and limits on the history available to the player can help manage memory.
 
-There is an important difference between restoring the rules of the world and restoring its presentation. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
+Restoring the simulation and restoring its presentation are separate jobs. An animation can often be reconstructed from a restored gameplay state. A sound already played cannot be unplayed. The game needs a policy for what the player hears and sees when events are revisited.
 
 The same distinction arises in games whose rules exempt particular objects or information from a rewind. If some things remain unchanged while the rest of the world is restored, the implementation has to represent those exceptions explicitly.
 
@@ -127,7 +127,7 @@ A rewind mechanic is therefore also a design for memory. It defines which parts 
 
 ## Correcting the past in an online game
 
-Networked games confront another reason to reconsider a state that has already been calculated. Information from another computer does not arrive instantly.
+Online play gives us another reason to rewrite the recent past. Information from another computer does not arrive instantly.
 
 A straightforward input-delay approach waits until the necessary information is available before applying a command. This can preserve consistency, but makes the controls feel slower as the delay increases.
 
@@ -141,7 +141,7 @@ On tick 103 the actual remote input arrives and indicates that the opponent perf
 
 If the prediction was correct, there may be no need to repeat that work. If it was wrong, the visible result may need to change. The goal is to keep the response to local input relatively immediate while making corrections as unobtrusive as practical.
 
-The network delay has not disappeared. The system has chosen how to present an experience under conditions in which some information is necessarily late.
+The network delay is still there. The system has chosen how to present an experience under conditions in which some information is necessarily late.
 
 ## Why determinism matters
 
@@ -159,7 +159,7 @@ The state included in a snapshot should cover the rules that determine future ou
 
 ## The player has a clock too
 
-The experience of time in a game is not determined entirely by the simulation rate. A difficult encounter can seem to pass quickly because it demands attention. A short wait for an unresponsive menu can feel considerably longer.
+Our sense of time bears an imperfect relationship to the simulation clock. A difficult encounter can seem to pass quickly because it demands attention. A short wait for an unresponsive menu can feel considerably longer.
 
 Games use timing to create contrast. An interval of quiet exploration can make the next interruption more significant. A deliberate slow-motion effect can give the player an opportunity to notice a relationship between events that ordinary movement would conceal.
 
@@ -169,7 +169,7 @@ For engineers, the corresponding discipline is to make the underlying clocks exp
 
 A computer can present several different accounts of the same instant and correct an earlier one when necessary. The achievement of a good game is to make those arrangements comprehensible through play.
 
-The player should have the freedom to think about the passage of time when that is the subject of the game, and very little reason to think about it when the software is merely doing its job.
+In *Max Payne*, I want to think about the gunfight. In a competitive game, I want to think about the opponent. Unless manipulating time is the activity I've chosen, I would rather the clocks keep their disagreements to themselves.
 
 [^1]: Glenn Fiedler (2004), [Fix Your Timestep!](https://www.gafferongames.com/post/fix_your_timestep/), Gaffer on Games.
 [^2]: Godot Engine, [Physics interpolation introduction](https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/physics_interpolation_introduction.html).
