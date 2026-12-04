@@ -20,6 +20,9 @@ def main():
     book = json.loads((ROOT / "content/book/book.json").read_text(encoding="utf-8"))
     web = book["web"]
     relative = web["path"]
+    from editorial_visibility import landing_hidden
+    if landing_hidden(relative, ROOT):
+        return
     canonical = BASE + relative
     entries = json.loads((ROOT / "content/articles.json").read_text(encoding="utf-8"))
     live = {entry["slug"] for entry in entries}

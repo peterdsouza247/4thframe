@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 START, END = "<!-- gta-series:start -->", "<!-- gta-series:end -->"
 
 def main():
+    from editorial_visibility import landing_hidden
+    if landing_hidden(REL, ROOT):
+        return
     config = json.loads((ROOT / "content/gta-vi-series.json").read_text())
     chapters = [c for p in config["parts"] for c in p["articles"]]
     entries = json.loads((ROOT / "content/articles.json").read_text())

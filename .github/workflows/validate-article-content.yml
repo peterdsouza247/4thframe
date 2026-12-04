@@ -33,6 +33,9 @@ jobs:
       - name: Generate GTA VI collection on its publication branch
         if: github.ref_name == 'editorial/gta-vi-anatomy-website' || github.head_ref == 'editorial/gta-vi-anatomy-website'
         run: python3 scripts/publish_gta_collection.py
+      - name: Apply book visibility migration
+        if: github.ref_name == 'editorial/reserve-book-chapters' || github.head_ref == 'editorial/reserve-book-chapters'
+        run: python3 scripts/apply_editorial_visibility.py
       - name: Rebuild article metadata, search, and guides
         run: python3 scripts/build_content.py
       - name: Run article rendering tests
@@ -42,12 +45,16 @@ jobs:
       - name: Run article exchange regression tests
         run: python3 scripts/test_article_exchange.py
       - name: Verify GTA VI SEO and search
-        if: ${{ hashFiles('series/gta-vi/index.html') != '' }}
         run: python3 scripts/test_gta_series.py
+      - name: Check editorial visibility and book sources
+        run: |
+          python3 scripts/test_editorial_visibility.py
+          python3 scripts/stage_pages.py
+          python3 scripts/build_book.py --check
       - name: Check whitespace
         run: git diff --check
       - name: Commit regenerated tracked files to editorial branch
-        if: (github.event_name == 'workflow_dispatch' && github.ref_name == 'editorial/gta-vi-anatomy-website') || (github.event_name == 'push' && (github.ref_name == 'editorial/gta-vi-anatomy-website' || github.ref_name == 'editorial/christy-marx-india-games-2026' || github.ref_name == 'editorial/bioware-dragon-age-legacy-2026' || github.ref_name == 'editorial/steam-reviews-voice-guide-2026'))
+        if: (github.event_name == 'workflow_dispatch' && (github.ref_name == 'editorial/gta-vi-anatomy-website' || github.ref_name == 'editorial/reserve-book-chapters')) || (github.event_name == 'push' && (github.ref_name == 'editorial/reserve-book-chapters' || github.ref_name == 'editorial/gta-vi-anatomy-website' || github.ref_name == 'editorial/christy-marx-india-games-2026' || github.ref_name == 'editorial/bioware-dragon-age-legacy-2026' || github.ref_name == 'editorial/steam-reviews-voice-guide-2026'))
         shell: bash
         run: |
           git add -A
