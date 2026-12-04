@@ -12,11 +12,11 @@ cover_label: "BEHIND THE GAMES"
 art: "campaigns"
 ---
 
-Books are one of the pleasant hazards of learning to make games. You can build up a formidable collection without having to confront the rather less pleasant question of whether the game you're making is any good.
+You can assemble a magnificent library on game development and still have no game to show for it. I like the idea of using books differently. Build something small enough to finish, find a problem you don't understand and pick a book that can help you investigate it.
 
-I like learning something and being able to try it out immediately. My advice for an aspiring developer is to choose a book that addresses a question in a small project you can actually play. Read a few chapters, change something and see what happens.
+The following recommendations form a practical learning path. They are selected for their documented coverage rather than presented as newly completed personal reviews. The exercises accompanying them are original suggestions for putting the subjects into practice.
 
-These eight recommendations cover design, the feel of an interaction, software architecture and the difficult business of finishing a game. The selections are based on their documented coverage, and I've included original exercises to make the reading useful in practice. There's no requirement to read all eight before you begin.
+You do not need to read all of these before beginning. A small game and one useful book will probably give you more to think about than a large collection of books and no game.
 
 [TOC]
 
@@ -26,17 +26,17 @@ These eight recommendations cover design, the feel of an interaction, software a
 
 Schell's book approaches the design of games through a collection of perspectives and questions. Its coverage extends beyond the arrangement of mechanics to the experience, presentation and circumstances of play. [^1]
 
-I'd reach for this when a project's feature list has outgrown its identity. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
+I'd reach for this when a feature list has become more impressive than the prototype. Looking at the same problem through different perspectives can reveal that the proposed solution addresses only one part of it.
 
 Try this: make a small game in which the player has to cross a dangerous room. Describe the experience you want, then examine the room from the perspective of the player's decisions, the information available to them and the activity they will repeat. Change one thing and see whether the experience becomes closer to the one you intended.
 
-Treat it as a reference; you don't need to consult every lens before making a decision.
+The book is a broad reference. You need not work through every perspective before making a decision.
 
 ### Game Design Workshop — Tracy Fullerton
 
 Fullerton's book takes a playcentric approach, with exercises that develop the ability to prototype, examine game systems and investigate the experience through playtesting. [^2]
 
-This is a particularly appropriate starting point for someone who can describe an ambitious game but has little experience of testing one. You can begin with cards, counters or an extremely simple digital prototype.
+I'd put this near the top of the pile for somebody with a grand design and nobody who's played it. You can begin with cards, counters or an extremely simple digital prototype.
 
 Try this: design a two-player game involving a limited resource and three possible actions. Ask somebody to play without receiving strategic advice. Observe whether the decisions they make correspond to the ones you expected. Change a rule and repeat the experiment.
 
@@ -56,11 +56,11 @@ Try this: take a mechanic you enjoy and write down what a newcomer learns in the
 
 Swink examines the qualities of interacting with a virtual object, including control, response, perception and the contribution of presentation. [^4]
 
-Pick it up when your movement and combat work but the game still feels lifeless.
+If your character can move and fight but feels like a shopping trolley with a sword, this is the book to reach for.
 
 Try this: create a small movement test with two versions of the same character. Alter acceleration, stopping behaviour or visual feedback while retaining the same objective. Ask players which version they prefer and why. Resist the temptation to change every variable simultaneously.
 
-The experiment isn't a competition to add the most spectacular effects. Find out which version communicates the character's movement better.
+The point is not to make everything fast or spectacular. It is to understand how the software communicates the properties of the thing the player is controlling.
 
 ## Learn to structure the software
 
@@ -68,7 +68,7 @@ The experiment isn't a competition to add the most spectacular effects. Find out
 
 Nystrom's book describes recurring problems in game software and arrangements for addressing them. The online edition includes subjects such as state, game loops, components and event queues. [^5]
 
-If you're already a programmer, it gives you ways to reconsider where responsibilities belong. It is not necessary to implement every pattern in a new project. Choose one in response to an actual problem.
+A developer with some programming experience can use it to reconsider the responsibilities of different parts of a game. It is not necessary to implement every pattern in a new project. Choose one in response to an actual problem.
 
 Try this: construct an enemy that can patrol, investigate and attack. Write a clear account of when it changes between those behaviours. Then consider whether an explicit representation of its state makes the implementation easier to understand and test.
 
@@ -82,7 +82,7 @@ It is a more demanding technical reference than the preceding recommendation. It
 
 Try this: investigate the lifecycle of one resource in your chosen engine. Find out when it is loaded, how it is referenced, which systems use it and when it can be discarded. Compare what you learn with the architectural concepts in the book.
 
-Please don't feel obliged to write your own engine before you make your first game. Understanding the engine you have chosen can help you make much better decisions about what it can afford.
+You do not need to construct your own engine to become a capable game developer. Understanding the engine you use can nevertheless help you recognise the cost and limitations of your decisions.
 
 ## Learn about production before committing several years
 
@@ -90,7 +90,7 @@ Please don't feel obliged to write your own engine before you make your first ga
 
 Schreier's reporting on ten game projects offers a different kind of education. [^7] It is concerned with the circumstances of development rather than teaching a particular programming or design technique.
 
-Read it with questions about your own project in mind. Which assumptions remain unsettled? Which commitments would become difficult to change after substantial content production? What is the team going to do if it discovers that the intended game requires much more time or money than anticipated?
+Read it with questions about your own project in mind. Which assumptions remain unsettled? Which commitments would become difficult to change after substantial content production? What is the team going to do if it discovers that the intended game requires considerably more time or money than anticipated?
 
 Try this: write down three things your project cannot yet demonstrate. Decide which of them can be tested cheaply and which could invalidate a large amount of planned work. Investigate the latter before committing the resources needed for that work.
 
@@ -102,23 +102,30 @@ A developer can learn from the form of the book as well as its subject.
 
 Try this: maintain a brief journal of your own project. Record the problem you were trying to solve, what you changed and what happened. Distinguish the observation from your explanation of it. When the project changes direction, the journal can help you understand why.
 
-Don't turn the journal into a second project that keeps you from the first. Its value lies in preserving useful information about the decisions you are making.
+Do not allow the journal to become a substitute for making the game. Its value lies in preserving useful information about the decisions you are making.
 
 ## A reading order for your first game
 
-If design is your main interest, I'd begin with *Game Design Workshop*, then keep *The Art of Game Design* nearby when you have a problem to reconsider. When your action game has a move somebody can test, bring in *Game Feel*.
+For an aspiring designer, start with *Game Design Workshop*, then use *The Art of Game Design* to reconsider particular problems. For an action game, introduce *Game Feel* when you have an interaction that somebody can actually test.
 
 For a programmer, begin with a small playable project and *Game Programming Patterns*. Turn to *Game Engine Architecture* when you have a reason to investigate the underlying technology. Consult current engine documentation for implementation details, because APIs and supported platforms can change.
 
-Read a production history in between those exercises. Schreier is an excellent reminder that a project needs rather more than technical competence. You should also be learning how to evaluate scope, take feedback and bring a small experience to a satisfactory conclusion.
+Read a production history alongside those activities. It can provide a useful reminder that technical competence is only one of the things a project needs. You should also be learning how to evaluate scope, take feedback and bring a small experience to a satisfactory conclusion.
 
-Start with a room, a rule and somebody willing to play it. Choose the book that helps you ask a better question about that little game. You'll have a much more interesting reading experience than you would with eight unopened prototypes and a perfectly organised bookshelf.
+Pick a book and an experiment small enough to finish this week. Let the book help you change something, then see what happens when somebody plays. You've done more useful reading than the person who bought the whole list and never opened an editor.
 
 [^1]: Jesse Schell, [The Art of Game Design, third edition](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), publisher record identified by ISBN.
+
 [^2]: Tracy Fullerton, [Game Design Workshop](https://www.gamedesignworkshop.com/), author site.
+
 [^3]: Raph Koster, [A Theory of Fun for Game Design](https://theoryoffun.com/), official book site.
+
 [^4]: Steve Swink, [Game Feel](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282), publisher description.
+
 [^5]: Robert Nystrom, [Game Programming Patterns](https://gameprogrammingpatterns.com/), author-hosted online edition.
+
 [^6]: Jason Gregory, [Game Engine Architecture](https://gameenginebook.com/), book site and edition information.
+
 [^7]: Smithsonian Libraries, [Blood, Sweat, and Pixels catalogue and contents](https://www.si.edu/object/blood-sweat-and-pixels-triumphant-turbulent-stories-behind-how-video-games-are-made-jason-schreier%3Asiris_sil_1083850).
+
 [^8]: Jordan Mechner, [The Making of Prince of Persia](https://www.jordanmechner.com/en/books/journals/).

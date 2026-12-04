@@ -27,3 +27,7 @@ The **Validate and generate editorial voice revision** pull-request workflow che
 Review and commit the generated files to this branch. The script protects unimported bulk changes, refuses to replace live copy that differs from the original reviewed source, and verifies that unrelated article bodies and SEO/header fields are preserved. Do not run the ordinary new-article publisher on this revision: the articles already exist, and its explicit slug selector deliberately skips registered pages.
 
 The authoring runtime could not clone GitHub (DNS failure). Native execution and end-to-end browser review are not claimed here; the Actions workflow is the intended generation and test path. Recheck first-person passages and external source links before commercial manuscript publication.
+
+## Subsequent reconciliation
+
+PR #59 (`editorial/author-voice-and-copyedit`) contains a separate, independently generated revision of these same 31 articles. Its article drafts, rendered pages, bulk snapshot, related links and chapter-specific edit anchors are treated as one matched set in the merge reconciliation, while the editorial guide and book metadata changes from this revision are retained. The book search entry follows the retained book metadata. The original branch-restricted script and workflow above are historical; do not rerun them against the reconciled copy. Normal article validation and manuscript assembly should verify the merged result.

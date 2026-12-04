@@ -12,19 +12,21 @@ cover_label: "PACING"
 art: "campaigns"
 ---
 
-Half an hour on horseback in *Red Dead Redemption 2* can produce very little progress in the main story. You've watched the weather change, passed an interesting building and perhaps taken a detour you hadn't planned.
+Half an hour on horseback in *Red Dead Redemption 2* can pass without advancing the main story. The weather changes, a road leads somewhere unexpected, and what began as a straightforward ride becomes an afternoon of its own. You'd have trouble persuading me that the time was necessarily wasted.
 
-Five minutes in an inventory menu, on the other hand, can feel like a minor eternity. Select the unwanted item. Confirm the sale. Select another. Confirm again.
+Another player spends five minutes travelling between menus and performing a succession of routine transactions before being allowed to continue an adventure. They have accomplished something that the game recognises as necessary progress, yet the experience may have felt much longer.
 
-Judging these activities by the clock would give an absurd result. One has apparently wasted half an hour; the other has accomplished something useful. I'd take the ride.
+It would be difficult to evaluate those experiences from the amount of time they required. The first player may have enjoyed the journey considerably more than the destination. The second may have had very little interest in any of the activities occupying those five minutes.
 
-Games can give us wonderful reasons to spend time doing ordinary things. Repetition can teach a skill, a journey can make a world feel inhabited, and a routine can become a pleasure. The problem is when a game mistakes the amount of time it occupies for the quality of what happens during that time.
+Games can make extraordinary use of apparently unnecessary activities. They can allow people to practise an unfamiliar skill, inhabit a place, develop a routine or slowly acquire something important to them. They can also ask for a great deal of time without providing much reason to regard the expenditure as worthwhile.
+
+A long game can respect your time; a short one can squander it. What matters is the activity filling the hours.
 
 [TOC]
 
 ## Repetition is an essential part of play
 
-Many of our favourite activities involve doing the same thing repeatedly. A person learning a musical instrument, playing football or attempting to improve at chess does not necessarily expect each occasion to introduce an entirely new set of rules.
+A great many enjoyable activities involve performing familiar actions repeatedly. A person learning a musical instrument, playing football or attempting to improve at chess does not necessarily expect each occasion to introduce an entirely new set of rules.
 
 Games can provide the same kind of satisfaction. A difficult encounter offers a collection of circumstances the player can learn to understand. Subsequent attempts can become interesting because their understanding has changed.
 
@@ -36,11 +38,11 @@ A different sort of repetition might require the player to perform a familiar se
 
 Research on enjoyment, learning progress and difficulty published in *Scientific Reports* in 2025 examines some of the relationships relevant to this distinction. [^1] Its results do not imply that every enjoyable activity must teach a new skill. They do suggest why it is worth examining what changes for the player as an activity is repeated.
 
-Practice becomes interesting when your attempts change, your skill improves and the game gives that skill somewhere to go.
+The value of practice is not necessarily the variety of the task. It can be the variety of the player's attempts, the gradual development of competence and the opportunity to use that competence in circumstances that matter.
 
 ## A hunt can be worth repeating
 
-A hunt in *Monster Hunter: World* is a good illustration of repetition with several purposes.
+*Monster Hunter: World* offers an interesting example of repetition because its encounters belong to several activities simultaneously.
 
 The player may want the materials obtained from a particular creature. They may also be learning how that creature behaves and becoming more familiar with the weapon they use. A hunt can provide an occasion to pursue all three objectives.
 
@@ -48,17 +50,17 @@ Repeating the encounter need not be identical to repeating a predetermined seque
 
 The importance of the material reward will vary over time. A player who has already learnt the encounter and wants only one remaining material might regard each subsequent attempt rather differently from someone who is still discovering how to fight the creature.
 
-This is one of the difficulties in designing a game around repeated activities. The same encounter can move from practice to familiar recreation and eventually to an obligation. Its rules need not have changed at all.
+Repetition is tricky to design because its meaning changes with familiarity. The same encounter can move from practice to familiar recreation and eventually to an obligation. Its rules need not have changed at all.
 
-A useful reward system can account for that possibility by offering appropriate alternatives, a more predictable route towards an essential objective or enough worthwhile activity that an unsuccessful attempt retains some value.
+Offer alternatives, a predictable route to an essential reward, or a hunt interesting enough to enjoy even when the desired item doesn't drop.
 
 The earlier Fourth Frame essay on loot examines why equipment can be interesting after it has been acquired. Here the question is how much of the time devoted to its acquisition remains interesting in its own right.
 
-A rare material may reasonably demand effort. The developer should nevertheless understand the difference between an effort that involves meaningful decisions and an effort whose principal requirement is another expenditure of time.
+It is entirely reasonable for a rare material to require effort. The developer should nevertheless understand the difference between an effort that involves meaningful decisions and an effort whose principal requirement is another expenditure of time.
 
 ## Some routines are enjoyable precisely because they are familiar
 
-Some routines are lovely precisely because we're already good at them.
+Not all valuable repetition is a process of improvement.
 
 In *Stardew Valley*, tending a farm can become an enjoyable routine after the player understands the basic activities involved. The actions help establish the character of a place the player has gradually developed. They can provide a familiar rhythm within which other decisions are made.
 
@@ -68,7 +70,7 @@ Research on gaming motivation has examined how experiences of autonomy, competen
 
 The fact that a task has become easy does not establish that it has become worthless. It might be the means by which the player maintains a place they care about, spends time with other people or expresses a particular preference.
 
-What matters is whether they still enjoy the routine. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a different experience.
+The routine has to remain worth doing. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a rather different experience.
 
 Designers can allow routines to evolve as the game progresses. A player may acquire more efficient ways of performing familiar work, delegate certain activities or decide which parts of the routine they wish to retain. This can create opportunities for change without removing the things that made the activity attractive.
 
@@ -76,11 +78,11 @@ A good routine also needs a satisfactory point at which to stop. Completing a da
 
 ## The journey can be the activity
 
-In *Death Stranding*, much of the adventure happens between destinations. Delivering cargo involves considering the terrain, the equipment available and the circumstances of the journey. Ordinary movement can become a problem requiring judgement.
+*Death Stranding* makes travel a particularly prominent part of its design. Delivering cargo involves considering the terrain, the equipment available and the circumstances of the journey. Ordinary movement can become a problem requiring judgement.
 
 In a 2019 interview with Game Informer, Hideo Kojima discussed the intention to make walking through the world enjoyable. [^3] The game's development team also described the relationship between cargo weight and the movement and balance of its protagonist. [^4]
 
-This is a useful example because it does not assume that travel is merely the interval between two worthwhile activities. Crossing a difficult landscape can itself provide the opportunity to exercise the game's systems.
+Here, travelling is one of the worthwhile activities. Crossing a difficult landscape can itself provide the opportunity to exercise the game's systems.
 
 An exact destination on a map does not remove the need to consider how to get there. A player can examine a route, recognise a possible problem and make a decision about the equipment worth carrying. The journey gives those preparations a purpose.
 
@@ -88,19 +90,19 @@ The same design might be entirely unsuitable for a game principally concerned wi
 
 Travel is therefore neither inherently valuable nor inherently wasteful. Its value depends on what happens during it and the relationship of that activity to the rest of the game.
 
-A journey can also exist for its atmosphere. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
+Some journeys are worth keeping for their atmosphere alone. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
 
 It does not need to present a difficult tactical decision every few seconds. It does need to provide an experience appropriate to the time it asks for.
 
 ## When the work belongs to the interface
 
-The interface can consume a spectacular amount of time for very little benefit.
+There are activities whose duration has relatively little relationship to their intended purpose.
 
 Consider the player of an RPG who wants to sell a collection of equipment they have already decided not to use. The interesting decision concerned which equipment to retain. Having to repeat the same selection and confirmation for each unwanted item may add very little to that decision.
 
-An efficient interface can preserve the restrictions that matter while making the work of expressing a choice much less laborious.
+An efficient interface can preserve the restrictions that matter while making the work of expressing a choice considerably less laborious.
 
-This is not an argument for eliminating every confirmation. An action that cannot easily be reversed may deserve one. A game should be particularly careful before allowing someone to dispose of an important item or erase a saved adventure.
+Don't abolish confirmations indiscriminately. An action that cannot easily be reversed may deserve one. A game should be particularly careful before allowing someone to dispose of an important item or erase a saved adventure.
 
 The problem arises when harmless and consequential actions are treated identically. Repeated confirmations can become so familiar that the player stops considering them. An interface intended to prevent mistakes can make an important confirmation less conspicuous through excessive use.
 
@@ -112,7 +114,7 @@ A developer can often learn more by examining a recording of a representative se
 
 ## How much of the adventure is spent waiting?
 
-Suppose you have forty minutes to play this evening. Ten minutes are devoted to considering and preparing for an expedition. Twenty minutes are spent undertaking it. Another ten minutes are divided among routine inventory management, repeated transitions and waiting for interactions to complete.
+Imagine a hypothetical forty-minute play session. Ten minutes are devoted to considering and preparing for an expedition. Twenty minutes are spent undertaking it. Another ten minutes are divided among routine inventory management, repeated transitions and waiting for interactions to complete.
 
 Those categories do not automatically identify which minutes were worthwhile. The preparations might be the most interesting part of the session. The expedition might be rather tedious. Some of the transitions may have an important expressive purpose.
 
@@ -120,25 +122,25 @@ Nevertheless, recording the activities separately can help a developer understan
 
 ![A hypothetical forty-minute play session broken into preparation, expedition and administrative intervals](../../assets/images/ff-player-time.svg "Fourth Frame / original explanatory diagram; illustrative allocation, not measured playtime")
 
-A useful audit can distinguish active decisions, deliberate observation, execution, practice, routine work and involuntary waiting. Some categories can overlap. A player walking through an interesting landscape may be simultaneously observing the environment and deciding where to go.
+An audit of playtime should separate decisions, observation, execution, practice, routine work and forced waiting. Some categories can overlap. A player walking through an interesting landscape may be simultaneously observing the environment and deciding where to go.
 
 The point is not to maximise the percentage of time spent pressing buttons. A game may have excellent reasons to allow the player to listen, watch or consider something without immediately demanding an input.
 
 The more useful question is whether the player can recognise the purpose of the time they are being asked to spend. An animation can communicate a consequence. A pause can create anticipation. A journey can establish a place. A wait whose only purpose is to delay the next worthwhile activity has a weaker claim.
 
-This kind of audit should also account for the way an activity changes with repetition. The first transition might delight you. By the hundredth, you'd quite like to get on with it. Giving the player the ability to abbreviate familiar interactions can preserve their original significance while reducing their subsequent cost.
+This kind of audit should also account for the way an activity changes with repetition. The first instance of a particular transition may be delightful. The hundredth may offer rather less. Giving the player the ability to abbreviate familiar interactions can preserve their original significance while reducing their subsequent cost.
 
 ## Length is a poor substitute for substance
 
-Long games can be wonderful. A strategy campaign can develop circumstances that would be impossible to establish in a much shorter experience. An RPG can give relationships, places and decisions time to acquire a history.
+An extraordinarily long game can be worthwhile. A strategy campaign can develop circumstances that would be impossible to establish in a much shorter experience. An RPG can give relationships, places and decisions time to acquire a history.
 
-Trouble starts when hours become a design target independent of the activities filling them.
+Trouble begins when the team starts designing to a target number of hours.
 
 A campaign might be extended by increasing the amount of experience required to reach a particular level. This can make existing activities occupy more time without providing a different reason to undertake them. It might be extended by placing additional objectives along a route, even when those objectives require the same response as the ones the player has already completed.
 
 Such changes can be relatively inexpensive compared with creating a substantially different encounter. They may produce an impressive estimate of the amount of content available without necessarily producing an equally impressive experience.
 
-An apparently long section invites a simple test. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
+Try a simple test on that long section. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
 
 If shortening the section would remove nothing except a portion of its completion time, its existing duration deserves reconsideration.
 
@@ -148,7 +150,7 @@ The same principle applies to additional content. A substantial expansion can pr
 
 ## Grinding and the player's reasons for continuing
 
-Grinding describes repeated activities undertaken for progress or resources. The term can carry a negative judgement, but not everybody regards the activities it describes in the same way.
+Grinding is often used as a description of repeated activities undertaken to obtain progress, resources or other rewards. The term can carry a negative judgement, but not everybody regards the activities it describes in the same way.
 
 A 2022 article in *Simulation & Gaming* examines grinding through the rhetorical role of repetition. [^5] This is an interpretive account of how repeated actions can communicate and reinforce the significance of a game's rules, rather than a controlled experiment establishing how enjoyable grinding is for a given audience.
 
@@ -164,23 +166,23 @@ There is room for designers to examine whether a requirement provides a worthwhi
 
 ## How to stop without abandoning the adventure
 
-A game also has to respect the point at which you need to stop.
+A game that respects time needs to consider more than the experiences it offers when somebody is playing continuously.
 
 A person may have forty minutes available and discover that the next activity cannot be completed within that interval. They may have to choose between beginning it and risking a loss of progress, or doing something else entirely.
 
-A useful save or suspension system can change this relationship. A player might be able to pause an expedition and resume it later. A well-organised journal can provide the information needed to remember what they were doing.
+Saving or suspending at a convenient moment gives the player more control. A player might be able to pause an expedition and resume it later. A well-organised journal can provide the information needed to remember what they were doing.
 
 Multiplayer activities have different constraints because the other participants have legitimate interests too. A game can still communicate the likely commitment involved, provide natural points of departure and consider what happens when somebody has to leave unexpectedly.
 
-Respecting time doesn't require making every activity short. It is to allow people to make reasonably informed decisions about which activity to undertake in the circumstances available to them.
+The objective is not to ensure that every activity can be completed in a few minutes. It is to allow people to make reasonably informed decisions about which activity to undertake in the circumstances available to them.
 
 Designers should examine how interruptions affect their intended audience. A game designed for a mobile device may be played under conditions that differ substantially from those of an uninterrupted evening at home. A strategy game might benefit from the ability to save during a long session even if its central activity is designed to occupy several hours.
 
-This is a distinct aspect of respecting the player's time: giving them some control over when they devote it to the game.
+Respecting someone's time also means letting them decide when to spend it.
 
 ## The time we choose to spend
 
-Let's not turn enjoyable leisure into an efficiency contest. A person may wish to spend an entire evening walking through a familiar world without making much recognisable progress. There is no reason the game must demonstrate that those hours were efficiently employed.
+Leisure needn't justify itself with a productivity metric. A person may wish to spend an entire evening walking through a familiar world without making much recognisable progress. There is no reason the game must demonstrate that those hours were efficiently employed.
 
 The more interesting distinction is between time the player has chosen to spend and time they feel obliged to spend to obtain an experience that the game keeps postponing.
 
@@ -190,10 +192,14 @@ Those observations can suggest where a game's duration has value and where it is
 
 A good game can provide a pleasant walk, an absorbing routine or a demanding encounter whose repetitions gradually become satisfying. None of these needs an elaborate justification in a progress bar.
 
-I would be quite happy to spend another evening riding through a beautiful landscape and accomplishing absolutely nothing on the quest list. What I want from the game is the freedom to choose that evening for myself.
+When I look back on a good game, I'm rarely thinking about how efficiently I cleared the objectives. I remember the extraordinary fight, the walk I didn't have to take, the quiet bit between adventures. That's time I was glad to give the game. The designer shouldn't have to steal it from me.
 
 [^1]: [Leveling up fun: learning progress, expectations, and success influence enjoyment in video games](https://www.nature.com/articles/s41598-025-14628-2), Scientific Reports, 2025.
+
 [^2]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.
+
 [^3]: [Hideo Kojima Answers Our Questions About Death Stranding](https://gameinformer.com/interview/2019/09/16/hideo-kojima-answers-our-questions-about-death-stranding), Game Informer, September 2019.
+
 [^4]: 505 Games and Kojima Productions, [Developer AMA with Akio Sakamoto, Hideki Sasaki and Hiroaki Yoshiike](https://deathstrandingpc.505games.com/en/reddit-ama-session-akio-sakamoto-chief-technical-officer-hideki-sasaki-technical-art-director-hiroaki-yoshiike-lead-level-designer/), discussion of cargo weight and traversal.
+
 [^5]: [Fight. Heal. Repeat: A Look at Rhetorical Devices in Grinding Game Mechanics](https://journals.sagepub.com/doi/10.1177/10468781221106487), Simulation & Gaming, 2022.

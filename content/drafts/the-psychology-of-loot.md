@@ -12,23 +12,23 @@ cover_label: "REWARD"
 art: "elden"
 ---
 
-You defeat a difficult opponent and a sword drops. It doesn't have an impressive name. It isn't the rarest thing you've found all evening. It might, however, be precisely the weapon you need for the next fight.
+A plain sword that finally lets you survive a difficult fight can be the best thing you've found all evening. The gleaming legendary weapon from the next chest might go straight into the pile of things you'll never equip. Somewhere between those two discoveries lies the problem with treating loot as a hierarchy of colours.
 
-A few minutes later, a beautifully decorated item with a higher rarity goes straight into the pile of things to sell. The game has been rather more excited about the second discovery than you have.
+Rarity alone can't explain that preference. A player has reasons to be pleased about finding something that have little to do with its statistical likelihood. They may have an idea for a new character, a specific opponent in mind or a fondness for a particular weapon. Rarity can enhance the significance of a discovery; it cannot provide all of that significance by itself.
 
-I enjoyed experimenting with weapons in *Elden Ring* because a different weapon could change the way I approached a fight. That's the part of loot I find interesting. A reward ought to have a life after the celebratory noise has finished.
+*Diablo II*, *Borderlands 2* and *Monster Hunter: World* offer rather different reasons to look forward to the end of an encounter. Each makes the acquisition of equipment or materials part of a continuing activity. Understanding what happens between anticipation, discovery and subsequent use helps explain both the appeal of these systems and their potential to become unpleasant.
 
-*Diablo II*, *Borderlands 2* and *Monster Hunter: World* approach equipment and acquisition in different ways. They give us an opportunity to examine why we anticipate a reward, what makes it worth acquiring and why the pursuit can occasionally become more important than the game. Earning a random reward through play and paying real money for one are also distinct transactions; the financial risk matters.
+Before going any further, separate earned rewards from purchases. A chance-based reward obtained through play is not the same transaction as paying real money for an uncertain outcome. Both may involve anticipation and randomness, but the financial risk changes the relationship between player and developer.
 
 [TOC]
 
 ## A reward has several jobs
 
-Equipment has several jobs. It might help you survive a fight, change your tactics or remind you of a wonderful expedition. Some items do several of these things at once.
+A piece of equipment can make a character more effective, provide a new way to approach an encounter, confirm that an accomplishment was significant or serve as a record of an adventure. Some items do several of these things at once.
 
 An early shield with a useful resistance may matter because the player has been struggling against a particular damage type. An unusual weapon may encourage them to learn an attack pattern they have ignored. A trophy with no statistical benefit may remain valuable because it is associated with a memorable challenge.
 
-A reward system can excel at one job and perform another quite badly. A progression system might consistently make the next weapon slightly stronger than the previous one, while providing few reasons to change tactics. The player becomes more effective in numerical terms but continues performing essentially the same activity.
+A loot system can excel at one of these jobs and do a miserable job of the others. A progression system might consistently make the next weapon slightly stronger than the previous one, while providing few reasons to change tactics. The player becomes more effective in numerical terms but continues performing essentially the same activity.
 
 The reverse is possible as well. A weapon with a lower nominal damage figure might provide a valuable alternative because it attacks at a different distance, has a useful secondary property or performs particularly well against an enemy the player expects to meet.
 
@@ -38,7 +38,7 @@ That question is important because it gives the item a life beyond the instant o
 
 ## Anticipation and the uncertain outcome
 
-Part of the pleasure comes before the discovery: the uncertainty about what's inside the chest. A treasure chest, the end of a difficult encounter and a previously unexplored area offer different kinds of uncertainty.
+The pleasure of finding something is often preceded by a period in which the player does not know exactly what they will find. A treasure chest, the end of a difficult encounter and a previously unexplored area offer different kinds of uncertainty.
 
 A reward that is better than anticipated can change what the player expects to happen on future occasions. Neuroscience has studied this relationship in the context of reward prediction errors. Wolfram Schultz's review describes how activity in many dopamine neurons varies with the difference between expected and obtained rewards. [^1]
 
@@ -48,7 +48,7 @@ Dopamine is also not a simple quantity of pleasure that can be inferred from the
 
 Randomness can make discovery less predictable. It can also make a system frustrating if the player has no reasonable way to pursue the thing they actually want.
 
-Uncertainty can help or hinder the experience. There is uncertainty that invites a player to adapt to an unexpected discovery, and uncertainty that merely delays the opportunity to use something they have already decided they want. The first can open up possibilities. The second can turn an interesting game into an increasingly tiresome search for permission to play it in a particular way.
+Those two kinds of uncertainty lead to different designs. There is uncertainty that invites a player to adapt to an unexpected discovery, and uncertainty that merely delays the opportunity to use something they have already decided they want. The first can open up possibilities. The second can turn an interesting game into an increasingly tiresome search for permission to play it in a particular way.
 
 ## The difference between a drop and a build
 
@@ -56,7 +56,7 @@ Uncertainty can help or hinder the experience. There is uncertainty that invites
 
 That is a particularly interesting quality of role-playing loot. A discovery can alter a player's longer-term intentions. An item that is not appropriate for the current character may be worth keeping because another build could make good use of it.
 
-Anticipation can outstay its welcome. If there is little opportunity to store useful items or to understand their properties, the player may be unable to explore those possibilities. An interesting equipment system needs a sufficiently usable interface for players to compare the alternatives it presents.
+There are limits to this appeal. If there is little opportunity to store useful items or to understand their properties, the player may be unable to explore those possibilities. An interesting equipment system needs a sufficiently usable interface for players to compare the alternatives it presents.
 
 *Borderlands 2* approaches item variation through combinations of weapon properties. Different manufacturers and configurations can alter how a weapon behaves. A player might prefer a particular kind of gun because it suits their habits, even when another has a more impressive-looking collection of numbers.
 
@@ -64,39 +64,39 @@ This gives the process of trying a weapon some value of its own. A gun that look
 
 A less useful system might offer an enormous number of possible items whose most important distinction is a marginal increase in a statistic. The quantity of variation can be technically impressive while the range of interesting decisions remains small.
 
-I'd rather have a handful of combinations that change a fight than thousands that alter the arithmetic.
+Forget the total number of possible combinations for a moment. It is how many of those combinations give the player a reason to approach an encounter differently.
 
 ## Materials, objectives and purposeful acquisition
 
-*Monster Hunter: World* gives much of its equipment a more purposeful route to acquisition: hunt for materials and craft what you need. The player can examine what a desired piece of equipment needs and decide which encounters might help provide it.
+*Monster Hunter: World* provides a useful contrast because much of its equipment progression involves collecting materials and crafting pieces with recognisable requirements. The player can examine what a desired piece of equipment needs and decide which encounters might help provide it.
 
-There is still uncertainty in the materials obtained. You can set yourself an objective before the hunt begins. The equipment system connects a longer-term intention to a particular activity.
+There is still uncertainty in the materials obtained. The important difference is that the player can establish a purpose before starting a hunt. The equipment system connects a longer-term intention to a particular activity.
 
 This arrangement can make a repeated encounter meaningful for more than one reason. The player may be practising how to fight a creature, seeking materials and learning to use a weapon at the same time. Those objectives reinforce one another when the hunt remains enjoyable.
 
 They can also come apart. If the player has already mastered the encounter and repeatedly receives materials that do not address the remaining objective, another hunt may offer little beyond another chance at the missing item. The repeated activity has become less interesting even though the reason for repeating it remains intact.
 
-Several enjoyable routes towards a reward give players a choice. One repeated activity whose outcome they cannot influence offers less room for that. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
+Distinguish a game that offers several worthwhile routes towards a goal from one in which progress is largely dependent on the outcome of a single repeated activity. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
 
-A difficult acquisition can be an excellent project in its own right. Its value depends partly on whether the journey towards the item remains worth undertaking.
+The point is not that a desired item must be available immediately. A difficult acquisition can be an enjoyable project. Its value depends partly on whether the journey towards the item remains worth undertaking.
 
 ## What a percentage does and does not tell us
 
-A percentage looks reassuringly precise until you try to work out what it means over an evening of play.
+Random reward systems are sometimes difficult to understand because a probability is described without explaining what it means across several attempts.
 
 Consider a purely hypothetical game with an independently determined, ten per cent chance of an item appearing after a particular encounter. It does not follow that the item will necessarily appear once every ten attempts. If the chance stays constant and the outcomes are independent, some players will see it very quickly and others will wait much longer. The mean number of attempts is not a guarantee for any individual player.
 
-This is a mathematical illustration, not a description of the drop rates in any of the games discussed here. Actual systems may use changing probabilities, guaranteed rewards, restrictions on duplicates or other rules that alter the calculation.
+These figures are hypothetical; they aren't actual drop rates from the games discussed here. Actual systems may use changing probabilities, guaranteed rewards, restrictions on duplicates or other rules that alter the calculation.
 
-That changes what the player can reasonably expect. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
+Players need to know which sort of probability they're dealing with. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
 
-Rarity and difficulty aren't the same achievement. Rarity concerns how often something occurs. Difficulty concerns what the player must accomplish. A trophy awarded for completing a particularly demanding challenge may be rare among players without being randomly distributed.
+Rarity and difficulty aren't interchangeable. Rarity concerns how often something occurs. Difficulty concerns what the player must accomplish. A trophy awarded for completing a particularly demanding challenge may be rare among players without being randomly distributed.
 
 These two qualities can produce rather different satisfaction. The trophy records an achievement. A chance discovery records an unusual outcome. Many good games give players opportunities for both, but they should not be mistaken for one another.
 
 ## A collection is different from an economy
 
-Some objects are worth keeping even if they'll never see combat. Collections, cosmetic equipment and unusual discoveries can provide a history of their adventures.
+A player can value an item because it is interesting to possess without having any intention of using it. Collections, cosmetic equipment and unusual discoveries can provide a history of their adventures.
 
 The appeal changes when an item can be exchanged with another person. It acquires a relationship with the economy of the game, and perhaps with the economic activity of people outside the game if the system permits real-world transactions.
 
@@ -104,13 +104,13 @@ An item that is desirable to collectors may be valuable to a trader for quite di
 
 Fairness, the security of accounts and the treatment of fraud can become important to the ordinary enjoyment of the game. An economy also creates opportunities for disputes that may not exist in a self-contained role-playing game.
 
-An optional collection can be enjoyed at your own pace. Paid pressure to avoid missing an item changes the nature of the decision. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
+A collection completed at one's own pace is a different proposition from being pressured to pay before an item disappears. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
 
-A collection should be pleasurable before it is complete. A good collection records things the player enjoyed acquiring. An exhausting one can make the things that are still missing seem more important than the things they have obtained.
+A collection ought to be enjoyable even if it remains incomplete. A good collection records things the player enjoyed acquiring. An exhausting one can make the things that are still missing seem more important than the things they have obtained.
 
 ## When the reward is bought
 
-Buying a loot box means paying for an outcome you don't yet know. This introduces financial considerations that are absent from most ordinary item drops. The fact that both systems involve randomisation does not make their consequences interchangeable.
+Paid loot boxes combine a purchase with an uncertain outcome. This introduces financial considerations that are absent from most ordinary item drops. The fact that both systems involve randomisation does not make their consequences interchangeable.
 
 In a 2018 survey, David Zendle and Paul Cairns found an association between expenditure on loot boxes and problem gambling severity. Their replication study in 2019 also reported a relationship. [^2] [^3] A subsequent systematic review and meta-synthesis by Spicer and colleagues examined associations with both problematic gambling and problematic gaming. [^4]
 
@@ -134,13 +134,13 @@ The equipment can support those experiences. It can also come to dominate them. 
 
 The designer might examine whether the activity itself has become too predictable, whether different encounters offer worthwhile alternatives or whether equipment upgrades actually lead to new possibilities. The answer need not be a larger reward.
 
-This is particularly relevant to endgames. Once a player has completed the story and understands the basic rules, the continued attraction of the game needs to come from something. Improving equipment can be a legitimate purpose, provided the improvements create a worthwhile experience rather than simply enabling the acquisition of further improvements.
+Endgames make the problem more apparent. Once a player has completed the story and understands the basic rules, the continued attraction of the game needs to come from something. Improving equipment can be a legitimate purpose, provided the improvements create a worthwhile experience rather than simply enabling the acquisition of further improvements.
 
 A character who becomes more powerful can eventually make earlier challenges irrelevant. The game then has to decide whether that is the intended fantasy, whether new challenges are appropriate and whether the player has opportunities to explore other approaches. Those are game design questions that cannot be resolved merely by creating another rarity tier.
 
 ## Designing rewards that deserve attention
 
-For a developer, the interesting test begins after the item drops: does anyone actually use it?
+For a small studio, I'd start by following the item beyond the moment it drops.
 
 Did the player understand its properties? Did they consider changing their equipment? Did they try a new approach because of it? Could they explain why an item with a less impressive rating might still be useful? These questions reveal more about the design than a count of how many boxes were opened.
 
@@ -148,14 +148,18 @@ Playtesting should distinguish the initial excitement of a discovery from the ex
 
 A developer should also inspect the time spent handling rewards. Too many marginally different items can produce administrative work that interrupts the activity the player came to enjoy. A clear comparison interface, predictable storage rules and sensible options for managing unwanted equipment can preserve meaningful decisions while removing unnecessary work.
 
-There is also a question of ethics. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
+The reward system deserves an ethical test as well. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
 
 None of these questions requires the developer to make the game less surprising. They encourage a distinction between curiosity about what an adventure contains and anxiety about what might be lost by stopping.
 
-The best reward isn't necessarily the one that makes the biggest noise when it drops. It is the sword you remember taking into the next dungeon, the piece of armour that changed your plan, or the object whose history you can still tell.
+I'd rather remember the battered sword that changed a fight than the sixth legendary item I sold without reading. Rarity makes the discovery exciting; the adventure that follows is what gives the treasure a story.
 
 [^1]: Wolfram Schultz (2016), [Dopamine reward prediction error coding](https://pubmed.ncbi.nlm.nih.gov/27069377/), Dialogues in Clinical Neuroscience.
+
 [^2]: David Zendle and Paul Cairns (2018), [Video game loot boxes are linked to problem gambling: Results of a large-scale survey](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0206767), PLOS ONE.
+
 [^3]: David Zendle and Paul Cairns (2019), [Loot boxes are again linked to problem gambling: Results of a replication study](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0213194), PLOS ONE.
+
 [^4]: Stuart G. Spicer and colleagues, [Loot boxes, problem gambling and problem video gaming: A systematic review and meta-synthesis](https://journals.sagepub.com/doi/full/10.1177/14614448211027175), published online 2021, New Media & Society.
+
 [^5]: Richard M. Ryan, C. Scott Rigby and Andrew Przybylski (2006), [The Motivational Pull of Video Games: A Self-Determination Theory Approach](https://doi.org/10.1007/s11031-006-9051-8), Motivation and Emotion.

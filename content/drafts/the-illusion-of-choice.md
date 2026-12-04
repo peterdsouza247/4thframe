@@ -12,19 +12,21 @@ cover_label: "AGENCY"
 art: "mass"
 ---
 
-A locked door. You can find a key, persuade the person on the other side or slip in through another entrance. Three routes, one room.
+A locked door sounds like an obstacle until a game gives you a key, a person you can persuade and a window around the back. Each option might take you into the very same room. For the player who chose to talk their way in, the encounter has already become a different story.
 
-In another game you choose between three dialogue responses, receive exactly the same reply and find the same door opened for you. Again, three options, one room. The two experiences aren't remotely interchangeable.
+In another game, the player is given three dialogue responses. Each produces the same reply from the character they are speaking to, opens the same door and leaves no recognisable difference in the circumstances that follow.
 
-I'm fond of games like *Mass Effect* and Telltale's *Batman* because decisions can reveal something about a character and the people around them. They don't have to produce an entirely different game. They do have to give me a reason to care about what I've chosen.
+Both situations can be described as choices that lead to the same destination. It would be strange to regard them as identical experiences. The first allows the player to consider the circumstances and select an approach. The second may offer little beyond the opportunity to choose how an otherwise predetermined event is expressed.
 
-Every video game has limits imposed by the people who made it. The interesting question is how much room those limits leave for us to make the adventure our own.
+Even the second example need not be worthless. Selecting how a character speaks can be a worthwhile form of role-playing, provided the game gives that expression appropriate significance. The problem occurs when it promises a consequential decision and provides something considerably less substantial.
+
+Player freedom is an unusually difficult subject because a video game is necessarily a collection of possibilities that other people have chosen to make available. Even the most elaborate simulation contains things the player cannot do. The interesting question is how much significance they can give to the things they can do.
 
 [TOC]
 
 ## Agency is more than the number of options
 
-Ten buttons can offer less meaningful freedom than three. The buttons may produce very similar results, some may be inappropriate for the circumstances and others may perform actions the player has no reason to consider.
+An interface containing ten buttons does not necessarily provide more useful freedom than an interface containing three. The buttons may produce very similar results, some may be inappropriate for the circumstances and others may perform actions the player has no reason to consider.
 
 The same distinction applies to the possibilities of an entire game.
 
@@ -32,7 +34,7 @@ In *Disco Elysium*, a conversation can become an important part of the player's 
 
 Research in interactive storytelling has examined the ways in which authored systems can support a player's actions. A study comparing *Disco Elysium* and *Astroneer*, for example, distinguishes several dimensions of agency, including exploration and the player's influence on the narrative. [^1]
 
-That distinction is useful because different games offer different opportunities for participation. A building game may give the player enormous freedom to construct a particular arrangement of objects while providing very little control over an authored story. A narrative game may offer much less spatial freedom while allowing the player to express a recognisable personality.
+That distinction is useful because different games offer different opportunities for participation. A building game may give the player enormous freedom to construct a particular arrangement of objects while providing very little control over an authored story. A narrative game may offer considerably less spatial freedom while allowing the player to express a recognisable personality.
 
 Neither is necessarily a less legitimate game.
 
@@ -40,11 +42,11 @@ It is helpful to identify three questions when examining an apparent choice. Wha
 
 The first concerns the possibilities provided by the software. The second concerns their consequences. The third concerns the player's relationship with them. A game can provide extensive possibilities while failing to communicate their significance, or it can provide a modest collection of possibilities with consequences that are readily understood.
 
-Counting options won't tell us how much agency somebody experienced.
+The number of possibilities alone is a poor measure of either experience.
 
 ## Several routes to the same place
 
-Return to the door. We don't need a hundred-hour RPG to examine what's interesting about these choices.
+The locked door is a useful example because it allows us to examine decisions without needing a complicated branching story.
 
 A character who uses a key may have obtained it through an earlier expedition. Another character may be able to persuade the person guarding the entrance because of an established relationship or a useful ability. Finding an alternative entrance might require exploration and an assessment of the available routes.
 
@@ -58,11 +60,11 @@ This also illustrates why alternatives need to be designed in relation to their 
 
 The difference might be practical, expressive or narrative. It need not always be numerical. A player may prefer to negotiate because negotiation belongs to the personality they have established for their character, even when a more efficient approach is available.
 
-A useful design gives such a preference enough room to be expressed.
+A good role-playing game makes room for that preference.
 
 ## What does a choice need to change?
 
-A story can remember a choice without constructing a separate campaign around it.
+A story can acknowledge a decision in several ways.
 
 It can change an immediate event, alter a later conversation, influence a relationship, open or close an opportunity or establish something about the protagonist. Some decisions affect the final outcome of the story. Others change the experience of reaching it.
 
@@ -70,13 +72,13 @@ These are different scales of consequence, not necessarily different degrees of 
 
 A conversation with a companion in *Mass Effect* may matter because it establishes how the player understands that companion. A subsequent conversation can acquire a different significance because of the earlier exchange, even if the central mission remains the same.
 
-Changing a relationship and changing the events of a plot are distinct possibilities. A player can value both.
+A decision can change what happens next, or it can change how two people relate to one another. Both matter.
 
 Imagine a game that allows a protagonist to respond to an accusation angrily or apologetically. If the other person recognises the difference and responds appropriately, the exchange can provide an opportunity to establish the protagonist's manner. It need not change which region the protagonist visits next.
 
 The problem would arise if the game repeatedly implies that important relationships depend on such decisions but never permits those relationships to behave differently. The choice is being presented at one scale and implemented at another.
 
-This is particularly significant for decisions that appear to involve a considerable sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
+The stakes are higher when an option appears to demand a sacrifice. A player may give up a resource, turn down an opportunity or accept a risk because they believe the action has a particular significance. The game should have a reasonable account of what happened as a result.
 
 Meaningful play does not require every consequence to be announced. Surprise and uncertainty have legitimate roles in stories. It does require some consistency between the actions the game offers and the kinds of differences those actions are supposed to produce.
 
@@ -84,23 +86,23 @@ Meaningful play does not require every consequence to be announced. Surprise and
 
 In a 2012 study, Matthew Fendt and colleagues compared a branching text-based story with a largely linear version that acknowledged decisions through immediate feedback. For most of the measures or choice situations examined, they did not find a significant difference in reported agency between the relevant conditions. [^2]
 
-This is an intriguing result. It suggests that recognition of an action can contribute to the experience of agency even when the larger structure of the story is constrained.
+Recognition may contribute to perceived agency even when the plot has little room to branch.
 
 It is also easy to draw too broad a conclusion from it. The experiment concerned a particular text-based story and forced-choice interactions. A failure to find a significant difference is not proof of equivalence under all conditions, nor does it establish that players of a lengthy commercial RPG will be equally satisfied by any form of apparent choice.
 
 A player who expects to determine the fate of a faction may have rather different expectations from someone who wants the protagonist to respond in a manner consistent with their personality.
 
-The research suggests that perceived agency depends partly on how the game acknowledges the choice. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
+Agency has a perceptual component: the player needs to be able to tell what changed. A meaningful change that the player cannot recognise may make little contribution to their experience. An appropriate acknowledgment can make a relatively modest change apparent.
 
 It does not follow that acknowledging a decision is a satisfactory substitute for implementing the consequence that was promised.
 
-For a modest studio, that difference can determine whether the story is feasible. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
+For a designer with a small budget, that is good news. A conversation can recognise earlier actions without requiring an entirely new sequence of missions. A character may remember that the player helped them and respond accordingly when they meet again. Such details can provide continuity without demanding a separate campaign for every possible relationship.
 
 The game should be honest about the type of participation it offers. A tightly authored story can provide a rich opportunity for expression. It need not pretend to offer unlimited control over its plot.
 
 ## Why branching becomes expensive
 
-Give a hypothetical story four decisions with two alternatives apiece. If every decision creates an independent permanent branch and no branches subsequently join, there can be sixteen paths through that sequence of decisions.
+Imagine a hypothetical story with four decisions, each offering two alternatives. If every decision creates an independent permanent branch and no branches subsequently join, there can be sixteen paths through that sequence of decisions.
 
 Add another independent decision under the same assumptions and the number becomes thirty-two. The calculation describes a simplified binary tree, not an estimate of the actual cost of writing a game.
 
@@ -114,13 +116,13 @@ This arrangement requires a reasonably clear representation of the past. A story
 
 The danger is treating every previous decision as an arbitrary flag without establishing what the flags mean. A narrative system can become difficult to maintain when it permits contradictory combinations of circumstances or when a writer needs to inspect dozens of unrelated conditions before understanding why a line is available.
 
-A developer can define a small collection of meaningful state variables, document the conditions under which they change and test important combinations. This is similar to maintaining persistent world state, a subject I explore in the essay on living worlds.
+A developer can define a small collection of meaningful state variables, document the conditions under which they change and test important combinations. This is similar to maintaining persistent world state, a subject discussed in the preceding Fourth Frame essay on living worlds.
 
 For a small studio, the discipline of deciding which consequences deserve to persist can be more valuable than an ambitious plan to produce an enormous quantity of branching content.
 
 ## The promise and the disappointment of an ending
 
-An ending has a difficult job when a game has spent dozens of hours telling you your decisions will matter.
+Endings become particularly contentious when a game has spent considerable time teaching the player that earlier decisions will matter.
 
 :::spoilers Open the discussion of Mass Effect 3's original ending and Extended Cut
 
@@ -140,11 +142,11 @@ A game that offers worthwhile consequences along the way is less dependent on it
 
 ## Freedom can be expressive rather than instrumental
 
-Not every decision is a strategy for winning.
+Games often ask the player to make decisions about things that have no obvious relationship with winning.
 
 They might allow someone to choose a character's appearance, decorate a familiar room or select how the protagonist addresses another person. These possibilities can provide opportunities for expression without making the character stronger or the objective easier.
 
-A decision doesn't need a damage modifier to mean something.
+It would be a mistake to regard such decisions as meaningless merely because they do not affect a combat statistic.
 
 Their significance depends on the context. A costume may matter because it allows the player to establish a visual identity. A home may matter because it records something about the activities they have undertaken. An apparently inconsequential response can matter because it expresses how the protagonist understands another character.
 
@@ -156,7 +158,7 @@ There is room for inconsistency too. A player may want to explore an unexpected 
 
 ## Constraints can give decisions their meaning
 
-Unlimited actions wouldn't necessarily make an interesting game.
+A game in which every imaginable action is equally available may have difficulty establishing the significance of any particular action.
 
 A limited supply of resources can give a decision about their use an interesting purpose. A character's particular abilities can make one approach more suitable than another. A story can establish obligations that make the alternatives difficult to reconcile.
 
@@ -166,13 +168,13 @@ These constraints are not necessarily the opposite of agency. They can be the ci
 
 A limitation can nevertheless be frustrating when it is inconsistent with the game’s established rules. An obstacle may appear to be suitable for a familiar ability, yet the ability has no effect because the developer intended a different solution. The game has taught the player a relationship and then failed to honour it.
 
-Some exceptions are unavoidable. Explain the exception, or avoid presenting the obstacle as though the usual rule should work.
+Some exceptions are unavoidable. The important thing is to provide a reasonable account of why an exception exists or avoid presenting the obstacle in a way that implies the usual rule will apply.
 
 For a designer, this is a useful distinction between restricting the range of possible actions and undermining the player's ability to understand those possibilities.
 
 ## Testing the relationship between intention and outcome
 
-Ask a player what they thought their choice would accomplish before you tell them what the code did.
+Ask players what they believed they were choosing when they selected an action.
 
 What difference did they expect it to make? Did the resulting circumstances provide a recognisable account of the decision? If the consequence was unexpected, did it make sense in retrospect?
 
@@ -192,10 +194,12 @@ It may be the opportunity to approach a familiar problem in an unfamiliar way, e
 
 A developer can support these experiences within a clearly authored adventure. They can allow several routes to the same destination without pretending those routes lead to entirely different worlds. They can also recognise when a decision deserves a substantial consequence and devote the necessary resources to it.
 
-Players can accept carefully chosen limits. Continually promising more freedom than the game can support erodes trust.
+A game can make a modest promise of freedom and fulfil it remarkably well.
 
-I don't need to write the ending myself. I would, however, like the adventure that leads to it to contain a few decisions I recognise as mine.
+I don't expect an RPG to contain an entirely separate campaign for every decision I make. I do expect it to acknowledge the character I've chosen to play. A few lines of honest recognition can matter more than three extravagant promises that lead nowhere.
 
 [^1]: [Playing stories? Narrative-dramatic agency in Disco Elysium (2019) and Astroneer (2019)](https://research.birmingham.ac.uk/en/publications/playing-stories-narrative-dramatic-agency-in-disco-elysium-2019-a/), Frontiers of Narrative Studies, 2020. Distinguishes dimensions of player agency.
+
 [^2]: Matthew William Fendt, Brent Harrison and colleagues (2012), [Achieving the Illusion of Agency](https://scholars.uky.edu/en/publications/achieving-the-illusion-of-agency/), Interactive Storytelling conference proceedings. The study uses a particular text-based forced-choice story.
+
 [^3]: BioWare (2012), [Mass Effect 3: Extended Cut announcement](https://blog.bioware.com/2012/04/05/mass-effect-3-extended-cut/) and [June release information](https://blog.bioware.com/2012/06/22/mass-effect-3-extended-cut-2/). The developer describes its aim of providing greater clarity and closure.
