@@ -28,11 +28,11 @@ Optimal for what? A strategy only deserves the word in relation to a specific ob
 
 A speedrunner may spend months learning how to avoid activities that another player regards as the point of the game. The activity of speedrunning has become a distinct game in its own right, built around precision, routing, discovery and execution. It would be peculiar to accuse such a player of missing the fun merely because they approach the original work differently.
 
-The difficulty arises when a player who wants to enjoy the ordinary experience is given strong incentives to abandon it. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
+Trouble starts when the rewards steer people away from the experience they came for. A game that rewards the completion of a difficult encounter with valuable equipment may inadvertently encourage players to discover the easiest encounter that provides the same equipment. If the other encounters offer little of practical value, an efficient player may have very little reason to visit them.
 
 This is a problem of alignment between the player's objective, the game's incentives and the activity the designer intended to be rewarding.
 
-The distinction matters when discussing dominant strategies. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
+Strict dominance has a more precise meaning. In game theory, dominance has a precise meaning involving comparisons across possible circumstances or opponents' strategies. Players often use the term more loosely to describe an option that is exceptionally effective in most situations. An attack may not strictly dominate every alternative and still be so dependable that the alternatives become practically irrelevant.
 
 Before adjusting damage, understand which problem actually exists. A strong weapon that is useful against a particular opponent can create interesting decisions. A strong weapon that makes almost every decision unnecessary is performing a different function.
 
@@ -102,7 +102,7 @@ A favourite tactic can remain useful throughout a game. Trouble starts when it r
 
 ## The dangers of balancing a game with a spreadsheet
 
-I have a soft spot for a good spreadsheet. It can reveal a balancing problem before the first playtest. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
+As a programmer, I appreciate the value of a spreadsheet. It can reveal a balancing problem before the first playtest. It can show the damage produced by different weapons, the expected output of a building or the resources required to obtain a particular improvement. It allows developers to examine relationships that are difficult to notice during ordinary play.
 
 The results become misleading when the spreadsheet substitutes for an understanding of the circumstances in which those options will be used.
 
@@ -126,7 +126,7 @@ It is possible to design a system of random choices that still leads towards one
 
 The more interesting challenge is to give the alternative arrangements their own character. Some may make a particular activity easier; others may provide a new way to address a familiar threat. It should be possible to understand an unexpected opportunity well enough to do something useful with it.
 
-There are legitimate reasons to limit unrestricted selection. A game with an unlimited budget and access to every possible improvement may quickly cease to provide interesting decisions about construction. Scarcity, incompatibility and the need to adapt can give the selection of an improvement meaning.
+Limiting selection can itself produce interesting decisions. A game with an unlimited budget and access to every possible improvement may quickly cease to provide interesting decisions about construction. Scarcity, incompatibility and the need to adapt can give the selection of an improvement meaning.
 
 Such restrictions should have a purpose within the design. If the player has already demonstrated an interesting skill, requiring them to repeat an uninteresting task for permission to use it is a different kind of restriction.
 
@@ -158,7 +158,7 @@ Test experienced players separately from newcomers. The behaviour of somebody en
 
 There should also be room to remove an unnecessary system. If a feature offers no worthwhile alternative and requires extensive support to make it relevant, the project may benefit more from improving its remaining activities.
 
-The purpose of balancing a game is not to keep players performing every conceivable action. It is to ensure that the interesting possibilities are available for reasons that make sense within the game.
+Balance doesn't mean making people use every move in the game. It is to ensure that the interesting possibilities are available for reasons that make sense within the game.
 
 I'd like to finish that *Skyrim* adventure with the sword I chose at the beginning. Not because the bow has been made useless, but because the game has given both weapons a reason to exist.
 

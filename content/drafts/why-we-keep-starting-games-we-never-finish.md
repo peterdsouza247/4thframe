@@ -52,7 +52,7 @@ The more interesting question is whether a game can continue to provide worthwhi
 
 This kind of novelty is quite different from continually adding unfamiliar objects. A game can contain a great variety of objects and encounters while demanding much the same response to all of them. Discovering another item of a familiar kind may offer little reason to reconsider how to play.
 
-A new game has the advantage that the player does not yet know which of its features will prove interesting. A game in its middle hours has to provide more substantial reasons to remain curious.
+A new game has the advantage that the player does not yet know which of its features will prove interesting. The middle has to earn our curiosity the hard way.
 
 ## Too many games, too little information
 
@@ -112,7 +112,7 @@ A library may represent several different intentions. Some games were bought to 
 
 It is easy to turn a hobby into a set of administrative obligations by treating every acquisition as a promise to finish something. The player begins selecting games according to which outstanding obligation can be discharged most efficiently. A leisure activity acquires the language of project management.
 
-There is a perfectly reasonable case for spending more time with the things one already owns. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
+Spending more time with the games you already own can be an excellent choice. A person may discover that they enjoy playing a game more than browsing for the next one. That is a preference worth exploring, rather than a moral obligation to consume everything previously purchased.
 
 A few more miserable evenings won't recover the money you spent on a disappointing game. A decision about whether to continue should depend primarily on the value of the experience still available, not on a desire to justify the original purchase.
 
@@ -122,7 +122,7 @@ A few more miserable evenings won't recover the money you spent on a disappointi
 
 Games such as *Minecraft* make this distinction even clearer. A player can establish goals that have little relationship to any ending the software recognises. Completing a house, discovering a region or constructing a useful railway can be a satisfying conclusion to a period of play.
 
-There are also games whose central appeal lies in playing them again. A strategy campaign or a short roguelike run has a different relationship with completion from a story that develops towards a particular resolution.
+Some games are built around the pleasure of another attempt. A strategy campaign or a short roguelike run has a different relationship with completion from a story that develops towards a particular resolution.
 
 For this reason, achievements that indicate the completion of a campaign are useful but limited measurements. Research using Steam achievement data from a sample of 725 games reported an average main-path completion rate of 14 per cent across the sampled titles. [^6] That figure is not a current estimate for every game or platform, nor does it reveal why particular players stopped. Such data depends on the way a completion event was defined and recorded. It cannot reveal whether an individual was satisfied with the portion of a game they experienced.
 
@@ -138,7 +138,7 @@ The observation that a player stopped at a particular point is not enough to dis
 
 For a small studio, a combination of optional feedback, carefully chosen playtest questions and simple observations can be informative. Ask people what they thought they were going to do next, what would make them interested in returning and which aspects of the game were difficult to remember after a break.
 
-The developer might then compare two ways of presenting the next chapter or two versions of a particularly confusing activity. The objective is to discover why a player is having difficulty enjoying the adventure, not merely to prevent them from leaving it.
+The developer might then compare two ways of presenting the next chapter or two versions of a particularly confusing activity. Find out why the adventure lost its appeal; don't simply make leaving harder.
 
 A system that retains players by making departure costly is answering a different question from one that gives them a compelling reason to return voluntarily.
 
@@ -146,7 +146,7 @@ A system that retains players by making departure costly is answering a differen
 
 Beginnings are enjoyable in their own right. Character creation, a first expedition into an unfamiliar landscape and learning an unusual combat system are legitimate pleasures. Some games may provide all that a particular player wants in their first few hours.
 
-It is worth noticing when the attraction of starting again is preventing someone from experiencing something they genuinely want to experience. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
+If restarting keeps you from an adventure you actually want to finish, that habit is worth reconsidering. A player could give an existing character another evening before deciding whether a restart is necessary. They might discover that the difficulty was simply remembering where they had left off.
 
 It is equally worth noticing when the desire to finish is preventing someone from enjoying a different activity. Games do not become valuable only when their final credits appear.
 

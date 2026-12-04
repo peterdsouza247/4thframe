@@ -68,7 +68,7 @@ Research on gaming motivation has examined how experiences of autonomy, competen
 
 The fact that a task has become easy does not establish that it has become worthless. It might be the means by which the player maintains a place they care about, spends time with other people or expresses a particular preference.
 
-The important question is whether the routine remains something they want to undertake. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a different experience.
+What matters is whether they still enjoy the routine. A farm that requires an increasingly elaborate succession of routine transactions before the player can do anything else may eventually offer a different experience.
 
 Designers can allow routines to evolve as the game progresses. A player may acquire more efficient ways of performing familiar work, delegate certain activities or decide which parts of the routine they wish to retain. This can create opportunities for change without removing the things that made the activity attractive.
 
@@ -88,7 +88,7 @@ The same design might be entirely unsuitable for a game principally concerned wi
 
 Travel is therefore neither inherently valuable nor inherently wasteful. Its value depends on what happens during it and the relationship of that activity to the rest of the game.
 
-There is also room for journeys whose principal purpose is atmospheric. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
+A journey can also exist for its atmosphere. An interval of movement can establish the distance between settlements, give a conversation time to develop or allow the player to appreciate a change in the environment.
 
 It does not need to present a difficult tactical decision every few seconds. It does need to provide an experience appropriate to the time it asks for.
 
@@ -138,7 +138,7 @@ A campaign might be extended by increasing the amount of experience required to 
 
 Such changes can be relatively inexpensive compared with creating a substantially different encounter. They may produce an impressive estimate of the amount of content available without necessarily producing an equally impressive experience.
 
-There is a useful test for an apparently lengthy section of a game. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
+An apparently long section invites a simple test. What would be lost if some of it were removed? A difficult journey may need its duration to establish a sense of distance. A relationship may need several occasions on which to develop. A skill may need repeated opportunities to be practised.
 
 If shortening the section would remove nothing except a portion of its completion time, its existing duration deserves reconsideration.
 
@@ -172,7 +172,7 @@ A useful save or suspension system can change this relationship. A player might 
 
 Multiplayer activities have different constraints because the other participants have legitimate interests too. A game can still communicate the likely commitment involved, provide natural points of departure and consider what happens when somebody has to leave unexpectedly.
 
-The objective is not to ensure that every activity can be completed in a few minutes. It is to allow people to make reasonably informed decisions about which activity to undertake in the circumstances available to them.
+Respecting time doesn't require making every activity short. It is to allow people to make reasonably informed decisions about which activity to undertake in the circumstances available to them.
 
 Designers should examine how interruptions affect their intended audience. A game designed for a mobile device may be played under conditions that differ substantially from those of an uninterrupted evening at home. A strategy game might benefit from the ability to save during a long session even if its central activity is designed to occupy several hours.
 

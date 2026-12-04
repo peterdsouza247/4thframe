@@ -56,7 +56,7 @@ Uncertainty can help or hinder the experience. There is uncertainty that invites
 
 That is a particularly interesting quality of role-playing loot. A discovery can alter a player's longer-term intentions. An item that is not appropriate for the current character may be worth keeping because another build could make good use of it.
 
-There are limits to this appeal. If there is little opportunity to store useful items or to understand their properties, the player may be unable to explore those possibilities. An interesting equipment system needs a sufficiently usable interface for players to compare the alternatives it presents.
+Anticipation can outstay its welcome. If there is little opportunity to store useful items or to understand their properties, the player may be unable to explore those possibilities. An interesting equipment system needs a sufficiently usable interface for players to compare the alternatives it presents.
 
 *Borderlands 2* approaches item variation through combinations of weapon properties. Different manufacturers and configurations can alter how a weapon behaves. A player might prefer a particular kind of gun because it suits their habits, even when another has a more impressive-looking collection of numbers.
 
@@ -70,13 +70,13 @@ I'd rather have a handful of combinations that change a fight than thousands tha
 
 *Monster Hunter: World* gives much of its equipment a more purposeful route to acquisition: hunt for materials and craft what you need. The player can examine what a desired piece of equipment needs and decide which encounters might help provide it.
 
-There is still uncertainty in the materials obtained. The important difference is that the player can establish a purpose before starting a hunt. The equipment system connects a longer-term intention to a particular activity.
+There is still uncertainty in the materials obtained. You can set yourself an objective before the hunt begins. The equipment system connects a longer-term intention to a particular activity.
 
 This arrangement can make a repeated encounter meaningful for more than one reason. The player may be practising how to fight a creature, seeking materials and learning to use a weapon at the same time. Those objectives reinforce one another when the hunt remains enjoyable.
 
 They can also come apart. If the player has already mastered the encounter and repeatedly receives materials that do not address the remaining objective, another hunt may offer little beyond another chance at the missing item. The repeated activity has become less interesting even though the reason for repeating it remains intact.
 
-It is useful to distinguish a game that offers several worthwhile routes towards a goal from one in which progress is largely dependent on the outcome of a single repeated activity. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
+Several enjoyable routes towards a reward give players a choice. One repeated activity whose outcome they cannot influence offers less room for that. Deterministic crafting, meaningful alternative objectives and useful rewards even when a desired drop is absent can give players room to decide how to spend their time.
 
 A difficult acquisition can be an excellent project in its own right. Its value depends partly on whether the journey towards the item remains worth undertaking.
 
@@ -88,7 +88,7 @@ Consider a purely hypothetical game with an independently determined, ten per ce
 
 This is a mathematical illustration, not a description of the drop rates in any of the games discussed here. Actual systems may use changing probabilities, guaranteed rewards, restrictions on duplicates or other rules that alter the calculation.
 
-The distinction is important for expectations. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
+That changes what the player can reasonably expect. A player who believes a reward is due after a given number of attempts may become increasingly frustrated with a system that makes no such promise. A designer should make the actual rules understandable, especially when the outcome has a significant cost.
 
 Rarity and difficulty aren't the same achievement. Rarity concerns how often something occurs. Difficulty concerns what the player must accomplish. A trophy awarded for completing a particularly demanding challenge may be rare among players without being randomly distributed.
 
@@ -104,7 +104,7 @@ An item that is desirable to collectors may be valuable to a trader for quite di
 
 Fairness, the security of accounts and the treatment of fraud can become important to the ordinary enjoyment of the game. An economy also creates opportunities for disputes that may not exist in a self-contained role-playing game.
 
-There is a significant distinction between an optional collection that can be pursued at a player's own pace and an arrangement in which somebody is encouraged to spend money to avoid missing a particular item. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
+An optional collection can be enjoyed at your own pace. Paid pressure to avoid missing an item changes the nature of the decision. The latter deserves much greater scrutiny, particularly when the possible purchasers include children.
 
 A collection should be pleasurable before it is complete. A good collection records things the player enjoyed acquiring. An exhausting one can make the things that are still missing seem more important than the things they have obtained.
 
@@ -148,7 +148,7 @@ Playtesting should distinguish the initial excitement of a discovery from the ex
 
 A developer should also inspect the time spent handling rewards. Too many marginally different items can produce administrative work that interrupts the activity the player came to enjoy. A clear comparison interface, predictable storage rules and sensible options for managing unwanted equipment can preserve meaningful decisions while removing unnecessary work.
 
-There is an ethical measure too. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
+There is also a question of ethics. Can the player decline the next opportunity and leave the game without feeling that money or progress is being held hostage? Do the rules explain what is being received? Does the game remain worthwhile for someone who never makes an optional purchase?
 
 None of these questions requires the developer to make the game less surprising. They encourage a distinction between curiosity about what an adventure contains and anxiety about what might be lost by stopping.
 

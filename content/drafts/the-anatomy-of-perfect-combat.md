@@ -30,7 +30,7 @@ A game that runs at 60 frames per second presents a new frame roughly every 16.7
 
 The simulation and the renderer also need not advance at the same rate. Godot's documentation, for instance, explains fixed physics ticks and interpolation between simulated positions to produce smoother movement. Interpolation can introduce a latency trade-off. [^2] A game's frame rate is consequently only one part of how responsive it feels.
 
-There is another important distinction. An attack may be deliberately slow even in an exceptionally responsive game. A giant axe ought to require some commitment in a game where weapon weight is important. If the moment the player presses the button the character begins a readable wind-up, the game has acknowledged the command. If the character remains still for an unexplained interval before moving, the same nominal attack duration can feel quite different.
+One more timing detail matters. An attack may be deliberately slow even in an exceptionally responsive game. A giant axe ought to require some commitment in a game where weapon weight is important. If the moment the player presses the button the character begins a readable wind-up, the game has acknowledged the command. If the character remains still for an unexplained interval before moving, the same nominal attack duration can feel quite different.
 
 When someone complains that combat feels sluggish, find out which delay they're experiencing. Is the input acknowledged late, is the wind-up deliberate, or is the animation failing to show that the action has begun?
 
@@ -56,9 +56,9 @@ Too much buffering creates a different problem. A player may press an attack dur
 
 A cancellation rule answers a related but different question: whether the current action can end early in favour of another. A successful hit may allow a follow-up that a missed attack would not. A defensive action may interrupt selected attacks at a particular moment. A designer can use these rules to create deliberate commitments without forcing the player to tolerate arbitrary unresponsiveness.
 
-It is useful to keep the two concepts separate in the implementation. Buffering records the player's intention. Cancellation determines whether and when the rules permit that intention to change the current action.
+Keep the two concepts separate in the code. Buffering records the player's intention. Cancellation determines whether and when the rules permit that intention to change the current action.
 
-The difference matters in genres such as character action games, where fluid transitions are part of the intended experience, and in slower duelling games, where the inability to retract an ill-advised swing can be central to the challenge.
+That difference shapes character action games, where fluid transitions are part of the intended experience, and in slower duelling games, where the inability to retract an ill-advised swing can be central to the challenge.
 
 ## Where the sword actually hits
 
@@ -96,7 +96,7 @@ Sloclap's own explanation of *Sifu* describes a Structure system, timed parries,
 
 And in *Halo: Combat Evolved*, the distinction between fighting an Elite and fighting a Grunt changes the decision about when to advance, which weapon to use and where to seek cover. A memorable encounter involves the combination of behaviours as much as the properties of an individual gun.
 
-Enemy design therefore deserves to be evaluated alongside player controls. A combat system that rewards only the fastest or strongest attack may contain a large moveset while offering surprisingly little room for judgement.
+Evaluate the moveset alongside the enemies it was made to fight. A combat system that rewards only the fastest or strongest attack may contain a large moveset while offering surprisingly little room for judgement.
 
 ## Telegraphs, prediction and accessibility
 
@@ -106,7 +106,7 @@ A good telegraph depends on context. A slow overhead strike may be communicated 
 
 More warnings aren't always the answer. If every enemy produces an icon, a flashing outline and a large ground marker, the player may be forced to concentrate on the interface instead of the fight. I ran into this problem in *Harrowick*: during playtesting, I found the enemy cues were too intrusive. The design notes discuss how we might preserve useful tells without filling the screen.
 
-There is an important distinction between demanding a particular tactical judgement and demanding that it be expressed through a narrow physical input window. The Xbox Accessibility Guidelines address time-sensitive input and alternative ways of performing actions. [^4] Longer timing windows, remapping, optional cues and different difficulty settings can make the intended judgement accessible to more people.
+Making the right tactical judgement and executing it inside a tiny input window are different challenges. The Xbox Accessibility Guidelines address time-sensitive input and alternative ways of performing actions. [^4] Longer timing windows, remapping, optional cues and different difficulty settings can make the intended judgement accessible to more people.
 
 A precise timing requirement is a defensible part of a game designed around rhythm. It is not a reason to leave an unrelated menu inaccessible or to rely exclusively on one colour to announce a threat.
 

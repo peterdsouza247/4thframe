@@ -16,7 +16,7 @@ You load an old save. Before you've even read the objective, you know which door
 
 The Normandy in *Mass Effect 2* is tiny beside the galaxy Shepard is supposed to save. That's part of its charm. After another unfamiliar destination, there are people and rooms you recognise. In *Stardew Valley*, your farm offers a different sort of familiarity: you chose the layout, planted the crops and decided where the buildings belonged.
 
-I enjoy revisiting familiar games, particularly *Mass Effect* and *Halo*. There is a pleasure in returning that has little to do with whether the next mission is new. Why does a place that exists on a screen sometimes feel like somewhere we know?
+I enjoy revisiting familiar games, particularly *Mass Effect* and *Halo*. Returning has its own pleasures, even when the next mission is familiar. Why does a place that exists on a screen sometimes feel like somewhere we know?
 
 [TOC]
 
@@ -56,7 +56,7 @@ It also makes some activities easier to enjoy in short intervals. A player retur
 
 This is one reason a familiar game may appeal on an evening when a new one seems unnecessarily demanding. The player may have enough energy for a difficult encounter but little enthusiasm for learning an entirely new interface. The difference is between effort directed towards an activity one understands and effort directed towards working out what the activity is.
 
-There is another aspect of this familiarity that does not depend on nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
+Familiarity can acquire value independently of nostalgia. A person who started playing *Minecraft* a few weeks ago may already recognise the route from their shelter to a useful cave. The repeated journey has produced knowledge of a place. A home built yesterday can become important without having belonged to a distant childhood.
 
 For designers, the lesson is that the environment needs some continuity. If a place is rebuilt or replaced so frequently that the player cannot learn its layout, it loses one means of becoming familiar. Procedural maps suit games built around uncertainty. A permanent hub offers another pleasure: recognising how far you've come.
 
@@ -72,7 +72,7 @@ A decorative option is sometimes dismissed as less consequential than an upgrade
 
 The home in a game can thus be a kind of archive. A player returning after a long absence might not remember the purpose of every room, but recognise enough to reconstruct some of the decisions that produced it.
 
-Decoration alone won't make a house feel like home. If the interface is frustrating, if every useful object must be purchased through an intrusive commercial system or if the room has no role in the rest of the game, the effort may seem pointless. The place needs a life beyond its furniture.
+Decoration alone won't make a house feel like home. If the interface is frustrating, if every useful object must be purchased through an intrusive commercial system or if the room has no role in the rest of the game, the effort may seem pointless. Give the room something to do beyond displaying the furniture.
 
 ## Music, routine and a sense of arrival
 
@@ -112,7 +112,7 @@ It is also possible to offer a place of safety without giving it any practical p
 
 The strength of such a location can be examined through modest playtesting. Can people describe its layout after several visits? Do they recognise changes? Do they return when they are not required to do so, and why? A person who remembers the location of a character because they enjoyed speaking with them is offering a different kind of evidence from someone who remembers only the fastest route to the upgrade screen.
 
-These questions can reveal why a place matters; they cannot establish that attachment has formed or justify engineering dependency. The objective is to create a place with enough character to be worth remembering.
+These questions can reveal why a place matters; they cannot establish that attachment has formed or justify engineering dependency. Give the place enough character to be worth remembering.
 
 ## Returning without trying to recover the past
 

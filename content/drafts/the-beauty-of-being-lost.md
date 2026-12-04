@@ -34,7 +34,7 @@ A player who discovers a damaged bridge, notices a road continuing on the other 
 
 The game need not answer all of them. Some may be useful simply because they encourage the player to consider the history and geography of the place. Others may lead to something the developer deliberately placed there.
 
-There is a particular pleasure in discovering that a question one formulated was worth pursuing. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
+It's satisfying to discover that a question you asked was worth pursuing. The game has provided evidence that paying attention to the environment can be rewarding. It is a different achievement from following an instruction correctly, though both experiences can be enjoyable.
 
 The information-gap account does not establish that every player will be drawn to the same object. Prior knowledge, preferences and the activities people expect from a particular genre all affect what they find interesting. A good world can contain several kinds of invitation.
 
@@ -62,7 +62,7 @@ The first can be a remarkably useful tool for exploration. It allows a player to
 
 The second may turn exploration into a process of completing the entries that remain visible. A player can become familiar with the symbols used to describe an environment without becoming particularly familiar with the environment itself.
 
-Neither map is necessarily inappropriate. A game about efficiently managing a large territory may have excellent reasons to provide extensive information about its available activities. The difficulty occurs when the game claims to offer discovery but supplies its principal conclusions before the player has had an opportunity to investigate.
+Neither map is necessarily inappropriate. A game about efficiently managing a large territory may have excellent reasons to provide extensive information about its available activities. Announce the answer before the player has investigated and the promise of discovery begins to ring hollow.
 
 *Elden Ring* offers an interesting compromise. Its map fragments provide information about the geography of regions, and its map supports navigation and markers. The player can still notice unusual places in the landscape and establish their own reasons for visiting them.
 
@@ -86,7 +86,7 @@ The game has gained a new opportunity without having to introduce an entirely ne
 
 *Subnautica* uses a different combination of knowledge, equipment and exploration. A player learns something about the geography and hazards of the ocean while acquiring tools that allow them to operate in circumstances that were previously difficult. Their understanding of a region can influence how they prepare for another expedition.
 
-There is no requirement that knowledge replace all conventional progression. A game can combine them. The important question is whether what the player has learnt has practical significance beyond the fact that a numerical measure of progress has increased.
+There is no requirement that knowledge replace all conventional progression. A game can combine them. Does the discovery give you a better understanding of the world, or has another progress counter simply gone up?
 
 A game that reveals every important location immediately may still offer challenges associated with reaching those locations. It will have sacrificed some of the opportunities associated with working out where the interesting places are.
 
@@ -138,7 +138,7 @@ A mystery game needs to distinguish guidance that helps somebody interpret evide
 
 These are separate activities, and a person may want support with one while enjoying the other.
 
-There are also opportunities to make environmental information available through several sensory channels. A visual landmark can be described through an accessible map or contextual audio. A sound used as a clue can have a visual or textual equivalent. Microsoft’s Xbox Accessibility Guidelines provide practical starting points for considering the communication of information and navigation. [^4]
+Environmental information can reach players through more than one sense. A visual landmark can be described through an accessible map or contextual audio. A sound used as a clue can have a visual or textual equivalent. Microsoft’s Xbox Accessibility Guidelines provide practical starting points for considering the communication of information and navigation. [^4]
 
 Offering useful assistance does not invalidate the experience of someone who prefers to find their own way. The default route through the game is already a collection of choices made by its designers. Additional options can allow more people to participate in the activity those designers considered important.
 

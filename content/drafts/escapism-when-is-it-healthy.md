@@ -34,7 +34,7 @@ The work of Leonard Reinecke on games and recovery provides an empirical startin
 
 This does not establish that playing a game will reliably reduce stress for every person. It does illustrate why the relationship between stress and gaming should not automatically be interpreted as evidence of unhealthy behaviour. A person who frequently plays after a tiring day might be using a form of recreation that they find helpful.
 
-Different people will find different sorts of games suitable for this purpose. A relatively quiet farming game may provide a pleasant rhythm for one person. Another may prefer an action game that demands enough concentration to interrupt their preoccupation with the day's events. The apparent difficulty of an activity is not a dependable measure of whether somebody finds it restorative.
+Different people will find different sorts of games suitable for this purpose. A relatively quiet farming game may provide a pleasant rhythm for one person. Another may prefer an action game that demands enough concentration to interrupt their preoccupation with the day's events. A demanding game can be restorative for somebody who enjoys concentrating on it.
 
 ## Relief is not the only possible outcome
 
@@ -64,7 +64,7 @@ Self-determination theory research on video games examines perceived competence,
 
 The experience is valuable in its own right. It need not be regarded as a substitute for some more legitimate accomplishment outside the game.
 
-There is also a limitation. An activity that offers competence and control does not necessarily address the circumstances that have made those experiences difficult to find elsewhere. If a person regularly emerges from their recreation feeling less able to deal with their responsibilities, the immediate satisfaction of play may be accompanied by another cost.
+The evidence has limits. An activity that offers competence and control does not necessarily address the circumstances that have made those experiences difficult to find elsewhere. If a person regularly emerges from their recreation feeling less able to deal with their responsibilities, the immediate satisfaction of play may be accompanied by another cost.
 
 Neither experience is inevitable. The question is whether the activity belongs within a life that the person finds manageable, or whether it is beginning to make that life less manageable.
 
@@ -128,7 +128,7 @@ Effort freely chosen can be restorative; effort a person feels unable to stop is
 
 Developers cannot know why everybody opens their game, or manage the rest of their lives.
 
-There are, however, decisions that make a game easier or harder to fit into ordinary life. A useful save system allows people to stop without losing an unreasonable amount of progress. Clearly described session lengths help players make informed decisions about starting an activity. Options for disabling nonessential notifications allow somebody to decide when they wish to return.
+Developers can make decisions that help a game fit into ordinary life. A useful save system allows people to stop without losing an unreasonable amount of progress. Clearly described session lengths help players make informed decisions about starting an activity. Options for disabling nonessential notifications allow somebody to decide when they wish to return.
 
 A multiplayer encounter can be designed with a clear opportunity to conclude. A single-player game can avoid punishing somebody for taking a break from the campaign. A commercial system can refrain from pressuring a person to make an immediate financial decision when they are emotionally invested in an uncertain outcome.
 

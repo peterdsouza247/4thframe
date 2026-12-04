@@ -16,7 +16,7 @@ The save file works. The enemies take damage. Every button opens the right menu.
 
 As a software engineer, I find this the most fascinating problem in game development. We can specify the behaviour of an inventory system down to the last item, yet struggle to explain why sorting that inventory is worth anybody's evening. The arrival of generative AI makes this distinction particularly urgent. A tool may help someone produce a working prototype. What happens when the prototype isn't much fun?
 
-This is a discussion about tools and design judgement, not an account of how any particular independent game was made. The question is what evidence we need before we can call a new feature an improvement.
+Let's examine the general question: what evidence do we need before we can call a new feature an improvement?
 
 [TOC]
 
@@ -24,9 +24,9 @@ This is a discussion about tools and design judgement, not an account of how any
 
 AI-assisted programming can be useful when a task has a clear specification. A developer can ask for a seeded random-number generator, a data migration, or a set of tests for a combat state machine. The result still needs inspection: generated code can quietly violate an invariant, introduce a dependency or implement the wrong contract. Nevertheless, it is possible to establish what success looks like before writing the code.
 
-An instruction to make a game more fun is quite different. It does not identify an observable behaviour with an agreed expected result. Fun also describes a variety of experiences. The satisfaction of winning a close fighting-game match has little in common with the pleasure of walking through a peaceful village in *Stardew Valley*. A good horror game may be enjoyable precisely because its immediate effect is unpleasant.
+'Make it fun' is a terrible specification. It describes no observable behaviour and gives us no agreed expected result. Fun also describes a variety of experiences. The satisfaction of winning a close fighting-game match has little in common with the pleasure of walking through a peaceful village in *Stardew Valley*. A good horror game may be enjoyable precisely because its immediate effect is unpleasant.
 
-This distinction is worth keeping in mind when reading the industry's arguments over AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^1]
+That difference can get lost in arguments about the industry's use of AI. The GDC November 2026 survey preview reported continuing use of generative tools alongside substantial concern about their effects on the industry. Fifty-five per cent of respondents described the impact negatively. This is a survey of opinions, not an experiment measuring the quality of AI-assisted games, and it should not be treated as one. [^1]
 
 The practical questions extend beyond productivity. Who owns the material used in a project? Is a particular tool permitted by an employer or publisher? Does a cheaper production process displace the people whose expertise previously guided that process? Is a prototype being mistaken for finished art? None of these is resolved by the claim that a program compiles.
 
@@ -40,7 +40,7 @@ What happens in play depends on the rest of the system. A dash that carries the 
 
 The dash is only interesting in relation to the obstacles it helps you negotiate. This is why an individually impressive feature can spoil a game, and why rearranging a couple of enemies can make an old weapon interesting again.
 
-This makes the common suggestion to add more features particularly dangerous. An assistant supplied with a description of the genre can produce a plausible list of things other games have. That list says very little about which of them belongs in this particular game.
+This makes the common suggestion to add more features particularly dangerous. Give a coding assistant a genre and it can produce a plausible list of the features associated with it. That list says very little about which of them belongs in this particular game.
 
 ## Four prototypes, four different traps
 
@@ -104,7 +104,7 @@ Useful comparison begins by asking what activity the reference game offers the p
 
 An AI-generated summary is a reasonable starting point for this investigation, provided the examples are checked against the games or reliable accounts of their design. It is not an adequate substitute for playing, analysing and understanding the reference. A genre label is especially poor evidence. Two games described as roguelites might have completely different attitudes towards risk, progression and the value of repeating a run.
 
-This is why a developer can benefit from asking an assistant for several conflicting explanations instead of a single recommendation. The purpose is to make assumptions visible, then look for evidence that distinguishes them.
+This is why a developer can benefit from asking an assistant for several conflicting explanations instead of a single recommendation. Make competing assumptions explicit, then look for evidence that separates them.
 
 ## The work that survives the prototype
 

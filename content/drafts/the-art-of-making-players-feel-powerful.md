@@ -30,7 +30,7 @@ In the first version, the attack produces an unremarkable visual effect and a sm
 
 The rules governing damage and the opponent's subsequent behaviour need not change. Its visual reaction might be an animation that does not interrupt its next gameplay action. Nevertheless, the second version can provide much more convincing evidence that the player has affected the world.
 
-The distinction between these two versions matters because increasing the damage would solve a different problem. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
+Increasing the damage would change the encounter's arithmetic, rather than address what made the second version feel better. The developer would make the encounter easier without necessarily making the attack feel more substantial. They might subsequently increase the opponent's health to restore the original challenge, returning to the original problem with larger numbers.
 
 ![Illustrative comparison of equal damage values with distinct visual, sound and reaction feedback](../../assets/images/ff-perceived-power.svg "Fourth Frame / original explanatory diagram; hypothetical values")
 
@@ -126,7 +126,7 @@ Power needs a point of reference.
 
 A game can establish that scale by allowing the player to encounter opponents of different capabilities. An ordinary opponent can provide a useful demonstration of something the character has learnt. A more demanding opponent can then require those same capabilities to be exercised with greater precision.
 
-There is a temptation to increase every opponent's health and damage whenever a player acquires new equipment. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
+It is tempting to increase every opponent's health and damage whenever a player acquires new equipment. Some form of scaling can be valuable for preserving the usefulness of a large world. Indiscriminate scaling can also make character progression difficult to perceive.
 
 If the player acquires a considerably stronger weapon and every subsequent opponent requires exactly as many attacks as before, the improvement may have little practical meaning. The game needs another way of expressing the difference.
 
@@ -150,7 +150,7 @@ These techniques are most useful when the different forms of feedback agree abou
 
 Research on game feel describes these forms of feedback as part of the design of the immediate experience of interaction. [^1] Their purpose need not always be to make the player feel strong. A game can deliberately communicate uncertainty, vulnerability or awkwardness when those qualities belong to the role it asks the player to inhabit.
 
-The same collection of techniques can therefore produce very different experiences. What matters is whether their use is appropriate to the game's intentions.
+The same camera and sound techniques can communicate very different things. Choose the effect that suits the intended attack.
 
 ## How to test a power fantasy
 
@@ -164,7 +164,7 @@ The test can be extended to a group of encounters. Keep the player's abilities t
 
 It is also worth examining what happens after the initial novelty has diminished. An elaborate animation may be impressive on its first appearance and become frustrating after a dozen repetitions. A brief presentation that communicates an important event consistently may have greater value over the course of a campaign.
 
-None of these observations requires the developer to invent a numerical measure of power. A combination of appropriately chosen questions, observation and technical checks can help distinguish changes in perception from changes in actual performance.
+You don't need to invent a unit of perceived power. A combination of appropriately chosen questions, observation and technical checks can help distinguish changes in perception from changes in actual performance.
 
 A game can of course make a character stronger if that is an intended part of its progression. First establish what the player needs: a new ability, a better opportunity to use an old one, or feedback that makes its result clear.
 

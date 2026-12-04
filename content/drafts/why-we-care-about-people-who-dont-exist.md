@@ -12,7 +12,7 @@ cover_label: "PSYCHOLOGY"
 art: mass
 ---
 
-Between missions in *Mass Effect 2*, I always find the Normandy worth thinking about. Shepard can check in with the crew, walk through the ship and perhaps discover that Garrus is still occupied with calibrations. The galaxy will have to wait.
+Between missions in *Mass Effect 2*, the Normandy offers a welcome change of pace. Shepard can check in with the crew, walk through the ship and perhaps discover that Garrus is still occupied with calibrations. The galaxy will have to wait.
 
 *Mass Effect* is one of my favourite series, and the importance of its companions is a big part of the appeal. Imagine moving all those conversations into a tidy menu: select Garrus, read the newest dialogue, tick the box and return to the galaxy map. Efficient? Certainly. An improvement? I don't think so.
 
@@ -30,13 +30,13 @@ A person may identify with Shepard while feeling something closer to friendship 
 
 In 2008, Melissa Lewis, René Weber and Nicholas Bowman proposed a way of measuring character attachment specifically in role-playing games. [^2] The existence of such a measure is valuable because attachment is no longer merely an impression invoked whenever someone praises a game's writing. It can be examined through research questions. Nevertheless, measures are approximations of an experience; they are not a universal test of whether a fictional relationship is meaningful.
 
-Research on narrative transportation and avatar identification likewise suggests that how people experience a story and their sense of presence are relevant to how they relate to their own character. [^3] This is particularly important in games, where the distinction between observing a character and controlling one is often rather complicated.
+Research on narrative transportation and avatar identification likewise suggests that how people experience a story and their sense of presence are relevant to how they relate to their own character. [^3] Games complicate that distinction because we can both observe and control a character.
 
 ## The peculiar intimacy of doing things together
 
 We have loved fictional characters in books and films for centuries. Games offer something extra: the chance to spend time doing things with them.
 
-Consider a companion who assists the player throughout a long campaign. There are the conversations the writer has prepared, but there are also the ordinary battles in which the companion makes an enemy easier to handle, the occasions when they are incapacitated and the journeys during which they interrupt with a remark. The attachment may develop as much through repetition and cooperation as through a dramatic speech.
+Consider a companion who assists the player throughout a long campaign. Alongside the scripted conversations are ordinary battles in which a companion helps, moments when they need our help, and journeys punctuated by the odd remark. The attachment may develop as much through repetition and cooperation as through a dramatic speech.
 
 *Mass Effect 2* gives its squadmates individual loyalties, abilities and histories. A choice of party is simultaneously a tactical decision and a decision about whose company the player wants. A companion can become familiar through the mundane business of fighting together.
 
@@ -44,7 +44,7 @@ Consider a companion who assists the player throughout a long campaign. There ar
 
 The technique is not limited to games with elaborate relationship systems. In *Halo 3*, the Arbiter's presence in the campaign allows an unusual kind of relationship between two recognisable characters, including the experience of controlling him in cooperative play. The pleasure of an alliance can emerge through shared action as well as through exposition.
 
-The design implication is that companions should have something meaningful to do in the game. A character who is present only when the plot requires an emotional cutscene may be less familiar than someone whose ordinary behaviour has taught the player how to read them.
+Give companions a purpose in the ordinary business of the game. A character who is present only when the plot requires an emotional cutscene may be less familiar than someone whose ordinary behaviour has taught the player how to read them.
 
 ## Why a companion should sometimes disagree with us
 
@@ -54,7 +54,7 @@ Part of the appeal of a well-written companion is learning to recognise a perspe
 
 This is where consistency becomes more important than constant approval. A disagreement that arises naturally from a character's established beliefs can make a relationship more convincing. An unexpected objection that appears to have been inserted merely to extend a quest may have the opposite effect.
 
-There is also a useful distinction between understanding and liking. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
+Understanding a companion isn't the same as liking them. The player might disagree with a companion's judgement and still appreciate why they made it. A character's flaws give the writer opportunities to develop a relationship beyond a simple reward for choosing the polite dialogue option.
 
 Approval systems can support this process by recording reactions and opening or closing opportunities. They become less convincing when the player is encouraged to treat somebody's personality as a score to maximise. If a guide can prescribe exactly the flattering words required for a romance, the game has made it possible to optimise a relationship without necessarily understanding the person involved.
 
@@ -84,7 +84,7 @@ A hundred conversations can still feel like a hundred introductions. An NPC with
 
 The Normandy is an effective setting for this because the player has opportunities to return at their own pace. A conversation can end without the game immediately asking what they want to do next. Later, an event gives the player a reason to return. The setting and the spacing of the conversations create a continuity that would be difficult to reproduce if all the same exchanges took place in one long cinematic.
 
-It is worth comparing this to an RPG companion whose dialogue is exhausted very early in an adventure. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
+Compare that with an RPG companion who runs out of conversation early in the adventure. They remain available in the party, but walking over to speak to them yields the same response for another twenty hours. The mechanical relationship continues; the narrative relationship has temporarily stopped developing. A little recognition of the journey so far could do a surprising amount to reconnect the two.
 
 A designer need not write a response to everything. A companion might remember a few important events, react differently in the company of particular characters and occasionally initiate an exchange rather than wait to be interrogated. A relatively small number of well-placed changes can create the impression of a history because they occur in circumstances the player remembers.
 

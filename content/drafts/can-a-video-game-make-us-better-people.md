@@ -62,7 +62,7 @@ A game can thus offer a great many moral choices while making moral judgement re
 
 The situation becomes more interesting when the player has to understand what the people involved want, what they know and what consequences are reasonably foreseeable. Two characters might have legitimate but conflicting concerns. An immediate benefit to one person might impose a cost on another.
 
-There are good reasons for games to communicate important consequences clearly. Making a decision impossible to understand is not a reliable way of making it ethically complex. A player ought to have sufficient information to consider what they are doing, even if some uncertainty remains.
+A game should communicate important consequences clearly. Making a decision impossible to understand is not a reliable way of making it ethically complex. A player ought to have sufficient information to consider what they are doing, even if some uncertainty remains.
 
 A useful approach is to distinguish what the character knows from what the player knows about the rules. The latter may be important for operating the game. It need not be the primary basis on which every ethical decision is made.
 
@@ -80,7 +80,7 @@ The design invites an interesting question about habits acquired in other games.
 
 It is not necessary to conclude that everyone who takes the nonviolent route in *Undertale* will behave more peacefully in ordinary life. Some players will explore that route because they are curious about the story or because they understand how the game is organised. Others may find the experience personally meaningful.
 
-The strength of the design is the opportunity it offers to examine a familiar convention from another perspective. That is a worthwhile artistic accomplishment independently of whether a subsequent psychological experiment could establish a measurable behavioural effect.
+The design makes a familiar convention strange enough to reconsider. That is a worthwhile artistic accomplishment independently of whether a subsequent psychological experiment could establish a measurable behavioural effect.
 
 ## A choice in fiction is not a character reference
 

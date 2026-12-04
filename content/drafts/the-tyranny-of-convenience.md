@@ -44,13 +44,13 @@ All four cost time, which is why a stopwatch alone won't tell you whether the ch
 
 The old game is sometimes remembered as if all journeys took place on foot. In reality, it offers various transport services and magical means of travel. Its distinction is that the player often has to understand where those services are available and how they can be used. Knowing the transport network becomes a practical accomplishment.
 
-That is different from a system in which every destination is available through an identical interface. It also comes with a cost. Directions that are vague, easy to overlook or difficult to interpret can leave a player searching for something without useful information. There is a difference between asking somebody to navigate and failing to give them the means to navigate.
+That is different from a system in which every destination is available through an identical interface. It also comes with a cost. Directions that are vague, easy to overlook or difficult to interpret can leave a player searching for something without useful information. Asking a player to navigate means giving them something they can navigate by.
 
 *Elden Ring* offers another compromise. The player can teleport between discovered sites of grace under the appropriate conditions. Reaching a new region, however, ordinarily involves traversing the world. A route has the opportunity to establish itself before it becomes an optional journey.
 
 Fast travel also changes the player's relationship with risk. If a character can escape to safety instantly whenever a difficult situation develops, provisions, distance and route choice may become less important. Restricting travel during combat, or providing shortcuts that are unlocked through exploration, can preserve much of that decision-making.
 
-There is no need to impose such restrictions on every game. A game built around returning quickly to an enjoyable activity may have little reason to complicate the journey to it. The important distinction is whether travelling is part of what the game was made to offer.
+There is no need to impose such restrictions on every game. A game built around returning quickly to an enjoyable activity may have little reason to complicate the journey to it. Ask whether the journey is part of the game's appeal.
 
 ## A map that gives information rather than instructions
 
@@ -68,7 +68,7 @@ The test is whether the information supports the intended activity or quietly pe
 
 ## The inconvenience of a badly designed interface
 
-I've yet to encounter much romance in the prospect of selling thirty identical items one at a time. The game may have a perfectly legitimate reason to limit how much a character can carry. That does not establish a reason for a cumbersome interface through which to manage the limit.
+There isn't much romance in selling thirty identical items one at a time. The game may have a perfectly legitimate reason to limit how much a character can carry. That does not establish a reason for a cumbersome interface through which to manage the limit.
 
 Inventory systems are a good example because people often discuss their convenience and their underlying rules as if the two were inseparable. Sorting, filtering, comparing equipment and selecting multiple items can make an inventory easier to use without changing its capacity. Removing the capacity constraint would be a separate design decision.
 
@@ -126,7 +126,7 @@ If a game completes an interesting decision automatically, the player may lose a
 
 Neither consequence is guaranteed. Somebody who chooses to use an optional shortcut may be exercising autonomy rather than surrendering it. Somebody who wants to enjoy the story after a difficult day may have little interest in demonstrating their competence at a repetitive task.
 
-The design goal matters. There is a difference between providing assistance to reach an intended experience and designing an experience in which the player has nothing of consequence left to do.
+The design goal matters. Helping somebody participate in the experience needn't remove the decisions that give it meaning.
 
 Compare two versions of the interaction and watch what the player does differently. Ask whether the player still understands the relevant choice, whether they encounter new problems and whether they can explain why their decision mattered. If the only difference is that they spend less time pressing buttons, the feature has probably achieved something useful.
 

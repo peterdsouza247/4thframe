@@ -114,7 +114,7 @@ This arrangement requires a reasonably clear representation of the past. A story
 
 The danger is treating every previous decision as an arbitrary flag without establishing what the flags mean. A narrative system can become difficult to maintain when it permits contradictory combinations of circumstances or when a writer needs to inspect dozens of unrelated conditions before understanding why a line is available.
 
-A developer can define a small collection of meaningful state variables, document the conditions under which they change and test important combinations. This is similar to maintaining persistent world state, a subject discussed in the preceding Fourth Frame essay on living worlds.
+A developer can define a small collection of meaningful state variables, document the conditions under which they change and test important combinations. This is similar to maintaining persistent world state, a subject I explore in the essay on living worlds.
 
 For a small studio, the discipline of deciding which consequences deserve to persist can be more valuable than an ambitious plan to produce an enormous quantity of branching content.
 
@@ -166,7 +166,7 @@ These constraints are not necessarily the opposite of agency. They can be the ci
 
 A limitation can nevertheless be frustrating when it is inconsistent with the game’s established rules. An obstacle may appear to be suitable for a familiar ability, yet the ability has no effect because the developer intended a different solution. The game has taught the player a relationship and then failed to honour it.
 
-Some exceptions are unavoidable. The important thing is to provide a reasonable account of why an exception exists or avoid presenting the obstacle in a way that implies the usual rule will apply.
+Some exceptions are unavoidable. Explain the exception, or avoid presenting the obstacle as though the usual rule should work.
 
 For a designer, this is a useful distinction between restricting the range of possible actions and undermining the player's ability to understand those possibilities.
 
@@ -192,7 +192,7 @@ It may be the opportunity to approach a familiar problem in an unfamiliar way, e
 
 A developer can support these experiences within a clearly authored adventure. They can allow several routes to the same destination without pretending those routes lead to entirely different worlds. They can also recognise when a decision deserves a substantial consequence and devote the necessary resources to it.
 
-There is an important difference between a game that has chosen the limits of its freedom carefully and one that repeatedly promises more freedom than it can support.
+Players can accept carefully chosen limits. Continually promising more freedom than the game can support erodes trust.
 
 I don't need to write the ending myself. I would, however, like the adventure that leads to it to contain a few decisions I recognise as mine.
 
