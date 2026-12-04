@@ -27,7 +27,8 @@ jobs:
           python scripts/build_content.py
           python scripts/test_article_rendering.py
           python scripts/test_reviews.py
-          if test -f series/gta-vi/index.html; then python scripts/test_gta_series.py; fi
+          python scripts/test_gta_series.py
+          python scripts/test_editorial_visibility.py
       - name: Stage only public files
         run: python scripts/stage_pages.py
       - uses: actions/configure-pages@v5

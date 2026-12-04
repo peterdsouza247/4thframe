@@ -1,0 +1,29 @@
+# Engineering the Impossible — book production
+
+This directory is intentionally excluded from the website-only Pages artifact. The public website has a 42-essay collection and a series landing page, not a book download link.
+
+**Important:** the GitHub repository itself is public; this directory is not confidential or access-controlled. Switch Settings → Pages → Build and deployment → Source to GitHub Actions, verify the website-only deployment and absence of book-production URLs, then merge this PR. Do not rely on robots.txt, noindex or an unlinked directory for access control.
+
+## Editions
+
+- `editions/engineering-the-impossible-paperback.pdf`: 6 × 9-inch, monochrome text interior, mirrored inner and outer margins, embedded serif fonts, page numbers, paginated contents, numbered chapters and source notes, no bleed.
+- `editions/engineering-the-impossible-kindle.epub`: reflowable EPUB3, title/author/language metadata, linked hierarchical contents, linked notes, no fixed page numbers.
+
+The full book includes its introduction, 42 chapters, seven parts, six book-only interludes and 152 distinct chapter-level source-note definitions. The reader-facing footnotes may repeat a source when cited more than once. No third-party artwork, ISBN, retail price or release date has been invented. This is a formatted **editorial proof**, not a claim of completed commercial clearance or KDP acceptance. The cover, KDP preview and final source/author review remain outstanding.
+
+## Regenerate
+
+Install Pandoc (with EPUB3 support), Liberation Serif fonts and WeasyPrint system libraries, then:
+
+    python -m pip install -r book-production/engineering-the-impossible/requirements.txt
+    python book-production/engineering-the-impossible/build_editions.py
+    python scripts/stage_pages.py
+
+The dedicated build workflow regenerates and validates both formats and commits the actual binary editions to the book branch on push (or manual dispatch on that branch). A PR build does not commit. The site staging step checks that neither file appears in its allowlisted artifact.
+
+## Merge sequence
+
+1. Review and merge the GTA VI website PR once editorial source clearance and CI are satisfactory.
+2. Switch Pages to GitHub Actions and verify the deployed website-only artifact.
+3. Retarget this stacked PR to main before merge, preserving the website branch ancestry (merge commit preferred). If squash merging the website PR, rebase or recreate this book branch from main to avoid replaying the website changes.
+4. Verify that only book-production and its build workflow are in this PR diff. The site search index and sitemap should not change.

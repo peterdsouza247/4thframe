@@ -1599,60 +1599,7 @@
     ],
     "related": [
       "why-making-a-video-game-is-so-difficult",
-      "when-the-optimal-way-to-play-is-the-least-fun",
-      "the-death-of-the-finished-game",
       "what-independent-developers-can-learn-from-aaa-studios"
-    ]
-  },
-  {
-    "slug": "can-a-video-game-make-us-better-people",
-    "type": "Long read",
-    "tags": [
-      "Psychology",
-      "Empathy",
-      "Ethics",
-      "Narrative design",
-      "Game design"
-    ],
-    "related": [
-      "telltales-batman-reinvention",
-      "why-dragon-age-original-trilogy-mattered",
-      "mass-effect-revisited",
-      "socialite-designing-a-detective-game-without-a-detective-button"
-    ]
-  },
-  {
-    "slug": "escapism-when-is-it-healthy",
-    "type": "Long read",
-    "tags": [
-      "Psychology",
-      "Escapism",
-      "Well-being",
-      "Gaming disorder",
-      "Game design"
-    ],
-    "related": [
-      "mmos-that-transported-us",
-      "mass-effect-revisited",
-      "short-satisfying-games-between-gta-vi-sessions",
-      "technically-sound-but-not-fun"
-    ]
-  },
-  {
-    "slug": "why-we-keep-starting-games-we-never-finish",
-    "type": "Long read",
-    "tags": [
-      "Psychology",
-      "Motivation",
-      "Backlogs",
-      "RPGs",
-      "Game design"
-    ],
-    "related": [
-      "short-satisfying-games-between-gta-vi-sessions",
-      "mass-effect-revisited",
-      "what-made-elden-ring-great",
-      "harrowick-when-more-gameplay-makes-a-game-worse"
     ]
   },
   {
@@ -1708,40 +1655,6 @@
     ]
   },
   {
-    "slug": "how-video-games-manipulate-time",
-    "type": "Long read",
-    "tags": [
-      "Game design",
-      "Software engineering",
-      "Physics",
-      "Game loops",
-      "Netcode"
-    ],
-    "related": [
-      "stancebreaker-making-turn-based-combat-feel-real-time",
-      "stancebreaker-combat-as-a-conversation",
-      "the-anatomy-of-perfect-combat",
-      "halo-starting-over"
-    ]
-  },
-  {
-    "slug": "the-engineering-of-a-living-world",
-    "type": "Long read",
-    "tags": [
-      "Game design",
-      "Simulation",
-      "Software engineering",
-      "Open worlds",
-      "NPCs"
-    ],
-    "related": [
-      "when-the-world-stopped-being-the-point",
-      "mmos-that-transported-us",
-      "socialite-the-importance-of-meaningless-content",
-      "epoc-designing-a-spacecraft-players-care-about"
-    ]
-  },
-  {
     "slug": "the-stubborn-problem-of-shader-stutter",
     "type": "Long read",
     "tags": [
@@ -1775,40 +1688,6 @@
     ]
   },
   {
-    "slug": "the-art-of-wasting-the-players-time",
-    "type": "Long read",
-    "tags": [
-      "Game design",
-      "Pacing",
-      "Repetition",
-      "Grinding",
-      "Player experience"
-    ],
-    "related": [
-      "the-tyranny-of-convenience",
-      "why-we-keep-starting-games-we-never-finish",
-      "escapism-when-is-it-healthy",
-      "short-satisfying-games-between-gta-vi-sessions"
-    ]
-  },
-  {
-    "slug": "the-illusion-of-choice",
-    "type": "Long read",
-    "tags": [
-      "Player agency",
-      "Narrative design",
-      "Game design",
-      "RPGs",
-      "Interactive storytelling"
-    ],
-    "related": [
-      "why-we-care-about-people-who-dont-exist",
-      "can-a-video-game-make-us-better-people",
-      "mass-effect-revisited",
-      "telltales-batman-reinvention"
-    ]
-  },
-  {
     "slug": "the-beauty-of-being-lost",
     "type": "Long read",
     "tags": [
@@ -1823,40 +1702,6 @@
       "why-some-games-feel-like-coming-home",
       "what-made-elden-ring-great",
       "when-the-world-stopped-being-the-point"
-    ]
-  },
-  {
-    "slug": "the-art-of-making-players-feel-powerful",
-    "type": "Long read",
-    "tags": [
-      "Game design",
-      "Game feel",
-      "Combat",
-      "Animation",
-      "Player experience"
-    ],
-    "related": [
-      "the-anatomy-of-perfect-combat",
-      "the-illusion-of-intelligence",
-      "epoc-why-spacecraft-should-have-physical-presence",
-      "god-of-war-2018-review"
-    ]
-  },
-  {
-    "slug": "when-the-optimal-way-to-play-is-the-least-fun",
-    "type": "Long read",
-    "tags": [
-      "Game design",
-      "Player motivation",
-      "Strategy",
-      "Game balance",
-      "Optimisation"
-    ],
-    "related": [
-      "the-psychology-of-loot",
-      "the-anatomy-of-perfect-combat",
-      "the-architecture-of-a-roguelike",
-      "technically-sound-but-not-fun"
     ]
   },
   {
@@ -1877,40 +1722,6 @@
     ]
   },
   {
-    "slug": "the-death-of-the-finished-game",
-    "type": "Long read",
-    "tags": [
-      "Game industry",
-      "Software engineering",
-      "Quality assurance",
-      "Production",
-      "Live service"
-    ],
-    "related": [
-      "do-we-actually-own-our-video-games",
-      "ai-can-build-a-game-can-it-make-one-fun",
-      "small-defects-that-make-games-feel-cheap",
-      "the-stubborn-problem-of-shader-stutter"
-    ]
-  },
-  {
-    "slug": "the-aaa-production-trap",
-    "type": "Long read",
-    "tags": [
-      "Game industry",
-      "Independent games",
-      "Production",
-      "Project management",
-      "Game development"
-    ],
-    "related": [
-      "ai-can-build-a-game-can-it-make-one-fun",
-      "why-indian-game-studios-struggle",
-      "dragon-age-trilogy-experimentation-industry",
-      "greatest-game-developers-and-teams"
-    ]
-  },
-  {
     "slug": "the-technology-behind-seamless-worlds",
     "type": "Long read",
     "tags": [
@@ -1921,27 +1732,9 @@
       "Performance"
     ],
     "related": [
-      "the-engineering-of-a-living-world",
       "the-stubborn-problem-of-shader-stutter",
       "the-beauty-of-being-lost",
       "jedi-survivor-review"
-    ]
-  },
-  {
-    "slug": "the-hidden-complexity-of-a-save-game",
-    "type": "Long read",
-    "tags": [
-      "Software engineering",
-      "Save games",
-      "Persistence",
-      "Game development",
-      "Testing"
-    ],
-    "related": [
-      "the-engineering-of-a-living-world",
-      "the-architecture-of-a-roguelike",
-      "do-we-actually-own-our-video-games",
-      "why-we-keep-starting-games-we-never-finish"
     ]
   },
   {
@@ -1956,7 +1749,6 @@
     ],
     "related": [
       "the-anatomy-of-perfect-combat",
-      "how-video-games-manipulate-time",
       "ai-can-build-a-game-can-it-make-one-fun"
     ]
   },
@@ -1971,8 +1763,6 @@
       "Quality assurance"
     ],
     "related": [
-      "the-aaa-production-trap",
-      "the-death-of-the-finished-game",
       "the-architecture-of-a-roguelike"
     ]
   },
@@ -1988,7 +1778,6 @@
     ],
     "related": [
       "ai-can-build-a-game-can-it-make-one-fun",
-      "the-hidden-complexity-of-a-save-game",
       "the-technology-behind-seamless-worlds"
     ]
   },
@@ -2002,11 +1791,7 @@
       "Game development",
       "Working conditions"
     ],
-    "related": [
-      "the-death-of-the-finished-game",
-      "the-aaa-production-trap",
-      "escapism-when-is-it-healthy"
-    ]
+    "related": []
   },
   {
     "slug": "what-blood-sweat-and-pixels-teaches-us-about-making-games",
@@ -2019,9 +1804,7 @@
       "Independent games"
     ],
     "related": [
-      "ai-can-build-a-game-can-it-make-one-fun",
-      "the-aaa-production-trap",
-      "the-death-of-the-finished-game"
+      "ai-can-build-a-game-can-it-make-one-fun"
     ]
   },
   {
@@ -2035,8 +1818,6 @@
       "Nonfiction"
     ],
     "related": [
-      "the-aaa-production-trap",
-      "the-death-of-the-finished-game",
       "greatest-game-developers-and-teams"
     ]
   },
@@ -2052,26 +1833,7 @@
       "Software engineering"
     ],
     "related": [
-      "a-thousand-things-happening-at-once-gta-vi",
-      "how-do-you-test-a-game-like-gta-vi",
       "the-technology-behind-seamless-worlds"
-    ]
-  },
-  {
-    "slug": "a-thousand-things-happening-at-once-gta-vi",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Open-world games",
-      "Simulation",
-      "Game AI",
-      "Software architecture",
-      "Rockstar Games"
-    ],
-    "related": [
-      "how-gta-vi-fits-an-entire-world-into-a-console",
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "how-do-you-test-a-game-like-gta-vi"
     ]
   },
   {
@@ -2086,44 +1848,7 @@
       "Rockstar Games"
     ],
     "related": [
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "a-thousand-things-happening-at-once-gta-vi",
       "how-gta-vi-fits-an-entire-world-into-a-console"
-    ]
-  },
-  {
-    "slug": "designing-for-the-player-who-refuses-to-follow-the-rules",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Sandbox games",
-      "Mission design",
-      "Emergent gameplay",
-      "Player agency",
-      "Software engineering"
-    ],
-    "related": [
-      "a-thousand-things-happening-at-once-gta-vi",
-      "how-do-you-test-a-game-like-gta-vi",
-      "why-gta-vis-most-interesting-design-decision-is-a-relationship"
-    ]
-  },
-  {
-    "slug": "how-do-you-test-a-game-like-gta-vi",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Quality assurance",
-      "Game testing",
-      "Automation",
-      "Software engineering",
-      "Regression testing"
-    ],
-    "related": [
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "a-thousand-things-happening-at-once-gta-vi",
-      "the-death-of-the-finished-game",
-      "why-making-a-video-game-is-so-difficult"
     ]
   },
   {
@@ -2138,9 +1863,7 @@
       "Game launches"
     ],
     "related": [
-      "how-gta-vi-fits-an-entire-world-into-a-console",
-      "how-do-you-test-a-game-like-gta-vi",
-      "the-death-of-the-finished-game"
+      "how-gta-vi-fits-an-entire-world-into-a-console"
     ]
   },
   {
@@ -2156,7 +1879,6 @@
     ],
     "related": [
       "how-gta-vi-fits-an-entire-world-into-a-console",
-      "the-difference-between-a-beautiful-world-and-a-believable-one",
       "the-world-that-loads-before-you-see-it"
     ]
   },
@@ -2171,11 +1893,7 @@
       "Simulation",
       "Crowds"
     ],
-    "related": [
-      "a-thousand-things-happening-at-once-gta-vi",
-      "the-difference-between-a-beautiful-world-and-a-believable-one",
-      "the-extraordinary-amount-of-work-behind-ordinary-things"
-    ]
+    "related": []
   },
   {
     "slug": "the-world-that-loads-before-you-see-it",
@@ -2195,73 +1913,6 @@
     ]
   },
   {
-    "slug": "the-invisible-engineering-of-believable-human-movement",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Animation",
-      "Game feel",
-      "Character movement",
-      "Motion matching"
-    ],
-    "related": [
-      "the-extraordinary-amount-of-work-behind-ordinary-things",
-      "the-art-of-making-a-city-feel-alive",
-      "why-making-a-video-game-is-so-difficult"
-    ]
-  },
-  {
-    "slug": "the-extraordinary-amount-of-work-behind-ordinary-things",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Game development",
-      "Interaction design",
-      "Asset pipelines",
-      "Technical design"
-    ],
-    "related": [
-      "the-invisible-engineering-of-believable-human-movement",
-      "how-do-you-test-a-game-like-gta-vi",
-      "the-difference-between-a-beautiful-world-and-a-believable-one"
-    ]
-  },
-  {
-    "slug": "the-difference-between-a-beautiful-world-and-a-believable-one",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Environmental storytelling",
-      "World building",
-      "Sound design",
-      "Art direction"
-    ],
-    "related": [
-      "the-art-of-making-a-city-feel-alive",
-      "the-engineering-behind-gta-vis-visual-fidelity",
-      "the-extraordinary-amount-of-work-behind-ordinary-things"
-    ]
-  },
-  {
-    "slug": "writing-two-protagonists-instead-of-one-hero",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Narrative design",
-      "Character switching",
-      "Interactive storytelling"
-    ],
-    "related": [
-      "why-gta-vis-most-interesting-design-decision-is-a-relationship",
-      "telling-an-intimate-story-in-an-enormous-world",
-      "whose-character-is-it-anyway"
-    ]
-  },
-  {
     "slug": "whose-character-is-it-anyway",
     "type": "Long read",
     "tags": [
@@ -2272,8 +1923,6 @@
       "Role-playing games"
     ],
     "related": [
-      "writing-two-protagonists-instead-of-one-hero",
-      "when-the-player-and-the-protagonist-disagree",
       "why-gta-vis-most-interesting-design-decision-is-a-relationship"
     ]
   },
@@ -2288,41 +1937,7 @@
       "Level design"
     ],
     "related": [
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "when-the-player-and-the-protagonist-disagree",
       "the-art-of-making-a-city-feel-alive"
-    ]
-  },
-  {
-    "slug": "when-the-player-and-the-protagonist-disagree",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Ludonarrative dissonance",
-      "Game writing",
-      "Player behaviour"
-    ],
-    "related": [
-      "whose-character-is-it-anyway",
-      "the-illusion-of-freedom-in-open-world-games",
-      "telling-an-intimate-story-in-an-enormous-world"
-    ]
-  },
-  {
-    "slug": "telling-an-intimate-story-in-an-enormous-world",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Narrative pacing",
-      "Relationships",
-      "Environmental storytelling"
-    ],
-    "related": [
-      "writing-two-protagonists-instead-of-one-hero",
-      "why-gta-vis-most-interesting-design-decision-is-a-relationship",
-      "the-difference-between-a-beautiful-world-and-a-believable-one"
     ]
   },
   {
@@ -2337,8 +1952,6 @@
       "Media criticism"
     ],
     "related": [
-      "telling-an-intimate-story-in-an-enormous-world",
-      "the-difference-between-a-beautiful-world-and-a-believable-one",
       "whose-character-is-it-anyway"
     ]
   },
@@ -2377,23 +1990,6 @@
     ]
   },
   {
-    "slug": "when-artificial-intelligence-physics-and-game-design-collide",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Game AI",
-      "Physics",
-      "Emergent gameplay",
-      "Systems design"
-    ],
-    "related": [
-      "a-thousand-things-happening-at-once-gta-vi",
-      "the-invisible-engineering-of-believable-human-movement",
-      "how-do-you-make-chaos-feel-fair"
-    ]
-  },
-  {
     "slug": "how-do-you-make-chaos-feel-fair",
     "type": "Long read",
     "tags": [
@@ -2405,43 +2001,7 @@
       "Player feedback"
     ],
     "related": [
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "when-artificial-intelligence-physics-and-game-design-collide",
       "the-illusion-of-freedom-in-open-world-games"
-    ]
-  },
-  {
-    "slug": "the-combinatorial-nightmare-of-open-world-quality-assurance",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Quality assurance",
-      "Combinatorial testing",
-      "Automation",
-      "Software testing"
-    ],
-    "related": [
-      "how-do-you-test-a-game-like-gta-vi",
-      "the-most-expensive-bugs-are-the-ones-nobody-can-reproduce",
-      "designing-for-the-player-who-refuses-to-follow-the-rules"
-    ]
-  },
-  {
-    "slug": "the-most-expensive-bugs-are-the-ones-nobody-can-reproduce",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Rockstar Games",
-      "Debugging",
-      "Software engineering",
-      "Quality assurance",
-      "Telemetry"
-    ],
-    "related": [
-      "the-combinatorial-nightmare-of-open-world-quality-assurance",
-      "how-do-you-test-a-game-like-gta-vi",
-      "the-death-of-the-finished-game"
     ]
   },
   {
@@ -2455,7 +2015,6 @@
       "Team organisation"
     ],
     "related": [
-      "a-thousand-things-happening-at-once-gta-vi",
       "why-making-a-video-game-is-so-difficult",
       "the-development-lifecycle-of-a-blockbuster-video-game"
     ]
@@ -2472,40 +2031,7 @@
     ],
     "related": [
       "how-do-thousands-of-developers-build-one-game",
-      "knowing-when-a-game-is-finished",
       "why-making-a-video-game-is-so-difficult"
-    ]
-  },
-  {
-    "slug": "when-a-video-game-becomes-a-legacy-software-system",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "RAGE",
-      "Software architecture",
-      "Technical debt",
-      "Game engines"
-    ],
-    "related": [
-      "the-world-that-loads-before-you-see-it",
-      "the-death-of-the-finished-game",
-      "a-thousand-things-happening-at-once-gta-vi"
-    ]
-  },
-  {
-    "slug": "knowing-when-a-game-is-finished",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Release management",
-      "Quality assurance",
-      "Game production",
-      "Scope"
-    ],
-    "related": [
-      "the-development-lifecycle-of-a-blockbuster-video-game",
-      "the-death-of-the-finished-game",
-      "how-do-you-test-a-game-like-gta-vi"
     ]
   },
   {
@@ -2519,25 +2045,8 @@
       "Game production"
     ],
     "related": [
-      "when-the-unfinished-game-becomes-public",
       "how-do-thousands-of-developers-build-one-game",
       "the-development-lifecycle-of-a-blockbuster-video-game"
-    ]
-  },
-  {
-    "slug": "when-the-unfinished-game-becomes-public",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Game development",
-      "Leaks",
-      "Journalism",
-      "Creative process"
-    ],
-    "related": [
-      "how-do-you-keep-the-worlds-most-anticipated-game-a-secret",
-      "knowing-when-a-game-is-finished",
-      "why-making-a-video-game-is-so-difficult"
     ]
   },
   {
@@ -2550,24 +2059,7 @@
       "Console certification"
     ],
     "related": [
-      "the-day-millions-of-people-tried-to-download-the-same-game",
-      "knowing-when-a-game-is-finished",
-      "what-happens-when-launch-day-goes-wrong"
-    ]
-  },
-  {
-    "slug": "what-happens-when-launch-day-goes-wrong",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Incident management",
-      "Post-launch support",
-      "Software reliability"
-    ],
-    "related": [
-      "orchestrating-one-of-the-biggest-product-launches-in-history",
-      "the-most-expensive-bugs-are-the-ones-nobody-can-reproduce",
-      "knowing-when-a-game-is-finished"
+      "the-day-millions-of-people-tried-to-download-the-same-game"
     ]
   },
   {
@@ -2581,8 +2073,7 @@
     ],
     "related": [
       "the-art-of-making-a-city-feel-alive",
-      "the-illusion-of-freedom-in-open-world-games",
-      "the-difference-between-a-beautiful-world-and-a-believable-one"
+      "the-illusion-of-freedom-in-open-world-games"
     ]
   },
   {
@@ -2596,40 +2087,7 @@
       "Production"
     ],
     "related": [
-      "why-bigger-worlds-are-not-necessarily-better-worlds",
-      "designing-for-the-player-who-refuses-to-follow-the-rules",
-      "how-do-you-test-a-game-like-gta-vi"
-    ]
-  },
-  {
-    "slug": "can-the-video-game-industry-sustain-games-of-this-scale",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Game economics",
-      "AAA production",
-      "Business strategy"
-    ],
-    "related": [
-      "the-development-lifecycle-of-a-blockbuster-video-game",
-      "the-things-independent-developers-can-learn-from-gta-vi",
-      "the-human-beings-behind-a-virtual-world"
-    ]
-  },
-  {
-    "slug": "the-human-beings-behind-a-virtual-world",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Game industry",
-      "Craftsmanship",
-      "Credits",
-      "Working conditions"
-    ],
-    "related": [
-      "how-do-thousands-of-developers-build-one-game",
-      "can-the-video-game-industry-sustain-games-of-this-scale",
-      "the-extraordinary-amount-of-work-behind-ordinary-things"
+      "why-bigger-worlds-are-not-necessarily-better-worlds"
     ]
   },
   {
@@ -2643,25 +2101,7 @@
       "Worldbuilding"
     ],
     "related": [
-      "satirising-a-world-that-has-become-its-own-parody",
-      "the-difference-between-a-beautiful-world-and-a-believable-one",
-      "how-san-andreas-redefined-the-open-world"
-    ]
-  },
-  {
-    "slug": "how-san-andreas-redefined-the-open-world",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Grand Theft Auto",
-      "Player agency",
-      "Open-world design",
-      "Role-playing"
-    ],
-    "related": [
-      "whose-character-is-it-anyway",
-      "why-bigger-worlds-are-not-necessarily-better-worlds",
-      "why-gta-iv-was-such-a-radical-departure"
+      "satirising-a-world-that-has-become-its-own-parody"
     ]
   },
   {
@@ -2675,8 +2115,6 @@
       "Liberty City"
     ],
     "related": [
-      "when-artificial-intelligence-physics-and-game-design-collide",
-      "when-a-video-game-becomes-a-legacy-software-system",
       "the-three-lives-of-gta-v"
     ]
   },
@@ -2691,43 +2129,7 @@
       "GTA V"
     ],
     "related": [
-      "writing-two-protagonists-instead-of-one-hero",
-      "why-gta-vis-most-interesting-design-decision-is-a-relationship",
-      "what-red-dead-redemption-taught-grand-theft-auto"
-    ]
-  },
-  {
-    "slug": "what-red-dead-redemption-taught-grand-theft-auto",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Grand Theft Auto",
-      "Red Dead Redemption 2",
-      "Simulation",
-      "Interactivity"
-    ],
-    "related": [
-      "the-invisible-engineering-of-believable-human-movement",
-      "the-art-of-making-a-city-feel-alive",
-      "the-game-that-only-rockstar-could-afford-to-make"
-    ]
-  },
-  {
-    "slug": "the-game-that-only-rockstar-could-afford-to-make",
-    "type": "Long read",
-    "tags": [
-      "GTA VI",
-      "Grand Theft Auto",
-      "GTA Online",
-      "Game economics",
-      "Development cycles",
-      "Business strategy"
-    ],
-    "related": [
-      "can-the-video-game-industry-sustain-games-of-this-scale",
-      "the-development-lifecycle-of-a-blockbuster-video-game",
-      "the-human-beings-behind-a-virtual-world",
-      "the-three-lives-of-gta-v"
+      "why-gta-vis-most-interesting-design-decision-is-a-relationship"
     ]
   }
 ]

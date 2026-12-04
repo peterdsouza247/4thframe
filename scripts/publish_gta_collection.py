@@ -20,8 +20,12 @@ def main():
     protect_bulk_edits()
     config = json.loads((ROOT / "content/gta-vi-series.json").read_text())
     chapters = [c for p in config["parts"] for c in p["articles"]]
+    all_slugs = [c["slug"] for c in chapters]
+    assert len(all_slugs) == len(set(all_slugs)) == 42
+    from editorial_visibility import hidden_slugs
+    hidden = hidden_slugs(ROOT)
+    chapters = [c for c in chapters if c["slug"] not in hidden]
     slugs = [c["slug"] for c in chapters]
-    assert len(slugs) == len(set(slugs)) == 42
     registry_path = ROOT / "content/articles.json"
     entries = json.loads(registry_path.read_text())
     registered = {x["slug"] for x in entries}
@@ -43,7 +47,8 @@ def main():
             raise ValueError("Unregistered existing page: " + slug)
         meta, body = parse_markdown(source.read_text(encoding="utf-8"))
         assert meta["slug"] == slug and meta["title"] == chapter["title"]
-        related = meta.get("related", [])
+        related = [s for s in meta.get("related", []) if s not in hidden]
+        meta["related"] = related
         assert slug not in related and len(related) == len(set(related)) and set(related) <= allowed
         markup = render_body(body)
         for image in re.findall(r'<img src="([^"]+)"', markup):
@@ -90,7 +95,7 @@ def main():
     run("export_articles.py", "--overwrite")
     verify_outputs([x[0] for x in plans])
     run("test_gta_series.py")
-    print("Generated 42 essays, discovery page, registry, homepage, search, sitemap and editorial snapshot.")
+    print("Generated public essays, registry, homepage, search, sitemap and editorial snapshot.")
 
 if __name__ == "__main__":
     main()

@@ -9,6 +9,9 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "content/articles.json").read_text())
+from editorial_visibility import hidden_slugs, scrub_public_links
+HIDDEN = hidden_slugs(ROOT)
+assert not HIDDEN.intersection(e['slug'] for e in CONFIG), 'Apply editorial visibility before building public content'
 BY_SLUG = {entry["slug"]: entry for entry in CONFIG}
 assert len(BY_SLUG) == len(CONFIG), "Duplicate article slug"
 
@@ -43,6 +46,8 @@ def page_details(slug):
     assert canonical.endswith(f"/stories/{slug}/")
     return path, html, title, description, canonical
 
+
+scrub_public_links(ROOT)
 
 details = {entry["slug"]: page_details(entry["slug"]) for entry in CONFIG}
 search_index = []
@@ -100,7 +105,7 @@ for entry in CONFIG:
     )
     links = "".join(
         f'<li><a href="../../stories/{other}/">{escape(details[other][2])}</a></li>'
-        for other in entry["related"]
+        for other in entry["related"] if other not in HIDDEN
     )
     topics = f"""<!-- topics:start -->
 <div class="article-tags" aria-label="Topics"><span>Explore topics</span>{chips}</div>
@@ -144,3 +149,6 @@ build_book_discovery()
 # GTA VI collection has its own crawlable hub and reciprocal article links.
 from build_gta_series import main as build_gta_series
 build_gta_series()
+
+# Guide/review generators may also emit links; remove reserved destinations after regeneration.
+scrub_public_links(ROOT)

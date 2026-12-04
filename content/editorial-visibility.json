@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "default_article_visibility": "public",
+  "collections": {
+    "engineering-the-impossible": {
+      "landing_path": "series/gta-vi/",
+      "landing_visibility": "draft",
+      "book_exclusive": [
+        "a-thousand-things-happening-at-once-gta-vi",
+        "designing-for-the-player-who-refuses-to-follow-the-rules",
+        "how-do-you-test-a-game-like-gta-vi",
+        "the-invisible-engineering-of-believable-human-movement",
+        "the-extraordinary-amount-of-work-behind-ordinary-things",
+        "the-difference-between-a-beautiful-world-and-a-believable-one",
+        "writing-two-protagonists-instead-of-one-hero",
+        "when-the-player-and-the-protagonist-disagree",
+        "telling-an-intimate-story-in-an-enormous-world",
+        "when-artificial-intelligence-physics-and-game-design-collide",
+        "the-combinatorial-nightmare-of-open-world-quality-assurance",
+        "the-most-expensive-bugs-are-the-ones-nobody-can-reproduce",
+        "when-a-video-game-becomes-a-legacy-software-system",
+        "knowing-when-a-game-is-finished",
+        "when-the-unfinished-game-becomes-public",
+        "what-happens-when-launch-day-goes-wrong",
+        "can-the-video-game-industry-sustain-games-of-this-scale",
+        "the-human-beings-behind-a-virtual-world",
+        "how-san-andreas-redefined-the-open-world",
+        "what-red-dead-redemption-taught-grand-theft-auto",
+        "the-game-that-only-rockstar-could-afford-to-make"
+      ]
+    },
+    "the-science-of-play": {
+      "landing_path": "books/the-science-of-play/",
+      "landing_visibility": "draft",
+      "book_exclusive": [
+        "why-we-keep-starting-games-we-never-finish",
+        "escapism-when-is-it-healthy",
+        "can-a-video-game-make-us-better-people",
+        "the-art-of-making-players-feel-powerful",
+        "when-the-optimal-way-to-play-is-the-least-fun",
+        "the-illusion-of-choice",
+        "the-art-of-wasting-the-players-time",
+        "how-video-games-manipulate-time",
+        "the-engineering-of-a-living-world",
+        "the-hidden-complexity-of-a-save-game",
+        "the-aaa-production-trap",
+        "the-death-of-the-finished-game"
+      ]
+    }
+  },
+  "drafts": []
+}

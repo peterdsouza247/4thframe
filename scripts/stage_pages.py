@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 PUBLIC_FILES=(".nojekyll","index.html","robots.txt","sitemap.xml","search-index.json")
 PUBLIC_DIRS=("assets","stories","guides","reviews","search","books","series")
 def stage(destination):
+    from editorial_visibility import verify_public_tree
+    verify_public_tree(ROOT, ROOT)
     destination=destination.resolve()
     if destination.parent!=ROOT or destination.name!=".pages-site":
         raise ValueError("Use the dedicated .pages-site staging directory.")
@@ -25,6 +27,7 @@ def stage(destination):
         shutil.copytree(source,destination/name)
     assert not any((destination/x).exists() for x in (".github","content","scripts","book-production"))
     assert not any(p.suffix.lower() in {".epub",".docx",".pdf",".mobi",".azw3"} for p in destination.rglob("*") if p.is_file()), "Unexpected book file in site artifact"
+    verify_public_tree(destination, ROOT)
     print("Staged website only:",destination)
 if __name__=="__main__":
     parser=argparse.ArgumentParser()

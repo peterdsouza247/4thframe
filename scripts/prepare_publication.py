@@ -91,8 +91,12 @@ def plan(selection, registered):
     if len(requested) != len(set(requested)):
         raise ValueError("Duplicate selected article slug.")
 
+    from editorial_visibility import hidden_slugs, require_public
+    if selection == 'programme':
+        requested = [s for s in requested if s not in hidden_slugs(ROOT)]
     pending = {}
     for slug in requested:
+        require_public(slug, ROOT)
         page = ROOT / "stories" / slug / "index.html"
         if slug in registered:
             if not page.is_file():
@@ -107,7 +111,7 @@ def plan(selection, registered):
         meta, body = parse_markdown(source.read_text(encoding="utf-8-sig"))
         if meta["slug"] != slug:
             raise ValueError(f"Source filename/slug mismatch: {slug}")
-        related = meta.get("related", [])
+        related = [s for s in meta.get("related", []) if s not in hidden_slugs(ROOT)]
         if len(related) != len(set(related)) or slug in related:
             raise ValueError(f"Invalid related articles: {slug}")
         markup = render_body(body)

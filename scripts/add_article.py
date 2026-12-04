@@ -366,11 +366,14 @@ def main():
     meta, body = parse_markdown(args.markdown.read_text(encoding="utf-8-sig"))
     entries = json.loads(ARTS.read_text())
     slug = meta["slug"]
+    from editorial_visibility import require_public
+    require_public(slug, ROOT)
     target = STORIES / slug / "index.html"
     if target.exists() or slug in {x["slug"] for x in entries}:
         fail(f"Article already exists: {slug}; edit its HTML and run scripts/build_content.py")
     known = {entry["slug"] for entry in entries}
-    related = meta.get("related", [])
+    from editorial_visibility import hidden_slugs
+    related = [s for s in meta.get("related", []) if s not in hidden_slugs(ROOT)]
     if len(related) != len(set(related)) or not all(x in known for x in related):
         fail("related must contain unique existing article slugs")
     body_html = render_body(body)
