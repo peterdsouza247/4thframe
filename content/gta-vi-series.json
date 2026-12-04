@@ -1,0 +1,251 @@
+{
+  "title": "The Anatomy of GTA VI",
+  "description": "42 independent essays on Grand Theft Auto VI (GTA 6): game engineering, open-world design, storytelling, production, launch infrastructure and Rockstar’s history.",
+  "parts": [
+    {
+      "title": "The Extraordinary Achievement",
+      "articles": [
+        {
+          "slug": "how-gta-vi-fits-an-entire-world-into-a-console",
+          "title": "How GTA VI Fits an Entire World into a Console",
+          "description": "How GTA VI balances console hardware, rendering resolution, memory, asset streaming and simulation to deliver its ambitious open world."
+        },
+        {
+          "slug": "a-thousand-things-happening-at-once-gta-vi",
+          "title": "A Thousand Things Happening at Once: The Systems Behind GTA VI",
+          "description": "An engineering analysis of GTA VI's interconnected world systems, NPC behaviour, simulation scheduling and the architecture of believable open worlds."
+        },
+        {
+          "slug": "why-gta-vis-most-interesting-design-decision-is-a-relationship",
+          "title": "Why GTA VI's Most Interesting Design Decision Is a Relationship",
+          "description": "How Jason and Lucia's relationship changes GTA VI's dual-protagonist storytelling, character switching, player agency and the possibilities of an open-world crime drama."
+        },
+        {
+          "slug": "designing-for-the-player-who-refuses-to-follow-the-rules",
+          "title": "Designing for the Player Who Refuses to Follow the Rules",
+          "description": "What GTA VI teaches us about sandbox unpredictability, mission design, systemic gameplay, player freedom and graceful recovery."
+        },
+        {
+          "slug": "how-do-you-test-a-game-like-gta-vi",
+          "title": "How Do You Test a Game Like GTA VI?",
+          "description": "A software engineer's examination of open-world quality assurance, automated gameplay, combinatorial testing, regression suites and release readiness through GTA VI."
+        },
+        {
+          "slug": "the-day-millions-of-people-tried-to-download-the-same-game",
+          "title": "The Day Millions of People Tried to Download the Same Game",
+          "description": "How GTA VI's November 2026 launch put global internet infrastructure to the test, from pre-loading and CDNs to ISP caches, DNS steering and capacity planning."
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing an Illusion",
+      "articles": [
+        {
+          "slug": "the-engineering-behind-gta-vis-visual-fidelity",
+          "title": "The Engineering Behind GTA VI’s Visual Fidelity",
+          "description": "How GTA VI uses physically based materials, dynamic lighting, ray tracing and cinematic image processing to create a coherent visual world."
+        },
+        {
+          "slug": "the-art-of-making-a-city-feel-alive",
+          "title": "The Art of Making a City Feel Alive",
+          "description": "How GTA VI approaches NPC identities, urban routines, crowds and the illusion of a city that exists independently of the player."
+        },
+        {
+          "slug": "the-world-that-loads-before-you-see-it",
+          "title": "The World That Loads Before You See It",
+          "description": "An explanation of open-world asset streaming, storage, memory residency, prediction and performance through the challenge posed by GTA VI."
+        },
+        {
+          "slug": "the-invisible-engineering-of-believable-human-movement",
+          "title": "The Invisible Engineering of Believable Human Movement",
+          "description": "How animation systems balance responsiveness, physical weight, transitions, retargeting and contact in open-world games such as GTA VI."
+        },
+        {
+          "slug": "the-extraordinary-amount-of-work-behind-ordinary-things",
+          "title": "The Extraordinary Amount of Work Behind Ordinary Things",
+          "description": "A look at how GTA VI’s everyday interactions depend on animation, asset production, state management, sound and careful testing."
+        },
+        {
+          "slug": "the-difference-between-a-beautiful-world-and-a-believable-one",
+          "title": "The Difference Between a Beautiful World and a Believable One",
+          "description": "How GTA VI uses environmental storytelling, art direction, sound and consistency to make fictional places feel inhabited."
+        }
+      ]
+    },
+    {
+      "title": "Who Owns the Adventure?",
+      "articles": [
+        {
+          "slug": "writing-two-protagonists-instead-of-one-hero",
+          "title": "Writing Two Protagonists Instead of One Hero",
+          "description": "How GTA VI uses two playable protagonists to distribute knowledge, dramatic responsibility and perspective in an open-world story."
+        },
+        {
+          "slug": "whose-character-is-it-anyway",
+          "title": "Whose Character Is It Anyway?",
+          "description": "How GTA VI balances authored protagonists with player customisation, and what Mass Effect and Baldur’s Gate 3 reveal about character ownership."
+        },
+        {
+          "slug": "the-illusion-of-freedom-in-open-world-games",
+          "title": "The Illusion of Freedom in Open-World Games",
+          "description": "Why believable constraints and meaningful consequences matter more than limitless choice in GTA VI and other open-world games."
+        },
+        {
+          "slug": "when-the-player-and-the-protagonist-disagree",
+          "title": "When the Player and the Protagonist Disagree",
+          "description": "Examines ludonarrative dissonance in GTA VI, the tension between authored personalities and sandbox behaviour, and ways designers can make the tension meaningful."
+        },
+        {
+          "slug": "telling-an-intimate-story-in-an-enormous-world",
+          "title": "Telling an Intimate Story in an Enormous World",
+          "description": "How GTA VI tries to sustain an intimate relationship amid open-world distractions, and what narrative designers can learn from ordinary moments."
+        },
+        {
+          "slug": "satirising-a-world-that-has-become-its-own-parody",
+          "title": "Satirising a World That Has Become Its Own Parody",
+          "description": "Examines GTA VI’s approach to contemporary satire, the problem of long development cycles, fictional media and the value of sincerity."
+        }
+      ]
+    },
+    {
+      "title": "The Engineering Nightmare",
+      "articles": [
+        {
+          "slug": "why-30-frames-per-second-can-be-a-deliberate-design-decision",
+          "title": "Why 30 Frames per Second Can Be a Deliberate Design Decision",
+          "description": "An examination of GTA VI’s 30 fps target, frame pacing, CPU and GPU budgets, input latency and the trade-offs of console game performance."
+        },
+        {
+          "slug": "the-xbox-series-s-problem",
+          "title": "The Xbox Series S Problem",
+          "description": "GTA VI on Xbox Series S provides a case study in GPU scaling, memory pressure, shared game logic and the cost of supporting multiple console configurations."
+        },
+        {
+          "slug": "when-artificial-intelligence-physics-and-game-design-collide",
+          "title": "When Artificial Intelligence, Physics and Game Design Collide",
+          "description": "How GTA VI’s vehicle simulation and NPC interactions illuminate the engineering of emergent gameplay, system contracts and believable consequences."
+        },
+        {
+          "slug": "how-do-you-make-chaos-feel-fair",
+          "title": "How Do You Make Chaos Feel Fair?",
+          "description": "An analysis of GTA VI’s wanted system, difficulty tuning, readable consequences, accessibility and fairness in systemic open-world game design."
+        },
+        {
+          "slug": "the-combinatorial-nightmare-of-open-world-quality-assurance",
+          "title": "The Combinatorial Nightmare of Open-World Quality Assurance",
+          "description": "How covering arrays, model-based testing, risk analysis and automated validation could help QA teams test a sandbox of GTA VI’s complexity."
+        },
+        {
+          "slug": "the-most-expensive-bugs-are-the-ones-nobody-can-reproduce",
+          "title": "The Most Expensive Bugs Are the Ones Nobody Can Reproduce",
+          "description": "A software engineer’s examination of intermittent GTA VI defects, concurrency, state capture, deterministic replay and practical debugging strategies."
+        }
+      ]
+    },
+    {
+      "title": "The Machine Behind the Game",
+      "articles": [
+        {
+          "slug": "how-do-thousands-of-developers-build-one-game",
+          "title": "How Do Thousands of Developers Build One Game?",
+          "description": "How specialist teams, shared tools, integration and organisational design help a global studio build a single coherent game."
+        },
+        {
+          "slug": "the-development-lifecycle-of-a-blockbuster-video-game",
+          "title": "The Development Lifecycle of a Blockbuster Video Game",
+          "description": "What concept development, prototyping, production, integration and release readiness mean for a project on the scale of GTA VI."
+        },
+        {
+          "slug": "when-a-video-game-becomes-a-legacy-software-system",
+          "title": "When a Video Game Becomes a Legacy Software System",
+          "description": "Rockstar’s evolving technology offers a case study in software longevity, compatibility, technical debt and the cost of replacing successful systems."
+        },
+        {
+          "slug": "knowing-when-a-game-is-finished",
+          "title": "Knowing When a Game Is Finished",
+          "description": "How release gates, risk assessment, scope control and technical evidence help developers decide when a game is ready to ship."
+        },
+        {
+          "slug": "how-do-you-keep-the-worlds-most-anticipated-game-a-secret",
+          "title": "How Do You Keep the World's Most Anticipated Game a Secret?",
+          "description": "The security and organisational trade-offs of protecting an enormously anticipated game while allowing thousands of people to work together."
+        },
+        {
+          "slug": "when-the-unfinished-game-becomes-public",
+          "title": "When the Unfinished Game Becomes Public",
+          "description": "The 2022 GTA VI leak, the purpose of unfinished builds and the distinction between public-interest reporting and judging incomplete creative work."
+        }
+      ]
+    },
+    {
+      "title": "Beyond Launch Day",
+      "articles": [
+        {
+          "slug": "orchestrating-one-of-the-biggest-product-launches-in-history",
+          "title": "Orchestrating One of the Biggest Product Launches in History",
+          "description": "How GTA VI illustrates the coordination of console certification, retail, pre-loading, entitlement and release operations."
+        },
+        {
+          "slug": "what-happens-when-launch-day-goes-wrong",
+          "title": "What Happens When Launch Day Goes Wrong?",
+          "description": "What GTA VI post-launch updates can teach about incident management, triage, patch safety and operational resilience."
+        },
+        {
+          "slug": "why-bigger-worlds-are-not-necessarily-better-worlds",
+          "title": "Why Bigger Worlds Are Not Necessarily Better Worlds",
+          "description": "How GTA VI and other open-world games demonstrate the importance of density, contrast, traversal and meaningful discovery."
+        },
+        {
+          "slug": "the-things-independent-developers-can-learn-from-gta-vi",
+          "title": "The Things Independent Developers Can Learn from GTA VI",
+          "description": "Practical lessons from GTA VI for indie game developers: systemic depth, player agency, production discipline and playtesting without blockbuster budgets."
+        },
+        {
+          "slug": "can-the-video-game-industry-sustain-games-of-this-scale",
+          "title": "Can the Video Game Industry Sustain Games of This Scale?",
+          "description": "A look at the economics of blockbuster games, capital risk, opportunity cost, long production cycles and sustainable game development."
+        },
+        {
+          "slug": "the-human-beings-behind-a-virtual-world",
+          "title": "The Human Beings Behind a Virtual World",
+          "description": "An examination of specialist craftsmanship, collaboration, game credits, sustainable working conditions and recognising the people who make GTA VI."
+        }
+      ]
+    },
+    {
+      "title": "The Road to GTA VI",
+      "articles": [
+        {
+          "slug": "vice-city-and-the-power-of-cultural-identity",
+          "title": "Vice City and the Power of Cultural Identity",
+          "description": "How the 2002 Vice City used music, architecture, cinema and period detail to establish a distinctive fictional city, and what its modern successor inherits."
+        },
+        {
+          "slug": "how-san-andreas-redefined-the-open-world",
+          "title": "How San Andreas Redefined the Open World",
+          "description": "A retrospective on San Andreas, its three cities, character progression and customisation, and the design trade-offs of giving players a more expansive life."
+        },
+        {
+          "slug": "why-gta-iv-was-such-a-radical-departure",
+          "title": "Why GTA IV Was Such a Radical Departure",
+          "description": "How GTA IV changed the series through physical simulation, a darker narrative and an immigrant protagonist, and the lessons of realism for GTA VI."
+        },
+        {
+          "slug": "the-three-lives-of-gta-v",
+          "title": "The Three Lives of GTA V",
+          "description": "How Michael, Franklin and Trevor made character switching a narrative and mechanical device, and how GTA VI builds on a different relationship between its protagonists."
+        },
+        {
+          "slug": "what-red-dead-redemption-taught-grand-theft-auto",
+          "title": "What Red Dead Redemption Taught Grand Theft Auto",
+          "description": "How Rockstar’s westerns, particularly Red Dead Redemption 2, informed GTA VI’s physical interactions, witnesses, ambient storytelling and approach to player freedom."
+        },
+        {
+          "slug": "the-game-that-only-rockstar-could-afford-to-make",
+          "title": "The Game That Only Rockstar Could Afford to Make",
+          "description": "How GTA Online, Take-Two’s resources, franchise longevity and accumulated expertise made GTA VI unusually feasible, and why its production model is difficult to replicate."
+        }
+      ]
+    }
+  ]
+}

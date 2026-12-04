@@ -30,6 +30,9 @@ jobs:
           python3 scripts/add_article.py content/drafts/mass-effect-universe-what-could-have-been.md
           python3 scripts/add_article.py content/drafts/games-to-play-instead-of-mass-effect-5.md
           python3 scripts/add_article.py content/drafts/best-browser-easter-eggs-hidden-games.md
+      - name: Generate GTA VI collection on its publication branch
+        if: github.ref_name == 'editorial/gta-vi-anatomy-website' || github.head_ref == 'editorial/gta-vi-anatomy-website'
+        run: python3 scripts/publish_gta_collection.py
       - name: Rebuild article metadata, search, and guides
         run: python3 scripts/build_content.py
       - name: Run article rendering tests
@@ -38,10 +41,13 @@ jobs:
         run: python3 scripts/test_reviews.py
       - name: Run article exchange regression tests
         run: python3 scripts/test_article_exchange.py
+      - name: Verify GTA VI SEO and search
+        if: ${{ hashFiles('series/gta-vi/index.html') != '' }}
+        run: python3 scripts/test_gta_series.py
       - name: Check whitespace
         run: git diff --check
       - name: Commit regenerated tracked files to editorial branch
-        if: github.event_name == 'push' && (github.ref_name == 'editorial/christy-marx-india-games-2026' || github.ref_name == 'editorial/bioware-dragon-age-legacy-2026' || github.ref_name == 'editorial/steam-reviews-voice-guide-2026')
+        if: (github.event_name == 'workflow_dispatch' && github.ref_name == 'editorial/gta-vi-anatomy-website') || (github.event_name == 'push' && (github.ref_name == 'editorial/gta-vi-anatomy-website' || github.ref_name == 'editorial/christy-marx-india-games-2026' || github.ref_name == 'editorial/bioware-dragon-age-legacy-2026' || github.ref_name == 'editorial/steam-reviews-voice-guide-2026'))
         shell: bash
         run: |
           git add -A

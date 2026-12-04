@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c28">
+  <title>Knowing When a Game Is Finished | Fourth Frame</title>
+  <meta name="description" content="How release gates, risk assessment, scope control and technical evidence help developers decide when a game is ready to ship.">
+  <link rel="canonical" href="https://peterdsouza247.github.io/4thframe/stories/knowing-when-a-game-is-finished/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Knowing When a Game Is Finished">
+  <meta property="og:description" content="How release gates, risk assessment, scope control and technical evidence help developers decide when a game is ready to ship.">
+  <meta property="og:url" content="https://peterdsouza247.github.io/4thframe/stories/knowing-when-a-game-is-finished/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Knowing When a Game Is Finished", "description": "How release gates, risk assessment, scope control and technical evidence help developers decide when a game is ready to ship.", "inLanguage": "en", "articleSection": "Long read", "keywords": ["GTA VI", "Release management", "Quality assurance", "Game production", "Scope"], "mainEntityOfPage": "https://peterdsouza247.github.io/4thframe/stories/knowing-when-a-game-is-finished/", "author": {"@type": "Person", "name": "Peter D’Souza", "url": "https://peterdsouza247.github.io/4thframe/#about"}, "publisher": {"@type": "Organization", "name": "Fourth Frame", "url": "https://peterdsouza247.github.io/4thframe/"}}</script>
+  <script defer src="../../assets/analytics.js"></script>
+  <!-- site-meta:start -->
+  <meta name="author" content="Peter D’Souza">
+  <meta property="og:site_name" content="Fourth Frame">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Knowing When a Game Is Finished">
+  <meta name="twitter:description" content="How release gates, risk assessment, scope control and technical evidence help developers decide when a game is ready to ship.">
+  <meta property="article:tag" content="GTA VI">
+  <meta property="article:tag" content="Release management">
+  <meta property="article:tag" content="Quality assurance">
+  <meta property="article:tag" content="Game production">
+  <meta property="article:tag" content="Scope">
+  <!-- site-meta:end -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="shell">
+    <div class="mast-top"><span>Independent games &amp; culture writing</span><span>Vol. 01 / A different angle on familiar worlds</span></div>
+    <div class="mast-row"><a class="wordmark" href="../../" aria-label="Fourth Frame home">Fourth<i>.</i>Frame</a><p class="mast-right">Stories worth revisiting.<br>By Peter D’Souza.</p></div>
+    <nav class="nav" aria-label="Sections"><a href="../../#long-reads">Long reads</a><a href="../../#screen">Screen</a><a href="../../#lists">Lists</a><a href="../../reviews/">Reviews</a><a href="../../#journal">Design Notes</a><a href="../../guides/">Guides</a><a href="../../search/">Search</a><a href="../../#about">About</a><span>Go deeper ↗</span></nav>
+  </div></header>
+  <main id="main">
+    <header class="article-header wrap"><span class="kicker">Games / Industry</span><h1>Knowing When a Game Is Finished</h1><p class="article-deck">There is always something else to improve. There is not always a good reason to improve it today.</p><div class="byline">By Peter D’Souza <span class="article-views" aria-live="off"></span></div></header>
+    <div class="article-band warcraft-band" aria-hidden="true"><span>THE ANATOMY OF GTA VI</span></div>
+    <div class="article-layout wrap"><aside class="article-aside">Fourth Frame<br>Long read / 3 min</aside><article class="article-body">
+<p>A team nearing release can still find improvements in almost every corner of a game. A cupboard could open more convincingly, a conversation could be shorter and an encounter could be more elaborate. None of those discoveries establishes that the release should be postponed.</p>
+<p>Now give the same team a defect that prevents the adventure from continuing. The cupboard has become a question about priorities. Both problems may require an afternoon, but only one threatens a fundamental promise made to the player.</p>
+<p>GTA VI moved from a planned 2025 release to May 2026 and eventually to 19 November 2026. Rockstar&#x27;s public announcements explained the need for additional development and refinement. <sup class="source-ref"><a id="source-ref-1-1" href="#source-note-1" role="doc-noteref" aria-label="Source note 1">1</a></sup> They do not reveal which particular defects prompted the decisions. They do offer a useful occasion to consider what a studio is trying to establish when it delays a finished-looking game.</p>
+<nav class="article-contents" aria-label="In this article"><details open><summary>In this article</summary><ol><li><a href="#readiness-is-a-claim-about-the-experience">Readiness is a claim about the experience</a></li><li><a href="#severity-is-not-the-same-as-frequency">Severity is not the same as frequency</a></li><li><a href="#a-delay-has-costs-of-its-own">A delay has costs of its own</a></li></ol></details></nav>
+<h2 id="readiness-is-a-claim-about-the-experience" tabindex="-1">Readiness is a claim about the experience</h2>
+<p>A completion percentage is comforting because it makes very different activities appear comparable. The interface is finished, the missions are ninety per cent finished and the traffic system is eighty per cent finished. Averaging those figures produces a number with an impressive degree of precision and very little meaning for the person who cannot complete the third mission.</p>
+<p>A more useful readiness assessment consists of claims that can be tested. A new player can install the game, understand its essential controls and progress through the intended adventures. Important state survives saving and loading. The supported devices provide an acceptable experience. Players have an appropriate means of recovering from ordinary interruptions.</p>
+<p>There should also be evidence that the game fulfils its creative promises. A combat system that behaves correctly but is tiresome is not automatically ready. Playtesting is evidence of a different kind from automated regression testing, and both have a place in release decisions.</p>
+<p>Microsoft&#x27;s Xbox Accessibility Guidelines illustrate the breadth of the circumstances in which a game must be usable. <sup class="source-ref"><a id="source-ref-2-1" href="#source-note-2" role="doc-noteref" aria-label="Source note 2">2</a></sup> A release criterion that specifies only successful completion of a mission says little about whether an intended audience can read the information necessary to complete it.</p>
+<h2 id="severity-is-not-the-same-as-frequency" tabindex="-1">Severity is not the same as frequency</h2>
+<p>Imagine a defect that occurs once in a thousand attempts to save. Imagine another that makes a decorative character&#x27;s hat disappear every time it rains. The second is more reproducible. The first may deserve much greater attention.</p>
+<p>Risk depends on how often the circumstances occur, how serious the outcome is, whether a player can recover and how reliably the team understands the problem. For a product with millions of users, even uncommon conditions can affect substantial numbers of people. If progress may be lost, an explanation that the error seldom occurs provides limited consolation.</p>
+<p>This also matters when selecting fixes. A small cosmetic adjustment can be relatively safe. A change to the system responsible for saving every adventure can introduce severe regressions. The relevant decision concerns the risk of shipping the known defect compared with the risk of shipping the proposed correction. A good release process preserves time to test the latter.</p>
+<h2 id="a-delay-has-costs-of-its-own" tabindex="-1">A delay has costs of its own</h2>
+<p>A delay can protect the experience and the reputation of the studio. It also extends salaries, changes distribution arrangements and postpones revenue. Reuters&#x27; May 2025 reporting described the effect GTA VI&#x27;s postponement had on Take-Two&#x27;s expectations and on the scheduling decisions of competing publishers. <sup class="source-ref"><a id="source-ref-3-1" href="#source-note-3" role="doc-noteref" aria-label="Source note 3">3</a></sup> Release decisions have consequences well beyond the development team.</p>
+<p>It would be equally mistaken to treat additional time as an inexhaustible resource. A team needs to understand what that time will accomplish. An extra month to resolve known performance problems is a different proposal from an extra month to see whether somebody can think of additional activities.</p>
+<p>Once a release candidate exists, the temptation to continually amend it needs to be weighed against the value of knowing exactly what has been tested. A sensible freeze permits justified corrections while discouraging unnecessary change. Its purpose is to protect the evidence that has already been acquired.</p>
+<p>A release is a promise about what somebody can reasonably expect to receive. Readiness means having evidence that the promise can be kept, not being unable to think of anything else worth improving.</p>
+<section class="article-footnotes" role="doc-endnotes" aria-label="Source notes"><ol><li id="source-note-1" value="1" tabindex="-1"><p>Rockstar Games, <a href="https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026">May 26 release announcement</a> and <a href="https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026">November 19 release announcement</a>. <span class="source-returns"><a href="#source-ref-1-1" role="doc-backlink" aria-label="Return to reference 1 for source note 1">↩</a></span></p></li><li id="source-note-2" value="2" tabindex="-1"><p>Microsoft, <a href="https://learn.microsoft.com/en-us/xbox/accessibility/guidelines">Xbox Accessibility Guidelines</a>. <span class="source-returns"><a href="#source-ref-2-1" role="doc-backlink" aria-label="Return to reference 1 for source note 2">↩</a></span></p></li><li id="source-note-3" value="3" tabindex="-1"><p>Reuters, <a href="https://www.reuters.com/business/take-two-interactive-forecasts-annual-bookings-below-revised-estimates-2025-05-15/">Take-Two sees annual bookings below revised estimates as GTA VI delay weighs</a>, 15 May 2025. <span class="source-returns"><a href="#source-ref-3-1" role="doc-backlink" aria-label="Return to reference 1 for source note 3">↩</a></span></p></li></ol></section>
+<!-- topics:start -->
+<div class="article-tags" aria-label="Topics"><span>Explore topics</span><a href="../../search/?tag=GTA%20VI">GTA VI</a> <a href="../../search/?tag=Release%20management">Release management</a> <a href="../../search/?tag=Quality%20assurance">Quality assurance</a> <a href="../../search/?tag=Game%20production">Game production</a> <a href="../../search/?tag=Scope">Scope</a></div>
+<aside class="related-stories" aria-label="Related stories"><h2>Keep reading</h2><ul><li><a href="../../stories/the-development-lifecycle-of-a-blockbuster-video-game/">The Development Lifecycle of a Blockbuster Video Game</a></li><li><a href="../../stories/the-death-of-the-finished-game/">The Death of the Finished Game</a></li><li><a href="../../stories/how-do-you-test-a-game-like-gta-vi/">How Do You Test a Game Like GTA VI?</a></li><li><a href="../../series/gta-vi/">Explore The Anatomy of GTA VI</a></li></ul></aside>
+<!-- topics:end -->
+<div class="article-end"><a href="../../#long-reads">← More long reads</a></div>
+    </article></div>
+  </main>
+  <footer class="footer shell"><span>Fourth Frame · Writing by Peter D’Souza</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

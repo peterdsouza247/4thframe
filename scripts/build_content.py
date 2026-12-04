@@ -140,3 +140,7 @@ sync_reviews()
 # The book discovery page is generated only when all companion essays are live.
 from build_book_discovery import main as build_book_discovery
 build_book_discovery()
+
+# GTA VI collection has its own crawlable hub and reciprocal article links.
+from build_gta_series import main as build_gta_series
+build_gta_series()
