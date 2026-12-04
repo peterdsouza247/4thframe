@@ -136,3 +136,7 @@ build_games()
 # Reviews archive shares the homepage's review-card source of truth.
 from sync_reviews_hub import sync_reviews
 sync_reviews()
+
+# The book discovery page is generated only when all companion essays are live.
+from build_book_discovery import main as build_book_discovery
+build_book_discovery()
