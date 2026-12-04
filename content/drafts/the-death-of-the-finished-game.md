@@ -12,15 +12,13 @@ cover_label: "RELEASE CULTURE"
 art: pantheon
 ---
 
-There was a particular kind of finality to completing a game that would be distributed on a cartridge. Once the relevant copies had been manufactured and delivered to shops, a problem in their software could be rather difficult to correct.
+Once a cartridge was manufactured, the software inside it was largely beyond its maker's reach. A serious mistake could stay with the customer for the life of that copy. Older games weren't necessarily less buggy; their developers simply had fewer opportunities to correct them.
 
-That finality should not be confused with an absence of defects. Older games contained mistakes, sometimes rather serious ones, and publishers could produce revised editions. Computer games have also had a long history of patches. The important change is the extent to which updating software after release has become an ordinary part of distributing it.
+Today, the ability to fix a game after launch is an enormous advantage. A developer can repair a quest, improve performance or add an entire new region. I wouldn't want to surrender that capability.
 
-A developer can now repair a problem discovered shortly after the game reaches its audience. They can also introduce an additional region, improve the interface or reconsider an activity that did not work as intended. These are considerable advantages.
+It has also complicated a question that used to have a fairly obvious commercial answer. When is the game finished?
 
-They create a difficulty of their own. When a project can continue to change indefinitely, what does it mean to describe a version as finished? Is it the version in which all planned content exists, the version that can be distributed or the version that provides the experience somebody reasonably expects to receive?
-
-The answer has implications for the way projects are managed, the work of testers, the treatment of developers and the relationship between a studio and the people paying for its games.
+As someone who has worked with release schedules and regression tests, I find the difference between a candidate build and a product you can responsibly offer to somebody especially interesting. A version number doesn't settle it. Nor does a date on the calendar.
 
 [TOC]
 
@@ -38,13 +36,13 @@ This is useful because discussions of unfinished games sometimes treat every sub
 
 A subsequent story can be valuable precisely because the preceding story had a satisfactory conclusion. An optional activity can be an attractive addition to a game that already offers worthwhile activities. A correction to a rare defect can be a responsible response to a problem that was not discovered during testing.
 
-The relevant question is what the release was supposed to provide and whether the version actually provided it.
+Ask what the studio promised and what the customer received.
 
 An explicitly experimental release can be a legitimate arrangement when the audience understands what is available and what remains uncertain. An advertised full release is making a different promise.
 
 ## A project can be complete in several incompatible ways
 
-A game can reach a point at which all of its planned features have been implemented without being ready for use.
+A project can have every planned feature ticked off and still be in dreadful shape as a game.
 
 The programmer may be able to demonstrate the inventory system, the combat system and the conversation system independently. The art team may have completed the assets associated with each location. The writers may have delivered the intended dialogue.
 
@@ -54,11 +52,11 @@ Imagine a quest that requires a player to obtain an object, survive an encounter
 
 The failure does not necessarily belong to any one feature considered in isolation. It belongs to the adventure that those features were supposed to create together.
 
-There is a similar distinction between functional completion and performance. An encounter may produce the correct outcome while running too poorly on one of the supported machines to provide a reasonable experience. An interface may perform every intended action while being difficult to read or operate.
+Performance can fail even when the features work. An encounter may produce the correct outcome while running too poorly on one of the supported machines to provide a reasonable experience. An interface may perform every intended action while being difficult to read or operate.
 
 A project can also be technically ready while lacking adequate information about how its audience will understand it. A tutorial may describe its rules accurately without teaching them particularly well. A combat encounter may function reliably while offering little reason to use its more interesting abilities.
 
-It is useful to regard a release as a set of claims rather than a single percentage of completion. The game can be installed and launched under its supported conditions. Its important adventures can be completed. Its data can survive the circumstances in which the game permits it to be saved. Its controls and presentation allow the intended audience to participate. Its advertised content is available.
+I prefer to think of release readiness as a set of claims we need evidence for, rather than a percentage on a progress report. The game can be installed and launched under its supported conditions. Its important adventures can be completed. Its data can survive the circumstances in which the game permits it to be saved. Its controls and presentation allow the intended audience to participate. Its advertised content is available.
 
 Different projects will require different additional claims. An online competitive game has responsibilities concerning networking, fairness and the availability of its service that do not belong to a self-contained puzzle game.
 
@@ -66,7 +64,7 @@ A release process should examine the claims appropriate to the particular produc
 
 ## When the calendar becomes the specification
 
-A release date is important to a great many people besides the developers. Distribution arrangements, marketing campaigns, manufacturing, financial commitments and the circumstances of other releases may all depend on it.
+A date binds more than the development team. Distribution arrangements, marketing campaigns, manufacturing, financial commitments and the circumstances of other releases may all depend on it.
 
 Moving a date can be expensive. It can also be the responsible choice when the product is not ready.
 
@@ -76,7 +74,7 @@ This example is particularly useful because the company's own statements identif
 
 Those statements do not give an outside observer a complete account of the studio's decisions, internal testing or working conditions. They should not be used to invent a particular explanation for every defect. They provide sufficient evidence for a more general observation: the time required to establish readiness across several target configurations can be substantial even after a project has reached an advanced stage.
 
-A date cannot reduce that work merely by becoming more important.
+A deadline doesn't make a slow build run faster.
 
 When a schedule becomes difficult to meet, a team can reconsider the scope of the release, the set of supported configurations, the available resources or the date itself. Each decision has costs and responsibilities. It may be possible to postpone an optional feature while retaining a complete experience. It may be necessary to delay a release on a configuration that cannot provide an acceptable result.
 
@@ -86,7 +84,7 @@ The appropriate business decision will depend on the actual circumstances. The e
 
 ## Technical debt is not simply untidy code
 
-A software project often contains decisions that were reasonable under one set of circumstances and become troublesome under another.
+Yesterday's sensible shortcut can become tomorrow's expensive obstacle.
 
 An inventory system constructed for a small collection of equipment might depend on assumptions that are no longer appropriate after the introduction of several new item types. A conversation system written for a linear story might become difficult to extend when the narrative acquires persistent relationships.
 
@@ -108,7 +106,7 @@ The objective is not to achieve an abstract condition of architectural purity. I
 
 ## Quality assurance is an information system
 
-Testing is sometimes discussed as though its principal purpose were to produce a final list of defects for programmers to repair shortly before release.
+Treat testing as the last stop before release and you miss much of its value.
 
 Its greater value is the information it provides throughout development. A test can reveal that the current rules do not satisfy an important requirement. It can expose a combination of circumstances the original design did not consider. It can provide evidence that an apparently successful change has introduced an unrelated problem.
 
@@ -124,11 +122,11 @@ Human exploration is particularly valuable when investigating the spaces between
 
 A useful defect report records the build, relevant configuration, observed result and circumstances needed to reproduce it. The team should distinguish an observation from a suggested explanation. A pause during traversal might involve loading, shader compilation or something quite different.
 
-The information needs to reach people who can make appropriate decisions. A serious problem recorded in a database is not thereby resolved.
+The information needs to reach people who can make appropriate decisions. A bug report with a ticket number is still a bug.
 
 ## What should prevent a release?
 
-A release gate is most useful when its criteria are established before the pressure to release becomes unusually great.
+Define the conditions that can stop a release before everybody is desperate to meet the date.
 
 A hypothetical team might require evidence that the build can be installed and launched on its supported configurations, that representative adventures can be completed, that existing saves remain usable, that important performance targets are met and that no unresolved defect makes the promised core experience unavailable.
 
@@ -144,11 +142,11 @@ The team can communicate which configurations have been tested, which important 
 
 A useful process also identifies who has responsibility for deciding whether the evidence is sufficient. If nobody can postpone an unsuitable release, the gate is a collection of observations rather than a meaningful decision.
 
-For a small studio, the process can be considerably less elaborate than the procedures associated with a major publisher. The essential distinction between a candidate build and an approved release remains valuable.
+For a small studio, the process can be much less elaborate than the procedures associated with a major publisher. The essential distinction between a candidate build and an approved release remains valuable.
 
 ## The day-one patch can be a useful thing
 
-The ability to distribute a correction alongside the original release can be an entirely sensible part of production.
+A day-one patch can be an entirely sensible arrangement.
 
 A game prepared for manufacturing or platform submission may need to be finalised before the public release date. Development can continue during part of the interval. A patch can incorporate corrections that would otherwise be unavailable to its initial audience.
 
@@ -160,7 +158,7 @@ The patch can itself introduce a failure. Changes made after a version was exten
 
 There are also consequences for preservation. A physical copy that depends on a later download for important parts of its ordinary functionality may not retain the same value if the necessary distribution service becomes unavailable. The Fourth Frame essay on ownership considers those circumstances in more detail.
 
-A patch is a valuable means of improving a product. It should not become a substitute for understanding which version of the product is being delivered and what that version can do.
+A patch improves a version of the product. Test the version people will actually receive.
 
 ## An evolving world can be a complete game
 
@@ -182,7 +180,7 @@ The word finished has a useful meaning in this context when it describes an expe
 
 ## The cost of treating every release as an emergency
 
-Game development often involves circumstances that are difficult to predict. An important defect may be discovered late, a production assumption may prove incorrect or a necessary external dependency may change.
+Important problems can arrive at very inconvenient moments. An important defect may be discovered late, a production assumption may prove incorrect or a necessary external dependency may change.
 
 A team needs some capacity to respond to these events. A production arrangement that routinely depends on people undertaking exceptional amounts of work has little capacity left when something genuinely exceptional occurs.
 
@@ -198,7 +196,7 @@ Sustainability does not mean the absence of ambition. It means that the work req
 
 ## A finished experience is worth aiming for
 
-There is something satisfying about a game that appears to understand where it begins, what it wants to offer and where it can reasonably conclude.
+A game that knows what it wants to be, and where it ought to end, is a satisfying thing.
 
 Its creators may later decide to add to it. They may discover an error worth correcting. They may develop another experience using some of the same ideas.
 
@@ -206,7 +204,7 @@ None of those possibilities diminishes the value of having provided a coherent g
 
 The ability to update software gives developers more opportunities to respond to mistakes and continue worthwhile creative work. It should also give them more freedom to define a modest release they can fulfil, rather than more reasons to promise a larger one they cannot yet deliver.
 
-A finished game need not be the last version of a game. It should be a version whose important promises the people making it are prepared to stand behind.
+Let developers fix their mistakes and add wonderful things to their games. I simply want the first version sold as complete to deliver the experience it's advertising. Anything more should be a pleasant surprise, not a condition of the original purchase.
 
 [^1]: Supergiant Games (September 2020), [Hades: Now Out of Early Access!](https://www.supergiantgames.com/blog/hades-now-out-of-early-access/).
 [^2]: Supergiant Games, [Hades FAQ](https://www.supergiantgames.com/blog/hades-faq/), development and release history.

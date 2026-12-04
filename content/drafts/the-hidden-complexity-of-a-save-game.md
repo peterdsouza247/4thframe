@@ -12,25 +12,25 @@ cover_label: "PERSISTENCE"
 art: mass
 ---
 
-A player has spent an evening completing an expedition. They have acquired a piece of equipment, lost another, spoken to several characters and made a decision about the next part of the adventure. Before switching off the machine, they choose to save.
+You've survived an expedition, picked up some equipment, lost something else and made a decision you'll have to live with tomorrow. You choose Save. A small message appears and you put the controller down.
 
-It is a reassuringly ordinary action. A small message appears, the player puts down the controller and the game becomes something they can return to another day. There is very little reason for them to consider what the software has undertaken to make that possible.
+Months later, perhaps after a couple of game updates and a new computer, you expect the adventure to be there waiting for you.
 
-Several months later, the circumstances may be rather different. The game has been updated, an old item has been redesigned and the machine on which the adventure began has been replaced. The player still expects to find the same character in the same circumstances, with an intelligible account of everything that happened.
+As a software engineer, I love the deceptively ordinary nature of that promise. Saving bytes is one job. Restoring the meaning of those bytes in another version of a complicated game is a rather more difficult one.
 
-The expectation is reasonable. Fulfilling it is one of the more interesting problems in game development, because it involves preserving the meaning of data rather than merely preserving the data itself.
+A merchant's identity must survive the disappearance of the object representing him. A reward mustn't be granted twice when an interrupted operation is retried. An old piece of equipment still needs to make sense under new rules. All those problems are hiding behind one of the most comforting buttons in a game.
 
 [TOC]
 
 ## What belongs in the save?
 
-Consider a hypothetical role-playing game. Its current state includes a character's position, equipment, health, the people they have met, the quests they have accepted and the places they have changed.
+Imagine taking an inventory of the things an RPG needs to remember: position, equipment, health, acquaintances, quests and the changes made to the world.
 
 The computer may also contain thousands of other values associated with presenting those circumstances. A renderer maintains graphics resources. An animation system records the current position of a character's limbs. A navigation system retains information about a route. Several systems may have temporary references to the same objects.
 
 A save game need not retain every one of these values. Some are meaningful facts about the adventure; others are temporary means of producing its current presentation.
 
-The distinction matters. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
+The distinction has consequences for the player. A sword that has been given to another character must not return to the player's inventory simply because a scene has been reloaded. The particular memory address occupied by that sword on the previous machine is unlikely to be worth preserving.
 
 The developer can define a persistent representation that describes the things the game promises to remember. An item record might contain an identifier, its type, its owner and any attributes that were deliberately altered during the adventure. Other systems can reconstruct the appropriate model, animation and interface when the item becomes relevant again.
 
@@ -40,7 +40,7 @@ A project needs to establish that policy before its world becomes too complicate
 
 ## Identity survives the object
 
-An RPG might represent a merchant as an object in a loaded town. When the player leaves the town, the object can be removed from memory. When they return, the engine creates a new object to represent the merchant.
+Consider the merchant in a town you visit twice. When the player leaves the town, the object can be removed from memory. When they return, the engine creates a new object to represent the merchant.
 
 To the player these are encounters with the same person. To the program they may involve entirely different objects.
 
@@ -48,17 +48,17 @@ Persistent identifiers help maintain that relationship. The merchant's record ca
 
 This is familiar territory for developers who have worked with databases. A persistent identity gives different records a way of referring to the same thing without requiring it to be present in memory at the time.
 
-There are pitfalls when identifiers are derived from circumstances that can change. A reference based on the position of a character in a list might point to a different person after the list is rearranged. A reference based on an editable file name may cease to work after an innocent change to the organisation of the project.
+Identifiers tied to changeable details can create a nasty surprise. A reference based on the position of a character in a list might point to a different person after the list is rearranged. A reference based on an editable file name may cease to work after an innocent change to the organisation of the project.
 
 Stable identifiers also help with missing content. Suppose an update removes an old equipment definition. The game should have a deliberate policy for what happens when it encounters a save containing an instance of that equipment. It might substitute a compatible item, retain a legacy definition or explain that the save requires content no longer installed.
 
-Silently creating an unrelated object because its identifier happens to match an old number is a considerably less attractive outcome.
+Silently creating an unrelated object because its identifier happens to match an old number is a much less attractive outcome.
 
 The earlier essay on living worlds examines the responsibilities of authoritative state. Save games extend those responsibilities across time. A fact that belongs to one part of the game at present should still have a recognisable owner when the adventure is restored.
 
 ## A world captured at the right instant
 
-An autosave might be initiated while several activities are taking place. The player picks up an item, an enemy is defeated and a quest receives information about the encounter.
+Suppose an autosave begins during a busy encounter. The player picks up an item, an enemy is defeated and a quest receives information about the encounter.
 
 If the save records the inventory before the item is removed from the ground but records the ground afterwards, the item may disappear from the restored adventure. If the order is reversed, it may be duplicated.
 
@@ -72,11 +72,11 @@ Saving asynchronously does not remove the requirement for consistency. A backgro
 
 There is also an ordering problem when several autosaves are initiated close together. An older save operation might finish after a newer one. Without an appropriate policy, the older operation could replace more recent progress.
 
-A single ordered writer, explicit revision identifiers or a suitable transaction mechanism can address this problem. The principle is that a successful operation must not quietly move the player's adventure backwards.
+An ordered writer, revision identifiers or a transaction mechanism can prevent an old operation from overwriting a newer one. The principle is that a successful operation must not quietly move the player's adventure backwards.
 
 ## Making a save survive an interruption
 
-Writing a new save directly over the only existing copy is a rather dangerous way to preserve progress. The application could close while the write is in progress. The device could run out of storage, or the operating system might terminate the process.
+Overwriting the only valid save is an uncomfortable gamble. The application could close while the write is in progress. The device could run out of storage, or the operating system might terminate the process.
 
 A common design for file-based saves is to construct a candidate file separately from the current save. After writing and validating the candidate, the application commits it using a platform-appropriate replacement operation. It can retain a previously valid generation to provide a further recovery option.
 
@@ -94,11 +94,11 @@ There should also be an understandable response to failure. A full disk should n
 
 ## Valid data can still describe an impossible adventure
 
-A file can be perfectly readable while its contents make little sense.
+A perfectly readable file can describe a completely impossible world.
 
 Imagine a save containing a character whose health is negative, an equipped item that does not exist and an active quest whose essential participant was removed during an earlier event. The format may be valid JSON, and the data may have been written without interruption. The adventure may still be impossible to restore correctly.
 
-There are several layers of validation worth distinguishing. A format check can establish whether the file is structurally readable. A schema check can establish whether the expected fields have appropriate representations. Domain validation can examine relationships between those fields.
+Validate at several levels. A format check can establish whether the file is structurally readable. A schema check can establish whether the expected fields have appropriate representations. Domain validation can examine relationships between those fields.
 
 The latter is particularly important in a game because several pieces of state may describe consequences of the same action. A unique item should not be assigned to two owners. A defeated character should not be scheduled to take part in a mandatory encounter unless the narrative explicitly permits it.
 
@@ -112,7 +112,7 @@ This is one of the reasons to test recovery separately from ordinary saving. A p
 
 ## Updates change what the numbers mean
 
-Suppose the first version of a hypothetical RPG stores a character's health as a single number. In a later version, the developers introduce a distinction between permanent maximum health and temporary injuries.
+In the first version of an imaginary RPG, health is just a number. In a later version, the developers introduce a distinction between permanent maximum health and temporary injuries.
 
 The old field is no longer a complete description of the state the new game requires. The developer needs to decide how an earlier character should be interpreted under the new rules.
 
@@ -120,7 +120,7 @@ A save format can contain an explicit schema version. The loader recognises the 
 
 A series of relatively small migration functions may be easier to test than a collection of special conditions spread throughout the game. Each transformation can have a recognisable input and output. Older examples can be retained as fixtures, providing evidence that the migration still works after subsequent changes.
 
-It is useful to distinguish a migration that changes representation from one that changes gameplay. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
+A migration that changes how we store a value has different consequences from one that changes how the game plays. Renaming a field may preserve its meaning exactly. Altering the way equipment contributes to a character's abilities may require a more substantial decision about the experience promised to returning players.
 
 The latter can be unavoidable. Balance changes and content updates are legitimate parts of development. Players should nevertheless be able to understand what has happened, particularly when an update affects an important part of a character they have spent considerable time developing.
 
@@ -130,7 +130,7 @@ A backup made before migration is especially useful because a mistaken transform
 
 ## A seed is not the entire adventure
 
-Procedurally generated games have another interesting persistence problem. A seed may describe the starting condition of a run, but it does not necessarily describe what the player has done during it.
+A procedurally generated run adds another wrinkle. A seed may describe the starting condition of a run, but it does not necessarily describe what the player has done during it.
 
 The architecture of a roguelike may use separate random streams for geography, encounters and rewards. A saved run needs to retain the relevant state of those streams or an equivalent means of reconstructing subsequent choices. It also needs the results of decisions that are not recoverable from the initial seed.
 
@@ -144,11 +144,11 @@ Profile progression introduces a further distinction. The resources accumulated 
 
 A durable completed-run identifier and an idempotent update can be valuable here. If the same completion is processed again, the profile should recognise that it has already been recorded.
 
-These issues are relatively modest when considered at the beginning of a project. Retrofitting them after several versions of incompatible saves have been distributed can be considerably more expensive.
+These issues are relatively modest when considered at the beginning of a project. Retrofitting them after several versions of incompatible saves have been distributed can be much more expensive.
 
 ## Cloud synchronisation is not the same as backup
 
-A player starts an adventure on a desktop computer and continues it on a portable device. Both devices can hold valid save data. They can also hold different histories of the same adventure.
+Start on a desktop and continue on a handheld. Both devices can hold valid save data. They can also hold different histories of the same adventure.
 
 If the desktop is used offline while the portable device makes progress independently, there may be no single version that contains everything the player wants to preserve. Selecting the file with the newest modification time may discard the history they actually regard as important.
 
@@ -166,7 +166,7 @@ Synchronisation provides convenience and sometimes redundancy. It should not be 
 
 ## Tests should deliberately break things
 
-A good save system is worth testing under conditions that would be rather unpleasant to encounter as a player.
+For a save system, I want deliberately unpleasant tests.
 
 A round-trip test constructs a known world, saves it and restores it. The resulting state can be compared with the original according to the game's definition of equivalence. Some temporary presentation values may legitimately differ; the important facts should not.
 
@@ -184,7 +184,7 @@ These tests may seem less exciting than constructing another enemy or writing an
 
 ## The most important file in the game
 
-There are files in a game that can be replaced by reinstalling it. A damaged texture, a missing sound or an outdated executable may be inconvenient, but the original material can often be obtained again.
+Reinstalling a game can replace a missing texture. It cannot replace your adventure. A damaged texture, a missing sound or an outdated executable may be inconvenient, but the original material can often be obtained again.
 
 A save can contain something that cannot be acquired from the developer. It contains the particular history the player has created through their use of the game.
 
@@ -192,7 +192,7 @@ That is why the appearance of a confirmation saying that progress has been saved
 
 The engineering may involve stable identifiers, carefully defined state, versioned schemas, transactions, backups and deliberately unpleasant tests. The player need not know about any of these arrangements.
 
-They should simply be able to put the game down, attend to the rest of their life and return to an adventure that remembers them.
+The thing you've spent an evening creating belongs to you in a way that the game's other files don't. It is your history in that world. When the game says it has saved it, I'd like that little message to mean exactly what it says.
 
 [^1]: Godot Engine, [Saving games](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html), introductory persistent-object serialisation example.
 [^2]: Epic Games, [Saving and Loading Your Game in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/saving-and-loading-your-game-in-unreal-engine), save-game classes and asynchronous saving.

@@ -12,19 +12,19 @@ cover_label: "GENERATION"
 art: elden
 ---
 
-A game that generates a new dungeon every time a player begins an adventure has a substantial advantage over a game that sends the player through the same arrangement of rooms. It can ask them to make decisions about a place they do not already know.
+A dungeon generator can produce a thousand different maps before you've finished your cup of tea. Unfortunately, it can produce a thousand bad maps just as quickly.
 
-That is a rather different achievement from creating a large number of possible maps. An algorithm that places objects without regard for their relationships can produce extraordinary variety while creating remarkably few worthwhile adventures.
+In *Spelunky*, discovering the terrain is part of the challenge. In *Hades*, you might enter a familiar kind of encounter with an unfamiliar set of abilities. Both are reasons to enjoy another attempt; they aren't the same use of randomness.
 
-The early *Rogue* tradition, the platforming of *Spelunky* and the repeated combat encounters of *Hades* do not all use randomness for the same purpose. Their players encounter different kinds of uncertainty and retain different things from one attempt to another. The term roguelike has historically referred to a narrower set of conventions than the term is sometimes used for today. This essay considers the broader engineering problems shared by games with procedurally varied runs, including those more commonly called roguelites.
+I've had to consider this problem while designing *Harrowick*. A route can be perfectly walkable and still be unsuitable for the lantern wagon and the risks the player is supposed to take away from it. The map needs to support the activity that gives the game its character.
 
-A useful design begins by considering which parts of an adventure should be familiar and which should remain uncertain. The architecture then has to produce that uncertainty within rules the player can learn.
+The term roguelike originally referred to a narrower tradition, associated with *Rogue*. We'll also consider the engineering of the more loosely related roguelites: games in which the circumstances of a run change. The interesting part of building these systems is deciding what ought to change and what the player needs to be able to rely upon.
 
 [TOC]
 
 ## What does a seed actually preserve?
 
-Most game systems that require randomness use a pseudorandom number generator. The generator maintains an internal state and produces a sequence of numbers according to an algorithm. Its initial state can be established from a value commonly called a seed.
+The ordinary starting point is a pseudorandom number generator. The generator maintains an internal state and produces a sequence of numbers according to an algorithm. Its initial state can be established from a value commonly called a seed.
 
 If the same algorithm starts in the same state and receives the same sequence of requests, it can reproduce the corresponding sequence of results. Godot's RandomNumberGenerator documentation describes this property and distinguishes the initial seed from the generator's current state. [^1]
 
@@ -36,11 +36,11 @@ The version of the generator and its relevant content are consequently part of t
 
 For a saved game, there may be good reasons to store the generated layout itself rather than rely entirely on reconstructing it from a seed after an update. The developer can then decide how old layouts should remain compatible with newer rules.
 
-The important distinction is between a seed as a convenient description of an initial condition and a complete record of everything that occurred during a run.
+A seed describes how the run began. It isn't a diary of everything that happened afterwards.
 
 ## Different kinds of randomness should not interfere
 
-Consider a small dungeon generator that chooses room shapes, places enemies, assigns rewards and selects decorative variations using a single random number generator.
+Suppose one generator handles everything in a dungeon, from the placement of enemies to the cracks in its walls.
 
 A developer decides to add an extra variation to the colour of a decorative object. The additional request for a random number can shift every subsequent result. A seed that previously reproduced an interesting arrangement of enemies may now produce something entirely different.
 
@@ -52,13 +52,13 @@ The derivation must be specified and stable. A platform-dependent hash function 
 
 Separate streams do not make the entire run immutable. Changing a room template may still alter which encounter is suitable for that room. They reduce accidental coupling between decisions that have no legitimate reason to affect one another.
 
-This is a particularly useful distinction when generating content in advance. A developer might want to add a new visual variation without changing an established collection of daily challenges. Keeping the two kinds of random choice separate makes that ambition considerably easier to achieve.
+This is a useful distinction when generating content in advance. A developer might want to add a new visual variation without changing an established collection of daily challenges. Keeping the two kinds of random choice separate makes that ambition considerably easier to achieve.
 
 A test can generate a map with a fixed seed, consume several additional values from the presentation stream and verify that the resulting gameplay layout remains identical. It is a small test of an architectural boundary that will become increasingly valuable as the project grows.
 
 ## Start with what the player needs to do
 
-A dungeon can be represented as a collection of connected areas. Before choosing the exact geometry of those areas, a generator can establish which relationships are important.
+Start with the relationships between rooms, rather than their appearance. Before choosing the exact geometry of those areas, a generator can establish which relationships are important.
 
 There must ordinarily be a starting location and an attainable exit or objective. Some challenges may need to appear in a recognisable sequence. Other locations may be optional, offering rewards in exchange for exploration or risk.
 
@@ -76,7 +76,7 @@ A game built around exploring an irregular natural cave could choose a different
 
 ## The geometry has to support the route
 
-A graph with a valid connection between two rooms does not establish that the player can actually travel between them. Their shapes might place the corresponding entrances on incompatible walls. A passage may be too narrow for the character, or a platform may be beyond the distance a character can jump.
+A perfectly good graph can still produce a room you can't get into. Their shapes might place the corresponding entrances on incompatible walls. A passage may be too narrow for the character, or a platform may be beyond the distance a character can jump.
 
 A room template can include explicit information about its entrances, exits and other important properties. The generator can choose a template whose connections satisfy the requirements of the graph and whose internal geometry is appropriate for the intended character.
 
@@ -94,7 +94,7 @@ The more a generated level depends on sophisticated movement, the more important
 
 ## A reachable exit is only the beginning
 
-There are several kinds of validation a dungeon may require.
+Finding an exit is only the first check.
 
 At the simplest level, a search such as breadth-first search can establish whether the exit is connected to the entrance in a graph whose edges are all traversable. That is a useful test of the structure, but it may be insufficient for a dungeon with locks, keys, irreversible drops or consumable resources.
 
@@ -106,13 +106,13 @@ This may produce a much larger search space. The developer has to decide which v
 
 Other games have different requirements. An escort game may need to establish that its protected companion or wagon can follow the necessary route, not merely that the player character can move through it. A platform game may require a model of jumping. A survival game may need to consider resources.
 
-Harrowick offers a useful example of the design question. Its lantern wagon, fuel constraints and exploration create reasons for a route to be evaluated in relation to more than the rogue's ability to walk from one side of the map to the other. A hypothetical generator for such a game could check the wagon's route independently and examine whether opportunities to obtain necessary supplies occur under reasonable circumstances. This is a proposed validation approach, not a claim that such checks already exist in Harrowick.
+In *Harrowick*, I have to think about two very different ways of crossing a map. Its lantern wagon, fuel constraints and exploration create reasons for a route to be evaluated in relation to more than the rogue's ability to walk from one side of the map to the other. A hypothetical generator for such a game could check the wagon's route independently and examine whether opportunities to obtain necessary supplies occur under reasonable circumstances. This is a proposed validation approach, not a claim that such checks already exist in Harrowick.
 
 A structural test can establish that an objective is possible under its model of the game. It cannot establish that a human will find the route fair, comprehensible or enjoyable. Those require additional evaluation.
 
 ## Designing the uncertainty
 
-A game with completely fixed encounters lets the player learn where everything is. A game with entirely unpredictable encounters may prevent the player from developing a useful understanding of what to expect.
+Fixed encounters let you memorise the map. Unrestricted randomness can make the lessons of a previous run almost useless.
 
 The more interesting space lies between these possibilities. A player can learn the properties of enemies, the kinds of room likely to contain danger and the value of different resources while remaining uncertain about the precise combination they will encounter next.
 
@@ -130,7 +130,7 @@ There should also be room for unusual arrangements that are still within the ran
 
 ## Rewards and the shape of a run
 
-Randomness can have a different role in a game's rewards from the role it has in its geography. A map might remain fixed while the equipment obtained within it changes. An encounter might present a familiar problem whose solution is affected by the abilities the player has acquired during this run.
+Random rewards and random geography don't have to serve the same purpose. A map might remain fixed while the equipment obtained within it changes. An encounter might present a familiar problem whose solution is affected by the abilities the player has acquired during this run.
 
 *Hades* is a useful example of how the changing selection of boons can make familiar activities interesting in a new way. A player's decisions about available upgrades influence how they approach subsequent combat. Some of the appeal lies in adapting to the opportunities the run presents.
 
@@ -156,11 +156,11 @@ An implementation might record a unique completed-run identifier and ensure that
 
 The distinction also affects balancing. A player with a large collection of permanent upgrades may experience a different game from a newcomer. The generator and encounter systems should be evaluated against both circumstances when the differences are important to the design.
 
-There is a design choice here rather than an obligation to provide permanent statistical improvements. A game may prefer to unlock alternative approaches or rely on what the player learns. Permanent progress is one way of giving a failed run some continuing significance. It is not the only one.
+Persistent statistical upgrades are a design choice, not a genre requirement. A game may prefer to unlock alternative approaches or rely on what the player learns. Permanent progress is one way of giving a failed run some continuing significance. It is not the only one.
 
 ## Test more adventures than anybody can play
 
-Procedural generation offers a particularly attractive opportunity for automated testing. A developer can construct many adventures, evaluate their important properties and retain the seed and configuration of any result that violates the rules.
+Here's one of the things I appreciate as a programmer: a generator is unusually amenable to automated testing. A developer can construct many adventures, evaluate their important properties and retain the seed and configuration of any result that violates the rules.
 
 A test programme might examine whether the required route exists, whether unique objectives occur exactly once, whether entrances are usable and whether important resources appear under the intended conditions. It can also check that the number of attempts needed to generate a level remains within acceptable limits.
 
@@ -172,19 +172,19 @@ Reproducibility is particularly valuable when a player reports an unfortunate ad
 
 There is also a useful performance measure. Record how long generation takes, how often a candidate is rejected and which constraints are responsible for repeated failures. A system that generally produces a map quickly but occasionally spends a very long time searching for a valid arrangement may cause problems at the beginning of a run.
 
-The tests can provide considerable confidence about the structural quality of the generated content. The question of whether the resulting adventures offer interesting decisions still requires playtesting. A designer should examine the alternatives players encounter, the decisions they make and whether different runs feel meaningfully different.
+The tests can provide considerable confidence about the structural quality of the generated content. Put people in the resulting dungeons to find out whether they're actually worth exploring. A designer should examine the alternatives players encounter, the decisions they make and whether different runs feel meaningfully different.
 
 ## A useful dungeon is a designed possibility
 
-Procedural generation does not remove the need to design a level. It changes the form in which much of that design is expressed.
+The level designer is still designing levels. Much of the work has moved into the rules governing which levels can exist.
 
 Some of the design appears in templates, some in relationships between rooms, some in the restrictions on possible encounters and some in the information available to the player. The generator assembles those decisions into a particular adventure.
 
 The most useful question is what that adventure asks of the player. Can they learn something about the world, recognise an opportunity, decide whether a risk is worthwhile and adapt when a familiar situation turns out differently from the previous run?
 
-If the generated variety gives them reasons to do those things, the architecture has accomplished something considerably more interesting than producing a large collection of unique maps.
+If the generated variety gives them reasons to do those things, the architecture has accomplished something much more interesting than producing a large collection of unique maps.
 
-The dungeon is worth exploring because its possibilities are meaningful. The developer has simply chosen not to decide in advance which particular possibilities the player will encounter.
+The point of a new dungeon is to make you reconsider a familiar problem. If you get that right, a modest collection of rooms can support a remarkable number of adventures. A thousand maps that all ask the same question are still just one map in disguise.
 
 [^1]: Godot Engine, [RandomNumberGenerator documentation](https://docs.godotengine.org/en/stable/classes/class_randomnumbergenerator.html). The documentation cautions that implementation details can change.
 [^2]: Noor Shaker, Julian Togelius and Mark J. Nelson, eds. (2016), [Procedural Content Generation in Games: A Textbook and an Overview of Current Research](https://link.springer.com/book/10.1007/978-3-319-42716-4).

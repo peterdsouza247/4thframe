@@ -12,19 +12,21 @@ cover_label: "GRAPHICS"
 art: pantheon
 ---
 
-A player rounds a corner in a beautifully rendered environment and encounters an enemy whose armour, weapon and attack effects have not appeared before. The image stops for a fraction of a second. The game then proceeds as though nothing happened. The interruption was brief enough to make no obvious difference to the average frame rate reported over an entire evening, but it arrived at precisely the moment the player wanted to make a decision.
+You've rounded a corner. An enemy appears, sporting a wonderful new set of armour. For a fraction of a second, the entire picture freezes.
 
-One possible explanation is shader or pipeline compilation. There are several other possibilities, and diagnosing an interruption from the finished image alone is unreliable. A resource may have been loaded from storage, a CPU task may have taken too long or the rendering workload may simply have become more expensive.
+Then it continues.
 
-Shader compilation deserves particular attention because it can surprise a player whose hardware is quite capable of rendering the scene once the necessary work has been prepared. The delay may occur only the first time a particular combination of rendering operations is encountered. This makes it relatively easy for a developer, reviewer or returning player to miss.
+The frame-rate counter might still report a thoroughly respectable average for the evening. That won't make the pause any less irritating when you were about to dodge an attack.
 
-It also raises an interesting engineering question. Why is a game undertaking expensive preparation at a point when the player is expecting the result to appear immediately?
+Shader or pipeline compilation is one possible culprit. A slow resource load, an expensive CPU operation or a sudden increase in graphics work can produce a similar interruption, so it's worth being careful about the diagnosis.
+
+What makes shader stutter such an interesting problem is that the graphics hardware may be perfectly capable of drawing the scene once the preparation has finished. The machine has the necessary resources; the software hasn't made them ready at the moment you need them.
 
 [TOC]
 
 ## What a single bad frame can do
 
-At a perfectly consistent sixty frames per second, a new image is presented approximately every 16.67 milliseconds. At thirty, the corresponding interval is approximately 33.33 milliseconds. A sequence of frame intervals that are substantially different from one another may feel less smooth than a sequence of consistently slower frames.
+At a perfectly consistent sixty frames per second, a new image is presented approximately every 16.67 milliseconds. At thirty, the corresponding interval is approximately 33.33 milliseconds. Uneven frame intervals can feel worse than consistently slower ones.
 
 Consider a deliberately simplified example in which most frames arrive sixteen milliseconds apart and one takes eighty milliseconds. A game that normally presents images at roughly sixty frames per second will briefly behave as though it has stalled. It may then return to its previous rate without difficulty.
 
@@ -36,11 +38,11 @@ A frame-time trace is useful because it retains information about when individua
 
 Even frame times require interpretation. An application can record how long it spent preparing a frame without necessarily measuring the interval at which the display presented it. Queued work, synchronisation and the configuration of the display can affect that relationship. CPU timing, GPU timing and presentation timing answer related but distinct questions.
 
-If the aim is to determine why an encounter felt unpleasant, it is useful to identify which of those stages actually stopped making progress.
+To diagnose the interruption, find the stage that stopped making progress.
 
 ## What a shader does
 
-A modern graphics processor performs large quantities of relatively similar mathematical operations in parallel. Shaders are programs that describe some of the work it performs.
+A graphics processor is designed to carry out enormous quantities of similar calculations in parallel. Shaders are programs that describe some of the work it performs.
 
 A vertex shader might transform the vertices of a model into an appropriate coordinate system. A pixel shader might calculate properties of the pixels produced by rendering a surface. A compute shader might perform work that does not directly resemble drawing a conventional triangle. The complete rendering process may contain numerous passes in which different programs operate on intermediate results.
 
@@ -50,11 +52,11 @@ Some differences can be handled using parameters supplied to an existing program
 
 This presents a familiar software engineering trade-off. A single program that handles every possible feature through conditional logic may perform unnecessary work or be difficult to optimise. Specialised versions can perform better during execution, but increase the number of programs the engine needs to prepare and maintain.
 
-The distinction is important to the stutter problem. The work required to draw an object is not necessarily the same as the work required to prepare the program that will draw it.
+Here is the catch. The work required to draw an object is not necessarily the same as the work required to prepare the program that will draw it.
 
 ## Why shipping compiled shaders is not always enough
 
-A developer may have already compiled shader source code during a game's build. This does not guarantee that the customer's computer has every final representation required by its graphics hardware.
+The game's developers may already have compiled the shaders when they built it. This does not guarantee that the customer's computer has every final representation required by its graphics hardware.
 
 A build may contain an intermediate representation suitable for the graphics API. The graphics driver can then perform additional compilation or optimisation to obtain instructions appropriate to the particular GPU.
 
@@ -66,13 +68,13 @@ The precise combination depends on the rendering API and the type of pipeline. T
 
 Older graphics APIs allowed applications to configure various aspects of this state separately and left more of the work of combining them to the driver. Modern explicit APIs provide greater control over preparation and submission, but the engine has to use that control effectively.
 
-A game can consequently contain all the authored shader material it needs and still discover during execution that a particular pipeline has not been prepared.
+So the game can ship with all the necessary material and still encounter an unprepared pipeline in the middle of a fight.
 
 ## The problem of combinations
 
-Suppose a renderer supports several material features, several kinds of lighting and more than one rendering pass. A material can be used on a static object or a moving character. A particular feature may require a different representation depending on the hardware or the selected quality settings.
+Give a renderer several material features, lighting options and rendering passes, and the combinations quickly multiply. A material can be used on a static object or a moving character. A particular feature may require a different representation depending on the hardware or the selected quality settings.
 
-These alternatives can multiply. Three independent switches have eight possible settings when every combination is permitted. A realistic renderer contains considerably more choices, although many potential combinations are invalid or irrelevant to a particular game.
+These alternatives can multiply. Three independent switches have eight possible settings when every combination is permitted. A realistic renderer contains much more choices, although many potential combinations are invalid or irrelevant to a particular game.
 
 Attempting to prepare everything indiscriminately is therefore not always a sensible solution. It can increase build times, downloads, memory usage and the amount of work undertaken when the player starts the game. Some prepared combinations might never be used.
 
@@ -98,11 +100,11 @@ Unreal Engine provides automatic PSO precaching as another means of identifying 
 
 The two approaches are complementary. A record of known pipelines can cover work observed during testing. A system that identifies possible pipelines from the components and materials available to it can help cover additional circumstances.
 
-Neither approach can make an expensive operation free. The work has to be performed somewhere, and the engine needs to arrange for it to finish before the pipeline is needed.
+Caching doesn't make the original work free. The work has to be performed somewhere, and the engine needs to arrange for it to finish before the pipeline is needed.
 
 ## Moving the interruption somewhere less harmful
 
-There are several possible responses when the engine discovers that a rendering pipeline is not yet ready. It could wait until the pipeline has been created, which risks an interruption. It could use an appropriate fallback, which may produce a temporary visual difference. It could postpone the appearance of the object, which may be unacceptable when that object is important to the player's decisions.
+What can the engine do when the required pipeline isn't ready? It could wait until the pipeline has been created, which risks an interruption. It could use an appropriate fallback, which may produce a temporary visual difference. It could postpone the appearance of the object, which may be unacceptable when that object is important to the player's decisions.
 
 The suitability of each response depends on the circumstances. The late appearance of a decorative object might be tolerable in some games. The late appearance of an opponent is a much more serious problem.
 
@@ -114,11 +116,11 @@ A practical system would associate preparation tasks with some account of their 
 
 The engine may not always know which route the player intends to take. It can still use information about nearby environments, scheduled events and resources that have begun loading to make better decisions than simply waiting for every request to arrive.
 
-This is one of the reasons that shader stutter is an architectural issue rather than merely a question of compiler speed.
+A faster compiler only helps part of the problem. The architecture determines when the work happens.
 
 ## Why the PC is a complicated target
 
-A console usually offers a relatively well-defined hardware target, even when several versions of the machine exist. A PC release may need to accommodate a much broader collection of graphics architectures, driver versions, processor capabilities, memory configurations and rendering settings.
+Console hardware gives developers a comparatively well-defined set of targets. A PC release may need to accommodate a much broader collection of graphics architectures, driver versions, processor capabilities, memory configurations and rendering settings.
 
 A compilation process that appears inexpensive on a powerful development machine may have a different effect on a slower processor. A cache created for a particular graphics device may not be appropriate for another device. Some features may be available only through certain hardware and drivers.
 
@@ -146,7 +148,7 @@ Nevertheless, it is encouraging to see this particular problem being addressed a
 
 ## How to find out what caused the hitch
 
-The first step is to reproduce an interruption under circumstances that are sufficiently well described. Record the build, graphics settings, device and driver, location and the activity immediately preceding the hitch. A recording of a frame-time trace can help identify the relevant interval.
+As a programmer, I'd want a reproducible hitch before reaching for a solution. Record the build, graphics settings, device and driver, location and the activity immediately preceding the hitch. A recording of a frame-time trace can help identify the relevant interval.
 
 A repeat of the same activity on the same installation provides another useful piece of information. If the hitch disappears, a preparation or loading operation that benefited from a cache may be involved. That is a hypothesis, not a diagnosis. Storage and resource caches can also make repeated traversal behave differently.
 
@@ -158,11 +160,11 @@ Unreal's PSO precaching documentation includes facilities for inspecting precach
 
 Cold and warm cache tests should be clearly labelled. A test build that silently retains preparation data from an earlier version can conceal problems the customer will experience after installation. Any destructive cache reset should be confined to an appropriate test environment rather than presented as routine advice for players.
 
-It is also useful to record the difference between an isolated hitch and a sustained increase in rendering cost. A scene that consistently requires twenty-five milliseconds of GPU work is a different problem from a scene that generally requires ten but occasionally takes eighty. They deserve different investigations.
+Separate isolated hitches from sustained rendering costs. A scene that consistently requires twenty-five milliseconds of GPU work is a different problem from a scene that generally requires ten but occasionally takes eighty. They deserve different investigations.
 
 ## The cost of getting this wrong
 
-A game's graphics may be one of the things that attracts a player to it. An occasional interruption can undermine their enjoyment of those graphics without making the underlying images any less impressive.
+Beautiful graphics may be what persuaded you to buy the game. An occasional interruption can undermine their enjoyment of those graphics without making the underlying images any less impressive.
 
 The challenge has less to do with increasing the theoretical capabilities of the GPU than with arranging the necessary preparation at sensible moments. Better diagnostics, better coverage of rendering configurations, disciplined management of material variants and sensible cooperation between engines, drivers and distribution platforms all have a part to play.
 
@@ -170,7 +172,7 @@ There is no universal technique that guarantees the absence of stutter. It is wo
 
 The eventual measure of success is fairly ordinary. The player encounters an opponent they have not seen before. The material, lighting and effects appear as intended. They have enough time to react to the opponent, and the game continues to respond.
 
-The technical work has become invisible. That is exactly where it belongs.
+When that new enemy comes round the corner, I'd like the interesting thing to be its armour, its attack and the problem of fighting it. Not a fraction of a second spent watching the computer think.
 
 [^1]: Microsoft, [Managing Graphics Pipeline State in Direct3D 12](https://learn.microsoft.com/windows/win32/direct3d12/managing-graphics-pipeline-state-in-direct3d-12).
 [^2]: Khronos Group, [Pipeline Management sample](https://docs.vulkan.org/samples/latest/samples/performance/pipeline_cache/README.html), Vulkan Documentation Project.
