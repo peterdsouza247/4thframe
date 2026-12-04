@@ -1,0 +1,110 @@
+name: Prepare publication PR
+
+on:
+  workflow_dispatch:
+    inputs:
+      articles:
+        description: "programme (25 essays), rebuild (existing pages), or comma-separated new draft slugs"
+        required: true
+        default: programme
+        type: string
+      plan_only:
+        description: "Validate inputs without generating or opening a PR"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fourth-frame-publication
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    # Always use the version of the workflow and scripts approved on main.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      PUBLICATION_SELECTION: ${{ inputs.articles }}
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check publication plan
+        run: python scripts/prepare_publication.py --articles "$PUBLICATION_SELECTION" --plan-only
+
+      - name: Check for an existing publication PR
+        if: ${{ !inputs.plan_only }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          existing=$(gh pr list --base main --state open --limit 1000 --json headRefName,url --jq '.[] | select(.headRefName | startswith("publication/generated-")) | .url')
+          if [[ -n "$existing" ]]; then
+            echo "::error::Review or close the existing generated publication PR before running again."
+            printf '%s\n' "$existing"
+            exit 1
+          fi
+
+      - name: Generate and validate the site
+        if: ${{ !inputs.plan_only }}
+        run: |
+          set -euo pipefail
+          python scripts/prepare_publication.py --articles "$PUBLICATION_SELECTION"
+          git diff --check
+          git status --short
+
+      - name: Commit generated changes and open PR
+        if: ${{ !inputs.plan_only }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Include new pages as well as edits to existing generated files.
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No publication changes; no PR created." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git diff --cached --check
+          base=$(git rev-parse HEAD)
+          git fetch origin main
+          if [[ "$(git rev-parse FETCH_HEAD)" != "$base" ]]; then
+            echo "::error::main advanced during generation; rerun against the new main."
+            exit 1
+          fi
+          branch="publication/generated-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generate Fourth Frame publication files"
+          git push origin "HEAD:refs/heads/$branch"
+          body=$(mktemp)
+          {
+            echo 'Generated from the latest main at workflow checkout.'
+            echo
+            printf 'Base commit: `%s`\n' "$base"
+            printf 'Article selection: `%s`\n' "$PUBLICATION_SELECTION"
+            echo
+            echo 'Article HTML, registry, homepage, search, metadata, guides/reviews, sitemap and bulk editing snapshot refreshed as applicable.'
+            echo 'Native rendering, article exchange and review checks passed.'
+            echo 'Review the generated diff and any required GitHub checks before merging. No automatic merge or deployment.'
+            echo
+            printf 'Workflow run: %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID"
+          } > "$body"
+          url=$(gh pr create --base main --head "$branch" --title "Publish generated Fourth Frame content" --body-file "$body")
+          printf 'Publication PR: %s\n' "$url" >> "$GITHUB_STEP_SUMMARY"

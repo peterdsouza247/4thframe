@@ -53,6 +53,27 @@ Review Markdown lives in `content/drafts/`, with `Games / Review` as the visible
 
 The new `scripts/test_reviews.py` validates article registry entries, local review pages, review navigation, sitemap and search metadata.
 
+## Prepare publication through GitHub Actions
+
+Merge the publication workflow and the approved article-source PRs into `main` first. New article Markdown belongs in `content/drafts/<slug>.md`. For the existing five-batch editorial stack, merge the source branches in order (PRs #46–50), preserving ancestry and retargeting the next PR to `main` after its predecessor merges. Do not run the old per-batch generators if using this workflow instead.
+
+1. In Settings → Actions → General → Workflow permissions, enable **Allow GitHub Actions to create and approve pull requests**. The workflow requests only contents and pull-request write permission, and never approves or merges its own PR.
+2. Open Actions → **Prepare publication PR** → Run workflow, using the `main` branch.
+3. Set the article selection to `programme` for the approved 25 essays, `rebuild` to refresh existing registered pages without adding new drafts, or comma-separated draft slugs to publish a specific selection. Check `plan_only` for a no-write preflight.
+4. Run the workflow. It checks out current main, checks source metadata and dependencies, protects unimported bulk-editor changes, generates selected missing pages, refreshes registry/homepage/README/sitemap and search/metadata/guides/reviews, exports the bulk editing snapshot, then runs the publication, rendering, exchange and review checks. Registered articles retain their existing live HTML copy.
+5. If tests pass and files changed, the workflow commits everything to a unique `publication/generated-<run-id>-<attempt>` branch and opens a non-draft PR against main. The Actions summary links to the PR. Review it, approve any GitHub-requested workflow runs, and merge manually when the required checks pass.
+
+No changes are pushed directly to main. A failed generation or test produces no generated PR; inspect the Actions log. A no-change run succeeds without creating a PR. An existing open generated publication PR blocks another run to avoid competing generated diffs. If main advances during the build, rerun against the new main. If PR creation is denied after pushing the branch, inspect Actions permissions and open a PR from the generated branch manually, or rerun after correcting the permission. GitHub may require approval of CI runs triggered by a PR created with its workflow token.
+
+The workflow publishes only explicitly selected drafts, not every Markdown file in the repository. It refuses missing sources, inconsistent registry/page state, missing images, unresolved related-story dependencies and unapplied changes to the bulk editor (including committed edits). Apply those edits through the existing importer before rebuilding. Existing registered pages are not regenerated from potentially stale draft text.
+
+The equivalent local commands, from a clean checkout, are:
+
+    python scripts/prepare_publication.py --articles programme --plan-only
+    python scripts/prepare_publication.py --articles programme
+
+The local script does not create a branch, commit, push or merge; the Actions workflow performs the PR handoff. Review generated changes before committing locally.
+
 ## Editing articles
 
 Article files (updated by `scripts/add_article.py`):
