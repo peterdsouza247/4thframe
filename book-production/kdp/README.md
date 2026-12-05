@@ -27,7 +27,7 @@ The runner preserves all 25 Science chapters, four parts, three interludes and 1
 
 ## GitHub Actions
 
-**Build nonfiction KDP production packs** runs both books as independent matrix jobs on relevant pull requests, pushes to `main`, or **Run workflow**. Download `kdp-Science` and `kdp-Engineering` from the run's Artifacts section. Artifacts are retained for 14 days; run the workflow again to regenerate them.
+**Build nonfiction KDP production packs** runs both books as independent matrix jobs only when you select **Actions → Build nonfiction KDP production packs → Run workflow**. Download `kdp-Science` and `kdp-Engineering` from the run's Artifacts section. Artifacts are retained for 14 days; run the workflow again to regenerate them.
 
 The two former editorial-proof workflows are superseded by this production workflow. It uses read-only repository permissions, validates EPUBs with checksum-pinned EPUBCheck 5.4.0, verifies font embedding and cover dimensions, and checks that books remain outside the Pages deployment. No publishing to KDP, website publication, ISBN assignment or automatic merge is performed.
 

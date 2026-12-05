@@ -2,25 +2,6 @@ name: Build nonfiction KDP production packs
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'book-production/**'
-      - 'content/book/**'
-      - 'content/drafts/**'
-      - 'scripts/build_book.py'
-      - 'scripts/add_article.py'
-      - 'scripts/stage_pages.py'
-      - '.github/workflows/build-kdp-books.yml'
-  pull_request:
-    paths:
-      - 'book-production/**'
-      - 'content/book/**'
-      - 'content/drafts/**'
-      - 'scripts/build_book.py'
-      - 'scripts/add_article.py'
-      - 'scripts/stage_pages.py'
-      - '.github/workflows/build-kdp-books.yml'
 
 permissions:
   contents: read
