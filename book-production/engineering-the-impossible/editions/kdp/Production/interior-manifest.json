@@ -1,0 +1,23 @@
+{
+  "chapters": 42,
+  "parts": 7,
+  "interludes": 6,
+  "source_notes": 152,
+  "source": "book-production/engineering-the-impossible/manuscript.md",
+  "source_sha256": "362ed66853729b01611e373d0021f8633fa249f1b8947ba95edd8e1de60ac8b7",
+  "pages": 220,
+  "trim_inches": [
+    6,
+    9
+  ],
+  "bleed": false,
+  "fonts": [
+    "RHWJSM+Liberation-Serif",
+    "RVLGNL+Liberation-Serif-Italic",
+    "VVYZWQ+Liberation-Serif-Bold"
+  ],
+  "bounds_issues": [],
+  "author": "Peter Brendan",
+  "title": "Engineering the Impossible",
+  "subtitle": "What Grand Theft Auto VI Teaches Us About Building Virtual Worlds"
+}

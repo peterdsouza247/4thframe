@@ -1,0 +1,21 @@
+The Science of Play
+Author: Peter Brendan
+
+322 pages. 6 x 9 inches. NO BLEED. White paper. Matte covers.
+
+KINDLE: Kindle/book.epub plus Kindle/cover-colour.jpg.
+PAPERBACK: Print/interior.pdf plus Paperback/cover-wrap.pdf.
+HARDCOVER: Print/interior.pdf plus Hardcover/cover-case-laminate.pdf.
+
+The main print pair uses PREMIUM COLOUR. The greyscale alternative uses black-and-white ink:
+Print/interior-greyscale.pdf plus Paperback-greyscale/cover-wrap.pdf or Hardcover-greyscale/cover-case-laminate.pdf.
+Do not mix the colour and greyscale covers: their spine widths differ.
+The ebook has ten greyscale figures with live captions and alt text.
+
+Use a free KDP ISBN for each print edition; let KDP supply the barcode in the reserved white area.
+No ISBN is required for the ebook. No ISBN, price or barcode is invented in these files.
+Cover spines are rebuilt from the actual even interior page count.
+Review in Kindle Previewer and KDP Print Previewer, then order physical proofs before publishing.
+Export PPI includes mechanical enlargement of generated artwork. Inspect native detail and print colours in a proof.
+The imagery includes AI-generated art; use the appropriate KDP disclosure. Text disclosure depends on its creation history.
+Production/ contains validation, source metadata and checksums. Do not upload those records as book content.

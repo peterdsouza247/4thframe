@@ -1,0 +1,78 @@
+{
+  "book": "Engineering the Impossible",
+  "author": "Peter Brendan",
+  "selected_concept": "A",
+  "editions": [
+    {
+      "media": [
+        917.67168,
+        666
+      ],
+      "folds": [
+        441,
+        476.67168
+      ],
+      "back": [
+        9,
+        9
+      ],
+      "right_edge": 908.67168,
+      "barcode": [
+        270,
+        34,
+        144,
+        86.4
+      ],
+      "ink": "Black and white",
+      "pages": 220,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.4954399999999997,
+      "edition": "Paperback",
+      "cover": "Paperback/cover-wrap.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    },
+    {
+      "media": [
+        1027,
+        750
+      ],
+      "back": [
+        42.51968503937008,
+        51.51968503937008
+      ],
+      "right_edge": 984.1441209448818,
+      "folds": [
+        488.6929133858268,
+        537.9708925984252
+      ],
+      "hinges": [
+        460.3464566929134,
+        566.3173492913386
+      ],
+      "barcode": [
+        298.3464566929134,
+        69.51968503937007,
+        144,
+        86.4
+      ],
+      "ink": "Black and white",
+      "pages": 220,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.6844163779527553,
+      "edition": "Hardcover",
+      "cover": "Hardcover/cover-case-laminate.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    }
+  ],
+  "art_provenance": "Print raster exports include mechanical enlargement from smaller generated originals. Export PPI is not evidence of newly resolved native detail. Physical proofs remain necessary."
+}

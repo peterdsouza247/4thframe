@@ -1,3 +1,7 @@
 __pycache__/
 .book-build/
 .pages-site/
+
+# Rebuilt KDP upload packages and temporary layout data
+/build/
+**/__pycache__/

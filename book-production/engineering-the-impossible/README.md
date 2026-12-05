@@ -1,3 +1,19 @@
+# Engineering the Impossible: KDP production
+
+Author: Peter Brendan. The complete production snapshot is in `editions/kdp/`.
+It includes Kindle, paperback and case-laminate hardcover assets. The current
+6 x 9 inch print interior is 220 pages. The approved front art is preserved;
+the back uses the Leonida-inspired neon waterfront.
+
+Build the current sources with `python book-production/kdp/run.py --book Engineering`.
+Add `--snapshot` to refresh the tracked edition files after validation. The full
+ZIP is written to `build/kdp/Engineering-the-Impossible-KDP-Production.zip` and
+uploaded as the `kdp-Engineering` Actions artifact. See [the production guide](../kdp/README.md).
+
+The former two-file editorial-proof builder is a compatibility entry point for
+the production pipeline. Its conventional paperback and Kindle filenames are
+retained for existing links. Historical review-copy instructions follow.
+
 # Engineering the Impossible — book production
 
 ## Economical paper review copy
@@ -20,7 +36,7 @@ This directory is intentionally excluded from the website-only Pages artifact. T
 - `editions/engineering-the-impossible-paperback.pdf`: 6 × 9-inch, monochrome text interior, mirrored inner and outer margins, embedded serif fonts, page numbers, paginated contents, numbered chapters and source notes, no bleed.
 - `editions/engineering-the-impossible-kindle.epub`: reflowable EPUB3, title/author/language metadata, linked hierarchical contents, linked notes, no fixed page numbers.
 
-The full book includes its introduction, 42 chapters, seven parts, six book-only interludes and 152 distinct chapter-level source-note definitions. The reader-facing footnotes may repeat a source when cited more than once. No third-party artwork, ISBN, retail price or release date has been invented. This is a formatted **editorial proof**, not a claim of completed commercial clearance or KDP acceptance. The cover, KDP preview and final source/author review remain outstanding.
+The full book includes its introduction, 42 chapters, seven parts, six book-only interludes and 152 distinct chapter-level source-note definitions. The reader-facing footnotes may repeat a source when cited more than once. No third-party artwork, ISBN, retail price or release date has been invented. These are production-formatted files; KDP preview, physical proof and final author review remain publication steps.
 
 ## Regenerate
 
@@ -30,7 +46,7 @@ Install Pandoc (with EPUB3 support), Liberation Serif fonts and WeasyPrint syste
     python book-production/engineering-the-impossible/build_editions.py
     python scripts/stage_pages.py
 
-The dedicated build workflow regenerates and validates both formats and commits the actual binary editions to the book branch on push (or manual dispatch on that branch). A PR build does not commit. The site staging step checks that neither file appears in its allowlisted artifact.
+The shared KDP workflow validates all three formats and uploads the complete ZIP; it never commits generated files automatically. The site staging step checks that neither file appears in its allowlisted artifact.
 
 ## Merge sequence
 

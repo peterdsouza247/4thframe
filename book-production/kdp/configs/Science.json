@@ -1,0 +1,19 @@
+{
+  "book": "Science",
+  "title": "The Science of Play",
+  "author": "Peter Brendan",
+  "selected_concept": "A",
+  "front_art": "../../../content/book/art/cover-art-text-free-4x.png",
+  "print_variants": [
+    {
+      "ink": "Premium colour",
+      "paperback": "Paperback",
+      "hardcover": "Hardcover"
+    },
+    {
+      "ink": "Black and white",
+      "paperback": "Paperback-greyscale",
+      "hardcover": "Hardcover-greyscale"
+    }
+  ]
+}
