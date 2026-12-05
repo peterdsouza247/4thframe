@@ -1,0 +1,27 @@
+{
+  "chapters": 25,
+  "parts": 4,
+  "interludes": 3,
+  "source_notes": 118,
+  "figures": 10,
+  "figure_integration": "Ten selected publication figures replace their original article graphics. Twelve unselected article graphics omitted; prose retained.",
+  "source": "build/kdp/work/science-assembled/the-science-of-play.md",
+  "source_sha256": "162339fbfbaacc1af2bcd4cdde2a7bce321f75fc5761649cb961747b5996086b",
+  "pages": 322,
+  "trim_inches": [
+    6,
+    9
+  ],
+  "bleed": false,
+  "fonts": [
+    "RHWJSM+Liberation-Serif",
+    "RVLGNL+Liberation-Serif-Italic",
+    "UWGIWA+DejaVu-Sans-Bold",
+    "VVYZWQ+Liberation-Serif-Bold",
+    "XKQQSR+DejaVu-Sans"
+  ],
+  "bounds_issues": [],
+  "author": "Peter Brendan",
+  "title": "The Science of Play",
+  "subtitle": "How Video Games Are Made, Why They Matter, and Why They Are So Difficult to Get Right"
+}

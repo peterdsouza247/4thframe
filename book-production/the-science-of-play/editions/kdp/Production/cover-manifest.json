@@ -1,0 +1,148 @@
+{
+  "book": "The Science of Play",
+  "author": "Peter Brendan",
+  "selected_concept": "A",
+  "editions": [
+    {
+      "media": [
+        936.412848,
+        666
+      ],
+      "folds": [
+        441,
+        495.412848
+      ],
+      "back": [
+        9,
+        9
+      ],
+      "right_edge": 927.412848,
+      "barcode": [
+        270,
+        34,
+        144,
+        86.4
+      ],
+      "ink": "Premium colour",
+      "pages": 322,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.7557339999999999,
+      "edition": "Paperback",
+      "cover": "Paperback/cover-wrap.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    },
+    {
+      "media": [
+        1045,
+        750
+      ],
+      "back": [
+        42.51968503937008,
+        51.51968503937008
+      ],
+      "right_edge": 1002.8852889448818,
+      "folds": [
+        488.6929133858268,
+        556.7120605984252
+      ],
+      "hinges": [
+        460.3464566929134,
+        585.0585172913386
+      ],
+      "barcode": [
+        298.3464566929134,
+        69.51968503937007,
+        144,
+        86.4
+      ],
+      "ink": "Premium colour",
+      "pages": 322,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.9447103779527555,
+      "edition": "Hardcover",
+      "cover": "Hardcover/cover-case-laminate.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    },
+    {
+      "media": [
+        934.210368,
+        666
+      ],
+      "folds": [
+        441,
+        493.210368
+      ],
+      "back": [
+        9,
+        9
+      ],
+      "right_edge": 925.210368,
+      "barcode": [
+        270,
+        34,
+        144,
+        86.4
+      ],
+      "ink": "Black and white",
+      "pages": 322,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.7251440000000002,
+      "edition": "Paperback-greyscale",
+      "cover": "Paperback-greyscale/cover-wrap.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    },
+    {
+      "media": [
+        1043,
+        750
+      ],
+      "back": [
+        42.51968503937008,
+        51.51968503937008
+      ],
+      "right_edge": 1000.6828089448819,
+      "folds": [
+        488.6929133858268,
+        554.5095805984253
+      ],
+      "hinges": [
+        460.3464566929134,
+        582.8560372913387
+      ],
+      "barcode": [
+        298.3464566929134,
+        69.51968503937007,
+        144,
+        86.4
+      ],
+      "ink": "Black and white",
+      "pages": 322,
+      "trim_inches": [
+        6.0,
+        9.0
+      ],
+      "spine_inches": 0.9141203779527566,
+      "edition": "Hardcover-greyscale",
+      "cover": "Hardcover-greyscale/cover-case-laminate.pdf",
+      "finish": "Matte",
+      "paper": "White",
+      "isbn": "KDP assigned, not printed in supplied files"
+    }
+  ],
+  "art_provenance": "Print raster exports include mechanical enlargement from smaller generated originals. Export PPI is not evidence of newly resolved native detail. Physical proofs remain necessary."
+}

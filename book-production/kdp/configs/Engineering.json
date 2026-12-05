@@ -1,0 +1,15 @@
+{
+  "book": "Engineering",
+  "title": "Engineering the Impossible",
+  "author": "Peter Brendan",
+  "selected_concept": "A",
+  "front_art": "../../../book-production/engineering-the-impossible/art/cover-art-text-free-4x.png",
+  "skyline_art": "../art/leonida-neon-skyline.png",
+  "print_variants": [
+    {
+      "ink": "Black and white",
+      "paperback": "Paperback",
+      "hardcover": "Hardcover"
+    }
+  ]
+}
