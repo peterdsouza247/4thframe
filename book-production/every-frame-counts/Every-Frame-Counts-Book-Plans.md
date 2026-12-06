@@ -2,7 +2,7 @@
 
 ## Editorial plans for two books by Peter Brendan
 
-Planning draft, revised 6 December 2026. Chapter titles, case studies and word budgets remain editorial proposals. The approved next stage has now been carried out: all 32 chapter briefs, a grouped writing sequence and the two initial sample chapters. This is a writing blueprint, not a completed historical or technical investigation.
+Planning draft, revised 6 December 2026. Chapter titles, case studies and word budgets remain editorial proposals. The approved next stage has now been carried out: all 32 chapter briefs, a grouped writing sequence and the two initial sample chapters. The completed author questionnaire now refines this direction: get to the clever idea quickly, keep personal stories as background, and teach through explanations rather than assigned exercises. This is a writing blueprint, not a completed historical or technical investigation.
 
 **Book one: Every Frame Counts: Not Pulling Punches**
 
@@ -12,7 +12,7 @@ Planning draft, revised 6 December 2026. Chapter titles, case studies and word b
 
 Explain what happens between a player's intention and the experience a game delivers. Begin with something a reader can recognise, investigate the machinery that makes it possible, and return to what the discovery changes for the person playing.
 
-The primary reader is a curious gamer who wants a fun, informative read and may have no programming background. The narrative should be enjoyable in its own right: specific situations, discoveries, human decisions and restrained humour carry the explanations. Technical readers receive additional depth through mechanisms, diagrams, worked examples and occasional implementation passages. The main argument remains complete when a reader skips an equation or code example. In the fighting book, an additional practical thread helps an improving player recognise situations, practise purposefully and approach competition. It does not promise a professional career.
+The primary reader is a curious gamer who wants a fun, informative read and may have no programming background. The narrative should be enjoyable in its own right: specific situations, discoveries, human decisions and restrained humour carry the explanations. Technical readers receive additional depth through mechanisms, diagrams, worked examples and occasional implementation passages. The main argument remains complete when a reader skips an equation or code example. In the fighting book, the practical emphasis is understanding losses and making sense of effective practice. Teach through readable exchanges and comparisons; omit assigned exercises and practice-log requirements. Organised competition supplies context rather than the main promise. It does not promise a professional career.
 
 ## Agreed editorial direction
 
@@ -24,9 +24,13 @@ Write the main narrative for the curious gamer. Introduce an explanation when a 
 
 The review question is both whether the chapter is enjoyable and whether the reader understands something accurately afterwards. Humour should arise from observation and voice, with no requirement for a joke in every section.
 
+Peter values understanding the cleverness of a solution without excessive preamble (Q03). Use experiment, comparison and documented human decisions to move the explanation forward. Keep frame vocabulary and simple timelines in the main argument; put force diagrams and equations in optional passages by default (Q04).
+
 ### 2. Strengthen the fighting book's engineering argument
 
 Connect player decisions to the implementation responsibilities underneath them. Whiff punishment leads into changing vulnerable regions and recovery states; hit confirmation into input handling and cancellation windows; balance into testing tools, data collection and interpretation. Each chapter brief should identify the player-facing decision, the relevant mechanism and the constraints the developer must resolve. Distinguish documented implementations from original explanatory models.
+
+Rollback networking is a priority (Q63), already owned by F13. Develop it as a substantial account connected to inputs, timing and fair play; do not reduce it to a glossary definition. Prioritise responsiveness, collision, hardware constraints, graphics, networking, testing and how teams solve problems (Q51).
 
 ### 3. Give evolution a clear thread
 
@@ -42,11 +46,11 @@ Record separately what developers said they intended, what the specified release
 
 Establish the treatment of evidence once in the book's introductory note. Label hypothetical models and figures clearly, with detailed limitations in chapter notes where possible. Retain qualifications in the narrative when omitting them would change the conclusion. Remove repeated interruptions explaining that commercial source code is private or that an already-labelled example is illustrative.
 
-### 6. Build a usable bank of memories
+### 6. Treat personal stories as background
 
-Use the accompanying author questionnaire to gather specific recollections, preferences, vocabulary, boundaries and examples before writing detailed personal scenes. Keep stable question IDs so Peter can answer in short batches and later drafts can be traced back to his words. Mark an uncertain recollection as uncertain, distinguish remembered impressions from present interpretations, and use follow-up questions only when a scene needs them.
+The completed questionnaire is a private working reference. Peter marked personal stories as background only (Q61) and requested anonymisation (Q60). Do not turn those stories into manuscript scenes or publish the completed questionnaire in the public repository. Brief observations about games may provide flavour; they do not authorise autobiographical episodes. Do not quote identifying names, family circumstances or locations from the answers.
 
-A memorable personal detail should contribute to a question or turning point. Do not repeatedly restate affection for a game as a substitute for a scene or argument.
+Question IDs support internal traceability. Editorial freedom under Q62 permits reshaping prose while preserving meaning; it does not permit invented events, dialogue or opinions. This boundary replaces earlier plans to open chapters with personal memories.
 
 ### 7. Preferences add flavour without determining the findings
 
@@ -62,13 +66,13 @@ Introduce the possibility of learning transferable skills through a racing game 
 
 ### 9. Revise the samples before extending the manuscripts
 
-Revise Just Out of Reach and Permission to Crash with stronger documented anchors, fewer repeated qualifications and specific personal material where Peter supplies it. Preserve the distinctions between whiff punishment, block punishment and pressure, and between physical contact, game rules and presentation. Do not invent a personal scene to satisfy the revision goal.
+Revise Just Out of Reach and Permission to Crash with stronger documented anchors, fewer repeated qualifications, brisker explanations and no autobiographical scenes. Remove assigned exercises; preserve the useful reasoning through narrated examples. Preserve the distinctions between whiff punishment, block punishment and pressure, and between physical contact, game rules and presentation. Do not invent a personal scene to satisfy the revision goal.
 
 Then continue in the agreed groups: spacing, punishment and pressure, followed by grip, weight transfer and feedback. Assess the connections between chapters as well as each chapter alone. Add the four-part evolution thread, an engineering question and a comparison or counterexample to the existing briefs where useful; preserve their six required fields.
 
 ### 10. Use the reference videos to develop a style guide
 
-Peter supplied five reference videos on 6 December 2026. Their verified titles, creators, available descriptions and Core-A's chapter list inform **Every-Frame-Counts-Reference-Style-Guide.md**. Full transcripts and audiovisual playback were not obtained. The guide therefore offers a provisional interpretation of framing and subjects; it does not claim to assess delivery, editing or unseen demonstrations. Refine it through Peter's comments and any passages that later become accessible.
+Peter supplied five reference videos on 6 December 2026. Their verified titles, creators, available descriptions and Core-A's chapter list inform **Every-Frame-Counts-Reference-Style-Guide.md**. Full transcripts and audiovisual playback were not obtained. The guide distinguishes verified framing from inference and now incorporates Peter's own explanation of what he likes: accessible explanations, development stories and technical depth (Q56). It does not claim to assess delivery, editing or unseen demonstrations. Specific timestamps remain optional, not a condition for drafting.
 
 Translate supported observations into prose decisions: opening approach, depth of explanation, transitions, anecdote use, figures, tone and elements to avoid. Treat these as testable interpretations of his preferences, not certainty about his intentions or permission to imitate a creator's wording. The working direction connects understandable mechanics, character game plans, purposeful teaching, development history and consequences for players. Neither the Ridge Racer documentary nor its precise viewpoint claim has been identified through these five references.
 
@@ -82,19 +86,13 @@ The narrator is Peter Brendan: a software engineer and player following his curi
 
 The existing books provide the voice reference. Make a short voice sheet from their approved passages before drafting: sentence rhythm, level of technical explanation, use of first person and humour. Take inspiration from the clarity and human attention Peter enjoys in games writing without imitating another author's distinctive prose.
 
-### Personal anchors supplied by Peter
+### Game preferences and narrative boundaries
 
-- In a Zimbabwe arcade, the original Mortal Kombat was once his favourite fighting game. Its detailed graphics, shock and awe, Scorpion and Johnny Cage were major attractions.
-- He also loved Street Fighter II in that arcade for its colourful cast, including Dhalsim and Sagat, vibrant art and animation, and a stronger feeling of control.
-- Mortal Kombat 11 is now his favourite fighting game. The character demonstrations during the development of MK11 and Mortal Kombat 1 were particularly appealing.
-- OutRun and an unidentified overhead racing game were his first racing games. He recalls small racing cars on tarmac and several steering wheels. Super Sprint is a possibility, not a confirmed identification.
-- Gran Turismo 3, played at a friend's house, was another formative favourite.
-- Need for Speed: Most Wanted (2005), Carbon (2006), and Burnout 3 were among his most enjoyable racing experiences. He remembers playing Burnout 3 with his brother.
-- A YouTube documentary's account of Ridge Racer's technical constraints and first-person viewpoint helped inspire the racing book. The video and precise historical claim remain unverified.
+Mortal Kombat 11, the original Mortal Kombat, Street Fighter II, OutRun, Gran Turismo 3, Most Wanted (2005), Carbon and Burnout 3 remain candidate anchors because they illuminate the questions behind these books. Peter's preferences help choose questions; compare alternatives fairly and do not turn a preference for one pace or style of combat into a verdict about strategic depth.
 
-Do not invent the arcade's name, town, layout, exact visit dates, dialogue, smells, sounds, competition results, the friend's setup, or which Burnout modes the brothers played. Ask for details when drafting a scene that needs them. Peter played the original 1992 Mortal Kombat; that does not establish that his arcade memory occurred in 1992.
+Focus on games, creators, constraints, decisions and consequences. Personal observations can be brief and conversational. Personal stories, identities and biographical scenes remain background material, even when an account has now been supplied. The completed questionnaire stays outside the public writing pack.
 
-Use the personal material at meaningful turning points. It need not introduce every chapter, and it should not be repeated whenever one of the favourite games appears.
+The unidentified overhead racer and the Ridge Racer viewpoint claim remain research questions. Do not identify the game from resemblance alone or present the documentary recollection as verified history.
 
 # Book one: Not Pulling Punches
 
@@ -104,11 +102,11 @@ Understand why fighting games feel the way they do, how their rules and technolo
 
 The main narrative question is: how do spectacular characters and a handful of controls become a contest over space, time and another person's expectations?
 
-Mortal Kombat 11 is the emotional centre. The original Mortal Kombat and Street Fighter II establish the opening comparison. Other games enter where they illuminate a problem, with exact editions and versions specified during research.
+Mortal Kombat 11 is a recurring point of reference. The original Mortal Kombat and Street Fighter II establish an opening comparison of presentation and control. Other games enter where they illuminate a problem, with exact editions and versions specified during research.
 
 ## Opening: Two Cabinets, Two Kinds of Magic
 
-Use Peter's Zimbabwe arcade memories to establish the different pleasures of Mortal Kombat and Street Fighter II. Introduce the feeling of control as something we can investigate. Finish with the adult player's changed question: what is happening underneath the action that once seemed magical?
+Use documented footage and development accounts to compare Mortal Kombat and Street Fighter II: spectacle, character appeal, readable action and control. Reach the engineering question quickly. The two cabinets are a comparative framing, not a reconstructed visit by the author.
 
 ## Part I: Choosing a Fighter
 
@@ -123,7 +121,7 @@ Use Peter's Zimbabwe arcade memories to establish the different pleasures of Mor
 
 | No. | Chapter title | Purpose and scope | Candidate anchors and evidence |
 |---|---|---|---|
-| 5 | **Just Out of Reach** | Teach neutral, spacing, pokes, footsies, whiff punishment and spacing traps. Distinguish a response to a visible miss from an anticipated attack or prepared sequence. | A small set of reproducible exchanges, including an MK11 case if verified. Diagram distance and attack recovery; include a randomised practice exercise. |
+| 5 | **Just Out of Reach** | Teach neutral, spacing, pokes, footsies, whiff punishment and spacing traps. Distinguish a response to a visible miss from an anticipated attack or prepared sequence. | A small set of reproducible exchanges, including an MK11 case if verified. Diagram distance and attack recovery; narrate a contrasting exchange to expose why the same response may fail. |
 | 6 | **You Blocked It. Now What?** | Explain block punishment, safe and unsafe attacks, pushback, reach and why a theoretical punish may fail at a particular distance. | Tested examples with stated versions. A worked comparison between enough time to respond and enough range to connect. |
 | 7 | **Whose Turn Is It?** | Explain frame advantage, pressure, gaps, frame traps, staggered attacks and challenges. Show why advantage creates options rather than an unconditional right to attack. | Frame timelines and training recordings. Introduce numerical examples after showing the player-visible problem. |
 | 8 | **They Knew You Would Jump** | Examine anti-airs, zoning, baiting, conditioning, reads, reactions and the mental burden of watching several threats. | Recorded exchanges whose observable events can be described accurately. A player's intention requires testimony or must remain an interpretation. |
@@ -142,9 +140,9 @@ Use Peter's Zimbabwe arcade memories to establish the different pleasures of Mor
 | No. | Chapter title | Purpose and scope | Candidate anchors and evidence |
 |---|---|---|---|
 | 13 | **The Opponent Across the World** | Explain latency, prediction, delay and rollback through an exchange whose remote input arrives late. Connect the engineering budget to the player's confidence in their actions. | NetherRealm's public rollback presentation; a simplified, explicitly illustrative timeline. Separate simulation updates from displayed frames. |
-| 14 | **The Match You Thought You Played** | Turn a loss into a practice question. Teach replay review, training recordings, randomisation, repeatable drills and distinguishing an execution error from a decision error. | Annotated replay case and a short practice log. Include transfer from predictable drills to uncertain matches. |
+| 14 | **The Match You Thought You Played** | Turn a loss into a practice question. Explain replay review, the value of training tools and the distinction between an execution error and a decision error through a narrated diagnosis. | Annotated replay case. Explain why success in a predictable setup may not transfer to an uncertain match; no assigned drill or practice log. |
 | 15 | **Everybody Wants a Fair Fight** | Examine balance, matchups, patches, control accessibility, execution demands and disagreement over what should be rewarded. Explain how fairness differs from identical characters or equal aggregate win rates. | Official patch notes, developer explanations and bounded tournament or ranked data. Treat data collection and interpretation as engineering problems. |
-| 16 | **One More Set** | Follow the path from ranked play into organised competition: preparation, adaptation, nerves, tournament formats, equipment familiarity and useful goals. Discuss the practical difference between entering tournaments and sustaining professional play. | Current event rules and firsthand player accounts to research. Show learning across a set rather than promise a universal route to becoming a professional. |
+| 16 | **One More Set** | Bring the argument together through adaptation across a set, understanding losses and deciding what to work on next. Include organised competition, preparation and professional ambition as bounded context. | Current event rules and firsthand player accounts to research. Show learning across a set rather than promise a universal route to becoming a professional. |
 
 ## Ending: Seeing the Fight
 
@@ -152,8 +150,8 @@ Return to the original attraction to the arcade characters and to MK11. The payo
 
 ## Recurring material
 
-- **Character studies:** attraction, game plan, a signature exchange, limitations, opponent responses, implementation questions and one practical experiment. Plan roughly six, distributed where they serve the chapter. Scorpion, Johnny Cage, Dhalsim and Sagat are initial candidates; final inclusion depends on evidence and avoiding repeated lessons.
-- **Practice passages:** a small selection of short exercises, each with a purpose, setup, observable result and harder variation. Do not append a drill mechanically to every chapter.
+- **Character studies:** attraction, game plan, a signature exchange, limitations, opponent responses, implementation questions and a clearly explained exchange. Plan roughly six, distributed where they serve the chapter. Scorpion, Johnny Cage, Dhalsim and Sagat are initial candidates; final inclusion depends on evidence and avoiding repeated lessons.
+- **Practical understanding:** use narrated exchanges and replay diagnoses to explain what went wrong and what could change. No assigned exercises, worksheets or mandatory training sessions.
 - **Technical passages:** original diagrams or small illustrative examples. Explain notation before using it. Keep any code independent of a particular commercial engine unless the implementation is public.
 - **Historical transitions:** for each relevant change, establish what preceded it, what the new rule enabled and what demand or trade-off it introduced. Establish dates and priority claims through research.
 
@@ -171,18 +169,18 @@ The main narrative question is: what must a game reproduce, communicate or delib
 
 Peter's favourites are recurring anchors, rather than a chronological checklist. Other racing games and professional simulation enter for specific comparisons. Treat road-car games, kart racers, rally, futuristic racers and specialised simulators as different design projects, not positions on a single quality ranking.
 
-## Opening: Before I Knew How to Drive
+## Opening: Speed Without Moving
 
-Begin with Peter's first racing-game experiences, without assigning an age or unprovided real-driving history. OutRun and the uncertain overhead racer establish that the pleasure of virtual driving preceded his interest in its engineering. The documentary supplies a later question about how technical limits shape what a game lets us see.
+Begin with the puzzle of feeling speed while sitting still. OutRun and a verified overhead racer can establish contrasting ways to communicate motion. Move quickly to the choices behind that experience. A sourced technical constraint can supply a discovery; the Ridge Racer recollection must first be checked. Do not reconstruct a childhood or driving-history scene.
 
 ## Part I: Making Speed Visible
 
 | No. | Chapter title | Purpose and scope | Candidate anchors and evidence |
 |---|---|---|---|
-| 1 | **The Road Was Enough** | Examine the pleasure of motion, scenery, anticipation and a destination. Explain how perspective, roadside detail, camera behaviour and sound can communicate speed. | OutRun as the personal anchor; original technical material and developer interviews to locate. Use clearly identified comparisons rather than claim a single historical formula. |
+| 1 | **The Road Was Enough** | Examine the pleasure of motion, scenery, anticipation and a destination. Explain how perspective, roadside detail, camera behaviour and sound can communicate speed. | OutRun as a principal case; original technical material and developer interviews to locate. Use clearly identified comparisons rather than claim a single historical formula. |
 | 2 | **The Car You Couldn't See** | Investigate viewpoints, visibility, rendering budgets, responsiveness and how hardware can shape presentation. | Ridge Racer as a research candidate. The documentary, exact version and alleged technical necessity must be established before treating its viewpoint as a consequence of a particular constraint. |
-| 3 | **Four Cars, One Screen** | Explore overhead racing, shared visibility, tiny vehicles and the challenge of steering relative to a car facing different directions. | The unidentified childhood racer remains unnamed in memoir passages until confirmed. Super Sprint can independently serve as a researched example without being declared Peter's game. |
-| 4 | **The Car in the Living Room** | Use Gran Turismo 3 at a friend's house to investigate the appeal of recognisable cars and convincing control. Explain how a controller or wheel mediates a model, and why different devices need different treatment. | Gran Turismo 3 and selected later comparisons. Peter's precise recollections are needed before a detailed scene is written. |
+| 3 | **Four Cars, One Screen** | Explore overhead racing, shared visibility, tiny vehicles and the challenge of steering relative to a car facing different directions. | Choose a verified overhead-racing example for the engineering argument. The separate identification of the remembered racer remains open; Super Sprint is only a candidate. |
+| 4 | **The Car in the Living Room** | Use Gran Turismo 3 to investigate recognisable cars and convincing control. Explain how a controller or wheel mediates a model, and why different devices need different treatment. | Gran Turismo 3 and selected later comparisons. Use documented gameplay or production accounts for an opening situation. |
 
 ## Part II: Finding the Limit
 
@@ -200,7 +198,7 @@ Begin with Peter's first racing-game experiences, without assigning an age or un
 | 9 | **The Driver Who Never Blinks** | Explain racing lines, planning, overtaking, collision avoidance and difficulty control in artificial opponents. Examine how fair competition differs from a merely fast opponent. | Public AI talks and reproducible observations. A claim of hidden rubber-banding in a particular game needs evidence. |
 | 10 | **A City in the Rear-View Mirror** | Follow an urban pursuit through world streaming, traffic, route choice and police escalation. Ask how those systems support the experience Peter enjoyed in Most Wanted. | Most Wanted (2005), with exact platform and version identified. Seek production accounts; distinguish measured behaviour from inferred architecture. |
 | 11 | **One Last Corner** | Use Carbon to investigate risk, commitment and progression. Compare the decisions encouraged by its races and other modes without reducing enjoyment to the handling model. | Carbon (2006) as the principal candidate. Verify modes and mechanical details before choosing the chapter's opening exchange. |
-| 12 | **Permission to Crash** | Investigate the design of contact: collision detection, damage presentation, readable consequences, interruption and recovery. Include Burnout 3 with Peter's brother as the human anchor. | Criterion material and version-specific examples. Ask which modes and situations Peter remembers before implying a particular shared session or event. |
+| 12 | **Permission to Crash** | Investigate the design of contact: collision detection, damage presentation, readable consequences, interruption and recovery. Use Burnout 3 to investigate cinematic consequences and the pleasure of shared play. | Criterion material and version-specific examples. Explain shared play without depicting a private session or quoting family memories. |
 
 ## Part IV: Beyond the Screen
 
@@ -213,18 +211,18 @@ Begin with Peter's first racing-game experiences, without assigning an age or un
 
 ## Ending: One More Race
 
-Return to the pleasure of the favourite games and the memory of playing with a brother. The aim is a more informed appreciation, with room for both serious simulation and exuberant arcade design. A game need not train a racing driver to justify the evening spent with it.
+Return to the pleasure of playing and the social value of sharing a race. The aim is a more informed appreciation, with room for both serious simulation and exuberant arcade design. A game need not train a racing driver to justify the evening spent with it.
 
 ## Recurring material
 
 - **One corner, several interpretations:** use an explicitly hypothetical corner to compare the intended decisions in different kinds of racing game. Separate explanatory models from actual proprietary systems.
 - **The driver's evidence:** short examples using a line trace, speed trace or control history, introduced after the reader understands the question. These should reveal a relationship rather than decorate the chapter.
 - **What transfers:** introduce the question early, develop it through brief connections about controls, cues and learning, and bring the full evidence together in chapter 16. Separate bodily skills, circuit knowledge and racecraft; do not equate a fast simulated lap with readiness for a real race.
-- **The companion in the room:** Peter's shared experiences supply a human counterpoint to technical detail. Use only memories he confirms.
+- **Shared play:** examine how competition, spectatorship and playing in the same room change the experience. Use documented examples; private memories remain background.
 
 ## Sample chapter and next group
 
-Chapter 12, **Permission to Crash**, is the initial sample. Revise it to test whether the prose connects a memorable game, a shared experience and an exact engineering problem. Develop chapters 5, 6 and 8 as the next racing group to test grip, weight transfer and feedback together. Chapter 16 needs a fuller evidence review before drafting its conclusions.
+Chapter 12, **Permission to Crash**, is the initial sample. Revise it to connect cinematic contact, the appeal of shared play and an exact engineering problem without a personal story. Develop chapters 5, 6 and 8 as the next racing group to test grip, weight transfer and feedback together. Chapter 16 needs a fuller evidence review before drafting its conclusions.
 
 # Research and writing approach
 
@@ -234,7 +232,7 @@ For each chapter, prepare a brief containing: the question, intended opening, ca
 
 Maintain a claims ledger with: claim; source and exact locator; game version or date; whether it is documented, observed, inferred, hypothetical or a personal recollection; and any qualification needed in the text. A developer's stated intention and the final game's behaviour are separate entries.
 
-For anecdotes, use Peter's confirmed memories, attributed developer accounts, recorded events or clearly labelled illustrative situations. Never invent studio dialogue, a player's private thoughts, or a historical scene to make an explanation more entertaining. Film scenes require separate checking against the underlying history.
+For narrative situations, use attributed developer accounts, recorded events or clearly labelled illustrative examples. Peter's personal stories remain background only. Never invent studio dialogue, a player's private thoughts, or a historical scene to make an explanation more entertaining. Film scenes require separate checking against the underlying history.
 
 ## 2. Test the voice with four chapters
 
@@ -246,7 +244,7 @@ Assess whether the opening earns attention, explanations remain understandable w
 
 A useful default is: concrete moment, question, mechanism, evidence and historical alternatives, practical implication, return to the moment. Vary the order when the material needs it. Avoid sixteen chapters that visibly repeat the same template.
 
-Keep the main argument complete for readers who skip equations or pseudocode. Optional depth should extend the explanation, not conceal a missing step. Include a practical exercise only where it genuinely helps someone learn a skill.
+Keep the main argument complete for readers who skip equations or pseudocode. Optional depth should extend the explanation, not conceal a missing step. Explain practical consequences through examples; do not assign exercises to the reader.
 
 ## 4. Draft in connected groups
 
@@ -260,7 +258,7 @@ Draft the final openings and endings after the central arguments exist. Do not m
 
 - **Developmental:** chapter order, missing arguments, repeated examples and the purpose of every interlude.
 - **Technical and historical:** evidence, calculations, game versions, attribution, test results and uncertainty. Consult specialist readers where available; do not describe unperformed expert review as completed.
-- **Practical:** whether the fighting exercises teach the claimed skill, and whether readers can distinguish practising a routine from making a decision under uncertainty.
+- **Practical:** whether a narrated exchange or replay diagnosis helps the reader understand a loss, and whether the prose distinguishes executing a routine from making a decision under uncertainty.
 - **Voice:** natural prose, specific observations, restrained first person, varied openings, humour and repeated expressions.
 - **Production:** original figures legible in greyscale and at final size; useful captions, glossary, chapter endnotes, bibliography and index. Finalise print and ebook layout after substantive editing.
 
@@ -295,25 +293,17 @@ These references inform the provisional style guide. Their descriptions and publ
 4. IGN, [How Gran Turismo Changed Racing Games Forever](https://www.youtube.com/watch?v=5Cm7SUP39UU). A reference for connecting a game's development and design to changes in a genre.
 5. Pixel Playback, [Gran Turismo: The Racing Game That Changed Car Culture](https://www.youtube.com/watch?v=QrN7zHeUejk). A reference for connecting the game to players' interests, car culture and virtual motorsport. Claims about real-world influence and skill transfer require separate research.
 
-For the sample revisions, make the player-facing situation create curiosity, explain the mechanism and test it with a contrast. Personal memories contribute at a meaningful turning point. Preserve the main narrative's enjoyment and the optional technical depth. These refinements do not change the chapter order or replace the grouped writing sequence.
+For the sample revisions, make the player-facing situation create curiosity, explain the mechanism and test it with a contrast. Brief game observations may add flavour; personal stories remain background only. Preserve the main narrative's enjoyment and the optional technical depth. These refinements do not change the chapter order or replace the grouped writing sequence.
 
 ## Author questionnaire and questions to resolve
 
-The detailed **Every-Frame-Counts-Author-Questionnaire.docx** is the working reference for Peter's answers. It includes a short suggested starting batch, stable question IDs, prefilled context and optional questions about both games and writing style. He can answer in the document or in chat. Answers provide voice and memories; technical and historical claims still require independent checking.
+The completed questionnaire is now the private working reference; the public pack retains its unanswered template. Editorial decisions are recorded in **Every-Frame-Counts-Editorial-Decisions.md** using question IDs, without reproducing personal stories. Q07, Q40 and Q57 remain blank and do not block sample revisions.
 
-The outline can be reviewed without answering all of these immediately.
-
-- Which MK11 and MK1 character demonstrations does Peter remember most vividly, and what specifically made them enjoyable?
-- Which MK11 fighters did he use, and what did he prefer about the game? Do not infer these from favourite characters in the original arcade game.
-- What details of the Zimbabwe arcade and the contrast between the two fighting games does he want to put on the page?
-- Can the overhead racer be identified with confidence? If not, preserve the uncertainty in the memoir and research named examples independently.
-- Which Burnout 3 modes did he and his brother play, and what kind of moments remain memorable?
-- What does he remember about Gran Turismo 3, Most Wanted and Carbon beyond enjoying them?
-- Can the Ridge Racer documentary be located, with a timestamp for the viewpoint claim?
+The remaining research questions concern the Ridge Racer documentary and viewpoint claim, identification of the overhead racer, exact releases and character variants for comparisons, and documented examples for the engineering arguments. Q58 is read alongside Q09: avoid disruptive digressions, forced drama and reliance on audiovisual editing while retaining restrained humour.
 
 ## Recommended next deliverable
 
-The current review pack contains briefs for all 32 chapters and the two primary sample drafts: **Just Out of Reach** and **Permission to Crash**. Five video references are now recorded and a provisional style guide has been prepared from the accessible material. The next stage is to use questionnaire responses and Peter's comments on the guide to revise the samples before extending the approach to the complete manuscripts. Independent research can continue while personal answers remain open. Versioned gameplay captures and testing of the fighting exercise remain publication work.
+The current review pack contains briefs for all 32 chapters and the two primary sample drafts: **Just Out of Reach** and **Permission to Crash**. Five video references are now recorded and a provisional style guide has been prepared from the accessible material. The questionnaire now supplies enough direction to revise the samples. Use the updated plan, editorial decisions and style guide before extending the approach to the complete manuscripts. The existing samples and brief dossier predate these refinements and remain review material until revised. Versioned gameplay observations and historical checks remain publication work; no reader exercise is required.
 
 ## Grouped writing sequence
 
