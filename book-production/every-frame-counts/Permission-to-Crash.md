@@ -4,7 +4,7 @@
 
 Peter Brendan
 
-*Sample chapter for editorial review. The racing situations and engineering model are illustrative. Documented development accounts and published mechanics are identified in the notes. The model is not a reconstruction of Criterion's source code.*
+*Working manuscript draft, 7 December 2026. The opening race and implementation examples are illustrative; documented development accounts are identified in the notes.*
 
 The wall beside the other car is suddenly useful.
 
@@ -12,7 +12,7 @@ In the imagined race we are about to examine, there is room to pass. There is al
 
 Burnout 3: Takedown makes that invitation explicit. Its rules reward taking rivals out, and its crashes can leave the player with another action to attempt through Aftertouch. Even a wreck can remain part of the contest.[1]
 
-I played Burnout 3 with my brother. It belongs among the racing games I have enjoyed most, alongside Gran Turismo 3, Need for Speed: Most Wanted and Carbon. Those games give me several reasons to be interested in virtual cars. They also make a useful test for an engineer's explanation of enjoyment. A detailed account of tyres can tell us a great deal about a car and still leave most of an evening's entertainment unexplained.
+A detailed account of tyres can tell us a great deal about a racing game and still leave much of its entertainment unexplained. Burnout makes that gap wonderfully conspicuous. It asks the car to do something that a clean racing line would normally discourage.
 
 With Burnout, the question reaches past how a car turns. What has to happen for a crash to become something a player wants to cause, understands when it happens and remains interested in afterwards?
 
@@ -68,13 +68,11 @@ For the player, the engineering requirement is wonderfully ordinary: the collisi
 
 Once contact has been detected, movement must be resolved.
 
-An impulse is a useful physical concept: a change in momentum. For an intentionally simplified example, changing a 1,200-kilogram body's sideways velocity by two metres per second changes its sideways momentum by 2,400 kilogram-metres per second, equivalently 2,400 newton-seconds of impulse. That calculation ignores rotation, tyres, suspension, the other body and a great many things a complete model would need to consider.
-
-Its purpose is to distinguish a quantity affecting movement from the meaning attached to it. A number can help a model push a body sideways. It cannot, on its own, decide whether the player has performed an entertaining manoeuvre.
+An impulse changes momentum. A sideways push can redirect a car, and a push applied away from its centre of mass can also turn it. The tyres, suspension, barrier and other vehicle complicate what happens next. Even a plausible physical response leaves the game with a separate decision: what does the result count for?
 
 Suppose our illustrative rival is pushed into a barrier. The physical system may resolve the original contact, the resulting rotation and the second collision. The game rules also need a way to recognise an outcome and attribute it. Was the relevant vehicle a rival? Did it actually wreck? Is this event eligible for a reward in this mode?
 
-An implementation could keep information about recent contacts to help decide responsibility. It might apply further conditions or assistance to achieve the intended experience. Those are possible design choices in our model. Without production evidence, naming a particular history length or threshold would turn an explanation into an invented fact.
+An implementation could keep information about recent contacts to help decide responsibility. It might apply further conditions or assistance to achieve the intended experience. Those are possible design choices in our model. The history length and eligibility conditions would be design decisions for that prototype.
 
 There is a useful constraint even at this abstract level. One extended scrape may generate many contact reports. If the game interprets every report as a fresh success, the player could receive several rewards for one event. Whatever the actual architecture, the result needs to have a coherent identity.
 
@@ -88,11 +86,11 @@ For a small prototype, an engineer could record the start of an eligible wreck, 
 
 Ward's 2004 interview also described an explicit cinematic ambition. Criterion had rewritten camera, particle and deformation systems, he said, to produce the kind of car destruction the team admired in films.[2]
 
-That ambition gives the engineering a visual purpose. A collision can be detected and resolved correctly while remaining difficult to read. The car may be behind another vehicle. The camera may face the wrong direction. Effects may conceal the most important instant. The player can understand that something happened without understanding what they did to cause it.
+The engineering has a visual purpose. A collision can be detected and resolved correctly while remaining difficult to read. The car may be behind another vehicle. The camera may face the wrong direction. Effects may conceal the most important instant. The player can understand that something happened without understanding what they did to cause it.
 
 The presentation needs to make a result legible at the pace the game encourages. Sound can establish the instant of impact. Motion can show a change of direction. Damage can distinguish a wreck from a harmless brush. A camera choice can direct attention towards the consequence the game wants the player to notice.
 
-These are explanatory design considerations, not a claim that a particular Burnout effect was triggered by a particular internal variable. They show why improving the physical calculation alone may fail to improve the experience.
+Improving the physical calculation alone may leave these problems untouched. The player needs to understand the consequence as well as receive it.
 
 There is a cost to emphasis too. If every minor contact demands a ceremony, the race becomes a queue of interruptions. A useful crash presentation has to fit the importance of the event and leave the driver able to understand the next situation.
 
@@ -146,25 +144,21 @@ The promise still needs people to play it. They may find a supposedly thrilling 
 
 ### Something worth sharing
 
-I can explain why Burnout 3 is an interesting piece of software. I can also say that I loved playing it with my brother. The second statement gives the first a useful limit: an account of the machinery does not contain the whole experience.
+A spectacular crash can be a very social event. In a shared race, the rival responsible may be close enough to enjoy your expression. The same few seconds can provide a tactical success, a setback and something worth arguing about before the next corner. The people playing bring meanings that no collision solver needs to calculate.
 
-The engineering makes a shared activity possible and gives it a recognisable character. It establishes what counts as a success, how a setback unfolds and how quickly there is something else to attempt. The people playing bring another part of its value.
+Engineering gives that activity a dependable form. It establishes what counts as a success, how a setback unfolds and how quickly there is something else to attempt. A dramatic impact can become part of the conversation because the game makes its significance readable.
 
-That leaves plenty for a technical reader to admire. A close encounter needs geometry, timing, rules, attribution, presentation and a way back into control. Those responsibilities have to work together at the very moment the game is filling the screen with disorder.
+There is plenty here for a technical reader to admire. Geometry, timing, rules, attribution and presentation have to agree while the screen is filling with disorder. The point of organising those responsibilities is to give the player a clear next decision.
 
-Return to the imaginary wall at the beginning. A rival is beside you. There is room to pass, and there is another possibility.
+Return to the imagined wall. A rival is beside you. Passing is possible. So is moving closer.
 
-You can make a decision about it because the game has spent a considerable amount of effort teaching you what a crash can mean.
+The game has made the second option intelligible. Now the sensible thing to do can be gloriously unreasonable.
 
 ### Chapter notes
 
-1. Electronic Arts, [Burnout 3: Takedown, PlayStation 2 manual, archived scan](https://manuals.plus/m/bc816e0d9c3ac412d64e9fb5376be34e519274dbdc88a0fe583820d8cc2d5c70.pdf), Playing the Game, Risk versus Reward, Aftertouch and Crash Events; checked against the [archived manual's searchable transcription](https://www.scribd.com/document/1044538819/Burnout-3-Takedown-USA). The sample avoids exact button mappings, numerical rewards and assumptions about internal update order.
+1. Electronic Arts, [Burnout 3: Takedown, PlayStation 2 manual, archived scan](https://manuals.plus/m/bc816e0d9c3ac412d64e9fb5376be34e519274dbdc88a0fe583820d8cc2d5c70_optim.pdf), Playing the Game, Risk versus Reward, Aftertouch and Crash Events. The sample avoids exact button mappings, numerical rewards and assumptions about internal update order.
 2. Alex Ward, interview with GameSpot staff, [Burnout 3 Q&A](https://www.gamespot.com/articles/burnout-3-qanda/1100-6089105/), 11 February 2004. Used for his stated relationship between online interference and aggressive driving, and his account of changes to camera, particle and deformation systems. This is a pre-release statement of direction.
-3. Erin Catto and contributors, [Box2D documentation: Overview](https://box2d.org/documentation/index.html), sections on bodies, shapes, contacts and events, accessed 6 December 2026. A public example of the distinction between simulation information and application behaviour. It does not document Criterion's engine.
-4. Erin Catto, [Continuous Collision](https://box2d.org/files/ErinCatto_ContinuousCollision_GDC2013.pdf), GDC 2013, opening slides on discrete steps and tunnelling, then time-of-impact methods. The speed, mass and impulse examples in this chapter are original simplified calculations.
+3. Erin Catto and contributors, [Box2D documentation: Overview](https://box2d.org/documentation/index.html), sections on bodies, shapes, contacts and events, accessed 7 December 2026. A public example of the distinction between simulation information and application behaviour. It does not document Criterion's engine.
+4. Erin Catto, [Continuous Collision](https://box2d.org/files/ErinCatto_ContinuousCollision_GDC2013.pdf), GDC 2013, opening slides on discrete steps and tunnelling, then time-of-impact methods. The distance travelled per update is an original illustrative calculation.
 5. PlayStation Blog staff, [Classic Levels Deconstructed: Burnout 3: Takedown's blistering Alpine track](https://blog.playstation.com/archive/2017/08/31/classic-levels-deconstructed-burnout-3-takedowns-blistering-alpine-track), 31 August 2017, including recollections from Alex Ward and Chris Walley. Used for attributed accounts of scale, presentation and track streaming.
 6. Matthew Harris, Criterion Games, [Vehicle Feel Masterclass: Balancing Arcade Accessibility with Simulation Depth](https://media.gdcvault.com/gdc2018/presentations/Harris_Matthew_VehicleFeelMasterclass.pdf), GDC 2018. A later cross-project account of physical simulation, assists and camera responsibilities; it is not treated as Burnout 3 source-code documentation.
-
-### Editorial checks before publication
-
-Capture one Race example and one Aftertouch example from a specified retail version. Keep the distinct event objectives clear. Add any specific memory Peter supplies about playing with his brother only after he confirms it. All numerical models and the architecture diagram above remain illustrative.

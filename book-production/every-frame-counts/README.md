@@ -4,6 +4,10 @@ Working material for Peter Brendan's **Not Pulling Punches** and **The Illusion 
 
 The two books should be fun and informative for curious gamers, with additional technical depth. Personal preferences give the narrator a point of view; evidence determines technical and historical conclusions. Follow the repository's [editorial voice guide](../../EDITORIAL-VOICE.md) alongside the book-specific direction below.
 
+## Current manuscript batch
+
+The first drafting batch is now available. [Manuscript progress](Manuscript-Progress.md) records the four drafted chapters, remaining scope and research limits. Read the [fighting manuscript](Every-Frame-Counts-Not-Pulling-Punches-Manuscript.md) or [racing manuscript](Every-Frame-Counts-The-Illusion-of-Speed-Manuscript.md); both also have Word review copies. These are partial manuscripts, not complete books.
+
 ## Start here
 
 | File | Purpose and current status |
@@ -13,20 +17,20 @@ The two books should be fun and informative for curious gamers, with additional 
 | [Chapter briefs](Every-Frame-Counts-Chapter-Briefs.md) | All 32 briefs, each with an opening situation, central question, evidence, technical explanation, possible figure and reader takeaway. |
 | [Reference notes and style guide](Every-Frame-Counts-Reference-Style-Guide.md) | Five supplied videos and a provisional interpretation of their relevance. Access limits are explicit; descriptions and chapter markers are not a full audiovisual review. |
 | [Author questionnaire](Every-Frame-Counts-Author-Questionnaire.md) | Updated Q01–Q63, confirmed context, five recorded links and focused follow-ups. Editable [Word copy](Every-Frame-Counts-Author-Questionnaire.docx). No answers have been invented. |
-| [Just Out of Reach](Just-Out-of-Reach.md) | Fighting F5 sample, awaiting revision under the updated direction, without assigned exercises or personal stories. |
-| [Permission to Crash](Permission-to-Crash.md) | Racing R12 sample, awaiting revision under the updated direction, without autobiographical scenes. |
+| [Just Out of Reach](Just-Out-of-Reach.md) | Fighting F5, revised for the first manuscript batch, without assigned exercises or personal stories. |
+| [Permission to Crash](Permission-to-Crash.md) | Racing R12, revised for the first manuscript batch, without autobiographical scenes. |
 
 The briefs and both samples also have Word copies in this directory. Markdown is the editable source; update it before regenerating a Word review copy. Keep the original figures in `figures/` beside the sample sources so image links continue to work.
 
 ## Continue drafting
 
 1. The completed questionnaire is a private working reference outside this repository. The pack retains its unanswered template. Follow the editorial decisions, updated plan and style guide; keep personal stories as background and identities anonymised. Blank answers do not block drafting.
-2. Use the answers to refine the style guide and the two samples. Existing sample prose is a review draft, not evidence that a proposed gameplay test has been carried out.
+2. The first batch applies the updated direction to F5 and R12 and adds F6 and R5. Continue with F7, R6 and R8. The claims ledger distinguishes sourced material, explanatory models and outstanding gameplay verification.
 3. Develop F5–F7 together, with F8 as the bridge; develop R5, R6 and R8 together, supported by R4 and R7. Follow the remaining groups in the plan. F and R are chapter identifiers within the fighting and racing books respectively.
 4. Track research claims with a source and locator, date or game version, evidence category, verification status and the chapter they support. Distinguish developer intention, released behaviour, player discovery, explanatory models and personal recollection.
 5. Verify the gameplay examples before publication. Explain practical consequences through narrated exchanges; no assigned exercise or practice log is required. The overhead racer is unconfirmed; the Ridge Racer documentary and precise viewpoint claim remain unresolved. Do not assume playing a game alone establishes readiness for a real race.
 
-The editorial decisions, latest book plan and reference guide carry refinements made after the original brief dossier and samples. These refinements govern the next revision; existing samples have not yet been rewritten. Apply those refinements when revising the existing briefs; retain their six required fields and avoid silently treating a proposed example as verified.
+The editorial decisions, latest book plan and reference guide carry refinements made after the original brief dossier and samples. The F5 and R12 revisions now apply that direction. The remaining brief dossier should be updated alongside subsequent chapter drafts. Apply those refinements when revising the existing briefs; retain their six required fields and avoid silently treating a proposed example as verified.
 
 ## Rebuild review copies manually
 
@@ -36,9 +40,10 @@ The checked-in Word files are ready to read; rebuilding is optional. With Python
 python -m pip install -r tools/requirements.txt
 python tools/build_review_pack.py
 python tools/build_author_questionnaire.py
+python tools/build_manuscripts.py
 ```
 
-The first script redraws both original figures and rebuilds the chapter-brief dossier and sample Word files. The second rebuilds the questionnaire. Each explicitly overwrites its review copies from Markdown. Do not type answers only into a Word file and then regenerate over them; keep the answered copy outside this public pack. Only non-personal editorial decisions should flow into public planning files.
+The review-pack script redraws both original figures and rebuilds the chapter-brief dossier and sample Word files. The questionnaire script rebuilds its unanswered template. The manuscript script assembles the current batches from the individual chapter Markdown files and rebuilds both manuscript Word files and the two revised sample copies. Each explicitly overwrites its review copies from Markdown. Do not type answers only into a Word file and then regenerate over them; keep the answered copy outside this public pack. Only non-personal editorial decisions should flow into public planning files.
 
 These tools have portable paths. No workflow or scheduled build has been added, and these books are not yet configured as complete KDP manuscripts.
 

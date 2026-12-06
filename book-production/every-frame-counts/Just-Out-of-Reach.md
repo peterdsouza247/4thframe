@@ -4,25 +4,21 @@
 
 Peter Brendan
 
-*Sample chapter for editorial review. The opening exchange, numerical example and diagram are illustrative. Historical examples are identified in the notes. No commercial move data or hands-on test results are invented.*
+*Working manuscript draft, 7 December 2026. Unattributed exchanges and numerical timelines are illustrative; chapter notes identify documented examples.*
 
 The punch misses by so little that it looks like a mistake by both players.
 
 One has attacked empty space. The other has apparently spent a perfectly good opportunity walking backwards. Then a kick connects, the attacker folds, and the small retreat begins to look rather more purposeful.
 
-Consider that exchange as a simple example rather than a reconstruction of a particular match. The retreating player has done three things: encouraged an attack, avoided its reach and answered while the opponent was still committed to finishing it. The most important movement may have taken place before either character appeared to do anything impressive.
+In this imagined exchange, the retreating player has done three things: encouraged an attack, avoided its reach and answered while the opponent was still committed to finishing it. The most important movement may have taken place before either character appeared to do anything impressive.
 
 This is one of the pleasures of learning to watch fighting games. The spectacular things remain spectacular, but the uneventful parts acquire a plot.
-
-In the Zimbabwe arcade where I played the original Mortal Kombat and Street Fighter II, I loved the games for different reasons. Mortal Kombat had the detailed graphics, the shock, and characters such as Scorpion and Johnny Cage. Street Fighter II had Dhalsim and Sagat, that colourful cast, the vibrant art and animation, and a feeling of being more in control.
-
-Those are memories of how the games struck me. They do not establish which input system was better or which game required more skill. They do provide a reason to investigate what control can mean. Sometimes it means making a character perform the move you intended. Sometimes it means arranging the distance so that the other player's intended move becomes a problem for them.
-
-Mortal Kombat 11 is now my favourite fighting game. I find the same question worth bringing to it: how much of a fight can be decided before a hit lands?
 
 ### An attack is a promise
 
 Pressing an attack asks the game to begin a sequence. In a useful introductory model, there is a period before the attack can connect, a period in which it can connect, and a period in which the character finishes the action. These are usually called startup, active frames and recovery. Particular games add exceptions, interruptions and branches, but those three phases give us somewhere sensible to begin. Capcom uses this division in its own attack-composition lessons.[1]
+
+A displayed frame is one image on the screen. Fighting-game discussions also use frames to count short units of action time. In a game advancing those rules sixty times per second, one such unit lasts about 16.7 milliseconds. A small-looking difference can decide whether an answer arrives while the opponent is still vulnerable. The picture and the rules need not always advance at the same frequency; in our worked example, simulation ticks will mean updates of the rules.
 
 An attack therefore commits something more valuable than a button press: time in which the character has fewer choices.
 
@@ -58,13 +54,13 @@ The engineering explanation starts with two questions. How long is the opportuni
 
 The second question includes more than the startup value in a move list. You need to receive useful visual information, recognise it, choose an action, have the input processed and sometimes move into range. All of this spends the opportunity.
 
-Here is an intentionally generous, invented example. It uses simulation ticks, meaning the discrete updates in which this hypothetical game's rules advance. Assume sixty ticks per second. We are not assigning these values to a Mortal Kombat or Street Fighter move.
+Take a deliberately simple timing example. Our invented game advances its rules in sixty simulation ticks per second. Its numbers describe an explanatory model, not a move in Mortal Kombat or Street Fighter.
 
 From the point at which a useful cue could be shown, suppose an opponent remains unable to defend for another thirty-five ticks. Our illustrative response spends two ticks waiting for the usable image, seventeen in recognition and decision, one having the movement input processed, four moving into range, and eight from the accepted attack command to first possible contact.
 
 That totals thirty-two ticks. Under the model's assumptions, contact arrives three ticks before the opponent can defend.
 
-The seventeen-tick decision allowance is an example, not a measurement of the reader or a standard human reaction time. The neat separation is also a teaching convenience. Real perception, choice and movement may overlap, and inputs can sometimes be buffered. A detailed measurement would need an exact convention for every event.
+These stages can overlap, and buffering can change when an action begins. The seventeen-tick recognition allowance is simply one chosen value, not a measurement of human reaction time.
 
 ![Illustrative timing budget for a whiff punish](figures/whiff-timing.png)
 
@@ -78,7 +74,7 @@ This is why a successful whiff punish needs time and space to agree. A vulnerabl
 
 For a programmer, the natural representation is a sequence of states: positions, actions, collision regions and permissions change as the simulation advances. At a possible contact instant, the attack needs a valid target in its coverage and the rules must permit the result. A recovery number cannot replace the changing geometry.
 
-That description is an explanatory model. Commercial engines can arrange their data and resolve their events in different ways. What a player can investigate without seeing the code is whether a response reaches the target, and whether the target can defend when it arrives.
+The two observable questions remain whether the response reaches the target and whether the target can defend when it arrives. A useful engineering model has to account for both.
 
 ### You are allowed to prepare
 
@@ -96,7 +92,7 @@ Equally, repeatedly swinging into the space where an opponent might extend a lim
 
 Treat these as different capabilities to develop. You can practise recognising an event, preparing for a likely event and making a move cover a useful place. Naming what you are doing makes a failed attempt more informative.
 
-### Four frames that belong to a different game
+### Four frames change the invitation
 
 The opening available after a miss is part of a game's design, and developers can change it without replacing the move's identity.
 
@@ -108,25 +104,17 @@ This is one small way a fighting game evolves. The artwork remains recognisable,
 
 For a book about fundamentals, there is a useful division of labour. The example explains the sort of decision developers make. Your training session establishes what happens in the game you are playing.
 
-### A small experiment
+### The loss contains a clue
 
-You can investigate a whiff punish without first learning an elaborate combo. The immediate goal is one correctly timed, correctly placed hit.
+Consider three versions of the same failed response. In the first, the kick comes out immediately but passes in front of the opponent. In the second, it reaches the right place, only to meet a guard. In the third, another move appears because the intended command was not accepted as expected.
 
-Choose an opponent's grounded attack with enough visible commitment to examine comfortably. Choose one response from your own character that seems likely to reach. Use your game's recording or training options where available, and keep a note of the game revision and settings. This is a proposed exercise to adapt and test in your chosen game, rather than a claim that every training mode offers identical controls.
+From the losing player's side, each may feel like being too slow. Only one clearly asks us to inspect the time before contact. The first asks about range and the moving target. The third asks about the command and the state in which it was entered. Demanding faster hands from all three players would be admirably consistent and mostly unhelpful.
 
-First, find the distance at which the recorded attack reliably misses. Move slightly closer and check that it would connect or be blocked. You are establishing a boundary, not trying to win anything yet.
+Training tools matter because they can separate these explanations. A predictable recording can reveal whether the kick ever reaches during recovery; an input history can show what the game received. Neither result proves that the same opening will be recognised against someone who can choose not to attack. The controlled situation establishes an answer's conditions. The opponent decides how often those conditions occur.
 
-Next, see whether your chosen response can reach during the missed action. Start with a predictable recording. This isolates the geometry and execution. If the response cannot reach even when you know the attack is coming, work on distance or choose another move before demanding a faster reaction from yourself.
+An idle target can be especially flattering. If the missed attack has already ended and the other character could have blocked, the hit demonstrates that an attack reached a cooperative opponent. It does not demonstrate a recovery punish. A replay becomes more informative when that distinction is visible.
 
-Then add uncertainty. Where the training tools permit it, mix the attack with a recording that waits or retreats, and vary the delay before the attack. Try to act on the event rather than the familiar interval. An equally valuable success is choosing to do nothing when the expected opening does not appear.
-
-Keep the score modest and specific. Count useful opportunities, successful contacts and false alarms. A false alarm is an attempt when the cue or opening was absent. Ten successful hits against ten predictable repetitions tell a different story from ten useful decisions among uncertain alternatives.
-
-When an attempt fails, ask which problem you encountered. Did you respond before the attack had actually missed? Did the response arrive after guard became available? Did it fall short? Did you perform the wrong action? Those failures require different adjustments.
-
-If the training tools let the recorded opponent defend as soon as possible after the attack, use that option. Otherwise, a hit against an opponent who continues standing idle may flatter you. You want to know whether the recovery was vulnerable, rather than whether the dummy remained cooperative afterwards.
-
-Finally, look for the situation in a real match. You may find fewer clean opportunities because your opponent moves, changes attacks and notices what you want. That is useful information about the lesson's conditions. Review one or two exchanges before changing the exercise.
+This is why naming the loss helps. A familiar animation can hide a late decision, an unreachable target or an unexpected input. Those causes lead to different changes in the next exchange.
 
 ### The price of backing away
 
@@ -136,9 +124,9 @@ Picture two versions of the same imagined exchange. In the first, there is room 
 
 An opponent can also decline to attack and follow your retreat. If you answer every approach by walking away, you may become very successful at arriving in the corner.
 
-This makes a useful check on the practice exercise. It teaches one response to one class of opening. A game plan needs other answers: a way to contest space, a response to an approach and an understanding of when accepting a block is preferable to gambling on a miss. The next chapter takes up that blocked attack.
+Whiff punishment supplies one answer to one class of opening. A game plan needs others: a way to contest space, a response to an approach and an understanding of when accepting a block is preferable to gambling on a miss. The next chapter takes up that blocked attack.
 
-For someone hoping to compete seriously, this is an encouragingly concrete piece of work. You do not need to know every matchup tonight. You can identify a recurring situation, establish whether an answer exists and improve your ability to recognise it. You can also discover that an attractive answer asks more of you than another available choice.
+There is no need to explain every matchup before this becomes useful. A recurring loss can become a specific question: was the opening real, did the response reach it, and what did the opponent do differently? Understanding can grow one exchange at a time.
 
 The original little retreat now looks less empty. It contains a judgement about distance, a prediction about an opponent and a preparation to act within a changing interval.
 
@@ -146,10 +134,6 @@ The punch misses. This time you can explain why the kick was ready.
 
 ### Chapter notes
 
-1. Capcom, [SF Seminar, Hour 9: The Basics of Attack Composition](https://game.capcom.com/cfn/sfv/column/131432?lang=en), and [Hour 11: Damage Part II](https://game.capcom.com/cfn/sfv/column/131545?lang=en). Primary instructional material for the attack phases and timing vocabulary. The numerical example in this chapter is original and illustrative. The indexed source text was accessible during research; direct retrieval of these pages was inconsistent.
-2. Maj, [Street Fighter Footsies Handbook, Chapter 1](https://sonichurricane.com/?p=691), 5 December 2009. Original strategy instruction describing the brief advance-and-retreat invitation. This chapter's exercise and worked scenario are independently constructed and remain to be tested in a specified game version.
+1. Capcom, [SF Seminar, Hour 9: The Basics of Attack Composition](https://game.capcom.com/cfn/sfv/column/131432?lang=en). Primary instructional material for the attack phases and timing vocabulary. The numerical example in this chapter is original and illustrative. The indexed source text was accessible during research; direct retrieval of these pages was inconsistent.
+2. Maj, [Street Fighter Footsies Handbook, Chapter 1](https://sonichurricane.com/?p=691), 5 December 2009. Original strategy instruction describing the brief advance-and-retreat invitation. The worked exchange is independently constructed; it is not a report of the linked match footage.
 3. NetherRealm Studios, [Official MK11 PS4, XB1, and Switch Release Notes, 26 May 2020](https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360049075213-Official-MK11-PS4-XB1-and-Switch-Release-Notes-05-26-20), Noob Saibot, Dark Push. The note records changes to active frames and recovery on hit, block and miss; it is used here only as a dated example of recovery on miss being adjusted.
-
-### Editorial checks before publication
-
-Add a captured MK11 exchange with platform, revision, settings and timestamps; verify which instant the response catches and whether immediate guard is possible. Test the proposed exercise, including its randomisation and defensive settings. Replace any historical source link that cannot be reliably retrieved with a checked archival citation. Personal references above use only memories Peter has supplied.
