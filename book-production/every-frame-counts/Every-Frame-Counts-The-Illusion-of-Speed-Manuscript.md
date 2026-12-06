@@ -1,20 +1,20 @@
 # Every Frame Counts: The Illusion of Speed
-    
-    Peter Brendan
-    
-    ## Working manuscript
-    
-    First drafting batch, 7 December 2026
-    
-    This manuscript currently contains chapters 5 and 12 in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
-    
-    ## About the examples
-    
-    Unattributed exchanges, prototype implementations and worked numerical timelines are explanatory models. They are not reports of a captured match, telemetry from a named vehicle or access to a commercial game's source code. Dated developer accounts and published rules are identified in each chapter's notes. Version-specific gameplay validation remains part of the publication work.
-    
-    The text stands on its own when an optional engineering passage is skipped.
-    
-    ## Chapter 5 — Everything Happens at the Tyres
+
+Peter Brendan
+
+## Working manuscript
+
+Working draft through batch two, 7 December 2026
+
+This manuscript currently contains chapters 5, 6, 8 and 12 in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
+
+## About the examples
+
+Unattributed exchanges, prototype implementations and worked numerical timelines are explanatory models. They are not reports of a captured match, telemetry from a named vehicle or access to a commercial game's source code. Dated developer accounts and published rules are identified in each chapter's notes. Version-specific gameplay validation remains part of the publication work.
+
+The text stands on its own when an optional engineering passage is skipped.
+
+## Chapter 5 — Everything Happens at the Tyres
 
 
 
@@ -156,6 +156,275 @@ The next question is how those conditions move around the vehicle when braking, 
 2. iRacing, [Car Setup Guide](https://ir-core-sites.iracing.com/members/pdfs/iRacing_Car_Setup_Guide_20100910.pdf), glossary entries Understeer and Oversteer. Used for the behavioural distinction, not as a universal explanation of every cause.
 3. Dave Kaemmer, [The Sticking Points in Modeling Tires](https://www.iracing.com/the-sticking-points-in-modeling-tires/), 24 May 2010. A developer's account of measurement difficulties and empirical and physical approaches. It documents the discussion at that date, not the specification of a current iRacing build.
 4. Matthew Harris, Criterion Games, [Vehicle Feel Masterclass: Balancing Arcade Accessibility with Simulation Depth](https://media.gdcvault.com/gdc2018/presentations/Harris_Matthew_VehicleFeelMasterclass.pdf), GDC 2018, especially the presentation's input, simulation and assistance diagram. This chapter's prototype examples and force-limit calculation are original explanatory models.
+
+## Chapter 6 — The Weight of a Corner
+
+
+
+The car turns into the bend without much complaint. Then you come off the brake, and the front begins to drift wide.
+
+In our imaginary racing game, the steering input has not changed. The road has not changed. Something important has happened elsewhere in the car.
+
+An easy explanation would be that the game has decided this is the sliding part. A more interesting one follows the forces at each wheel. Releasing the brake changes the deceleration, the loads supported at the front and rear, and how much of each tyre's capacity is occupied by braking. The result depends on those changes together.
+
+The driver has made one small movement. The simulation has several pieces of accounting to do.
+
+### The car keeps its mass
+
+Weight transfer is the familiar phrase. It can conjure a picture of the engine sloshing towards the front bumper when the brakes come on.
+
+For our purposes, **load transfer** is more precise: the vertical forces supported through the wheels change during braking, acceleration and cornering. The car retains its mass. Suspension movement can shift the centre of mass slightly, but the major effect does not require the vehicle's contents to migrate between axles.
+
+Consider a car braking on a level road. The road's braking forces act at the tyre contacts, below the centre of mass. Their turning effect must be balanced by the vehicle's response. In a simplified condition with no continuing pitch acceleration, the front axle supports more vertical load and the rear supports less. IIT Delhi's suspension teaching material develops this relationship through a braking force diagram.[1]
+
+Acceleration reverses the direction of that longitudinal redistribution in the same simple model. Cornering creates a side-to-side redistribution towards the outside wheels. The tyre chapter's single force limit is now being asked to operate under changing loads at four different places.
+
+There can be load transfer even in a vehicle whose body barely appears to lean. Body movement is evidence about one part of the response; it is not a direct gauge of everything happening at the contacts.
+
+That distinction matters in a game. An artist can animate a nose diving without altering tyre forces. A simulation can calculate changed tyre forces while using a restrained body animation. The two can support each other, but they are separate jobs.
+
+### More load does not mean free grip
+
+It is tempting to treat load as a grip delivery service. Move it to the front, receive better steering, carry on.
+
+A tyre's force response depends on load, but we must specify how. Doubling the load does not entitle us to assume double the useful cornering force. Tyre load sensitivity describes the familiar case in which peak force rises less than proportionally over the range being considered.[4] The exact relationship belongs to the tyre and its conditions, rather than to the phrase weight transfer.
+
+We can expose the consequence with an invented pair of tyres. At equal loading, give each a peak lateral capacity of 100 arbitrary units. Redistribute some of the load from the inside tyre to the outside. Choose a load-sensitive curve under which the outside tyre now offers 130 and the inside 60.
+
+The pair supported the same total vertical load before and after, but its combined peak capacity fell from 200 to 190 in this teaching model. The outside gained less than the inside lost. We are assuming that the two capacities can be combined at the operating condition being compared; a full vehicle calculation must still account for slip and geometry.
+
+These numbers are deliberately invented. They demonstrate why a developer must define the load response instead of just multiplying a fixed grip value by the new load. A model that assumes strict proportionality will answer that comparison differently.
+
+The distribution between front and rear matters as well. A chassis adjustment can change which axle undergoes more lateral load transfer. The iRacing setup guide describes anti-roll bars as a way to alter that front-to-rear distribution.[2] This is one reason two cars can lean by similar amounts and still approach the limit differently.
+
+### The brake is changing two things
+
+Return to the first bend, just before the driver releases the brake.
+
+Braking has shifted the vertical loading towards the front in our simplified account. It is also asking the tyres for longitudinal force. The previous chapter's combined-grip constraint still applies: braking and turning are not independent demands with separate unlimited allowances.
+
+As braking is eased, less of that combined capacity is requested for slowing down. At the same time, the longitudinal load distribution begins to change. The front and rear tyres are moving to different operating conditions while the demand placed on them is changing too.
+
+Those effects do not add up to a universal instruction to keep braking or to release it instantly. In one chosen vehicle and corner, the reduction in front loading can contribute to a wider line. In another state, easing an excessive braking demand can make more cornering force available. Speed, brake balance, slip, suspension and the tyre model help decide the result.
+
+This is why an identical steering angle can produce different paths after a small change in pedal timing. The angle is only one input to a vehicle that has arrived with a history.
+
+A neat sentence about weight at the front cannot replace the conditions of the particular car and corner.
+
+### Optional engineering: one axle gains what the other loses
+
+Take a deliberately simple vehicle on a flat road. Its mass is 1,000 kilograms, its centre of mass is half a metre above the road, and its wheelbase is 2.5 metres. At rest, its weight is shared equally between the axles. Ignore aerodynamic forces, suspension geometry changes and vertical or pitch acceleration.
+
+Suppose it is braking with a deceleration magnitude of 5 metres per second squared. In this simplified equilibrium, the longitudinal load transferred is mass multiplied by deceleration and centre-of-mass height, divided by wheelbase.[1]
+
+The multiplication is 1,000 times 5 times 0.5, divided by 2.5: **1,000 newtons** of load moves from the rear axle to the front. Newtons measure force; we have not moved 1,000 kilograms of material.
+
+Using gravity as 9.81 metres per second squared, the total supported weight is 9,810 newtons. Each axle began with 4,905. During the stated braking condition, the front supports 5,905 and the rear 3,905. Their sum remains 9,810.
+
+![Illustrative front and rear axle loads before and during a simplified braking condition](figures/braking-loads.png)
+
+*Figure 6.1. Original calculation for the fictional vehicle described in the text. The front gains 1,000 N while the rear loses 1,000 N; total vertical support remains 9,810 N. This is a simplified equilibrium comparison, not a transient suspension simulation or telemetry from a racing game.*
+
+The formula makes the role of the vehicle's proportions visible. Keep the other assumptions fixed and a higher centre of mass increases the redistribution. A longer wheelbase reduces it. Different static weight distributions change the starting axle loads, while a different braking rate changes the transfer.
+
+The calculation does not tell us how quickly a sprung body settles into that condition. Nor does it give the new tyre forces, which still require a model of the tyres. It establishes a constraint that the next calculation has to respect.
+
+### Springs remember the last disturbance
+
+The equilibrium example has politely waited for the complicated movement to stop. A racing game cannot spend the whole lap waiting.
+
+A suspension spring develops force as it is compressed or extended relative to its reference condition. A damper opposes relative motion, reducing the tendency of the sprung system to keep oscillating. This means the response depends on movement as well as position. iRacing's guide explicitly discusses damper effects during transitions such as brake application, brake release and turn-in.[2]
+
+Picture our car coming off the brake just as it begins to turn. The body and wheels are already moving relative to each other. A second disturbance arrives before the first has settled. The simulation must carry those velocities forward; resetting everything to a new static pose would erase part of the event.
+
+That does not mean a game needs to reproduce every suspension joint to create an enjoyable car. It means the chosen representation needs a coherent answer to a change while another change is still happening.
+
+For a small prototype, an engineer might represent the chassis as one rigid body, with spring and damper behaviour associated with wheel contacts. NVIDIA's PhysX vehicle documentation provides a public example of suspension and tyre forces being evaluated and applied to a vehicle body.[3] It is an example of an available architecture, not evidence that *Gran Turismo*, *Need for Speed* or any other named racer uses it.
+
+The representation also has to deal with the edge of contact. A wheel can unload, leave the road and return. It should not continue supplying ordinary road grip just because a remembered surface lies somewhere below it. How contact is found and when forces are permitted affect the response as much as the values chosen for a spring.
+
+### Flat is not the same as settled
+
+Two cars approach the same turn. One leans visibly. The other stays relatively flat. A replay may tempt us to award the second car a certificate of better physics.
+
+But visible roll is only one outcome. Suspension geometry and roll resistance affect the body's motion and how loads are distributed. Tyre behaviour determines what those loads allow. A flatter body can still have substantial outside-wheel loading and can still run out of grip.
+
+Likewise, stiffening a car is not a general-purpose improvement. A change that makes body movement quicker or smaller can alter compliance over a rough surface. What helps one part of a track may make another less forgiving.
+
+The player does not need a complete chassis design course to follow this. The useful habit is to connect a setup change to a behaviour in a particular phase of a corner. A car that turns in willingly but becomes awkward when power is applied has given us more information than a verdict that it handles badly.
+
+For the designer, the same distinction prevents a cosmetic repair from hiding a simulation problem. Reducing visible roll may tidy the picture while leaving an unstable force calculation untouched. Conversely, an exaggerated visual lean can make a stable calculation look clumsy.
+
+### The computer must keep up with its own car
+
+The game advances motion in finite steps. At each step it estimates forces, changes velocities and uses the result to continue the movement. The next estimate starts from that updated state.
+
+An overly large step can miss important changes within a rapid suspension response. A spring may be allowed to move too far before the calculation reacts, after which the correction becomes another disturbance. Numerical behaviour can begin to contribute movement that the intended physical model did not ask for.
+
+One possible response is to perform several smaller physics updates within the time occupied by a rendered frame. The image rate and simulation rate need not match. PhysX's component system also documents targeted substeps, letting selected parts receive smaller time intervals without updating the entire vehicle pipeline at that rate.[3]
+
+For our prototype, imagine sixty displayed pictures per second and four internal vehicle updates during each picture's interval. The hypothetical simulation now takes 240 steps per second. That number is an explanatory choice, not a recommended production setting or a claim about a named game.
+
+Four updates do not prove correctness. They offer more frequent opportunities to respond to change. An engineer would still compare behaviour as the step is reduced, inspect contact transitions and check whether the result agrees with the model's intended conditions. A beautiful 60-frame-per-second display cannot establish any of that by itself.
+
+### A corner has a past
+
+The front of our opening car has begun to run wide. We can now look behind the steering input for an explanation.
+
+The brake release changed the force request and loading. Suspension motion carried forward from the braking phase. The tyres responded to their new conditions, and the simulation had to advance that response consistently. There may be several contributing causes; a captured example and its state data would be needed to distinguish them in an actual build.
+
+The value of the explanation is that the corner no longer begins at the instant the steering wheel turns. It begins with the approach, continues through a redistribution of demands and loads, and leaves the car in a condition that matters for the exit.
+
+This is where racing-game engineering can create something worth learning. A familiar bend can ask a different question because of how the player arrived. The car's behaviour carries consequences from one action into the next.
+
+The next problem belongs to the senses. The computer can calculate a change at four wheels. The player, sitting in a chair, needs some way to notice it before the scenery becomes a barrier.
+
+### Chapter notes
+
+1. IIT Delhi, [Suspension Systems and Components](https://web.iitd.ac.in/~achawla/public_html/736/15-Suspension_systems_and_components_v2.pdf), slides 37–39, especially Wheel Loads During Braking. The numerical vehicle, assumptions and worked arithmetic are original; the source supplies the braking-force relationship. Load-sensitive capacities in the earlier toy comparison are stipulated, not measured tyre data.
+2. iRacing, [Car Setup Guide](https://ir-core-sites.iracing.com/members/pdfs/iRacing_Car_Setup_Guide_20100910.pdf), printed pages 6 and 9–10, Roll Bars, Springs and Dampers. Used for the roles of load distribution and transient suspension response, not as a guarantee that a listed adjustment has the same result in every modern vehicle or simulation.
+3. NVIDIA, [PhysX SDK 5.6.1, Vehicles](https://nvidia-omniverse.github.io/PhysX/physx/5.6.1/docs/Vehicles.html), Mechanical Model, Algorithm and Component Sequence, and suspension tuning discussion. Public implementation example for force evaluation and targeted substeps. The sixty-picture/four-update example is original and does not identify any commercial racer's update rate.
+4. Sung-Sic Yoo, Pyung-An Kim and Heung-Shik Lee, [Load-Sensitive Tire–Road Friction Modeling and Dynamic Stability Analysis of Multi-Axle Trucks](https://www.mdpi.com/2076-3417/15/22/12269), Applied Sciences 15(22), 12269, 19 November 2025, equation 6. Used for an explicit load-sensitive friction model, not to transfer truck-specific coefficients or claimed validation to a racing car. The 100/130/60-unit comparison is independently stipulated.
+
+## Chapter 8 — Listening for the Limit
+
+
+
+The tyres begin to complain before the car looks particularly sideways.
+
+In the corner we are imagining, a change in their sound gives the player a reason to ease the steering. The picture still seems recoverable. By the time a large slide would be obvious, part of the opportunity to make a small correction might already have passed.
+
+The game has told the player something about a calculation they cannot see.
+
+This is a considerable part of a racing game's work. A simulated car may contain changing loads, wheel speeds, contact conditions and forces at several points. A player on a sofa has a screen, some speakers and whatever the controller can communicate. Most of the vehicle has to introduce itself through those few channels.
+
+*Gran Turismo 7* makes the informational purpose explicit in its online manual: its tyre-squeal volume setting is described as helping the player judge grip.[1] An adjustable sound effect is doing more than contributing to the atmosphere. It helps decide which part of the car's behaviour reaches the driver.
+
+### A sound needs something to mean
+
+An engineer building our imaginary racer could attach a looping squeal to any sufficiently sharp turn. The result might sound busy. It would tell the player little about whether the tyres were coping.
+
+A more informative design could use the state of the tyre model: slip, load, road contact and surface type, for example. Changes in those inputs would shape which sound plays and how it changes. The mapping needs to be chosen and tuned; there is no rule that says a simulation variable is already a sound.
+
+Consider two versions of the same prototype. Both produce an equally loud squeal during a large slide. In one, the sound grows in a consistent way as the selected tyre state approaches that slide. In the other, it begins only after the car is already far outside the intended line.
+
+The first offers a cue during the approach. The second announces an outcome. Either may have a place, but they provide different information. A player who can recognise the approach has an earlier opportunity to make a decision.
+
+Now give the prototype four tyres and several sounds. A single loudest-wheel rule might conceal what the others are doing. Simply adding every sound at full level could make the whole car an undifferentiated protest. The designer must decide which distinctions matter and how to preserve them in a mix.
+
+This is an engineering problem with an audible result. The car can have a detailed internal state and still explain it badly.
+
+### Recording is the beginning
+
+Real tyres are not generated from a convenient volume slider. They produce sound through contact with the road, and the recording environment contains far more than the one thing a game needs at that instant.
+
+Polyphony Digital's 2024 sound presentation documents tyre recording in cooperation with manufacturers.[2] That gives us a concrete production task: obtain usable material from a real process. It does not, on its own, establish every rule by which the game later selects and blends those recordings.
+
+Our prototype would still need a path from a changing state to the right part of its sound library. At one speed and surface condition, it might blend between quieter rolling sound and a more stressed tyre layer. At another, it might need different source material. A sudden change in the controlling parameter could require smoothing to avoid an obvious jump between recordings.
+
+These are possible implementation choices, rather than a reconstruction of Polyphony's system. They show why recording a convincing sound and making it behave convincingly are separate achievements.
+
+The same distinction appears in Turn 10's public framing of *Forza Motorsport 3* audio. Mike Caviezel and Greg Shaw's 2010 presentation description connects capture, physics control, tools and implementation.[3] A car recording has to become material that responds to a car being driven.
+
+For the player, that responsiveness helps turn a sound from decoration into something learnable. It has a relationship to an action and to what happens next.
+
+### The engine can drown out the explanation
+
+A race is an unhelpfully crowded place for a quiet warning.
+
+The engine, transmission, surrounding cars, surface impacts and music compete for the same listener. A cue can be present in the audio engine and effectively absent from the player's understanding because another sound conceals it.
+
+Nick Wiswell and Chase Combs describe this problem in the published outline of their *Forza Motorsport 6* mixing talk: a dense race-day soundscape must still leave critical tyre feedback audible.[4] Their stated challenge is more useful than a general demand for better sound. It identifies two desirable results that can interfere with each other.
+
+In our prototype, solving that conflict might involve changing relative levels, separating the useful cue by frequency, reducing another layer at the relevant moment or offering clearer user controls. Each choice has consequences for the overall character of the race.
+
+Making everything louder is a poor solution to a problem caused by everything being loud. The player needs a distinction they can hear.
+
+The manual's separate tyre-squeal control is therefore an interesting design choice. It gives the player some influence over which information is prominent. The resulting mix may depart from the literal level a microphone would capture inside a particular car. That does not automatically make the cue less useful; literal reproduction and usable feedback are related ambitions with different tests.
+
+### The sophisticated path can be the wrong one
+
+There is a revealing sequence in Polyphony's 2024 presentation. After a first attempt at routing sounds through an Ambisonics system, a slide attributes a complaint about the player engine's blurred sound to sound designer Masao Kimura. A later routing diagram separates the player's engine from that Ambisonics path.[2]
+
+Ambisonics is a way of representing a spatial sound field. We do not need its mathematics to follow the production decision: a broader audio-system ambition had to accommodate a sound whose clarity mattered in its own right.
+
+The slides document a particular problem and a revised arrangement. They do not let us reconstruct a private meeting or claim that every listener experienced the same issue. The engineering lesson is the visible trade-off. Routing different sounds differently can preserve a distinction that a more uniform system loses.
+
+That matters for a book about racing games because a player is constantly extracting meaning from a crowd of effects. The number of audio channels is less revealing than whether an approaching rival, a gear change or a developing loss of grip remains intelligible when the race becomes busy.
+
+### A wheel can be strong and say less
+
+Force feedback adds another route from simulation to player. Instead of only hearing or seeing a response, the player feels torque at the steering wheel. That torque can change as the simulated steering system and tyre interaction change.
+
+It still has to pass through a device with finite capabilities and settings. A large range of calculated forces can be scaled into the smaller range the wheel is asked to produce. Choose the scaling poorly and different large requests all reach the same maximum output.
+
+iRacing's calibration documentation calls this clipping and explains that it loses force-feedback resolution when the wheel cannot represent an additional demand.[5]
+
+Imagine a simple output channel with a maximum of ten arbitrary units. Three moments in our invented corner request twelve, fifteen and eighteen after gain has been applied. A hard limit delivers ten for all three. The signal feels strong but no longer distinguishes those moments.
+
+Reduce the gain so the same underlying changes map to four, five and six, and the channel can preserve their differences. This teaching example is not a recommended wheel setting, a torque measurement or a claim that lower gain always gives a better experience. It illustrates why strength and information can come apart.
+
+A different mapping might improve small cues on one device while compressing larger changes. Filtering might remove unwanted chatter while also softening an event the player wanted to feel. The whole path matters, including the game, the wheel's own settings and the hardware response.
+
+This gives us a better question than which wheel feels heaviest: which changes can the player distinguish, and which of those changes help them drive the car the game actually simulates?
+
+### Vibration needs a vocabulary
+
+A vibrating gamepad cannot reproduce a steering wheel's sustained directional torque in the same way. It can still communicate events or changes through patterns the player learns.
+
+For our prototype, we might use a short pulse for a kerb contact and a different, sustained pattern for a selected slipping condition. The success of the design would depend on whether those patterns remain distinguishable during play. Two meaningful events mapped to the same indiscriminate buzz may feel energetic while explaining little.
+
+The mapping also needs to remain honest about what it represents. A rumble derived from a rear-wheel slip estimate is an engineered cue to that estimate. It is not the driver's body experiencing the actual sideways acceleration of a car.
+
+This leaves room for different ambitions. One game might emphasise readily recognised events. Another might preserve subtler variation in a continuous signal. A more elaborate mapping is only useful if its distinctions survive the hardware and the circumstances in which the player receives them.
+
+Nor should an important cue become available only through one sensory channel. A player may use a controller without the relevant effect, turn vibration down or be unable to hear a quiet tyre layer. The design can offer related visual or audible information without pretending that each channel delivers exactly the same sensation.
+
+### The camera chooses a witness
+
+The camera decides which relationship the eye can follow.
+
+A view fixed tightly to the car body makes the road move around that body. A view stabilised differently can make the body's motion more obvious. A chase camera may reveal the angle between the car and its path while changing the apparent scale and timing of that movement. None gives an unmediated view of the underlying numbers.
+
+Suppose our prototype follows the vehicle's heading with a small delay. The car can begin rotating before the camera fully catches up. That may help communicate the movement. Too much delay could make the same correction difficult to judge. A body roll that helps one player read the tyres might distract another from a braking marker.
+
+This is why camera shake should not receive automatic credit for realism. It can make an impact conspicuous and can also interfere with seeing where to go. The right amount depends on what information the event needs to convey and how quickly control must continue afterwards.
+
+The camera belongs in the feedback discussion because it can change the apparent meaning of an unchanged vehicle response. A comparison between driving models becomes unreliable if one game is viewed from a stable cockpit and another through an aggressively moving chase view, with no account of that difference.
+
+### A short delay can change the conversation
+
+The player is part of a loop: act, receive a cue, adjust. The cue's timing affects the next adjustment.
+
+In an illustrative prototype, the vehicle state is updated several times while an audio control value is refreshed less often and then smoothed. The sound therefore follows a processed version of the state. Smoothing can prevent an ugly jump, but a heavily delayed cue may describe a condition that the driver has already changed.
+
+The player might then add a correction in response to old information, hear a later change, and correct again. A feedback channel can contribute to a difficult control loop even when each individual effect sounds pleasant in isolation.
+
+An engineer can inspect that timing by recording the simulated event and the output command on the same clock. A player-facing experiment would need to go further and measure what was actually heard, seen or felt. A software timestamp alone cannot establish the delay at someone's hands.
+
+![Illustrative paths from vehicle state to player cues and the next input](figures/feedback-paths.png)
+
+*Figure 8.1. A proposed feedback design, not a commercial engine diagram. Audio, wheel or gamepad output and camera response each transform selected parts of the vehicle state. Their combined information informs the next input. No measured latency or equivalence between devices is implied.*
+
+### Hearing a reason to change
+
+Return to the tyre sound at the start of the corner.
+
+Its value depends on a chain of decisions. The simulated condition must produce a meaningful change in the cue. That change must survive the mix and the output device. It must arrive while there is still a useful decision to make. The player must be able to connect it to what the car does.
+
+A recorded comparison could investigate those relationships, but it would need the car, track, game version, assists, camera, audio settings and device configuration to be stated. Without them, a claim that one setup teaches more than another may simply describe two different experiences.
+
+The strongest feedback system is not necessarily the one that produces the largest sensation. It is the one whose distinctions remain useful when the player needs them.
+
+The tyres complain. This time the sound is part of the driving, rather than an accompaniment to discovering where the wall is.
+
+### Chapter notes
+
+1. Polyphony Digital, [Gran Turismo 7 Online Manual, Options](https://www.gran-turismo.com/us/gt7/manual/option/01), Sound Volume, Tire Squeals; checked through the indexed official text on 7 December 2026. Establishes the manual's stated purpose of the control, not a measured learning benefit or the exact mapping used by every game version.
+2. Polyphony Digital sound team, [Gran Turismo 7: Sound Design of the Real Driving Simulator](https://cdn.polyphony.co.jp/GDC_2024_GT7_SOUND.pdf), GDC 2024, slide 36 on tyre recording and slides 66–76 on spatial-audio trials and final routing. Slides 36, 67, 75 and 76 were visually inspected. The chapter paraphrases the documented clarity problem without reconstructing dialogue or an unobserved meeting.
+3. Mike Caviezel and Greg Shaw, Turn 10 Studios, [Forza Motorsport 3 Audio: Design, Process and Pipeline](https://gdcvault.com/play/1013160/Forza-Motorsport-3-Audio-Design), GDC Canada 2010. Only the published session description is used for its stated capture, physics-control and tools questions; it is not presented as a reviewed transcript or proof of a particular algorithm.
+4. Nick Wiswell and Chase Combs, Turn 10 Studios, [Simulating the Race Day Experience: Mixing Forza Motorsport 6](https://gdcvault.com/play/1023324/Simulating-the-Race-Day-Experience), GDC 2016. Published session description, identifying the balance between race-day density and useful tyre feedback. The prototype mix choices in this chapter are original examples.
+5. iRacing, [Controller Setup and Calibration](https://support.iracing.com/support/solutions/articles/31000133335-controller-setup-and-calibration), Force Feedback, page marked modified 9 September 2025, accessed 7 December 2026. Used for the definition and informational cost of clipping. The ten-unit channel and gain example are original; no hardware purchasing recommendation or comparison test is implied.
 
 ## Chapter 12 — Permission to Crash
 

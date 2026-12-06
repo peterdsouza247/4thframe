@@ -142,7 +142,7 @@ def build(stem):
     print(path)
 
 def assemble():
-    books=[('Not-Pulling-Punches','Not Pulling Punches',['Just-Out-of-Reach','You-Blocked-It-Now-What']),('The-Illusion-of-Speed','The Illusion of Speed',['Everything-Happens-at-the-Tyres','Permission-to-Crash'])]
+    books=[('Not-Pulling-Punches','Not Pulling Punches',['Just-Out-of-Reach','You-Blocked-It-Now-What','Whose-Turn-Is-It']),('The-Illusion-of-Speed','The Illusion of Speed',['Everything-Happens-at-the-Tyres','The-Weight-of-a-Corner','Listening-for-the-Limit','Permission-to-Crash'])]
     for slug,title,stems in books:
      chapters=[];numbers=[]
      for stem in stems:
@@ -156,9 +156,9 @@ def assemble():
     
     ## Working manuscript
     
-    First drafting batch, 7 December 2026
+    Working draft through batch two, 7 December 2026
     
-    This manuscript currently contains chapters {' and '.join(numbers)} in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
+    This manuscript currently contains chapters {', '.join(numbers[:-1])+' and '+numbers[-1]} in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
     
     ## About the examples
     
@@ -167,6 +167,7 @@ def assemble():
     The text stands on its own when an optional engineering passage is skipped.
     
     '''
+     prefix='\n'.join(line.lstrip() for line in prefix.splitlines()).rstrip()+'\n\n'
      content=prefix+'\n\n'.join(chapters)+'\n'
      p=ROOT/f'Every-Frame-Counts-{slug}-Manuscript.md';p.write_text(content)
      print(p.name,len(content.split()),'words')
@@ -175,4 +176,5 @@ if __name__=='__main__':
     assemble()
     for stem in ['Every-Frame-Counts-Not-Pulling-Punches-Manuscript','Every-Frame-Counts-The-Illusion-of-Speed-Manuscript','Just-Out-of-Reach','Permission-to-Crash']:
         build(stem)
+
 

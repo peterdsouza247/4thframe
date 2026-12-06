@@ -96,12 +96,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### F7. Whose Turn Is It?
 
-- **Opening situation:** A defender presses after blocking, then loses to a deliberately delayed follow-up.
-- **Central question:** What does advantage permit when neither player knows the other's next choice?
-- **Evidence:** Official timing lessons, cancellation rules and a versioned demonstration of a true sequence, a gap and a stagger. Verify each term in the selected game.
-- **Technical explanation:** Relative recovery, attack gaps, defensive options, range and deliberate delays. Explain why being able to act is different from having a winning action.
-- **Possible figure:** Three strips comparing continuous blockstun, a punishable gap and a gap that traps a challenge.
-- **Reader takeaway:** Distinguish guaranteed consequences from decisions under risk. Leave psychological adaptation and competing threats to F8.
+- **Opening situation:** In an explicitly illustrative exchange, a defender's attack begins during a gap and is struck before it can connect.
+- **Central question:** Which actions are prevented, which are permitted but lose, and which work only against a selected continuation?
+- **Evidence:** Capcom's Hour 12 lesson (indexed primary text), Infil's original terminology definitions and the SFV Champion Edition manual's V-Reversal permission. Retail sequence captures remain outstanding; no footage is represented as tested.
+- **Technical explanation:** Continuous blockstun, an ordinary challenge caught on startup, a larger interruptible gap, range, resource defences and stopped or delayed pressure. F6 owns recovery punishment; F8 owns deeper conditioning and prediction.
+- **Possible figure:** Figure 7.1 now compares follow-ups scheduled at -1, 3 and 8 with an ordinary challenge reaching at 5. Zero is the end of the initial blockstun; only that initial restriction is shaded. All values are invented and same-tick resolution is excluded.
+- **Reader takeaway:** Diagnose an absent action separately from an accepted action that lost. Advantage constrains a decision without assigning an unconditional turn. Drafted in batch two; teach through narrated examples rather than assigned exercises.
 
 ### F8. They Knew You Would Jump
 
@@ -241,12 +241,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### R6. The Weight of a Corner
 
-- **Opening situation:** Changing the timing of braking changes the car's response to the same steering intention.
-- **Central question:** How do braking, acceleration and turning interact over time?
-- **Evidence:** Primary vehicle-dynamics teaching and public simulation documentation; one checked numerical example to develop with explicit assumptions.
-- **Technical explanation:** Load transfer, suspension, available tyre forces and time integration. Avoid explaining that added load always adds grip proportionally.
-- **Possible figure:** Successive phases of the shared hypothetical corner with force directions and axle load changes.
-- **Reader takeaway:** Reason about a corner as a sequence of linked actions. Refer back to R5's tyre vocabulary and forward to R8's sensory cues.
+- **Opening situation:** In an illustrative bend, releasing the brake changes the line despite unchanged steering.
+- **Central question:** How do changing demands, wheel loads and suspension motion carry consequences between phases of a corner?
+- **Evidence:** IIT Delhi's braking-load teaching, the dated iRacing setup guide, pinned PhysX 5.6.1 vehicle documentation and a published load-sensitive friction model. No commercial engine or retail telemetry is inferred.
+- **Technical explanation:** Separate load transfer from literal movement of mass, and load response from combined braking/cornering demand. Explain spring and damper state, contact changes and numerical steps. Optional arithmetic uses a 1,000 kg car, 0.5 m centre-of-mass height, 2.5 m wheelbase and 5 m/s² deceleration under stated equilibrium assumptions.
+- **Possible figure:** Figure 6.1 now shows front/rear support changing from 4,905/4,905 N to 5,905/3,905 N, retaining 9,810 N total. It compares equilibria, not transient suspension states.
+- **Reader takeaway:** A corner has a history; a steering angle alone does not describe the car's operating condition. R5 owns tyre vocabulary and R8 owns sensing the result. Drafted in batch two; named-game examples still require versioned validation.
 
 ### R7. A Road Worth Learning
 
@@ -259,12 +259,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### R8. Listening for the Limit
 
-- **Opening situation:** A change in sound or feedback warns the driver before a large visible slide.
-- **Central question:** Which cues let a seated player infer a car's changing state?
-- **Evidence:** Turn 10's Forza Motorsport 3 audio presentation; Criterion's vehicle-feel presentation; exact device settings for any comparison still to be performed.
-- **Technical explanation:** Mapping simulation variables to audio and tactile cues, filtering and camera response. Distinguish a helpful cue from literal reproduction of every physical sensation.
-- **Possible figure:** One corner's state traced into sound, wheel feedback and visible motion, with no invented measurements.
-- **Reader takeaway:** Identify what information a feedback system provides. R5–R6 explain how that state arose.
+- **Opening situation:** A hypothetical tyre cue offers a chance to correct before a large slide becomes visible.
+- **Central question:** What makes a calculated vehicle state useful information at the player's eyes, ears and hands?
+- **Evidence:** GT7's indexed official tyre-volume guidance; Polyphony's GDC 2024 slides on recordings and revised audio routing; the published descriptions of Turn 10's FM3 and FM6 talks; iRacing's calibration documentation. Full Forza talks were not reviewed and no listening/device test is claimed.
+- **Technical explanation:** Mapping, masking, spatial clarity, force-feedback clipping, vibration vocabulary, camera motion and cue delay. Keep the fictional ten-unit output channel distinct from hardware torque or a recommended setting. R5–R6 own the origin of the vehicle state.
+- **Possible figure:** Figure 8.1 now maps selected vehicle state through three cue paths into the next input. It is an original proposed design with no measured timing or equivalence between devices.
+- **Reader takeaway:** Distinguishable, timely information can matter more than sheer intensity. Device comparisons and learning claims need stated conditions and evidence. Drafted in batch two.
 
 ## Part III: Giving the Race a Reason
 
@@ -383,3 +383,4 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 First assess whether each chapter is enjoyable without technical training. Then assess the correctness and usefulness of its explanations. Finally assess whether the personal voice feels like Peter. Record repetitions or explanations that need another diagram before extending the approach to the remaining chapters.
 
 Outstanding publication work includes versioned gameplay captures, testing of the fighting exercise, the remaining source checks and any further personal details Peter chooses to supply. These tasks do not prevent review of the two complete sample drafts.
+
