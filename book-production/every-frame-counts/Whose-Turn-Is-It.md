@@ -100,7 +100,7 @@ Players can experience all three as being unable to do anything. Only the first 
 
 ### Reading the interruption
 
-In one, the defender's ordinary attack never starts because the next hit arrives during blockstun. In another, its startup appears and is struck. In the third, the defender starts after a larger gap, misses because of separation and is hit during their own recovery.
+In one version of the opening exchange, the defender's ordinary attack never starts because the next hit arrives during blockstun. In another, its startup appears and is struck. In the third, the defender starts after a larger gap, misses because of separation and is hit during their own recovery.
 
 An input display helps establish the command. A visible startup helps establish that an action began. A counter-hit or punish label, where a game provides one, offers further evidence within that game's definitions. None of these should be asked to explain the whole exchange alone.
 
@@ -121,3 +121,4 @@ That is also where the mathematics reaches its limit. It can establish which res
 1. Capcom, [SF Seminar, Hour 12: Basic Knowledge about Advantage/Disadvantage](https://game.capcom.com/cfn/sfv/column/131611?lang=en), section Effects from Advantage on Block: Block String. The indexed primary text was available; direct retrieval remained inconsistent. Terminology varies, and this chapter states its narrower use of true block string explicitly.
 2. Infil, [The Fighting Game Glossary, Frame Trap](https://glossary.infil.net/?t=Frame%20Trap) and [Block String](https://glossary.infil.net/?t=Block%20String). Author-created terminology reference; indexed definitions were checked. The worked timings and their conditions are original.
 3. Capcom, [Street Fighter V: Champion Edition, Official Online Manual, Basic Battle Controls](https://game.capcom.com/manual/sfv/en-us/page.html?cat=2&subcat=2), V-Reversal. Used for the documented guarding permission and resource cost, not a claim about a particular matchup or a current move's invulnerability. No versioned gameplay capture is represented here.
+

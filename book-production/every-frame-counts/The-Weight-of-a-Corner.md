@@ -122,7 +122,7 @@ The value of the explanation is that the corner no longer begins at the instant 
 
 This is where racing-game engineering can create something worth learning. A familiar bend can ask a different question because of how the player arrived. The car's behaviour carries consequences from one action into the next.
 
-The next problem belongs to the senses. The computer can calculate a change at four wheels. The player, sitting in a chair, needs some way to notice it before the scenery becomes a barrier.
+The road now becomes the other half of that calculation. Its shape decides which changes the car must make, and how soon the driver must commit to them.
 
 ### Chapter notes
 
@@ -130,3 +130,4 @@ The next problem belongs to the senses. The computer can calculate a change at f
 2. iRacing, [Car Setup Guide](https://ir-core-sites.iracing.com/members/pdfs/iRacing_Car_Setup_Guide_20100910.pdf), printed pages 6 and 9–10, Roll Bars, Springs and Dampers. Used for the roles of load distribution and transient suspension response, not as a guarantee that a listed adjustment has the same result in every modern vehicle or simulation.
 3. NVIDIA, [PhysX SDK 5.6.1, Vehicles](https://nvidia-omniverse.github.io/PhysX/physx/5.6.1/docs/Vehicles.html), Mechanical Model, Algorithm and Component Sequence, and suspension tuning discussion. Public implementation example for force evaluation and targeted substeps. The sixty-picture/four-update example is original and does not identify any commercial racer's update rate.
 4. Sung-Sic Yoo, Pyung-An Kim and Heung-Shik Lee, [Load-Sensitive Tire–Road Friction Modeling and Dynamic Stability Analysis of Multi-Axle Trucks](https://www.mdpi.com/2076-3417/15/22/12269), Applied Sciences 15(22), 12269, 19 November 2025, equation 6. Used for an explicit load-sensitive friction model, not to transfer truck-specific coefficients or claimed validation to a racing car. The 100/130/60-unit comparison is independently stipulated.
+

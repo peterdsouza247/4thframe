@@ -105,12 +105,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### F8. They Knew You Would Jump
 
-- **Opening situation:** A grounded threat provokes a jump, and the waiting opponent answers it.
-- **Central question:** How can a player make a small set of likely responses easier to anticipate?
-- **Evidence:** An attributable player explanation with replay footage to select; original strategy writing. Footage establishes actions, not private intentions.
-- **Technical explanation:** Threat coverage, recognisable cues, preparation, attention and the options an opponent has already discouraged. Avoid unsupported universal reaction-time claims.
-- **Possible figure:** A small decision tree showing the remaining responses after two threats have been established.
-- **Reader takeaway:** Watch how earlier choices shape a later exchange, and distinguish evidence of preparation from a guess about what someone thought.
+- **Opening situation:** Two illustrative fireballs encourage a jump; the next projectile never comes and an uppercut answers the approach.
+- **Central question:** How do credible threats make particular responses attractive without determining another player's decision?
+- **Evidence:** Maj's original handbook chapters 1 and 5; Capcom's dated SF6 introduction and official control manual. The handbook's linked match footage remains unreviewed and is not described as observed. Versioned named-game captures are still required.
+- **Technical explanation:** Zoning, anti-air coverage, conditional commitments, preparation, reads versus reactions, conditioning and aerial variation. A short Modern-controls passage separates command cost from choosing the right action. Keep the earlier frame timelines in F5-F7; reserve detailed input recognition for F3 and character plans for F2.
+- **Possible figure:** A native three-column coverage table now compares projectile commitment, waiting for a jump and intercepting ground movement with possible answers and their failure conditions. It is an illustrative matchup, not a universal payoff matrix.
+- **Reader takeaway:** Earlier choices help create a later opportunity, but the opponent can refuse the expected response. A successful counter alone does not prove a read or reaction. Drafted in batch three, with narrated teaching and no assigned exercise.
 
 ## Part III: Changing the Rules
 
@@ -250,12 +250,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### R7. A Road Worth Learning
 
-- **Opening situation:** A seemingly small change to a corner alters the useful approach to the next section.
-- **Central question:** How does a road create decisions worth returning to?
-- **Evidence:** Track-design talks, layout records and a contrasting surface/weather implementation to identify. Criterion's Alpine account is a useful starting source, with detailed speed cues reserved for R1.
-- **Technical explanation:** Geometry, sightlines, exits, surface representation, condition changes and decisions across connected corners.
-- **Possible figure:** Two lines through one corner that exchange immediate entry speed for a different next-section opportunity.
-- **Reader takeaway:** Evaluate a racing line in context. Leave city streaming to R10 and the contact solver to R12.
+- **Opening situation:** A fictional right-hand bend opens into an immediate left; using all the first exit leaves repositioning work before the second turn.
+- **Central question:** How do geometry, available information and changing conditions make a familiar route worth learning again?
+- **Evidence:** Polyphony's dated GT5 notes on Trial Mountain and Laguna Seca visibility; official GT7 weather information; Codemasters' product description and Ross Gowing's 2018 interview about DR2 running-order degradation; pinned PhysX 5.6.1 road queries. None establishes a measured optimal lap or private track implementation.
+- **Technical explanation:** Connected exits and carried vehicle state, sightlines, co-driver cue timing, splines versus contact surfaces, surface normals, joins, local conditions and route boundaries. R5-R6 own tyre forces and load transfer; R8 owns detailed sensory feedback. City streaming stays in R10 and collision solving in R12.
+- **Possible figure:** Figure 7.1 now draws two explicitly schematic paths through the same linked bends. The independently stipulated 3.00+5.00 versus 3.15+4.70 second comparison illustrates a trade-off; its times are not calculated from the paths.
+- **Reader takeaway:** A useful line depends on what comes next and on the conditions under the car. Familiarity supports adaptation rather than requiring the last attempt to be repeated unchanged. Drafted in batch three.
 
 ### R8. Listening for the Limit
 
@@ -383,4 +383,5 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 First assess whether each chapter is enjoyable without technical training. Then assess the correctness and usefulness of its explanations. Finally assess whether the personal voice feels like Peter. Record repetitions or explanations that need another diagram before extending the approach to the remaining chapters.
 
 Outstanding publication work includes versioned gameplay captures, testing of the fighting exercise, the remaining source checks and any further personal details Peter chooses to supply. These tasks do not prevent review of the two complete sample drafts.
+
 
