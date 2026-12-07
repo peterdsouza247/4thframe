@@ -1,0 +1,265 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+(0:03 - 0:19)
+When Riot revealed the gameplay trailer for its upcoming fighting game 2XKO, a user on Reddit described the game as a Tekken-like which caused a collective facepalming of fighting game fans. It was like someone saw these spring rolls and called them burritos. Burritos? Well, they're spring rolls.
+
+(0:19 - 0:38)
+Tekken and 2XKO are obviously different to fighting game players, but it's not surprising how these games could seem similar to the layperson. Look at how many have a character select screen, a side view angle of both players facing each other, and life bars depleting towards the centre until someone is KO'd. Win enough rounds and win the match.
+
+(0:38 - 1:02)
+How can these games be all that different if so many share these fundamental characteristics? But the same can be said about a genre of music like rock. Wait a minute, this sounds like rock and roller roll. Rock music mostly has some combination of electric guitars, bass, drum kits, and around three to five members, but everyone knows punk rock is not the same as blues rock, which is not the same as technical death metal.
+
+(1:03 - 1:28)
+There are so many different types of rock music now, but if you go back in time, you can trace its roots down to the father of rock and roll, Chuck Berry. If you were to try and give rock and roll another name, you might call it Chuck Berry. Many artists contributed to the birth of rock, but Chuck Berry is described as the one who came closest to putting all the essential pieces together, thus forming an archetype.
+
+(1:28 - 1:55)
+So too with fighting games, if you go back far enough, you can find its archetype, Street Fighter II The World Warrior in 1991. Yes, it was inspired by many iconic fighting games before it, but they also served as prototypes that laid the groundwork for what Street Fighter II would become. Karate Champ in 1984 brought forward the 1v1 side view martial arts game, but its clunky double joystick gameplay did not hold up over time.
+
+(1:55 - 2:26)
+ER Kung Fu had health bars and multiple characters, but it was sadly single player only, and even with all the lasting innovations Street Fighter I had, it still did not let you select a character. These games were popular and sold well, but none would get close to the impact and success of Street Fighter II, which would go on to sell over 22 million copies across platforms. It just had the right combination of design and gameplay that became the basis for so many fighting games going forward, including major titles being made today.
+
+(2:26 - 2:55)
+So what exactly are these design and gameplay elements that made Street Fighter II so successful that it transformed the arcade culture from one of getting personal high scores into one of beating a human opponent? Well, for starters, obviously, a versus mode. Having the objective be to mess up another human player is what largely distinguished the fighting game genre from the single player and co-op beat-em-up genres. It's why people were confused when Sifu got nominated for best fighting game at the Game Awards.
+
+(2:58 - 3:26)
+If there were a classification tree for fighting games post-Street Fighter II, the fundamental characteristic at the top should be a versus mode. From here, we branch off into two categories, archetypal and hybrid, or if you prefer, traditional and non-traditional, or, I don't know, classic and modern. Like many games before it, Street Fighter II was a 2D fighting game with a side perspective where both characters are always facing each other.
+
+(3:27 - 3:45)
+This means that the character movement is described as moving backwards and forwards as opposed to merely left and right. Because it's a 2D game, you cannot evade attacks by moving to the third dimension any more than the original Pac-Man could jump over ghosts. This is why these NPCs can be so chill when a fight is happening right in front of them.
+
+(3:46 - 4:10)
+They know they'll never get hit. Modern versions of these games might have 3D models and environments, but if the gameplay still takes place in those two dimensions, you still have a 2D fighting game, though some will call them 2.5D. But while you cannot evade by moving into the third dimension, you can evade by going up really high. So characters jumped higher than their own height, making the combat look like Cirque du Soleil.
+
+(4:11 - 4:28)
+Making use of the 8-way joystick of the era, up was neutral jump, up forward was forward jump, and up back was back jump. Each of the 3-way jumps are at fixed heights, trajectories, and distances per character. Hold forward to walk forward, hold back to walk backwards, and hold down to crouch.
+
+(4:28 - 4:42)
+Simple enough, but the directionals also control the blocking. You hold back to block, which is the same input to walk backwards, and hold down back to crouch block. If you've noticed, all the jumping and blocking are done on the 8-way joystick.
+
+(4:42 - 5:04)
+This is because the creator of Street Fighter I, Takashi Nishiyama, wanted a 6-button game in an era where 2 or 3 was the norm. He would argue that a 6-button game wouldn't be too complicated if all the buttons did the same thing, attack. Nishiyama got his way, and Street Fighter would have no jump button and no block button for over three decades and counting.
+
+(5:05 - 5:26)
+But there was an unintentional consequence of a hold back to block system, which has become a major part of the archetypal 2D fighting game to this day. The problem, or feature, of hold back to block is that the input for back changes depending on if your opponent is to your right or your left. If your opponent is to your right, you hold left to block.
+
+(5:27 - 5:46)
+If they're to your left, you hold right to block. Simple enough, but which way should you hold here to block, left or right? It's hard to know which direction is back if you don't know if your opponent will be to your right or your left. In this case, you must hold right to block because the opponent ends up to your left when the attack connects.
+
+(5:46 - 5:58)
+Tricky, but that's what makes it so good. An attack that suddenly requires you to switch blocking direction to defend is called a cross-up. So the first guy I ever saw do cross-ups, his name was Tony Tsui.
+
+(5:58 - 6:07)
+I was doing cross-ups myself, but didn't even know I was doing it. I just do that for whatever reason. If I jumped into somebody really deep, all of a sudden the guy couldn't block.
+
+(6:07 - 6:23)
+A big part of fighting games is to make your opponent defend incorrectly by mixing them up, which is unsurprisingly called a mix-up, but more specifically in this case, a left-right mix-up. I always want to see this stuff on ESPN. Let's get rid of the spelling bee already.
+
+(6:23 - 6:30)
+I don't care about kids memorising words out of a dictionary. There's no resets in the dictionary. There's no cross-ups in spelling.
+
+(6:31 - 6:45)
+But it's hard to cross someone up when they're a moving target. Luckily, Street Fighter II also introduced knockdowns, which rendered a player immobile but invulnerable until they got up again. With the opponent on the ground, you can get in position to plan your mix-up.
+
+(6:46 - 7:01)
+If it hits like this, there's a small window where you can score another free hit afterwards before the game will let your opponent block. This glitch is what we now know as a combo. From here, you can do a special attack before your attack animation finishes and get a third free hit.
+
+(7:02 - 7:16)
+Game is starting to look busted now. Look at this janky animation transition. Starting another move before the previous one finishes its animation is called cancelling, a staple feature of the 2D fighting game archetype and extremely impossible in real life.
+
+(7:16 - 7:36)
+Street Fighter II lead designer Akira Nishitani said, we thought this was quite interesting and it didn't seem to cause any bugs, so we decided it could be a feature to expand the gameplay. So, another genre-defining accident. This whole glitch-filled attack sequence where you planned your left-right mix-up feels like you were setting your opponent up, which is exactly why they're called setups.
+
+(7:38 - 8:00)
+But the left-right mix-up would not have worked if the game did not have hold back to block and used the block button instead. This is what Mortal Kombat did in 1992. When blocking is done with a button instead of a direction, there is no left or right blocking to worry about, meaning no left-right mix-up game to be had.
+
+(8:00 - 8:24)
+Whether Scorpion throws his spear or does his side-switching teleport punch, the answer is the same, block button. This would actually be a nightmare to deal with if you had to hold back to block, because you'd have to walk backwards to block spear and forwards to block teleport punch. But funny enough, this nightmare came true when Scorpion became a guest character in Injustice, NetherRealm Studios' first hold-back-to-block fighting game.
+
+(8:31 - 8:49)
+This became a great example of a guest character bringing over their abilities into a host's world only to harass its people with never-before-seen technology. Basically, what I call the Predator Effect. Calls for tournament bans and nerfs would reach game director Ed Boon on social media, where he acknowledged the issue and promised changes.
+
+(8:50 - 9:15)
+A glance at the 15-page thread on the Mortal Kombat forum testyourmight.com shows how divided people were when they found out Injustice would be a hold-back-to-block game. Mortal Kombat is unique for being a major OG 2D fighting game that is not hold-back-to-block. Its rock music equivalent would be Elvis, a major OG rock artist who stood out from the others by doing his own thing and taking the performative aspects to the next level.
+
+(9:18 - 9:38)
+But even without a left-right mix-up game, you can still have the high-low mix-up game, the question of whether you should stand block or crouch block, also known as blocking high or low. The rule established by Street Fighter II was that blocking high will defend against high attacks and jumping attacks, but lose to low attacks, which makes intuitive sense. Look how vulnerable those ankles are.
+
+(9:39 - 9:59)
+And blocking low will defend against both low attacks and high attacks, but will lose to jumping attacks. Not as intuitive, but that's the rule still used today. But high-low mix-ups in Street Fighter II weren't so scary because crouch block covered all attacks on the ground, and jumping attacks were easy to react to with stand block because everyone jumped so damn high.
+
+(9:59 - 10:16)
+But there was a downside of crouch blocking, which was that you couldn't move. So a spacing game was played where you'd try to tag your walking opponent with a quick and long low attack while avoiding or blocking theirs. One of the earliest examples of footsies, the strategic combat focused on movement and attack ranges.
+
+(10:16 - 10:37)
+But even still, crouch blocking was really effective, so they had to add a couple things that could beat blocking, namely throws and chip damage from blocked special attacks. But as you can see, Street Fighter had a this-beats-that-but-that-beats-this kind of rock-paper-scissors gameplay, but with every choice contingent on timing and spacing. Tolo taught me a method called the TDR.
+
+(10:39 - 10:50)
+Timing, distance, and reactions. But a way to bypass this spacing game on the ground is to do a jumping attack. But the downside is that you cannot block in the air, making it risky.
+
+(10:50 - 11:03)
+A big part of the game was to make people impatiently jump at you so you can strike them out of the air. Also known as an anti-air. This is how the game of fireballs and uppercuts became central to its gameplay.
+
+(11:03 - 11:34)
+Street Fighter II's combat schematic became the foundation of the 2D fighting game and has been used in countless titles. But like with anything, the archetype would evolve, and in the early days, much of it was thanks to SNK, who poached the makers of Street Fighter I, Takashi Nishiyama, and Hiroshi Matsumoto. While Capcom focused on refining Street Fighter II gameplay with all its bazillion updates, SNK was working on new fighting game franchises and innovating like crazy.
+
+(11:35 - 11:53)
+Matsumoto's art of fighting in 1992 would introduce metre, super moves, taunting, and dashing where you tap forward or back twice for quick bursts of movement. Street Fighter would add all these mechanics to its core gameplay much later. In 93, weapon-based fighting game Samurai Showdown introduced running.
+
+(11:53 - 12:04)
+Tap forward twice and hold, something Mortal Kombat would again add a button for. Backdash and run would become standard in many fighting games going forward. But not all innovations stuck around.
+
+(12:04 - 12:35)
+Nishiyama's Fatal Fury was the most experimental at the time, with its kind of 3D two-lane battle system, pulled-down forward to crouch walk, and a 2v1 co-op mode that made the good guys look like bullies. Nevertheless, with so many fighting game characters under their belt, SNK made a crossover game called The King of Fighters 94. This introduced the team battle system where each player picks a team of three characters and the order in which they appear.
+
+(12:35 - 12:48)
+When a character's life bar is depleted, the next character on the team takes over. The player who can eliminate all three of their opponent's characters wins the game. As their new flagship fighting game, SNK would continue to add features in each iteration.
+
+(12:48 - 13:03)
+KOF 94 introduced spot dodging, a way to dodge in place for a moment to avoid attacks. A kind of a pseudo-dodge into the third dimension. In KOF 95, they experimented with the option to do a longer three-way jump, and Fatal Fury 3 experimented with the short hop.
+
+(13:04 - 13:23)
+By KOF 96, you could do a running short hop called a hyper hop, which allowed for some sneaky high-low left-right mix-ups. Combine this with rolling, an invasion mechanic that goes through fireballs and people, and you've essentially got the control scheme for what we know as King of Fighters gameplay. Tonnes of new movement and jumping options added to the 2D archetype.
+
+(13:23 - 14:10)
+I think what makes KOF unique in the current era of fighting games is that its movement options are kind of like a happy medium between what you would find in old Street Fighter and also in anime air dashes and whatnot, like there's a run option which increases the speed of regular interactions, several different kinds of jumps that all have strengths and weaknesses, and classically also just really good buttons. In contrast, modern Street Fighter at the core still uses controls from Street Fighter 2, but with forward and backdashing added from 3 onwards. Yes, Street Fighter games have had mechanics like long jump, parries, custom combos, and focus attack, but these act more like guest mechanics that change from game to game, which is why each Street Fighter iteration is so different yet so familiar at the same time.
+
+(14:10 - 14:53)
+But the thing that binds Street Fighter, KOF, and other SNK games together is the rule that you cannot block in the air. This keeps players closer to the ground, which is why there should be a subcategory for grounded fighting games. A great example of a grounded fighting game is Capcom vs. 
+
+SNK 2, which lets you choose which mechanics you want your character to have through its groove system. It merges and compresses basically a decade of fighting game history into one game and tries to create all these different mechanics or permutations of mechanics from each game's original series to make those characters feel like they could be at home. You can play with SNK-style systems like with a spot dodge or with rolling with short hop.
+
+(14:53 - 15:12)
+You can play with charge style metre or the stock style metre. You get a rage gauge and kick groove that's kind of like Sam shows, but with just defend that makes it feel a little bit like Garo Mark of the Wolves. But you can also play Capcom characters in those SNK systems and you can kind of mix and match to really get something that feels like it's what you want.
+
+(15:15 - 15:36)
+Patrick, number one USA player at this moment. After Super Street Fighter 2 Turbo was released in 1994, Capcom finally started to flex their own innovations with Darkstalkers, their first post-Street Fighter 2 fighting game. It would introduce a third type of blocking, pulled back to block in the air.
+
+(15:37 - 15:49)
+But there was a caveat. Air blocking could only block jumping attacks, not attacks from the ground, which includes uppercuts. This kind of partial air blocking was found in Street Fighter Alpha and more recently the Granblue Versus series.
+
+(15:50 - 16:25)
+In terms of offence, Darkstalkers implemented a primitive form of chain combos where a loosely dialled in series of buttons would magically do a combo, a departure from the stricter link-based combo timings of Street Fighter and KOF-like games. It was around this time when combos were being recognised by both the players and the developers and ComboMania had hit a peak with the release of Killer Instinct, a game with a unique combo system that allowed you to do some that exceeded 10, 20, or even 30 hits during a match. But with great combos comes great one-sided gameplay, so they also incorporated a way to stop your opponent's combo in the middle of it, the Combo Breaker.
+
+(16:28 - 16:45)
+But preferences for a Combo Breaker system can vary, and typically SNK and Capcom fighting games tend not to have them. But while Capcom says no to Combo Breakers, they were completely okay with adding dashing. Darkstalkers was the first Capcom game to add dashing for the entire cast.
+
+(16:45 - 16:59)
+But these were no ordinary dashes, and they varied from character to character. Some would hop, slide, or even fly like Morrigan. But Lord Raptor would go one step further and break the laws of physics by performing the first dash in the air.
+
+(17:00 - 17:35)
+We'd also see cartoon physics in World Heroes, where the two ninjas performed the first fighting game double jump in 1992. But how absurd would it be if everyone could air dash and double jump? What if everyone could also do chain combos? What if people could block anything in the air, without caveats? It wouldn't be absurd, it would just be anime. Guilty Gear in 1998 would have air dash, double jumps, and true air blocking for everyone, opening up way more interactions in the air, and truly distinguishing itself from its grounded counterparts.
+
+(17:35 - 17:49)
+This new type of 2D holdback-to-block game was called anime, or sometimes air dasher. As a side note, the anime fighting game type mostly refers to the gameplay, not just the aesthetics. Some anime-looking games are known to have more grounded gameplay.
+
+(17:50 - 18:17)
+I'm looking at you, Granblue and DNFDuel. Anyways, in Guilty Gear X2 onwards, they added a clever combo breaker system called Burst, which became a defining mechanic of the series. It's clever because you can only do it when your gauge is full, which means there are times a player can do their combo uninterrupted, times when they can enjoy the counterplay of breaking the combo, or times when they counter the counterplay by baiting Burst and starting another combo, this time uninterruptible.
+
+(18:17 - 18:44)
+These big brain mechanics are common in anime games, and it's where you can find the most creative and nerdiest systems akin to what you'd find in a collectible card game. In Under Night Inbirth, this grind grid gauge measures who has the most grid blocks by the time this ring-shaped metre is full, which then puts that player into a Vorpal state, which increases damage by 10% and gives them access to Chain Shift. Would you like to learn more? Here's 27 tutorials and a PhD when you're done.
+
+(18:45 - 19:04)
+How about a game with such long, unbreakable combos that players have time to take selfies while they're getting hit? Anime games take the 2D archetype and bring it up to 11, visually, mechanically, and musically. If Street Fighter II is Chuck Berry, anime games might be Progressive Metal. You know, they used to tell us our songs were way too long.
+
+(19:04 - 19:15)
+We used weird time signatures and there were too many guitar solos. In fact, this song is in 17.8, so try to tap your foot to it. But we just won a Grammy, so I'm glad we didn't listen.
+
+(19:15 - 19:37)
+But Capcom had been building up to their own anime-like game, or more precisely, a superhero comic-like game. Right after Darkstalkers, Capcom released X-Men Children of the Atom, which introduced their take on universal superjumps. Instead of making a longer fixed jump arc like in King of Fighters, superjumps in X-Men went really high.
+
+(19:37 - 19:47)
+Like, so high they had to draw twice as much stage background vertically. They even made an indicator for the other player that was off the screen below. But it wasn't just the jump height that was unique.
+
+(19:48 - 20:10)
+Superjumps also let you drift your character left and right in the air for the first time, kind of like you do in platformers. You could also do multiple attacks in one jump, and characters like Storm had an eight-way air dash and Sentinel could literally fly. Combine this with the fact that you can block anything in the air, you wonder why even be on the ground? You'll just be susceptible to high-low mix-ups anyways.
+
+(20:11 - 20:30)
+In the air, there is no standing or crouching state, so there are no high-low mix-ups to worry about. Holding up-back to jump and air block because you're too chicken to deal with a high-low mix-up on the ground is called chicken blocking. But this made air combat so good that they also improved ground mobility with dashes that you could cancel into other commands.
+
+(20:30 - 20:54)
+You could even dash and cancel into another dash, which is known as wavedashing, allowing players to move extremely quickly on the ground. But with movement, blocking, and multiple attacks all available while superjumping, you ultimately got a lot more battles in the air, like a superhero comic book. This type of fighting game alone would be enough to distinguish itself from other genres, but this series of games was just getting started.
+
+(21:00 - 21:22)
+In 1996, Capcom would release X-Men vs. Street Fighter, which would become one of the first tag-team fighting games, not to be confused with the existing team battle system in KOF, which only switches characters when one gets eliminated. Attack Fighter lets you switch between your selected characters with a command, and depending on the game, you can even fight simultaneously with some limitations.
+
+(21:22 - 21:39)
+But what really changed everything was Marvel vs. Capcom 2, which let you call out your teammate to briefly assist you in the fight, also simply known as calling an assist. Again, SNK had a primitive version of this back in KOF 94, where you could call in a teammate only if you were stunned or in a hold.
+
+(21:40 - 22:05)
+But in Marvel, you could call an assist almost any time you're able to attack, allowing for some oppressive offence and combos. Like, how do you block when your opponent hits you jumping while their assist hits you low at the same time? If perfectly synced, it's theoretically an unblockable. To give the defender a chance against this kind of oppressive offence, there was a mechanic that pushed your opponent away while blocking called push block.
+
+(22:06 - 22:20)
+But the downside of having multiple characters on screen at once is that you can also get them all killed at once. When two characters of the same team are caught in a deadly combo, it's ironically called a happy birthday. Oh my goodness.
+
+(22:23 - 22:42)
+Happy birthday. And in the rare case it's three characters, it's called a Merry Christmas, giving new meaning to the joy of giving. Oh my goodness, is this a— that was a Merry Christmas.
+
+(22:42 - 23:01)
+Why I ain't seen a Merry Christmas in years? Marvel vs. Capcom 2 would establish itself as an archetype for 2D tag fighters, which became known as a versus game. But this tag system is also seen in games like Skullgirls, BlazBlue Cross Tag Battle, and Dragon Ball Fighters, which are varying blends of versus and anime.
+
+(23:01 - 23:19)
+If you look at the three subcategories of the 2D hold back to block games, you can notice there's a gradation that goes from you sure you want to jump, all the way to why the hell are you not jumping. The archetypal 2D fighting game evolved to go more upwards. Makes sense because you certainly can't go into the background.
+
+(23:20 - 23:41)
+But what if you could? Rewind back to 1993, and you have Virtual Fighter, the first 3D 3D fighting game with actual polygons and a 3D camera. At first glance, it looks like a 2D fighting game just with 3D graphics, but this is no 2.5D game. The background is now empty because it now has become part of the playing field.
+
+(23:41 - 24:09)
+In terms of fighting games and gaming in general, it was revolutionary. There's an old Game FAQs guide from 1994 that describes it best. Take a look at this. 
+
+I found this on the internet. Different is good. With the release of their first ever fighting game, Sega has broken new ground by designing the only current martial arts game whose draw isn't violence or the ever popular magic moves, but whose draw is realism, fluidity of motion, and genuine martial arts techniques.
+
+(24:09 - 24:30)
+But this focus on realism and genuine martial arts also affected the gameplay. Walk speeds were more realistic, attacks had way more frames of animation, and high jumping became much less effective, to the point where 3D fighting games eventually phased them out. This basically eliminated the left-right mix-up game, and like Mortal Kombat, 3D fighting games focused on the high-low mix-up.
+
+(24:34 - 25:02)
+The high-low blocking rules are similar to 2D games, except that highs are now always duckable, and jumping attacks are now called mids. They changed the name because in 3D games, most attacks that beat crouch blocking could now be done from the ground. Moves like gut punches, knees, and hopkicks became typical indicators of mid attacks, and Virtua Fighter suddenly made it extremely dangerous to crouch block because you cannot react to most mid attacks like you can with Cirque du Soleil jumping attacks.
+
+(25:03 - 25:26)
+In later 3D fighting games, these mids could launch you and lead to a juggle combo, easily doing 40% or more damage. Whether they knew it or not, the mid would become a game-changer. Over time, more and more 2D fighting games started to have mid attacks of their own, called overheads, with a visual cue of an attack hitting downwards or a hopping attack, but they generally aren't as scary as mids in 3D games.
+
+(25:26 - 25:54)
+Because crouch blocking became so risky, it became overall safer to stand block, which is the opposite of 2D hold-back-to-block games. But the high-low mixups get even harder to block, because Virtua Fighter allowed you to press certain sequences of buttons, which would activate a flurry of attacks that can be a mix of high, low, and yes, mid attacks. These are called attack strings, and recognising these patterns can help you defend against them, but with so many strings and variations, you're bound to get hit by something.
+
+(25:55 - 26:20)
+This is the high-low mixup game of the archetypal 3D fighter, and in a way, there are a lot of parallels to modern Mortal Kombat, which also has attack strings with mids and a juggle-centric combo system. But Mortal Kombat is a 2D game. What was it that made Virtua Fighter play like a 3D game, not just look like it? In 2D fighting games, you cannot hit a knockdown opponent by default, the attack just goes through them.
+
+(26:21 - 26:40)
+This was likely preferable to being able to always hit them, which would lack any meaningful counterplay, unless you had some kind of shrimping mechanic or let everyone move like Aki. But in a 3D game like Virtua Fighter, they allow you to hit downed opponents because the counterplay is simple and elegant. Side roll into the background or foreground.
+
+(26:40 - 27:03)
+This paved the way for the sophisticated getup games 3D games are known for, and over time, 2D games started to add more getup options to have more counterplay against setups. But the lateral movement in Virtua Fighter could only be done when knocked down, and sidestepping in a 3D game wouldn't appear until Tekken 2, but only one character had it. Okay, so Tekken 2 was a 3D game, obviously, but it didn't actually have 3D movement.
+
+(27:04 - 27:12)
+The only person who could actually do a sidestep was Kazuya. It's called the misstep, and all you do is do forward neutral and it's like that. It'll move in and out.
+
+(27:13 - 27:32)
+You couldn't really control the direction of it, it'll just randomly either go right or left, but he was the first one to do it. Side dodging as a universal mechanic was introduced in Battle Arena Toshinden in 1995 with this rolling move. In 96, sidestepping appeared in Virtua Fighter 3 using a new dodge button.
+
+(27:32 - 27:53)
+In 97, Tekken 3 got tap up or down to sidestep and has had it since. In 98, Soul Calibur introduced its distinctive eight-way run system where you can move freely in eight directions on the ground. Even with lateral movement, the characters would still automatically face each other, and the camera would lock on to the side perspective, though sometimes the cameraman needed to be fired.
+
+(27:53 - 28:17)
+The ability to move laterally gave players two new ways to avoid attacks, sidestep left and sidestep right. In a way, this kind of replaced the role of jumping high to avoid attacks in 2D games, which is evidenced by 3D games phasing out its moon jumping. Jumping in 3D games evolved into realistic jump heights with the purpose of going over low attacks but not mids or highs, further expanding its high-low gameplay.
+
+(28:17 - 28:52)
+But in one of the most controversial examples of the predator effect in Tekken 7, guest character Akuma uses his 2D Street Fighter jump to go over Jin's otherwise safe mid attack and do a 95% damage combo. I can't believe what we're seeing here! Look at the life bar! That was the first time where people really started talking about Akuma before, like, the Pakistanis came around, you know? And I think that moment in itself just shows just how dumb Akuma was, if we're being honest. Having access to tools like jump, which unfortunately crushes highs, mids, and lows, I think that's just not fair at all.
+
+(28:52 - 29:00)
+And again, it breaks the rules, the fundamental rules of Tekken. I'm Vincent, Super Akuma, they call me. I'll let you guess what character I play.
+
+(29:00 - 29:24)
+Akuma is built around having great lows and not-so-good mids, right? It's easy, obviously it's got good mids, but it's the lows that are the real problem, so you have to duck more. In 2D games, most of your time blocking is crouching, and you only get up for overheads. But in Tekken, it's the opposite, where you're standing, and it's the lows where you make the read or react and duck.
+
+(29:24 - 29:33)
+You should not lose for simply holding back, and I think that's the problem with Akuma. If you just hold back, you're going to die. And there's no other character like that, besides the 2Ds, of course.
+
+(29:34 - 29:46)
+And that's not Tekken in my eyes. I think he would be less hated, probably still hated, but less hated if he was just a brand new Tekken character. The fact that he's a guest, you know, people are kind of xenophobic in that way, I guess.
+
+(29:46 - 29:53)
+Because right now, they feel like they're justified. You've always got nothing to do in Tekken. I mean, yeah, but it's been six years, get over it.
+
+(29:53 - 29:59)
+I think I've just gotten used to it at this point. I've been told many times by people, oh, all you got to do is backdash versus Akuma.
+
+(This file is longer than 30 minutes. Go Unlimited at https://turboscribe.ai/ to transcribe files up to 10 hours long.)

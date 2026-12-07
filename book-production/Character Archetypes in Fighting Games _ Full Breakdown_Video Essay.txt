@@ -1,0 +1,117 @@
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
+
+(0:08 - 0:22)
+We, as humans, tend to like stereotypes. It helps us put things in easily understandable categories, and more easily make predictions and guesses based on what we think we know. It makes sense that these stereotypes would find their way into popular culture as well.
+
+(0:22 - 0:41)
+Many people would call Batman a vigilante, but less people would consider Superman a vigilante, even though technically, he is. That's because our idea of a vigilante is a small-time hero protecting his community, and not a space warrior fighting gods. Stereotypes also find their way into video games, but appear in a slightly different form.
+
+(0:42 - 1:03)
+A stereotype is usually about a character's, well, character. Obviously, one's personality can only affect gameplay so much, which is why oftentimes video game characters fall into archetypes. Think of the Tank, a strong, powerful character who specialises in protecting himself and his teammates, while the Glass Cannon kills quickly, but dies just as fast.
+
+(1:04 - 1:23)
+These archetypes play a big role in many popular video game franchises, but in fighting games, the scene is a little bit different. It's not as easy to assign archetypes to characters who exist in such limited spaces, being on a 2D plane instead of a battlefield or a capture point. That's why character archetypes in fighting games tend to fit a little looser than roles in an FPS.
+
+(1:24 - 1:36)
+Usually, a character archetype in a fighting game refers to the general gameplay in the character wants to run. For example, a grappler wants to get close up and grab you. That being said, in most cases, one archetype doesn't encompass a character fully.
+
+(1:37 - 1:51)
+Lots of times you'll see combination characters, who do one or more things exceptionally well. I like to envision fighting game characters as a recipe. Each character takes varying amounts of ingredients from their archetypes, and then are prepared in a way that makes them unique.
+
+(1:51 - 2:17)
+For example, if you were to cook a soul bad pie, you would need 50% rushdown, 30% grappler, 20% shoto, and a hint of stance change. For this video, I will briefly discuss what I think each type is, and what I believe to be their strengths and their weaknesses. First up, we have shotos.
+
+(2:17 - 2:49)
+Named after Ryu and Ken from Street Fighter's fighting style of shotokan karate, shotos are designed to be all-around characters. They are usually the type of character who generally falls into the jack-of-all-trades, master-of-none stereotype, and generally excel at footsies using their wide array of tools to win the mid-range game. Most shotos typically have access to a strong fireball, an invincible reversal, a strong anti-air, a projectile-invincible attack, good and honest buttons, and finally, a decent walk speed and health pool.
+
+(2:50 - 3:24)
+Examples of the shoto archetype would be Ryu from Street Fighter, Kai from Guilty Gear, or even Mario from Smash. Grapplers are a powerful, bossing class that specialise in getting up close to the opponent and dealing massive damage with just one mix-up. The name grappler comes from their trademark command grab, which is a main staple of practically every grappler's toolkit.
+
+(3:24 - 3:39)
+Grapplers are designed to strike fear in the hearts of their opponents, then squeeze the most they can out of their opponent's every mistake. Usually these characters have a tough time getting close to an opponent, but once they do, it's game over. A grappler's major weakness tends to be its lack of range.
+
+(3:40 - 4:00)
+Grapplers are usually slow, and tend to not have moves to circumvent projectiles or keep away. Because of this, grapplers lose hard to the zoner archetype. That being said, grapplers tend to perform very well against the rushdown character archetype, as both need to be close-range to function well, and the rushdown character often does the work of closing in on the grappler for them.
+
+(4:00 - 4:37)
+Examples of grapplers would be Zangief from Street Fighter, Potemkin from Guilty Gear, and Cerebella from Skullgirls. Zoners love to keep their distance. While a grappler excels at close range, zoners like being half-screen or more from their opponent.
+
+(4:37 - 4:59)
+Zoners typically have lots of long-range attacks at their disposal to pressure their opponent from afar, a very strong projectile, and a tool used to knock the opponent back once they've closed in. Inside the zoner archetype, there are two smaller categories of zoners, those being projectile zoners and normal-based zoners. The key difference between these two archetypes are the tools that they use to zone.
+
+(4:59 - 5:19)
+The projectile zoner uses two or more strong fireballs to keep the opponent at bay. Then they abuse these strong fireballs by making the opponent want to jump in, then countering with a powerful anti-air attack. The normal-based zoner usually uses long-range normals by way of a long-range weapon or extendable limbs to make sure the opponent can't close in.
+
+(5:19 - 5:40)
+These characters tend to have extremely slow attacks, but ones that cover pretty much anywhere on the screen if you know how to use them. A unique weakness of the normal-based zoner is that their extended hitboxes can normally be attacked by the opponent, leading to a counterhit that allows the opponent to close in. Zoners tend to struggle when the enemy gets in, usually lacking strong up-close buttons or a reversal of any kind.
+
+(5:41 - 5:57)
+Because of this, the rushdown character archetype tends to beat the zoner. Adversely, the zoner dominates over the grappler, keeping him at bay and forcing him to take what the zoner dishes out. Examples of a projectile zoner would be Guile from Street Fighter or Peacock from Skullgirls.
+
+(5:58 - 6:36)
+Examples of a normal-based zoner would be Dolson from Street Fighter or Axel from Guilty Gear. They want in, and they want in now. Rushdown, or the less flattering Unga Bunga playstyle, revolves around charging headfirst at your opponent with little regard for your own safety.
+
+(6:37 - 6:59)
+Rushdown characters want to close in on their opponent similar to a grappler, but functions differently in the fact that a rushdown character tends to need to get in multiple times to win, and usually has more tools to do it than a grappler. A grappler's main weakness is getting in, but once they're in, they win. A rushdown's main strength is getting in, but this is usually balanced out with a low health bar, poor footsies, and poor range.
+
+(6:59 - 7:25)
+Rushdown characters typically have very fast buttons, lots of ambiguous crossups and mixups, a way to negate the effects of a fireball, extremely fast movement speed, and strong up-close pressure. The matchups for a rushdown character typically are dependent on the game you're playing, as in some games grapplers shut down the rushdown's close game, and in other games it's the exact opposite. Generally, though, rushdown loses to grapplers and beats zoners and shielders.
+
+(7:25 - 7:49)
+Examples of rushdown characters would be Cammy from Street Fighter, Leo from Guilty Gear, and everyone from Dragon Ball FighterZ. Puppet characters, only for the most skilled of players, truly the most difficult fighting game archetype. And no, Bash did not pay me to say this.
+
+(7:50 - 8:09)
+Puppet characters are unique in that they control two characters with just one controller. This can be done in many different ways, but typically we see both characters moving at different spots with the same inputs. For example, you input a move to summon a dummy fullscreen, then make both characters walk forward, press punch, and the dummy and you both attack, covering two different positions the enemy could be in.
+
+(8:09 - 8:31)
+This simple concept builds on itself so much and ends up becoming an incredibly difficult concept to master, as characters with this strength usually have major weaknesses elsewhere. Puppet characters generally excel at pressure from anywhere and everywhere, while they tend to have extremely poor defence. It also doesn't help that by themselves, each character's normals and specials tend to be underwhelming at best.
+
+(8:32 - 8:49)
+You really have to learn how to use your characters in tandem with each other to get the most out of them. Puppet characters tend to lose to rushdown characters and win against grapplers. Examples of a puppet character would be Zato-1 from Guilty Gear, Miss Fortune from Skull Girls, and Rosalina and Luma from Smash Bros.
+
+(9:00 - 9:20)
+An admittedly similar archetype to the puppet character, stance characters split their utility not between two bodies, but between two modes. Usually stance characters will be focused around a single input that changes most if not all of their moveset. A stance character could be a rushdown character one second, but transition into a grappler or a zoner the next.
+
+(9:21 - 9:48)
+The weakness of a stance character tends to come from being in the wrong place at the wrong time, as it takes time to switch movesets, and in a genre where matches can be decided in seconds, usually is not a good thing to waste. To help balance this out, stance characters are usually given overwhelmingly strong tools for the function they try to perform in their stance, while having next to no tools for anything else. Because of the nature of stance characters being a combo of two archetypes, there are no really any good matchups or bad matchups for the archetype.
+
+(9:49 - 10:14)
+That will come down to what two movesets they switch between. Examples of a stance character would be Gen from Street Fighter, Vega also from Street Fighter, and Leo again from Guilty Gear. Another very niche archetype, composite characters are characters that are made out of other characters.
+
+(10:14 - 10:37)
+Now, you might be tempted to think that these are clone characters, or that I might be saying the word character too much, but you would actually be incorrect, idiot. A clone character takes one character's toolkit in animations, and repurposes them slightly to fit a different set of skills. A composite character takes exactly the same attacks of many characters, and mashes them all together in one big goopy pie.
+
+(10:38 - 11:08)
+These characters are rarely seen, as it is hard to make them make sense by a lore perspective. How can you have one character that is 18 different characters? These characters typically have attacks with the exact same animations and frame data as the character they're ripped from, but function entirely differently in the context of their movekit as a whole. The only real notable example of a composite character would be Double from Skullgirls, while some lesser examples include Kirby from Smash, and Seth, specifically his Street Fighter 4 appearance, from Street Fighter.
+
+(11:08 - 11:16)
+Okay, I'm done saying character so much, you can rest now, sorry. I didn't mean to call you an idiot either. Sorry.
+
+(11:16 - 11:36)
+Subscribe. A much rarer archetype, the mix-up character is built around hitting the opponent in ways they don't expect to be hit. This includes lots of high-low mix-ups, cross-ups and unders, and grabs or unblockables.
+
+(11:37 - 12:01)
+Usually, these moves will share a similar animation to each other to make it hard for the opponent to tell which one they're going for. A general weakness of this school of design is that the new player won't understand what a mix-up character is doing and will get frustrated, while the high-level player will see through all of the mix-ups and destroy that same character. Because of this, mix-up characters tend to be avoided by fighting game developers.
+
+(12:02 - 12:38)
+Examples of mix-up characters would be El Fuerte from Street Fighter, Loane from Grand Boy Fantasy Versus, and Anji from Guilty Gear, although Anji was the only one that was actually done right, but that's a topic for a whole other video. Many people define a gimmick character as one that abuses one or two strong options in a kit that makes them strong, but I believe this definition to be false. My definition of a gimmick character is one that relies on a mechanic not defined by the universal mechanics of the game.
+
+(12:39 - 13:06)
+For an example, say you walk outside and you expect to be following the rules of gravity, right? But then old Jimbulus the Third comes up and he has a special metre that lets him float for a certain amount of time, disregarding everything you previously knew about how the world works. Jongulus or whatever I said would be a gimmick character. Gimmick characters, in my opinion, are characters that don't follow the rules previously set by the game.
+
+(13:07 - 13:27)
+Now, lots of people would tell you this is a bad thing, but I personally don't believe that to be true. I think gimmick characters, if done correctly, can be really fun to play as, and extremely fun to watch. Examples of gimmick characters would be Bedman from Guilty Gear, actually, just a lot of the characters from Guilty Gear.
+
+(13:38 - 14:05)
+Our final fighting game character archetype, set play characters generally have very strong options for any situation, with the drawback being that they have to set them up by way of a separate special move input or specific action. These characters tend to fish for early knockdowns in the neutral, with which they use the free time from to set up their abilities, making it hard for the opponent to deal with them. A major weakness of this character type is that if the enemy never lets them get set up, they tend to have pretty weak options in general.
+
+(14:06 - 14:30)
+Set play characters want to snowball on you, and you want to snowball on them. Examples of set play characters would be Jack-O from Guilty Gear, Answer, also from Guilty Gear, and Jury from Street Fighter. Understanding each of these archetypes and how they apply to the characters you play can help new players figure out what types of characters they enjoy, as well as how to deal with certain other characters.
+
+(14:31 - 14:46)
+I'm planning on making a character guide-slash-recipe book for Guilty Gear Xrd Rev 2 in the future, and will go in more detail about what each of these archetypes mean to each character it applies to. For now though, that's all. This has been Edventure, and I hope to see you in the next one.
+
+(14:46 - 14:46)
+Peace.
+
+(Transcribed by TurboScribe. Go Unlimited to remove this message.)
