@@ -4,15 +4,271 @@ Peter Brendan
 
 ## Working manuscript
 
-Working draft through batch three, 7 December 2026
+Working draft through batch four, 7 December 2026
 
-This manuscript currently contains chapters 5, 6, 7 and 8 in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
+This manuscript currently contains chapters 3, 4, 5, 6, 7 and 8 in the planned reading order. The other chapters, introduction and ending are not yet drafted. Chapter numbers are retained from the agreed contents plan.
 
 ## About the examples
 
 Unattributed exchanges, prototype implementations and worked numerical timelines are explanatory models. They are not reports of a captured match, telemetry from a named vehicle or access to a commercial game's source code. Dated developer accounts and published rules are identified in each chapter's notes. Version-specific gameplay validation remains part of the publication work.
 
 The text stands on its own when an optional engineering passage is skipped.
+
+## Chapter 3 — I Pressed the Button
+
+
+
+The button has a witness.
+
+In the input history beside our imaginary match, the punch appears exactly where the player expects it. On the stage, their fighter does nothing useful. The opponent attacks again.
+
+“I pressed it” is a reasonable objection. It is also the beginning of the investigation. A record of the press establishes that something reached the game. It does not, by itself, establish that the requested attack was allowed to begin.
+
+Suppose our fighter was still recovering from a blocked attack. Their hand had finished punching, but the action had not yet returned control. The next press arrived during that restriction. Our explanation now has a place to look: the relationship between a command and the moment the character can use it.
+
+There can be a perfectly healthy button between an impatient player and a perfectly legal disappointment.
+
+### A press is an event; a held button is a condition
+
+Start with a deliberately small distinction. A button can be down now without having been pressed now.
+
+Imagine a game that begins one punch whenever it detects a transition from up to down. Holding the button through six updates produces one press, followed by five updates in which it remains held. A different rule could repeat an action while the button is down. Both rules can receive the same hardware values and produce different behaviour.
+
+The same question arises on release. A control scheme may use the transition back to up as meaningful information, or ignore it for a particular action. The hardware has reported a change; the game still has to decide what that change means. Repeatedly holding something harder does not create additional transitions. The controller is not negotiating.
+
+Below this rule sits a chain of reporting and processing. The device detects a change, software makes it available, and the game incorporates it into an update. Those stages need not happen together. Unity's Input System 1.11.2 provides a public implementation example: events are queued, then processed according to the configured update mode. Its documentation distinguishes queued events from their later consumption.[1]
+
+That example matters because “the game read my input” can conceal several different timestamps. The physical press, the event's recorded time, the update that processes it and the first visible consequence answer different questions. None should silently stand in for all the others.
+
+For the rest of this chapter, our invented fighter uses discrete simulation ticks: numbered updates of its rules. Where we need a real-time scale, it runs at sixty ticks per second, making each tick about 16.7 milliseconds. Those are assumptions for the explanation. A controller's reporting rate, a game's rule updates and a display's image rate are separate quantities.
+
+### Directions form a sentence
+
+A normal attack may require one button. A motion command asks the game to recognise a short history.
+
+For a quarter-circle towards the opponent followed by punch, the useful information includes the order of the directions and the position of the button within that order. A final picture of “forward plus punch” cannot reveal whether the preceding motion was completed. The game needs some memory of what happened before.
+
+Capcom's command lesson uses Ryu's Hadoken to explain ordered directions followed by a button, and contrasts motion commands with commands that require holding a direction first. It also discusses timing leeway. The published lesson describes particular conventions; it does not supply one recognition window for every fighting game.[2]
+
+Consider two imaginary histories. One contains down, down-forward, forward, then punch. The other contains down, punch, down-forward, forward. They end with similar hands and may look almost identical at full speed. Our recogniser can accept the first and reject the second because the order is part of the request.
+
+The required directions are usually described relative to the opponent. Forward means towards them. A player who changes sides therefore needs to distinguish a motion they remember in screen coordinates from a command expressed in fighting coordinates. How a particular game handles a side change during a command is a further rule, not something the arrows alone settle.
+
+Recognition also needs a policy for ambiguity. Suppose a history qualifies for both a special move and another command. One action must win, or the rules must specify how they coexist. A priority list is one possible solution. Capcom's March 2022 Dan adjustments offer a concrete example of priority being a design parameter: Koryuken's command priority was raised above Danretsuken's.[3]
+
+That is a particularly useful kind of patch note. It shows how a player can receive a different move without a button having vanished. The interpreter has selected a different meaning from the history it was given.
+
+### Two kinds of memory
+
+There are two separate conveniences we should avoid bundling under “the buffer.”
+
+The first lets the game recognise a command across time: those directions belonged to one motion. The second can retain a recognised request until a permitted execution time: that motion was valid, but the character cannot act quite yet.
+
+Our prototype can have either, both or neither. Making command recognition generous does not automatically let attacks begin during recovery. Keeping a pending request does not repair a motion that the recogniser never accepted.
+
+Return to the punch in the opening input history. Give the fighter a recovery period that ends just before tick 12. At tick 12 they may start a fresh attack. Now invent a simple execution buffer: a recognised punch remains pending for its receipt tick and the next two ticks. If it becomes legal during those checks, execute it once and remove the request.
+
+These numbers are deliberately small enough to follow. They are not settings taken from a released game.
+
+| Received request | Buffer rule in this model | Result at tick 12 |
+|---|---|---|
+| Punch at tick 8 | Retained through tick 10, then expires | No pending punch remains |
+| Punch at tick 10 | Retained through tick 12 | Punch begins when recovery ends |
+| Punch at tick 12 | Legal on receipt | Punch begins immediately in this update |
+
+At tick 10, the player pressed earlier than the action began, yet the game produces the attack at the first permitted moment. The buffer has made the transition more forgiving without shortening the original recovery.
+
+The press at tick 8 was also early. That request was simply too old by the time it could be used. An input-history display can show both presses faithfully while their consequences differ.
+
+A longer buffer changes the bargain. It can accept a wider range of early requests, but it can also carry an old intention into a situation the player now wants to handle differently. If our fighter is suddenly allowed to act, the stored punch may emerge when the player would rather defend. A developer must decide how requests expire, whether new ones replace old ones and which changes of state clear them.
+
+“Remember more” is therefore a design choice with consequences, rather than a free improvement in responsiveness.
+
+### Permission can change inside an action
+
+So far our fighter waits for recovery to finish. Fighting games can also allow particular transitions before an action completes.
+
+A cancel is such a permission: under specified conditions, one action can be interrupted by another. Its existence does not mean the character is generally free. An attack might permit one follow-up on contact while refusing an unrelated normal attack. A valid request for the wrong destination still goes nowhere.
+
+Capcom's cancel lesson makes this distinction concrete by describing predetermined normal moves that can transition into special moves, with timing around contact. Its rules should be read in their stated Street Fighter context, rather than promoted into a universal cancel system.[4]
+
+For our prototype, picture three possible checks on the same recognised special. While standing ready, the fighter may begin it. During ordinary recovery, the request must wait or expire. During an authorised cancel interval, it may replace the current action. The command recogniser can return the same answer in all three cases. The character state supplies different permission.
+
+This separation is useful to an engineer because it localises the failure. A diagnostic display could show the recent inputs, the recognised candidate, the current action, the pending request and the reason execution was refused. It would distinguish “motion not recognised” from “recognised, but no legal transition.” A display that merely says “no attack” has hidden the interesting part.
+
+For a player, the same distinction explains why copying a command from a move list can be insufficient. The missing information may be when that command is usable. We will develop the consequences for connected attacks later; here the essential point is that a move list describes requests, while the action rules govern their opportunities.
+
+### Easier to ask is still worth having
+
+Changing the command can remove a real obstacle.
+
+*Street Fighter 6*'s official manual distinguishes its Classic six-button layout from Modern controls, which offer simplified special-move inputs.[5] That changes the physical work needed to request an action. It can let a player spend more attention on selecting an answer instead of assembling the motion for it.
+
+The other decisions remain. A simplified request still needs an appropriate range, a legal state and a useful time. The strategic value of easier access depends partly on what the player can now do with it. That deserves more consideration than treating execution difficulty as either the whole game or an inconvenience with no effects.
+
+For our input investigation, the important change is precise: the recogniser has less complicated work to ask of the player. The recovery and transition rules are separate parts of the design. Claims about the exact competitive consequences need the specified game, control scheme and situation.
+
+### The action can begin before the player sees it
+
+Permission is not the end of the chain.
+
+Once the rules begin an attack, they must produce a state that the presentation can show. A new image is prepared, submitted and eventually displayed. The player observes that image through their own screen and settings. Even a command executed at the first legal simulation update cannot become visible before the presentation carries its consequence to the eye.
+
+This creates a trap in casual diagnosis. A character that appears to hesitate might be waiting for permission, waiting for an input update, or already moving in the rules while the visible image has yet to catch up. Those explanations require different evidence. A recorded input sequence and an internal state trace answer one set of questions; a measurement from physical press to changed display answers another.
+
+A higher number printed on a monitor box cannot, by itself, describe that whole path. Nor does a clean input history establish a fast path from hand to screen. The timestamps need meanings before their differences can mean latency.
+
+Online play adds another set of constraints, including what happens when an opponent's information arrives late. We will return to that in the networking chapter. We do not need it to explain why a local game can register a press and decline the action.
+
+### The witness has more to say
+
+Replay the opening situation in our imaginary game with one detail changed. The player waits until tick 10 to press. The request survives until tick 12, recovery ends, and the fighter starts the punch.
+
+The improvement is not that the player finally became persuasive enough for the controller. Their timing now fits the rules that connect receipt to execution.
+
+That changes what can be learned from a failed action. An absent press, an incomplete motion, an expired request, a denied transition and a delayed image are different events. “I pressed the button” can be true in several of them. Useful feedback helps the player discover which one happened.
+
+And an attack that successfully begins still has another appointment to keep. The opponent must be somewhere it can hit.
+
+### Chapter notes
+
+1. Unity Technologies, [Input events, Input System 1.11.2](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Events.html), particularly Processing events and Capturing Events. Public implementation example of queued events, update cadence and traces; not an account of a named commercial fighter's engine. The numbered fighter and buffer policy in this chapter are original explanatory designs.
+
+2. Capcom, [SF Seminar, Hour 6: The Basics of Commands](https://game.capcom.com/cfn/sfv/column/131406?lang=en), The Structure of Commands and How to Perform Them. Indexed primary text checked 7 December 2026; direct retrieval was unavailable. Used for ordered commands and the distinction between motion and charge requirements. The lesson's timing values and generalisations about charge are not adopted as current or universal rules.
+
+3. Capcom, [Dan, Adjustments CE202203 Ver.](https://game.capcom.com/cfn/sfv/adjust/ce202203/dan?lang=en), Koryuken command-priority entry. Indexed official text checked; this identifies a documented March 2022 change, not a capture of the resulting behaviour or a current priority table.
+
+4. Capcom, [SF Seminar, Hour 14: The Basics of Combos: Cancels](https://game.capcom.com/cfn/sfv/column/132455?lang=en), listed cancel conditions. Indexed primary text checked. Used for selective transition permissions, not a universal list of legal cancels or an independently verified origin story.
+
+5. Capcom, [Street Fighter 6 Official Web Manual, Basic Fighting Ground Controls](https://game.capcom.com/manual/SF6/en/ps5/page/2/3), Modern Controls and Classic Controls, indexed official text checked 7 December 2026. Supports the control distinction; no measured execution-time or competitive advantage is asserted.
+
+## Chapter 4 — The Punch Has Two Shapes
+
+
+
+The fist has reached the face. The game remains unconvinced.
+
+Imagine pausing an exchange just as a punch appears to brush an opponent's jaw. No hit reaction follows. A moment later, another attack seems to touch an extended sleeve and produces a definite impact. The first result looks stingy; the second looks generous.
+
+Neither verdict can be settled by counting the visible knuckles. We need to know what the game tests for contact at that instant, and what it allows that contact to do.
+
+The artist's fist and the rules' attack can share a purpose without sharing an outline.
+
+### The part that can hit and the part that can be hit
+
+Capcom's lesson on boxes distinguishes three jobs: an attack region that can connect, a vulnerable region that can receive an attack, and a body-collision region that keeps fighters from simply occupying each other. Its examples call these hitboxes, hurtboxes and collision boxes.[1]
+
+The names are worth learning because they stop one vague word, “collision,” from doing too many jobs. A character can extend something that is vulnerable without letting an opponent walk through their torso. An attack can reach a target before the fighters' bodies meet.
+
+For an original prototype, imagine two rectangles. One belongs to an active punch; the other marks the opponent's hittable area. At an update when the rectangles overlap, the prototype has found a candidate strike contact. It must still check the rules that decide whether this candidate is valid and what result it produces.
+
+Those rectangles are an authored gameplay representation. The renderer does not have to inspect the colours of the glove or ask whether a highlighted fold in the opponent's jacket counts as flesh. An artist can draw a wonderfully elaborate sleeve without obliging the combat system to litigate every thread.
+
+The simplicity of the shape does not imply simplicity of design. Its size, placement and timing determine what players can trust. A small change near its front edge can decide whether a familiar response reaches, misses or exposes the responder.
+
+### Time gives the shape its meaning
+
+A punch need not threaten damage throughout its visible motion.
+
+The arm moves into position, the attack becomes capable of connecting, and the character finishes the action. The familiar division is startup, active frames and recovery. Capcom's attack-composition lesson uses that sequence, while also describing attacks with separate active intervals.[2]
+
+Keep one point in view: the picture can continue moving after the attack region has stopped being active. A fist can still be visibly extended while no fresh strike is being offered by it. That is one reason a paused image can be a poor account of what the rules are doing.
+
+Our figure follows an invented punch through three instants. The vulnerable region changes with the pose. The strike region appears only in the middle panel. The body region does a different job throughout.
+
+![Original three-instant schematic separating vulnerable, active strike and body regions](figures/punch-regions.png)
+
+*Figure 4.1. Three selected instants in an invented punch. The pale vulnerable region follows the extended arm, the hatched strike region exists only at the selected active instant, and the dashed body region keeps a separate role. These are original shapes for explanation, not extracted game data, a full animation or a claim that every fighter uses rectangles.*
+
+Now put an opponent in front of that punch. On the startup instant, our prototype has no active strike region to compare with the target. At the active instant, there may be valid overlap. At the recovery instant, the arm may remain vulnerable even though the strike region is gone.
+
+The player can experience all three as one flowing movement. The combat rules need the distinctions. They determine when an attack threatens and when its owner has committed a limb that somebody else can reach.
+
+### An arm can be an invitation
+
+A long limb makes this separation unusually easy to appreciate.
+
+Capcom uses Dhalsim's stretching limbs to explain a distinction between ordinary vulnerability and throw eligibility: in its example, the extended limb can be struck, while the throw-related target remains near the body.[1] It is a more useful observation than simply declaring that Dhalsim has long range. The range brings a relationship between what he can reach and what an opponent may reach in return.
+
+For our prototype, give a long punch a vulnerable extension that lasts after the strike region disappears. An opponent can now hit that extension without reaching the attacker's torso. Shorten that vulnerable extension sooner and the same answering attack may miss. The visible character positions have barely changed; the opportunity has.
+
+We will use precisely that relationship in the next chapter's discussion of spacing. There is no need to assume that every outstretched limb is equally punishable. The authored regions and the instant of the response decide whether this particular invitation exists.
+
+A weapon introduces another possible design. The blade might carry an attack region without the same vulnerable coverage as an arm. An effect might carry a strike without being a target at all. These are choices for a combat designer, not conclusions we can obtain from the fact that an image looks sharp or fiery.
+
+### Overlap begins a decision
+
+Return to the two overlapping rectangles. A naive prototype might immediately subtract health whenever it sees them overlap.
+
+On the next update they still overlap. Subtract health again. Continue until the punch withdraws. We have accidentally designed a remarkably efficient punch and a rather short round.
+
+To obtain one hit from that attack, the prototype needs additional state. It could remember which opponents the current attack instance has already struck, and reject another result for the same instance. A multi-hit attack could deliberately create further eligible strikes under its own rules. The geometry alone cannot tell those cases apart.
+
+Other checks can change the result. Is the target eligible for this attack type? Is the target guarding appropriately? Does the current state grant protection against this kind of strike? Do the rules produce a hit, a blocked impact, a clash or no accepted contact?
+
+These questions should stay distinct from the arithmetic of overlap. A target may be inside the region but protected by a rule. A target outside every relevant region has supplied a different reason for the miss. Both can leave the health bar unchanged; they need not mean the same thing.
+
+Ordering also matters. Suppose both fighters offer valid attacks during the same update. A prototype that resolves one fighter completely before checking the other can accidentally grant the first one a permanent privilege. Another design might gather candidate contacts before resolving their consequences, then apply explicit rules for simultaneous events. Either approach needs a deliberate answer to the contest it creates.
+
+This is an implementation problem with a visible sporting consequence. Players need to be able to learn the game's answer rather than discover that one side silently gets first refusal because a loop starts there.
+
+### The edges are game design
+
+An attack region is a parameter a developer can adjust while preserving much of the visible performance.
+
+Dan's March 2022 *Street Fighter V* adjustments are a compact example. The official list separately extends a standing light kick's hitbox, repairs a discrepancy in a crouching heavy kick's recovery hurtbox, and changes the hitstop of an uncharged Haoh Gadoken from 12 to 15 frames.[3] These are distinct controls over reach, vulnerability and impact timing. They are not all synonyms for making an animation bigger.
+
+The patch list does not establish that the visuals stayed identical, or show us every implementation detail. What it does show is that the developer describes these properties separately. A balance change can alter where an action works or how its contact is presented without being adequately explained by its damage number.
+
+The same separation creates a responsibility. If the active region reaches far beyond what the picture suggests, an opponent may struggle to understand the danger. If a visibly exposed limb is protected in a surprising way, a plausible response can feel dishonest. Consistency helps players build expectations; exceptions need enough information to become learnable.
+
+Perfectly tracing every visible outline is not automatically the best answer. A fluttering costume could otherwise create rapidly changing opportunities that communicate little. The useful question is which representation makes the intended contest dependable and readable.
+
+### A small pause can make a large impact
+
+Contact has to become an event the player can perceive.
+
+Capcom's explanation of hitstop distinguishes a brief pause around impact from hitstun or blockstun, the restrictions that follow a hit or blocked attack. The lesson presents the pause as a way to help communicate contact and weight.[4]
+
+The distinction is easy to lose when watching at normal speed. A defender who remains unable to act after the impact and two characters briefly pausing at contact are different parts of the event. Extending one need not mean extending the other in the same way.
+
+In our prototype, an accepted strike produces a bundle of information: who attacked, who was struck, where the contact happened and what the combat rules decided. The presentation can use that result to select a sound, spark, reaction and brief pause. Those outputs should agree about the event they are explaining.
+
+A blocked attack should not casually borrow all the signals of a clean hit if the player needs to distinguish them immediately. A spark at an unrelated location can make correct collision feel incorrect. An especially grand sound is poor compensation for a contact whose cause remains mysterious.
+
+Hitstop also requires the engineer to specify what continues during the pause. Does the prototype keep reading inputs? Do its command timers advance? Which motions are frozen, and which visual effects continue? A pause in selected action does not require the entire application to stop working.
+
+That reconnects contact to the previous chapter. An image can look still while the input system continues receiving information. Whether the combat rules retain or use that information is another explicit choice. We cannot infer it simply from the absence of visible movement.
+
+### More detail does not remove the contract
+
+Sprites and three-dimensional characters can both conceal an authored contact system beneath the picture. A 3D renderer does not require combat to test every triangle of a character's skin. A 2D presentation does not require one fixed rectangle for a whole fighter.
+
+For a developer, the choice concerns what the game needs to decide, how accurately it needs to decide it and how much work the representation costs. A simple shape can be moved, resized or replaced across an action. A more elaborate representation can still be poorly matched to what the player sees.
+
+The interesting relationship is therefore not a ladder from crude old graphics to physically inevitable modern contact. It is an agreement between authored rules and visible explanation. More detailed art can enrich the performance while leaving that agreement just as necessary.
+
+This is why a useful investigation of our opening punch needs more than one attractive screenshot. We would want the relevant instant, the action state, the collision representation where available and the rule that accepted or refused the contact. A screenshot can demonstrate what appeared confusing; it cannot disclose all of those facts on its own.
+
+### The fist earns its verdict
+
+Replay the imagined exchange with its rules visible. At the apparent brush against the jaw, the punch's strike interval has already ended. In the second event, a valid strike region reaches a vulnerable extension of the opponent's arm. The torso never needed to be touched.
+
+Those are stipulated answers for our example. A real game's disputed contact still needs its own evidence. The value of the model is that it makes the questions specific.
+
+The punch has a shape the player reads and a shape the rules use. It also has a schedule. When all three support the same contest, players can become surprisingly good at seeing opportunities without ever seeing a box.
+
+The small step backwards in the next chapter will depend on exactly that knowledge.
+
+### Chapter notes
+
+1. Capcom, [SF Seminar, Hour 7: The Basics of Boxes](https://game.capcom.com/cfn/sfv/column/131422?lang=en), Types of Boxes and Dhalsim example. Indexed primary text checked 7 December 2026; direct retrieval was unavailable. Used for the stated roles and the named limb-versus-throw distinction, not universal shapes or undisclosed engine structures.
+
+2. Capcom, [SF Seminar, Hour 9: The Basics of Attacking: The Basics of Attack Composition](https://game.capcom.com/cfn/sfv/column/131432?lang=en), The Attack Process and Attacks with Multiple Hitboxes. Indexed primary text checked. The figure and prototype rules are independently authored and do not reproduce Capcom's diagrams.
+
+3. Capcom, [Dan, Adjustments CE202203 Ver.](https://game.capcom.com/cfn/sfv/adjust/ce202203/dan?lang=en), Standing LK, V-Skill II Crouching HK and V-Trigger I Haoh Gadoken (Uncharged Version). Indexed official text checked. Dated change list; no claim of unchanged animation, a measured effect in play or present-day frame data.
+
+4. Capcom, [SF Seminar, Hour 11: The Basics of Attacking: Damage Part II](https://game.capcom.com/cfn/sfv/column/131545?lang=en), Hit Stop/Block Stop. Indexed primary text checked. Supports the distinction between impact pause and subsequent action restriction. The chapter's event handling, duplicate-contact prevention and simultaneous-resolution designs are original proposals, not accounts of Capcom's code.
 
 ## Chapter 5 — Just Out of Reach
 

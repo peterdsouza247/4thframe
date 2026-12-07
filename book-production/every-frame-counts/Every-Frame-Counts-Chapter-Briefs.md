@@ -58,21 +58,21 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### F3. I Pressed the Button
 
-- **Opening situation:** The input history records a command, but the expected attack does not appear.
-- **Central question:** What must happen between a hand movement and an action becoming legal?
-- **Evidence:** Official tutorials and input-setting documentation; public engine talks; a recorded experiment with named game revision to obtain.
-- **Technical explanation:** Sampling, command recognition, buffering, current state, cancellation permissions and presentation delay. A small illustrative state machine distinguishes receiving a command from executing it.
-- **Possible figure:** Command received during recovery, retained or discarded by the buffer, then executed or rejected at the next legal state.
-- **Reader takeaway:** Diagnose whether a failed action concerns the command, its timing or the character's permissions. F4 owns the later contact decision.
+- **Opening situation:** In an original exchange, the input history records a punch during recovery, but the fighter cannot yet execute it. A numbered buffer example later changes the outcome.
+- **Central question:** What must happen between a physical press, a recognised command and an action becoming legal?
+- **Evidence:** Unity Input System 1.11.2 event documentation; Capcom command and cancel lessons; the CE202203 Dan command-priority change; the official SF6 control manual. Indexed primary text is identified where direct retrieval failed. Named-game captures remain outstanding.
+- **Technical explanation:** Press versus hold, event/update timing, ordered command recognition, ambiguous-command priority, recognition history versus execution buffer, expiry and state permissions, selective cancellation and presentation delay. Reserve combination strategy for F9 and network handling for F13.
+- **Possible figure:** A native three-column table compares requests at ticks 8, 10 and 12 under a deliberately specified three-check buffer. It is an original policy, not retail frame data.
+- **Reader takeaway:** Distinguish a missing press, unrecognised motion, expired request, denied transition and delayed picture. Drafted in batch four; narrated teaching without an assigned exercise.
 
 ### F4. The Punch Has Two Shapes
 
-- **Opening situation:** A visible fist passes close to an opponent, yet the result differs from what a viewer expects.
+- **Opening situation:** In an original example, an apparent brush against a jaw misses while contact with a vulnerable arm extension registers. The closing returns with the action state made explicit.
 - **Central question:** Which representations decide contact, and how should the picture explain their verdict?
-- **Evidence:** Capcom's attack-composition lessons; official hit-region changes; permitted debug displays or recorded training demonstrations. Commercial collision structures remain unknown unless documented.
-- **Technical explanation:** Hit regions, hurt regions, body collision, animation state, hitstop and feedback. Introduce the concepts needed by F5 without teaching whiff-punish tactics again.
-- **Possible figure:** Three successive instants with separate attack, vulnerable and body regions, plus the matching visible pose.
-- **Reader takeaway:** Understand how a visible pose and a gameplay region can differ, and why legibility still matters.
+- **Evidence:** Capcom SF Seminar lessons on boxes, attack composition and hitstop; the dated CE202203 Dan hitbox, hurtbox and impact-pause changes. Indexed primary text checked; no debug capture or extracted commercial geometry is claimed.
+- **Technical explanation:** Visible pose versus hit, hurt and body regions; active intervals; eligibility, guarding and protection rules; original duplicate-hit and simultaneous-resolution designs; impact events, hitstop and readable feedback. Keep spacing tactics in F5 and combo permissions in F9.
+- **Possible figure:** Original greyscale three-instant punch schematic, separating pale vulnerable coverage, hatched active strike and a dashed body region. It is authored for explanation, not captured game data.
+- **Reader takeaway:** An apparently odd contact needs the geometry, action time and eligibility rule; a screenshot alone cannot reveal all three. Drafted in batch four, with no universal collision architecture asserted.
 
 ## Part II: Taking the Advantage
 
@@ -221,12 +221,12 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 
 ### R4. The Car in the Living Room
 
-- **Opening situation:** Peter encounters Gran Turismo 3 at a friend's house and becomes interested in its cars and driving.
+- **Opening situation:** Gran Turismo 3's documented analogue controls and pressure-sensitive DualShock 2 buttons establish the problem of expressing a car through much smaller controls. No private visit or play session is reconstructed.
 - **Central question:** How does a familiar machine become convincing through an unfamiliar input device?
-- **Evidence:** Peter's further recollections if supplied; original game documentation; public accounts of steering and controller design. Hardware comparisons require actual settings and tests.
-- **Technical explanation:** Input range, filtering, assistance, steering response and feedback devices. Explain that the device mediates the model rather than merely transmitting a number unchanged.
-- **Possible figure:** One hypothetical thumb movement mapped through two steering-response curves.
-- **Reader takeaway:** Distinguish the vehicle's behaviour from the control mapping through which it is experienced. R5–R6 own the forces underneath.
+- **Evidence:** Official GT3 product features; PhysX 5.6.1 commands; Microsoft XInput dead-zone documentation; GT7 update 1.31 and official controller/assistance manual text. Distinguish directly read bodies from indexed official text. Hardware comparisons remain untested.
+- **Technical explanation:** Normalised requests, centre variation, continuous dead-zone remapping, static response curves versus time-based smoothing, possible speed-dependent steering, input mapping versus assistance, device range and the return path for feedback. R5-R6 own tyre forces and loading; R8 owns sensory feedback; R16 owns transfer claims.
+- **Possible figure:** Original linear-versus-squared response graph after dead-zone treatment. Half usable travel maps to 0.50 or 0.25 of the chosen range; neither curve is attributed to Gran Turismo.
+- **Reader takeaway:** Distinguish vehicle behaviour from the interface and assistance through which the player experiences it. Drafted in batch four; no recommended hardware purchase, calibration value or real-race readiness claim.
 
 ## Part II: Finding the Limit
 
@@ -363,7 +363,7 @@ The voice combines Peter's software-engineering curiosity with the reasons he en
 | Camera as speed cue | R1 | R2 addresses viewpoint constraints; R8 state feedback; R12 crash readability. |
 | Collision versus event meaning | R12 | R13 changes the information available online; it does not re-teach the crash pipeline. |
 | Learning to drive through simulation | R16 | Earlier chapters raise questions about cues without deciding the transfer claim. |
-| Personal memories | Openings and selected turning points | Repeat only when a new question changes what the memory contributes. |
+| Personal material | Private background and confirmed tastes | Do not reconstruct autobiographical scenes; the governing editorial decisions supersede earlier opening proposals. |
 
 ## Sample evidence register
 
